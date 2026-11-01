@@ -3,6 +3,7 @@
  * Generated off the semantic layer: every semantic token becomes a Tailwind utility, so the token name IS the class name and the two cannot drift.
  */
 @theme inline {
+  --text-*: initial;
   --blur-surface:                   var(--sem-material-blur);
   --color-accent-default:           var(--sem-accent-default);
   --color-accent-strong:            var(--sem-accent-strong);
@@ -129,6 +130,11 @@
  * Semantic tokens with no Tailwind namespace to map onto. They are still
  * real custom properties and still follow every axis — reach for them with
  * an arbitrary value, e.g. `duration-[var(--sem-motion-duration-fast)]`:
+ *   --sem-display-hero-max
+ *   --sem-display-hero-max-wide
+ *   --sem-display-hero-min
+ *   --sem-display-hero-min-wide
+ *   --sem-display-hero-scale
  *   --sem-motion-duration-fast
  *   --sem-motion-duration-medium
  *   --sem-motion-duration-slow

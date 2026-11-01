@@ -153,7 +153,15 @@ export const cssThemeInline = ({ dictionary, options }) => {
       ].join("\n")
     : "";
 
-  return `${BANNER(options.note ?? "")}@theme inline {\n${lines.join("\n")}\n}\n${note}\n`;
+  /**
+   * Tailwind's own size namespace is cleared before the ramp is declared, so
+   * `text-lg` and friends simply do not exist. They are not wrong-looking —
+   * they are *off the density axis*, which is invisible until someone flips
+   * it. Deleting the namespace makes that a build-time nothing instead.
+   */
+  const reset = "  --text-*: initial;\n";
+
+  return `${BANNER(options.note ?? "")}@theme inline {\n${reset}${lines.join("\n")}\n}\n${note}\n`;
 };
 
 /**

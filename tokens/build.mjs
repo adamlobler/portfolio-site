@@ -16,9 +16,11 @@
  *   tokens/generated/graph.json         layer + axis + reference graph, for the inspector
  *
  * Flags:
- *   --check        validate and gate, write nothing (CI, and `yarn tokens:check`)
+ *   --check        validate, gate, and check the committed output for drift,
+ *                  write nothing (CI, and `yarn tokens:check`)
  *   --strict-apca  promote advisory APCA warnings to build failures
  */
+import { readFile } from "node:fs/promises";
 import StyleDictionary from "style-dictionary";
 import { AXES } from "./lib/axes.mjs";
 import { tokenName } from "./lib/naming.mjs";
@@ -224,7 +226,53 @@ if (warnings.length) {
 }
 
 if (CHECK_ONLY) {
-  console.log("\n--check: both gates passed, no files written.");
+  // -------------------------------------------------------------------------
+  // Gate 3 — drift. The generated CSS and the TS manifest are committed, so the
+  // two gates above can pass while the files on disk are from an older version
+  // of the JSON: the site then renders values nobody can find in the sources.
+  // Formatting through the same `formatAllPlatforms` path the writer uses means
+  // this gate cannot disagree with `yarn tokens` about what the output *should*
+  // be — it only refuses to write it.
+  // -------------------------------------------------------------------------
+  // Formatting prints Style Dictionary's own per-file `✔︎ <path>` lines, which
+  // claim a write that `--check` never performs. Swallowed here so the only
+  // thing this mode says about the generated files is the verdict below.
+  const log = console.log;
+  console.log = () => {};
+  let platforms;
+  try {
+    platforms = await sd.formatAllPlatforms();
+  } finally {
+    console.log = log;
+  }
+  const stale = [];
+  for (const outputs of Object.values(platforms)) {
+    for (const { destination, output } of outputs) {
+      if (!destination || typeof output !== "string") continue;
+      let onDisk = null;
+      try {
+        onDisk = await readFile(destination, "utf8");
+      } catch {
+        // Missing counts as drift, not as an error: a fresh checkout that lost a
+        // generated file should fail the same way a stale one does.
+      }
+      if (onDisk !== output) {
+        stale.push(`${destination}${onDisk === null ? " (missing)" : ""}`);
+      }
+    }
+  }
+  if (stale.length) {
+    console.error(
+      `\n✗ Token drift: ${stale.length} generated file(s) do not match the JSON sources.\n` +
+        stale.map((file) => `  ${file}`).join("\n") +
+        `\n\n  Run \`yarn tokens\` and commit the result.\n`
+    );
+    process.exit(1);
+  }
+  console.log(
+    `✓ No drift: all ${Object.values(platforms).flat().length} generated files match the JSON sources.`
+  );
+  console.log("\n--check: all gates passed, no files written.");
   process.exit(0);
 }
 

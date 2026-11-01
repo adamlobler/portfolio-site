@@ -1,32 +1,155 @@
 {
   "semDim": {
     "spacious": {
-      "$description": "Editorial. Long measures, generous air — reads as a printed page.",
+      "$description": "Editorial. Long measures, generous air \u2014 reads as a printed page.",
       "space": {
         "$type": "dimension",
-        "gutter": { "$value": "{prim.space.10}" },
-        "section": { "$value": "{prim.space.40}" },
-        "stack-xs": { "$value": "{prim.space.3}" },
-        "stack-sm": { "$value": "{prim.space.4}" },
-        "stack-md": { "$value": "{prim.space.6}" },
-        "stack-lg": { "$value": "{prim.space.12}" },
-        "stack-xl": { "$value": "{prim.space.24}" },
-        "inline-xs": { "$value": "{prim.space.3}" },
-        "inline-sm": { "$value": "{prim.space.4}" },
-        "inline-md": { "$value": "{prim.space.8}" }
+        "gutter": {
+          "$value": "{prim.space.10}"
+        },
+        "section": {
+          "$value": "{prim.space.40}"
+        },
+        "stack-xs": {
+          "$value": "{prim.space.3}"
+        },
+        "stack-sm": {
+          "$value": "{prim.space.4}"
+        },
+        "stack-md": {
+          "$value": "{prim.space.6}"
+        },
+        "stack-lg": {
+          "$value": "{prim.space.12}"
+        },
+        "stack-xl": {
+          "$value": "{prim.space.24}"
+        },
+        "inline-xs": {
+          "$value": "{prim.space.3}"
+        },
+        "inline-sm": {
+          "$value": "{prim.space.4}"
+        },
+        "inline-md": {
+          "$value": "{prim.space.8}"
+        }
       },
       "control": {
         "$type": "dimension",
-        "height-sm": { "$value": "{prim.space.10}" },
-        "height-md": { "$value": "{prim.space.12}" },
-        "height-lg": { "$value": "{prim.space.16}" },
-        "pad-x": { "$value": "{prim.space.8}" },
-        "pad-y": { "$value": "{prim.space.5}" }
+        "height-sm": {
+          "$value": "{prim.space.10}"
+        },
+        "height-md": {
+          "$value": "{prim.space.12}"
+        },
+        "height-lg": {
+          "$value": "{prim.space.16}"
+        },
+        "pad-x": {
+          "$value": "{prim.space.8}"
+        },
+        "pad-y": {
+          "$value": "{prim.space.5}"
+        }
       },
       "block": {
         "$type": "dimension",
-        "pad": { "$value": "{prim.space.10}" },
-        "nav-height": { "$value": "{prim.space.24}" }
+        "pad": {
+          "$value": "{prim.space.7}"
+        },
+        "nav-height": {
+          "$value": "{prim.space.24}"
+        }
+      },
+      "text": {
+        "$type": "dimension",
+        "$description": "Editorial type: body at 18px and the full display ramp. This is the slice the site shipped with. Only `size` varies here; leading, weight and tracking are set once in the invariant ramp.",
+        "overline": {
+          "size": {
+            "$value": "{prim.font.size.10}"
+          }
+        },
+        "caption": {
+          "size": {
+            "$value": "{prim.font.size.12}"
+          }
+        },
+        "button": {
+          "size": {
+            "$value": "{prim.font.size.15}"
+          }
+        },
+        "body2": {
+          "size": {
+            "$value": "{prim.font.size.15}"
+          }
+        },
+        "body1": {
+          "size": {
+            "$value": "{prim.font.size.18}"
+          }
+        },
+        "subtitle2": {
+          "size": {
+            "$value": "{prim.font.size.18}"
+          }
+        },
+        "subtitle1": {
+          "size": {
+            "$value": "{prim.font.size.20}"
+          }
+        },
+        "h6": {
+          "size": {
+            "$value": "{prim.font.size.24}"
+          }
+        },
+        "h5": {
+          "size": {
+            "$value": "{prim.font.size.34}"
+          }
+        },
+        "h4": {
+          "size": {
+            "$value": "{prim.font.size.38}"
+          }
+        },
+        "h3": {
+          "size": {
+            "$value": "{prim.font.size.40}"
+          }
+        },
+        "h2": {
+          "size": {
+            "$value": "{prim.font.size.48}"
+          }
+        },
+        "h1": {
+          "size": {
+            "$value": "{prim.font.size.84}"
+          }
+        }
+      },
+      "display": {
+        "$type": "dimension",
+        "$description": "The range the hero shipped with: 2.75rem\u20135rem narrow, 3rem\u2013100px wide. The ends of the hero headline's two `clamp()` ranges. The `vw` coefficients stay in the recipe \u2014 they are how the headline fills the viewport, not how big the type is.",
+        "hero-min": {
+          "$value": "{prim.font.size.44}"
+        },
+        "hero-max": {
+          "$value": "{prim.font.size.80}"
+        },
+        "hero-min-wide": {
+          "$value": "{prim.font.size.48}"
+        },
+        "hero-max-wide": {
+          "$value": "{prim.font.size.100}"
+        },
+        "hero-scale": {
+          "$value": "{prim.scale.100}",
+          "$type": "number"
+        }
       }
     }
   }

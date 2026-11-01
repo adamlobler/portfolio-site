@@ -18,10 +18,17 @@ const process = [
   },
 ];
 
+/**
+ * `min-h-screen`, not `h-screen`: the card column's height is uncapped and grows
+ * with the density axis, with a theme that sets mono, and with the copy. Pinned
+ * to `100vh` it escaped the section at `spacious` rather than pushing it taller.
+ * The gutter between the columns is a `gap` token rather than a fixed margin for
+ * the same reason — it has to move with the axis too.
+ */
 const About = () => {
   return (
-    <section className="flex w-full xl:h-screen space-y flex-col items-center justify-center xl:flex-row py-4 xl:py-32">
-      <div className="flex flex-col xl:w-full justify-start xl:mr-48">
+    <section className="flex w-full xl:min-h-screen flex-col items-center justify-center xl:flex-row xl:gap-stack-xl py-4 xl:py-stack-xl">
+      <div className="flex flex-col xl:w-5/12 justify-start">
         {/**
          * The `space-y-12` lives on the reveal wrapper, not on this column.
          * `react-awesome-reveal` wrapped *each* child in its own animated
@@ -30,14 +37,22 @@ const About = () => {
          * inside it.
          */}
         <Fade triggerOnce className="flex flex-col space-y-12">
-          <Img
-            src={"/img/adam_lobler.webp"}
-            className=" w-56 xl:w-[300px] rounded-sm"
-            width={300}
-            height={300}
-            sizes="(max-width: 1280px) 160px, 228px"
-            alt="adam_lobler"
-          />
+          {/**
+           * The photo is a cutout (`scripts/cutout-portrait.mjs`), so the
+           * background behind it belongs to the theme, not to the image: the
+           * `.portrait` recipe paints it from `--cmp-portrait-*`. `sizes` used
+           * to say 160/228 against painted widths of 224 and 300, so the
+           * browser fetched candidates smaller than it drew, before DPR.
+           */}
+          <div className="portrait w-56 xl:w-[300px] aspect-square">
+            <Img
+              src={"/img/adam_lobler_cutout.webp"}
+              width={300}
+              height={300}
+              sizes="(max-width: 1280px) 224px, 300px"
+              alt="Portrait of Adam Lobler"
+            />
+          </div>
           <h2 className="text-h3 text-content-primary md:text-h2 text-left">
             About me
           </h2>
@@ -73,14 +88,14 @@ const About = () => {
            */}
         </Fade>
       </div>
-      <div className="hidden xl:flex w-full flex-col space-y-6 justify-start">
+      <div className="hidden xl:flex xl:w-7/12 flex-col space-y-stack-md justify-start">
         {process.map((step) => (
           <Fade triggerOnce key={step.title}>
             <Card as="article">
               <h3 className="text-subtitle1 text-content-primary max-w-2xl text-left">
                 {step.title}
               </h3>
-              <p className="text-body1 md:text-body1 text-content-secondary xl:max-w-lg text-left">
+              <p className="text-body1 md:text-body1 text-content-secondary text-left">
                 {step.body}
               </p>
             </Card>

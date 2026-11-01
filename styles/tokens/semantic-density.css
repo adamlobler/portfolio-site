@@ -25,8 +25,54 @@
   --sem-control-pad-y: var(--prim-space-4);
 
   /* block */
-  --sem-block-pad: var(--prim-space-6);
+  --sem-block-pad: var(--prim-space-5);
   --sem-block-nav-height: var(--prim-space-20);
+
+  /* text.overline */
+  --sem-text-overline-size: var(--prim-font-size-10);
+
+  /* text.caption */
+  --sem-text-caption-size: var(--prim-font-size-12);
+
+  /* text.button */
+  --sem-text-button-size: var(--prim-font-size-14);
+
+  /* text.body2 */
+  --sem-text-body2-size: var(--prim-font-size-14);
+
+  /* text.body1 */
+  --sem-text-body1-size: var(--prim-font-size-16);
+
+  /* text.subtitle2 */
+  --sem-text-subtitle2-size: var(--prim-font-size-16);
+
+  /* text.subtitle1 */
+  --sem-text-subtitle1-size: var(--prim-font-size-18);
+
+  /* text.h6 */
+  --sem-text-h6-size: var(--prim-font-size-22);
+
+  /* text.h5 */
+  --sem-text-h5-size: var(--prim-font-size-30);
+
+  /* text.h4 */
+  --sem-text-h4-size: var(--prim-font-size-34);
+
+  /* text.h3 */
+  --sem-text-h3-size: var(--prim-font-size-36);
+
+  /* text.h2 */
+  --sem-text-h2-size: var(--prim-font-size-44);
+
+  /* text.h1 */
+  --sem-text-h1-size: var(--prim-font-size-72);
+
+  /* display */
+  --sem-display-hero-min: var(--prim-font-size-40);
+  --sem-display-hero-max: var(--prim-font-size-72);
+  --sem-display-hero-min-wide: var(--prim-font-size-44);
+  --sem-display-hero-max-wide: var(--prim-font-size-88);
+  --sem-display-hero-scale: var(--prim-scale-94);
 }
 
 /* density: compact */
@@ -54,6 +100,52 @@
   /* block */
   --sem-block-pad: var(--prim-space-4);
   --sem-block-nav-height: var(--prim-space-14);
+
+  /* text.overline */
+  --sem-text-overline-size: var(--prim-font-size-10);
+
+  /* text.caption */
+  --sem-text-caption-size: var(--prim-font-size-11);
+
+  /* text.button */
+  --sem-text-button-size: var(--prim-font-size-13);
+
+  /* text.body2 */
+  --sem-text-body2-size: var(--prim-font-size-13);
+
+  /* text.body1 */
+  --sem-text-body1-size: var(--prim-font-size-15);
+
+  /* text.subtitle2 */
+  --sem-text-subtitle2-size: var(--prim-font-size-15);
+
+  /* text.subtitle1 */
+  --sem-text-subtitle1-size: var(--prim-font-size-17);
+
+  /* text.h6 */
+  --sem-text-h6-size: var(--prim-font-size-20);
+
+  /* text.h5 */
+  --sem-text-h5-size: var(--prim-font-size-28);
+
+  /* text.h4 */
+  --sem-text-h4-size: var(--prim-font-size-32);
+
+  /* text.h3 */
+  --sem-text-h3-size: var(--prim-font-size-34);
+
+  /* text.h2 */
+  --sem-text-h2-size: var(--prim-font-size-40);
+
+  /* text.h1 */
+  --sem-text-h1-size: var(--prim-font-size-64);
+
+  /* display */
+  --sem-display-hero-min: var(--prim-font-size-36);
+  --sem-display-hero-max: var(--prim-font-size-64);
+  --sem-display-hero-min-wide: var(--prim-font-size-40);
+  --sem-display-hero-max-wide: var(--prim-font-size-80);
+  --sem-display-hero-scale: var(--prim-scale-88);
 }
 
 /* density: spacious */
@@ -79,6 +171,52 @@
   --sem-control-pad-y: var(--prim-space-5);
 
   /* block */
-  --sem-block-pad: var(--prim-space-10);
+  --sem-block-pad: var(--prim-space-7);
   --sem-block-nav-height: var(--prim-space-24);
+
+  /* text.overline */
+  --sem-text-overline-size: var(--prim-font-size-10);
+
+  /* text.caption */
+  --sem-text-caption-size: var(--prim-font-size-12);
+
+  /* text.button */
+  --sem-text-button-size: var(--prim-font-size-15);
+
+  /* text.body2 */
+  --sem-text-body2-size: var(--prim-font-size-15);
+
+  /* text.body1 */
+  --sem-text-body1-size: var(--prim-font-size-18);
+
+  /* text.subtitle2 */
+  --sem-text-subtitle2-size: var(--prim-font-size-18);
+
+  /* text.subtitle1 */
+  --sem-text-subtitle1-size: var(--prim-font-size-20);
+
+  /* text.h6 */
+  --sem-text-h6-size: var(--prim-font-size-24);
+
+  /* text.h5 */
+  --sem-text-h5-size: var(--prim-font-size-34);
+
+  /* text.h4 */
+  --sem-text-h4-size: var(--prim-font-size-38);
+
+  /* text.h3 */
+  --sem-text-h3-size: var(--prim-font-size-40);
+
+  /* text.h2 */
+  --sem-text-h2-size: var(--prim-font-size-48);
+
+  /* text.h1 */
+  --sem-text-h1-size: var(--prim-font-size-84);
+
+  /* display */
+  --sem-display-hero-min: var(--prim-font-size-44);
+  --sem-display-hero-max: var(--prim-font-size-80);
+  --sem-display-hero-min-wide: var(--prim-font-size-48);
+  --sem-display-hero-max-wide: var(--prim-font-size-100);
+  --sem-display-hero-scale: var(--prim-scale-100);
 }

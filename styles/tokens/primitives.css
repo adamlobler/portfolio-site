@@ -218,6 +218,11 @@
   --prim-size-measure-wide: 1000px;
   --prim-size-container-page: 1344px;
 
+  /* scale */
+  --prim-scale-88: 0.88;
+  --prim-scale-94: 0.94;
+  --prim-scale-100: 1;
+
   /* duration */
   --prim-duration-instant: 0ms;
   --prim-duration-fast: 120ms;
@@ -255,16 +260,32 @@
 
   /* font.size */
   --prim-font-size-10: 10px;
+  --prim-font-size-11: 11px;
   --prim-font-size-12: 12px;
+  --prim-font-size-13: 13px;
   --prim-font-size-14: 14px;
+  --prim-font-size-15: 15px;
+  --prim-font-size-16: 16px;
+  --prim-font-size-17: 17px;
   --prim-font-size-18: 18px;
   --prim-font-size-20: 20px;
+  --prim-font-size-22: 22px;
   --prim-font-size-24: 24px;
+  --prim-font-size-28: 28px;
+  --prim-font-size-30: 30px;
+  --prim-font-size-32: 32px;
   --prim-font-size-34: 34px;
+  --prim-font-size-36: 36px;
   --prim-font-size-38: 38px;
   --prim-font-size-40: 40px;
+  --prim-font-size-44: 44px;
   --prim-font-size-48: 48px;
+  --prim-font-size-64: 64px;
+  --prim-font-size-72: 72px;
+  --prim-font-size-80: 80px;
   --prim-font-size-84: 84px;
+  --prim-font-size-88: 88px;
+  --prim-font-size-100: 100px;
 
   /* font.weight */
   --prim-font-weight-regular: 400;
@@ -278,14 +299,9 @@
   --prim-font-leading-snug: 1.35;
   --prim-font-leading-normal: 1.5;
   --prim-font-leading-relaxed: 1.7;
-  --prim-font-leading-rem-1: 1rem;
-  --prim-font-leading-rem-1-2: 1.2rem;
-  --prim-font-leading-rem-1-25: 1.25rem;
-  --prim-font-leading-rem-1-5: 1.5rem;
-  --prim-font-leading-rem-1-7: 1.7rem;
-  --prim-font-leading-rem-1-75: 1.75rem;
-  --prim-font-leading-rem-1-8: 1.8rem;
-  --prim-font-leading-rem-2: 2rem;
+  --prim-font-leading-ratio-1-6: 1.6;
+  --prim-font-leading-ratio-1-65: 1.65;
+  --prim-font-leading-ratio-2: 2;
 
   /* font.tracking */
   --prim-font-tracking-tighter: -0.02em;

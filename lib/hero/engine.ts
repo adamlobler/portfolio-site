@@ -13,6 +13,11 @@
  *     does on its own but not on every engine.
  *   - **One loop.** `/lab` runs three treatments at once by giving each its
  *     own engine; the homepage runs exactly one.
+ *   - **A contrast ceiling.** The finished frame's alpha is scaled to
+ *     `palette.maxInkAlpha` before it reaches the screen, so the headline in
+ *     front of it keeps its contrast no matter what the treatment painted.
+ *     Here rather than in the treatments for the same reason as the rest: a
+ *     new treatment cannot forget what it never had to remember.
  *
  * `dt` is clamped to 50ms: after a pause, a treatment integrating velocity
  * would otherwise advance a full second in a single step.
@@ -82,9 +87,51 @@ export function createEngine({
     const dpr = Math.min(window.devicePixelRatio || 1, MAX_DPR);
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
+    /**
+     * Hand the treatments the CSS size the backing store *actually* is, not
+     * the one it was rounded from. At a fractional ratio `round(w * dpr)` can
+     * be half a device pixel wider than `w * dpr`, and a treatment clearing
+     * `0..w` then leaves that last column untouched. For a treatment that
+     * composites with `lighter` that column is not a cosmetic seam: nothing
+     * ever clears it, so every frame adds to it until it saturates — which is
+     * how a one-pixel rounding error turned into a bright edge on all six
+     * dark themes, and into the one place the contrast ceiling could not hold.
+     */
+    width = canvas.width / dpr;
+    height = canvas.height / dpr;
     // Treatments draw in CSS pixels and never see the ratio.
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     renderer.resize?.(width, height);
+  };
+
+  /**
+   * Scale the whole frame's alpha down to the ceiling the palette carries.
+   *
+   * `destination-out` multiplies what is already on the canvas by one minus
+   * the alpha it is drawn with, so one fill does it in a single pass and the
+   * treatment never sees it. Scaling alpha rather than veiling in `bg` is what
+   * keeps the static gradient underneath visible — the hero stays a canvas
+   * over a gradient instead of becoming a flat field, and every pixel ends up
+   * a bounded distance from a backdrop the token gate has already scored.
+   */
+  const clampInk = () => {
+    const ceiling = current.maxInkAlpha;
+    if (!(ceiling < 1)) return;
+    ctx.save();
+    /**
+     * In device pixels, not CSS ones. `canvas.width` is `round(width * dpr)`,
+     * so at a fractional ratio the backing store is up to half a pixel wider
+     * than `width * dpr` — and a fill in CSS pixels leaves that last column
+     * antialiased at 50%, i.e. only half clamped. It is one column at the far
+     * edge and it still broke the invariant, which is the kind of thing a
+     * guarantee is supposed to not have.
+     */
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.globalCompositeOperation = "destination-out";
+    ctx.globalAlpha = 1 - ceiling;
+    ctx.fillStyle = "#000";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.restore();
   };
 
   const paint = (now: number) => {
@@ -99,6 +146,7 @@ export function createEngine({
       dt,
       palette: current,
     });
+    clampInk();
     const cost = performance.now() - began;
 
     // Exponential smoothing: a readout that twitches is unreadable.

@@ -1,13 +1,9 @@
 "use client";
 
+import AxisRadioGroup from "../theme/AxisRadioGroup";
 import { AXES, AXIS_NAMES } from "../../lib/theme/axes";
-import { resetAxes, setAxis, useAxes } from "../../lib/theme/store";
-import { THEMES } from "../../tokens/generated/tokens";
+import { resetAxes, useAxes } from "../../lib/theme/store";
 import Button from "../ui/Button";
-
-const THEME_DESCRIPTIONS = Object.fromEntries(
-  THEMES.map((theme) => [theme.id, theme.description])
-);
 
 /**
  * The four-axis control.
@@ -17,6 +13,9 @@ const THEME_DESCRIPTIONS = Object.fromEntries(
  * here with no edit to this file. That is the same manifest the CSS selectors
  * and the bootstrap script are emitted from, which is what makes "the control
  * cannot drift from the stylesheet" a structural claim rather than a promise.
+ *
+ * The button row itself lives in `components/theme/AxisRadioGroup`, shared
+ * with the navbar panel — one radio implementation, two presentations.
  */
 export default function AxisControls() {
   const axes = useAxes();
@@ -42,37 +41,7 @@ export default function AxisControls() {
               </span>
             </legend>
 
-            <div
-              role="radiogroup"
-              aria-label={name}
-              className="flex flex-wrap gap-inline-xs"
-            >
-              {axis.values.map((value) => {
-                const active = axes[name] === value;
-                return (
-                  <button
-                    key={value}
-                    type="button"
-                    role="radio"
-                    aria-checked={active}
-                    onClick={() => setAxis(name, value)}
-                    title={THEME_DESCRIPTIONS[value]}
-                    /**
-                     * The control is itself token-driven — it has to be, or
-                     * the one component on the page nobody would think to
-                     * check would be the one that stops responding.
-                     */
-                    className={
-                      active
-                        ? "tag tag--solid cursor-pointer"
-                        : "tag tag--outline cursor-pointer hover:border-border-strong"
-                    }
-                  >
-                    {value}
-                  </button>
-                );
-              })}
-            </div>
+            <AxisRadioGroup axis={name} />
           </fieldset>
         );
       })}

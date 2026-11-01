@@ -12,11 +12,14 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "check:images": "node scripts/check-image-qualities.mjs",
+    "check:type": "node scripts/check-type-scale.mjs",
+    "check:hero": "node scripts/check-hero-contrast.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "tokens": "node tokens/build.mjs",
     "tokens:check": "node tokens/build.mjs --check",
-    "verify": "yarn tokens:check && yarn format:check && yarn lint && yarn typecheck && yarn check:images"
+    "verify": "yarn tokens:check && yarn format:check && yarn lint && yarn typecheck && yarn check:images && yarn check:type && yarn check:hero",
+    "img:cutout": "node scripts/cutout-portrait.mjs"
   },
   "dependencies": {
     "@heroicons/react": "^2.0.16",

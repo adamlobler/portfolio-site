@@ -2,14 +2,10 @@
   "sem": {
     "$description": "Axis-less semantics. These vary on nothing, so they are emitted once into plain `:root` \u2014 alongside the canonical defaults the build synthesises for every other semantic name.",
     "text": {
-      "$description": "The type ramp. Sizes and line heights are invariant, but weight and tracking resolve through `--sem-weight-*` / `--sem-tracking-*`, which the expression axis owns \u2014 so `brutalist` sets the same ramp in heavy mono without a single token here changing.",
+      "$description": "The type ramp's *shape*. Size now lives on the density axis \u2014 `semDim.<density>.text.*.size` \u2014 because how big body copy sets is part of how dense the page is, not a constant. Line heights are unitless ratios so one value holds across all three size slices, and weight and tracking resolve through `--sem-weight-*` / `--sem-tracking-*`, which the expression axis owns.",
       "overline": {
-        "size": {
-          "$value": "{prim.font.size.10}",
-          "$type": "dimension"
-        },
         "leading": {
-          "$value": "{prim.font.leading.rem-1}",
+          "$value": "{prim.font.leading.ratio-1-6}",
           "$type": "number"
         },
         "weight": {
@@ -22,12 +18,8 @@
         }
       },
       "caption": {
-        "size": {
-          "$value": "{prim.font.size.12}",
-          "$type": "dimension"
-        },
         "leading": {
-          "$value": "{prim.font.leading.rem-1-25}",
+          "$value": "{prim.font.leading.ratio-1-65}",
           "$type": "number"
         },
         "weight": {
@@ -40,12 +32,8 @@
         }
       },
       "button": {
-        "size": {
-          "$value": "{prim.font.size.14}",
-          "$type": "dimension"
-        },
         "leading": {
-          "$value": "{prim.font.leading.rem-1-5}",
+          "$value": "{prim.font.leading.relaxed}",
           "$type": "number"
         },
         "weight": {
@@ -58,12 +46,8 @@
         }
       },
       "body2": {
-        "size": {
-          "$value": "{prim.font.size.14}",
-          "$type": "dimension"
-        },
         "leading": {
-          "$value": "{prim.font.leading.rem-1-75}",
+          "$value": "{prim.font.leading.ratio-2}",
           "$type": "number"
         },
         "weight": {
@@ -76,12 +60,8 @@
         }
       },
       "body1": {
-        "size": {
-          "$value": "{prim.font.size.18}",
-          "$type": "dimension"
-        },
         "leading": {
-          "$value": "{prim.font.leading.rem-1-8}",
+          "$value": "{prim.font.leading.ratio-1-6}",
           "$type": "number"
         },
         "weight": {
@@ -94,12 +74,8 @@
         }
       },
       "subtitle2": {
-        "size": {
-          "$value": "{prim.font.size.18}",
-          "$type": "dimension"
-        },
         "leading": {
-          "$value": "{prim.font.leading.rem-1-7}",
+          "$value": "{prim.font.leading.normal}",
           "$type": "number"
         },
         "weight": {
@@ -112,12 +88,8 @@
         }
       },
       "subtitle1": {
-        "size": {
-          "$value": "{prim.font.size.20}",
-          "$type": "dimension"
-        },
         "leading": {
-          "$value": "{prim.font.leading.rem-2}",
+          "$value": "{prim.font.leading.ratio-1-6}",
           "$type": "number"
         },
         "weight": {
@@ -130,12 +102,8 @@
         }
       },
       "h6": {
-        "size": {
-          "$value": "{prim.font.size.24}",
-          "$type": "dimension"
-        },
         "leading": {
-          "$value": "{prim.font.leading.rem-1-2}",
+          "$value": "{prim.font.leading.tight}",
           "$type": "number"
         },
         "weight": {
@@ -148,10 +116,6 @@
         }
       },
       "h5": {
-        "size": {
-          "$value": "{prim.font.size.34}",
-          "$type": "dimension"
-        },
         "leading": {
           "$value": "{prim.font.leading.tight}",
           "$type": "number"
@@ -166,10 +130,6 @@
         }
       },
       "h4": {
-        "size": {
-          "$value": "{prim.font.size.38}",
-          "$type": "dimension"
-        },
         "leading": {
           "$value": "{prim.font.leading.tight}",
           "$type": "number"
@@ -184,10 +144,6 @@
         }
       },
       "h3": {
-        "size": {
-          "$value": "{prim.font.size.40}",
-          "$type": "dimension"
-        },
         "leading": {
           "$value": "{prim.font.leading.tight}",
           "$type": "number"
@@ -202,10 +158,6 @@
         }
       },
       "h2": {
-        "size": {
-          "$value": "{prim.font.size.48}",
-          "$type": "dimension"
-        },
         "leading": {
           "$value": "{prim.font.leading.tight}",
           "$type": "number"
@@ -220,10 +172,6 @@
         }
       },
       "h1": {
-        "size": {
-          "$value": "{prim.font.size.84}",
-          "$type": "dimension"
-        },
         "leading": {
           "$value": "{prim.font.leading.tight}",
           "$type": "number"

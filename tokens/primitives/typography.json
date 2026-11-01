@@ -16,52 +16,153 @@
       },
       "size": {
         "$type": "dimension",
-        "$description": "Raw type sizes, in px, ported 1:1 from the pre-token Tailwind fontSize scale.",
-        "10": { "$value": "10px" },
-        "12": { "$value": "12px" },
-        "14": { "$value": "14px" },
-        "18": { "$value": "18px" },
-        "20": { "$value": "20px" },
-        "24": { "$value": "24px" },
-        "34": { "$value": "34px" },
-        "38": { "$value": "38px" },
-        "40": { "$value": "40px" },
-        "48": { "$value": "48px" },
-        "84": { "$value": "84px" }
+        "$description": "Raw type sizes, in px. The density axis picks a slice of this ramp, so sizes that only one density uses still live here as plain steps.",
+        "10": {
+          "$value": "10px"
+        },
+        "11": {
+          "$value": "11px"
+        },
+        "12": {
+          "$value": "12px"
+        },
+        "13": {
+          "$value": "13px"
+        },
+        "14": {
+          "$value": "14px"
+        },
+        "15": {
+          "$value": "15px"
+        },
+        "16": {
+          "$value": "16px"
+        },
+        "17": {
+          "$value": "17px"
+        },
+        "18": {
+          "$value": "18px"
+        },
+        "20": {
+          "$value": "20px"
+        },
+        "22": {
+          "$value": "22px"
+        },
+        "24": {
+          "$value": "24px"
+        },
+        "28": {
+          "$value": "28px"
+        },
+        "30": {
+          "$value": "30px"
+        },
+        "32": {
+          "$value": "32px"
+        },
+        "34": {
+          "$value": "34px"
+        },
+        "36": {
+          "$value": "36px"
+        },
+        "38": {
+          "$value": "38px"
+        },
+        "40": {
+          "$value": "40px"
+        },
+        "44": {
+          "$value": "44px"
+        },
+        "48": {
+          "$value": "48px"
+        },
+        "64": {
+          "$value": "64px"
+        },
+        "72": {
+          "$value": "72px"
+        },
+        "80": {
+          "$value": "80px"
+        },
+        "84": {
+          "$value": "84px"
+        },
+        "88": {
+          "$value": "88px"
+        },
+        "100": {
+          "$value": "100px"
+        }
       },
       "weight": {
         "$type": "fontWeight",
-        "regular": { "$value": "400" },
-        "medium": { "$value": "500" },
-        "semibold": { "$value": "600" },
-        "bold": { "$value": "700" },
-        "black": { "$value": "900" }
+        "regular": {
+          "$value": "400"
+        },
+        "medium": {
+          "$value": "500"
+        },
+        "semibold": {
+          "$value": "600"
+        },
+        "bold": {
+          "$value": "700"
+        },
+        "black": {
+          "$value": "900"
+        }
       },
       "leading": {
         "$type": "number",
-        "$description": "Raw line heights. The `rem` entries are ported verbatim from the pre-token scale.",
-        "tight": { "$value": "1.2" },
-        "snug": { "$value": "1.35" },
-        "normal": { "$value": "1.5" },
-        "relaxed": { "$value": "1.7" },
-        "rem-1": { "$value": "1rem" },
-        "rem-1-2": { "$value": "1.2rem" },
-        "rem-1-25": { "$value": "1.25rem" },
-        "rem-1-5": { "$value": "1.5rem" },
-        "rem-1-7": { "$value": "1.7rem" },
-        "rem-1-75": { "$value": "1.75rem" },
-        "rem-1-8": { "$value": "1.8rem" },
-        "rem-2": { "$value": "2rem" }
+        "$description": "Raw line heights, unitless so one ratio holds across every density's size slice. The named steps are the ones the ramp actually sets.",
+        "tight": {
+          "$value": "1.2"
+        },
+        "snug": {
+          "$value": "1.35"
+        },
+        "normal": {
+          "$value": "1.5"
+        },
+        "relaxed": {
+          "$value": "1.7"
+        },
+        "ratio-1-6": {
+          "$value": "1.6"
+        },
+        "ratio-1-65": {
+          "$value": "1.65"
+        },
+        "ratio-2": {
+          "$value": "2"
+        }
       },
       "tracking": {
         "$type": "dimension",
         "$description": "Raw letter-spacing. Expression semantics decide how tight a theme sets.",
-        "tighter": { "$value": "-0.02em" },
-        "tight": { "$value": "-0.01em" },
-        "none": { "$value": "0em" },
-        "wide": { "$value": "0.3px" },
-        "wider": { "$value": "0.4px" },
-        "widest": { "$value": "0.12em" }
+        "tighter": {
+          "$value": "-0.02em"
+        },
+        "tight": {
+          "$value": "-0.01em"
+        },
+        "none": {
+          "$value": "0em"
+        },
+        "wide": {
+          "$value": "0.3px"
+        },
+        "wider": {
+          "$value": "0.4px"
+        },
+        "widest": {
+          "$value": "0.12em"
+        }
       }
     }
   }

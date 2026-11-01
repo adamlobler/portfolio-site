@@ -714,6 +714,56 @@
         "*": "{sem.font.display}"
       }
     },
+    "cmp-hero-font-size-max": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "hero",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.display.hero-max}"
+      }
+    },
+    "cmp-hero-font-size-max-wide": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "hero",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.display.hero-max-wide}"
+      }
+    },
+    "cmp-hero-font-size-min": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "hero",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.display.hero-min}"
+      }
+    },
+    "cmp-hero-font-size-min-wide": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "hero",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.display.hero-min-wide}"
+      }
+    },
+    "cmp-hero-font-size-scale": {
+      "layer": "component",
+      "type": "number",
+      "group": "hero",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.display.hero-scale}"
+      }
+    },
     "cmp-hero-font-weight": {
       "layer": "component",
       "type": "fontWeight",
@@ -1274,6 +1324,196 @@
         "*": "{sem.tracking.body}"
       }
     },
+    "cmp-portrait-backdrop-blur": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "portrait",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.material.blur}"
+      }
+    },
+    "cmp-portrait-bg": {
+      "layer": "component",
+      "type": "color",
+      "group": "portrait",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.surface.raised}"
+      }
+    },
+    "cmp-portrait-bg-accent": {
+      "layer": "component",
+      "type": "color",
+      "group": "portrait",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.accent.subtle}"
+      }
+    },
+    "cmp-portrait-border-color": {
+      "layer": "component",
+      "type": "color",
+      "group": "portrait",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.border.subtle}"
+      }
+    },
+    "cmp-portrait-border-style": {
+      "layer": "component",
+      "type": "strokeStyle",
+      "group": "portrait",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.style}"
+      }
+    },
+    "cmp-portrait-border-width": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "portrait",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.width-hairline}"
+      }
+    },
+    "cmp-portrait-duration": {
+      "layer": "component",
+      "type": "duration",
+      "group": "portrait",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.motion.duration-medium}"
+      }
+    },
+    "cmp-portrait-easing": {
+      "layer": "component",
+      "type": "cubicBezier",
+      "group": "portrait",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.motion.ease-standard}"
+      }
+    },
+    "cmp-portrait-radius": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "portrait",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.radius.card}"
+      }
+    },
+    "cmp-portrait-shadow": {
+      "layer": "component",
+      "type": "shadow",
+      "group": "portrait",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.shadow.flat}"
+      }
+    },
+    "cmp-prose-body-leading": {
+      "layer": "component",
+      "type": "number",
+      "group": "prose",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.body1.leading}"
+      }
+    },
+    "cmp-prose-body-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "prose",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.body1.size}"
+      }
+    },
+    "cmp-prose-caption-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "prose",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.body2.size}"
+      }
+    },
+    "cmp-prose-code-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "prose",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.body2.size}"
+      }
+    },
+    "cmp-prose-h1-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "prose",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.h4.size}"
+      }
+    },
+    "cmp-prose-h2-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "prose",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.h6.size}"
+      }
+    },
+    "cmp-prose-h3-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "prose",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.subtitle1.size}"
+      }
+    },
+    "cmp-prose-h4-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "prose",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.subtitle2.size}"
+      }
+    },
+    "cmp-prose-lead-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "prose",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.subtitle1.size}"
+      }
+    },
     "cmp-section-gap": {
       "layer": "component",
       "type": "dimension",
@@ -1562,6 +1802,416 @@
       "varies": [],
       "values": {
         "*": "{sem.text.button.tracking}"
+      }
+    },
+    "cmp-theme-panel-backdrop-blur": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.material.blur}"
+      }
+    },
+    "cmp-theme-panel-bg": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.surface.overlay}"
+      }
+    },
+    "cmp-theme-panel-border-color": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.border.subtle}"
+      }
+    },
+    "cmp-theme-panel-border-style": {
+      "layer": "component",
+      "type": "strokeStyle",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.style}"
+      }
+    },
+    "cmp-theme-panel-border-width": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.width-hairline}"
+      }
+    },
+    "cmp-theme-panel-desc-leading": {
+      "layer": "component",
+      "type": "number",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.caption.leading}"
+      }
+    },
+    "cmp-theme-panel-desc-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.caption.size}"
+      }
+    },
+    "cmp-theme-panel-duration": {
+      "layer": "component",
+      "type": "duration",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.motion.duration-fast}"
+      }
+    },
+    "cmp-theme-panel-easing": {
+      "layer": "component",
+      "type": "cubicBezier",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.motion.ease-entrance}"
+      }
+    },
+    "cmp-theme-panel-fg": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.primary}"
+      }
+    },
+    "cmp-theme-panel-fg-muted": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.muted}"
+      }
+    },
+    "cmp-theme-panel-font-family": {
+      "layer": "component",
+      "type": "fontFamily",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.font.body}"
+      }
+    },
+    "cmp-theme-panel-gap": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.space.stack-md}"
+      }
+    },
+    "cmp-theme-panel-label-color": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.muted}"
+      }
+    },
+    "cmp-theme-panel-label-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.overline.size}"
+      }
+    },
+    "cmp-theme-panel-label-tracking": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.tracking.caps}"
+      }
+    },
+    "cmp-theme-panel-label-weight": {
+      "layer": "component",
+      "type": "fontWeight",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.overline.weight}"
+      }
+    },
+    "cmp-theme-panel-offset-top": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.block.nav-height}"
+      }
+    },
+    "cmp-theme-panel-option-bg": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.surface.base}"
+      }
+    },
+    "cmp-theme-panel-option-bg-hover": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.surface.raised}"
+      }
+    },
+    "cmp-theme-panel-option-bg-selected": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.accent.subtle}"
+      }
+    },
+    "cmp-theme-panel-option-border-color": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.border.subtle}"
+      }
+    },
+    "cmp-theme-panel-option-border-color-hover": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.border.default}"
+      }
+    },
+    "cmp-theme-panel-option-border-color-selected": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.accent.default}"
+      }
+    },
+    "cmp-theme-panel-option-border-style": {
+      "layer": "component",
+      "type": "strokeStyle",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.style}"
+      }
+    },
+    "cmp-theme-panel-option-border-width": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.width-hairline}"
+      }
+    },
+    "cmp-theme-panel-option-border-width-selected": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.width-emphasis}"
+      }
+    },
+    "cmp-theme-panel-option-fg": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.secondary}"
+      }
+    },
+    "cmp-theme-panel-option-fg-selected": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.primary}"
+      }
+    },
+    "cmp-theme-panel-option-font-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.body2.size}"
+      }
+    },
+    "cmp-theme-panel-option-font-weight": {
+      "layer": "component",
+      "type": "fontWeight",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.weight.emphasis}"
+      }
+    },
+    "cmp-theme-panel-option-gap": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.space.inline-sm}"
+      }
+    },
+    "cmp-theme-panel-option-min-height": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.control.height-md}"
+      }
+    },
+    "cmp-theme-panel-option-pad": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.control.pad-y}"
+      }
+    },
+    "cmp-theme-panel-option-radius": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel-option",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.radius.control}"
+      }
+    },
+    "cmp-theme-panel-pad": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.space.stack-md}"
+      }
+    },
+    "cmp-theme-panel-radius": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.radius.card}"
+      }
+    },
+    "cmp-theme-panel-row-gap": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.space.stack-xs}"
+      }
+    },
+    "cmp-theme-panel-scrim": {
+      "layer": "component",
+      "type": "color",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.surface.inverse}"
+      }
+    },
+    "cmp-theme-panel-shadow": {
+      "layer": "component",
+      "type": "shadow",
+      "group": "theme-panel",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.shadow.overlay}"
+      }
+    },
+    "cmp-theme-panel-swatch-gap": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "theme-panel-swatch",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.space.inline-xs}"
       }
     },
     "prim-blur-lg": {
@@ -3054,6 +3704,36 @@
         "*": "1.5"
       }
     },
+    "prim-font-leading-ratio-1-6": {
+      "layer": "primitive",
+      "type": "number",
+      "group": "font-leading",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "1.6"
+      }
+    },
+    "prim-font-leading-ratio-1-65": {
+      "layer": "primitive",
+      "type": "number",
+      "group": "font-leading",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "1.65"
+      }
+    },
+    "prim-font-leading-ratio-2": {
+      "layer": "primitive",
+      "type": "number",
+      "group": "font-leading",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "2"
+      }
+    },
     "prim-font-leading-relaxed": {
       "layer": "primitive",
       "type": "number",
@@ -3062,86 +3742,6 @@
       "varies": [],
       "values": {
         "*": "1.7"
-      }
-    },
-    "prim-font-leading-rem-1": {
-      "layer": "primitive",
-      "type": "number",
-      "group": "font-leading",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "1rem"
-      }
-    },
-    "prim-font-leading-rem-1-2": {
-      "layer": "primitive",
-      "type": "number",
-      "group": "font-leading",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "1.2rem"
-      }
-    },
-    "prim-font-leading-rem-1-25": {
-      "layer": "primitive",
-      "type": "number",
-      "group": "font-leading",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "1.25rem"
-      }
-    },
-    "prim-font-leading-rem-1-5": {
-      "layer": "primitive",
-      "type": "number",
-      "group": "font-leading",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "1.5rem"
-      }
-    },
-    "prim-font-leading-rem-1-7": {
-      "layer": "primitive",
-      "type": "number",
-      "group": "font-leading",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "1.7rem"
-      }
-    },
-    "prim-font-leading-rem-1-75": {
-      "layer": "primitive",
-      "type": "number",
-      "group": "font-leading",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "1.75rem"
-      }
-    },
-    "prim-font-leading-rem-1-8": {
-      "layer": "primitive",
-      "type": "number",
-      "group": "font-leading",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "1.8rem"
-      }
-    },
-    "prim-font-leading-rem-2": {
-      "layer": "primitive",
-      "type": "number",
-      "group": "font-leading",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "2rem"
       }
     },
     "prim-font-leading-snug": {
@@ -3174,6 +3774,26 @@
         "*": "10px"
       }
     },
+    "prim-font-size-100": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "100px"
+      }
+    },
+    "prim-font-size-11": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "11px"
+      }
+    },
     "prim-font-size-12": {
       "layer": "primitive",
       "type": "dimension",
@@ -3184,6 +3804,16 @@
         "*": "12px"
       }
     },
+    "prim-font-size-13": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "13px"
+      }
+    },
     "prim-font-size-14": {
       "layer": "primitive",
       "type": "dimension",
@@ -3192,6 +3822,36 @@
       "varies": [],
       "values": {
         "*": "14px"
+      }
+    },
+    "prim-font-size-15": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "15px"
+      }
+    },
+    "prim-font-size-16": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "16px"
+      }
+    },
+    "prim-font-size-17": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "17px"
       }
     },
     "prim-font-size-18": {
@@ -3214,6 +3874,16 @@
         "*": "20px"
       }
     },
+    "prim-font-size-22": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "22px"
+      }
+    },
     "prim-font-size-24": {
       "layer": "primitive",
       "type": "dimension",
@@ -3224,6 +3894,36 @@
         "*": "24px"
       }
     },
+    "prim-font-size-28": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "28px"
+      }
+    },
+    "prim-font-size-30": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "30px"
+      }
+    },
+    "prim-font-size-32": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "32px"
+      }
+    },
     "prim-font-size-34": {
       "layer": "primitive",
       "type": "dimension",
@@ -3232,6 +3932,16 @@
       "varies": [],
       "values": {
         "*": "34px"
+      }
+    },
+    "prim-font-size-36": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "36px"
       }
     },
     "prim-font-size-38": {
@@ -3254,6 +3964,16 @@
         "*": "40px"
       }
     },
+    "prim-font-size-44": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "44px"
+      }
+    },
     "prim-font-size-48": {
       "layer": "primitive",
       "type": "dimension",
@@ -3264,6 +3984,36 @@
         "*": "48px"
       }
     },
+    "prim-font-size-64": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "64px"
+      }
+    },
+    "prim-font-size-72": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "72px"
+      }
+    },
+    "prim-font-size-80": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "80px"
+      }
+    },
     "prim-font-size-84": {
       "layer": "primitive",
       "type": "dimension",
@@ -3272,6 +4022,16 @@
       "varies": [],
       "values": {
         "*": "84px"
+      }
+    },
+    "prim-font-size-88": {
+      "layer": "primitive",
+      "type": "dimension",
+      "group": "font-size",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "88px"
       }
     },
     "prim-font-tracking-none": {
@@ -3472,6 +4232,36 @@
       "varies": [],
       "values": {
         "*": "2px"
+      }
+    },
+    "prim-scale-100": {
+      "layer": "primitive",
+      "type": "number",
+      "group": "scale",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "1"
+      }
+    },
+    "prim-scale-88": {
+      "layer": "primitive",
+      "type": "number",
+      "group": "scale",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "0.88"
+      }
+    },
+    "prim-scale-94": {
+      "layer": "primitive",
+      "type": "number",
+      "group": "scale",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "0.94"
       }
     },
     "prim-shadow-glass-lg": {
@@ -4353,10 +5143,10 @@
         "density"
       ],
       "values": {
-        "comfortable": "{prim.space.6}",
+        "comfortable": "{prim.space.5}",
         "compact": "{prim.space.4}",
-        "spacious": "{prim.space.10}",
-        "*": "{prim.space.6}"
+        "spacious": "{prim.space.7}",
+        "*": "{prim.space.5}"
       }
     },
     "sem-border-default": {
@@ -4702,6 +5492,81 @@
         "compact": "{prim.space.2}",
         "spacious": "{prim.space.5}",
         "*": "{prim.space.4}"
+      }
+    },
+    "sem-display-hero-max": {
+      "layer": "semantic",
+      "type": "dimension",
+      "group": "display",
+      "tailwind": null,
+      "varies": [
+        "density"
+      ],
+      "values": {
+        "comfortable": "{prim.font.size.72}",
+        "compact": "{prim.font.size.64}",
+        "spacious": "{prim.font.size.80}",
+        "*": "{prim.font.size.72}"
+      }
+    },
+    "sem-display-hero-max-wide": {
+      "layer": "semantic",
+      "type": "dimension",
+      "group": "display",
+      "tailwind": null,
+      "varies": [
+        "density"
+      ],
+      "values": {
+        "comfortable": "{prim.font.size.88}",
+        "compact": "{prim.font.size.80}",
+        "spacious": "{prim.font.size.100}",
+        "*": "{prim.font.size.88}"
+      }
+    },
+    "sem-display-hero-min": {
+      "layer": "semantic",
+      "type": "dimension",
+      "group": "display",
+      "tailwind": null,
+      "varies": [
+        "density"
+      ],
+      "values": {
+        "comfortable": "{prim.font.size.40}",
+        "compact": "{prim.font.size.36}",
+        "spacious": "{prim.font.size.44}",
+        "*": "{prim.font.size.40}"
+      }
+    },
+    "sem-display-hero-min-wide": {
+      "layer": "semantic",
+      "type": "dimension",
+      "group": "display",
+      "tailwind": null,
+      "varies": [
+        "density"
+      ],
+      "values": {
+        "comfortable": "{prim.font.size.44}",
+        "compact": "{prim.font.size.40}",
+        "spacious": "{prim.font.size.48}",
+        "*": "{prim.font.size.44}"
+      }
+    },
+    "sem-display-hero-scale": {
+      "layer": "semantic",
+      "type": "number",
+      "group": "display",
+      "tailwind": null,
+      "varies": [
+        "density"
+      ],
+      "values": {
+        "comfortable": "{prim.scale.94}",
+        "compact": "{prim.scale.88}",
+        "spacious": "{prim.scale.100}",
+        "*": "{prim.scale.94}"
       }
     },
     "sem-focus-ring": {
@@ -5462,7 +6327,7 @@
       "tailwind": "--text-body1--line-height",
       "varies": [],
       "values": {
-        "*": "{prim.font.leading.rem-1-8}"
+        "*": "{prim.font.leading.ratio-1-6}"
       }
     },
     "sem-text-body1-size": {
@@ -5470,9 +6335,14 @@
       "type": "dimension",
       "group": "text-body1",
       "tailwind": "--text-body1",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
-        "*": "{prim.font.size.18}"
+        "comfortable": "{prim.font.size.16}",
+        "compact": "{prim.font.size.15}",
+        "spacious": "{prim.font.size.18}",
+        "*": "{prim.font.size.16}"
       }
     },
     "sem-text-body1-tracking": {
@@ -5502,7 +6372,7 @@
       "tailwind": "--text-body2--line-height",
       "varies": [],
       "values": {
-        "*": "{prim.font.leading.rem-1-75}"
+        "*": "{prim.font.leading.ratio-2}"
       }
     },
     "sem-text-body2-size": {
@@ -5510,8 +6380,13 @@
       "type": "dimension",
       "group": "text-body2",
       "tailwind": "--text-body2",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
+        "comfortable": "{prim.font.size.14}",
+        "compact": "{prim.font.size.13}",
+        "spacious": "{prim.font.size.15}",
         "*": "{prim.font.size.14}"
       }
     },
@@ -5542,7 +6417,7 @@
       "tailwind": "--text-button--line-height",
       "varies": [],
       "values": {
-        "*": "{prim.font.leading.rem-1-5}"
+        "*": "{prim.font.leading.relaxed}"
       }
     },
     "sem-text-button-size": {
@@ -5550,8 +6425,13 @@
       "type": "dimension",
       "group": "text-button",
       "tailwind": "--text-button",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
+        "comfortable": "{prim.font.size.14}",
+        "compact": "{prim.font.size.13}",
+        "spacious": "{prim.font.size.15}",
         "*": "{prim.font.size.14}"
       }
     },
@@ -5582,7 +6462,7 @@
       "tailwind": "--text-caption--line-height",
       "varies": [],
       "values": {
-        "*": "{prim.font.leading.rem-1-25}"
+        "*": "{prim.font.leading.ratio-1-65}"
       }
     },
     "sem-text-caption-size": {
@@ -5590,8 +6470,13 @@
       "type": "dimension",
       "group": "text-caption",
       "tailwind": "--text-caption",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
+        "comfortable": "{prim.font.size.12}",
+        "compact": "{prim.font.size.11}",
+        "spacious": "{prim.font.size.12}",
         "*": "{prim.font.size.12}"
       }
     },
@@ -5630,9 +6515,14 @@
       "type": "dimension",
       "group": "text-h1",
       "tailwind": "--text-h1",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
-        "*": "{prim.font.size.84}"
+        "comfortable": "{prim.font.size.72}",
+        "compact": "{prim.font.size.64}",
+        "spacious": "{prim.font.size.84}",
+        "*": "{prim.font.size.72}"
       }
     },
     "sem-text-h1-tracking": {
@@ -5670,9 +6560,14 @@
       "type": "dimension",
       "group": "text-h2",
       "tailwind": "--text-h2",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
-        "*": "{prim.font.size.48}"
+        "comfortable": "{prim.font.size.44}",
+        "compact": "{prim.font.size.40}",
+        "spacious": "{prim.font.size.48}",
+        "*": "{prim.font.size.44}"
       }
     },
     "sem-text-h2-tracking": {
@@ -5710,9 +6605,14 @@
       "type": "dimension",
       "group": "text-h3",
       "tailwind": "--text-h3",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
-        "*": "{prim.font.size.40}"
+        "comfortable": "{prim.font.size.36}",
+        "compact": "{prim.font.size.34}",
+        "spacious": "{prim.font.size.40}",
+        "*": "{prim.font.size.36}"
       }
     },
     "sem-text-h3-tracking": {
@@ -5750,9 +6650,14 @@
       "type": "dimension",
       "group": "text-h4",
       "tailwind": "--text-h4",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
-        "*": "{prim.font.size.38}"
+        "comfortable": "{prim.font.size.34}",
+        "compact": "{prim.font.size.32}",
+        "spacious": "{prim.font.size.38}",
+        "*": "{prim.font.size.34}"
       }
     },
     "sem-text-h4-tracking": {
@@ -5790,9 +6695,14 @@
       "type": "dimension",
       "group": "text-h5",
       "tailwind": "--text-h5",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
-        "*": "{prim.font.size.34}"
+        "comfortable": "{prim.font.size.30}",
+        "compact": "{prim.font.size.28}",
+        "spacious": "{prim.font.size.34}",
+        "*": "{prim.font.size.30}"
       }
     },
     "sem-text-h5-tracking": {
@@ -5822,7 +6732,7 @@
       "tailwind": "--text-h6--line-height",
       "varies": [],
       "values": {
-        "*": "{prim.font.leading.rem-1-2}"
+        "*": "{prim.font.leading.tight}"
       }
     },
     "sem-text-h6-size": {
@@ -5830,9 +6740,14 @@
       "type": "dimension",
       "group": "text-h6",
       "tailwind": "--text-h6",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
-        "*": "{prim.font.size.24}"
+        "comfortable": "{prim.font.size.22}",
+        "compact": "{prim.font.size.20}",
+        "spacious": "{prim.font.size.24}",
+        "*": "{prim.font.size.22}"
       }
     },
     "sem-text-h6-tracking": {
@@ -5862,7 +6777,7 @@
       "tailwind": "--text-overline--line-height",
       "varies": [],
       "values": {
-        "*": "{prim.font.leading.rem-1}"
+        "*": "{prim.font.leading.ratio-1-6}"
       }
     },
     "sem-text-overline-size": {
@@ -5870,8 +6785,13 @@
       "type": "dimension",
       "group": "text-overline",
       "tailwind": "--text-overline",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
+        "comfortable": "{prim.font.size.10}",
+        "compact": "{prim.font.size.10}",
+        "spacious": "{prim.font.size.10}",
         "*": "{prim.font.size.10}"
       }
     },
@@ -5902,7 +6822,7 @@
       "tailwind": "--text-subtitle1--line-height",
       "varies": [],
       "values": {
-        "*": "{prim.font.leading.rem-2}"
+        "*": "{prim.font.leading.ratio-1-6}"
       }
     },
     "sem-text-subtitle1-size": {
@@ -5910,9 +6830,14 @@
       "type": "dimension",
       "group": "text-subtitle1",
       "tailwind": "--text-subtitle1",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
-        "*": "{prim.font.size.20}"
+        "comfortable": "{prim.font.size.18}",
+        "compact": "{prim.font.size.17}",
+        "spacious": "{prim.font.size.20}",
+        "*": "{prim.font.size.18}"
       }
     },
     "sem-text-subtitle1-tracking": {
@@ -5942,7 +6867,7 @@
       "tailwind": "--text-subtitle2--line-height",
       "varies": [],
       "values": {
-        "*": "{prim.font.leading.rem-1-7}"
+        "*": "{prim.font.leading.normal}"
       }
     },
     "sem-text-subtitle2-size": {
@@ -5950,9 +6875,14 @@
       "type": "dimension",
       "group": "text-subtitle2",
       "tailwind": "--text-subtitle2",
-      "varies": [],
+      "varies": [
+        "density"
+      ],
       "values": {
-        "*": "{prim.font.size.18}"
+        "comfortable": "{prim.font.size.16}",
+        "compact": "{prim.font.size.15}",
+        "spacious": "{prim.font.size.18}",
+        "*": "{prim.font.size.16}"
       }
     },
     "sem-text-subtitle2-tracking": {

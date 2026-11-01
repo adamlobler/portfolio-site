@@ -110,8 +110,8 @@ export default async function CaseStudyPage({
       </div>
       <article
         className="prose max-w-prose flex flex-col items-center mb-16 md:mb-64 md:mx-6 px-4 md:px-0
-         prose-p:mb-2 prose-p:w-full prose-p:text-[18px] prose-p:mt-0 prose-li:text-[18px]
-         prose-headings:text-content-primary prose-headings:w-full prose-ul:w-full prose-img:mb-2 prose-img:lg:w-[1000px] prose-img:lg:max-w-none prose-em:block prose-em:w-full prose-em:text-[14px] prose-em:text-center
+         prose-p:mb-2 prose-p:w-full prose-p:mt-0
+         prose-headings:text-content-primary prose-headings:w-full prose-ul:w-full prose-img:mb-2 prose-img:lg:w-[1000px] prose-img:lg:max-w-none prose-em:block prose-em:w-full prose-em:text-center
         text-content-secondary prose-strong:text-content-primary
          prose-a:text-accent-default prose-a:no-underline prose-video:max-w-none prose-video:lg:w-[1000px] prose-video:lg:max-w-none"
       >

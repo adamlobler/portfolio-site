@@ -1,0 +1,17 @@
+{
+  "cmp": {
+    "portrait": {
+      "$description": "The plate behind the About cutout. The photo itself is now transparent, so what the portrait reads as is entirely this group's business — which is the point: it re-themes with everything else instead of carrying one studio backdrop into six themes. `bg` is a semantic surface for the same reason `cmp.card.bg` is, and `backdrop-blur` is here for the same reason too: in `glass` that surface is translucent, so the plate needs the material behind it blurred or the page shows through unsoftened.",
+      "bg":             { "$value": "{sem.surface.raised}", "$type": "color" },
+      "bg-accent":      { "$value": "{sem.accent.subtle}", "$type": "color" },
+      "border-color":   { "$value": "{sem.border.subtle}", "$type": "color" },
+      "border-width":   { "$value": "{sem.stroke.width-hairline}", "$type": "dimension" },
+      "border-style":   { "$value": "{sem.stroke.style}", "$type": "strokeStyle" },
+      "radius":         { "$value": "{sem.radius.card}", "$type": "dimension" },
+      "shadow":         { "$value": "{sem.shadow.flat}", "$type": "shadow" },
+      "backdrop-blur":  { "$value": "{sem.material.blur}", "$type": "dimension" },
+      "duration":       { "$value": "{sem.motion.duration-medium}", "$type": "duration" },
+      "easing":         { "$value": "{sem.motion.ease-standard}", "$type": "cubicBezier" }
+    }
+  }
+}

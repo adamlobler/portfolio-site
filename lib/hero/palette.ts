@@ -18,11 +18,14 @@
 import { useEffect, useState } from "react";
 
 import { useAxes } from "../theme/store";
+import { inkCeiling, type Rgb } from "./contrast";
 import type { HeroPalette } from "./types";
 
 /** The CSS custom properties the canvas is allowed to know about. */
 const VARS = [
   "--cmp-hero-bg",
+  "--cmp-hero-bg-accent",
+  "--cmp-hero-fg",
   "--cmp-hero-ink-primary",
   "--cmp-hero-ink-secondary",
   "--cmp-hero-ink-tertiary",
@@ -32,25 +35,52 @@ const VARS = [
 ] as const;
 
 /**
- * The luminance of a colour, by painting one pixel of it and reading the
- * pixel back. Tokens are `oklch()` with alpha, so parsing the string here
- * would mean shipping a colour library to answer one yes/no question; the
- * browser already has a parser and a compositor, and this uses both.
+ * A token's colour as RGB, composited over the colour it actually sits on.
+ *
+ * Tokens are `oklch()` and several of them carry alpha, so parsing the string
+ * here would mean shipping a colour library; the browser already has a parser
+ * and a compositor, and this uses both — fill the backdrop, fill the token
+ * over it, read the pixel. The backdrop argument is the whole point: `glass`
+ * builds its surfaces out of translucent white and translucent black, so a
+ * token measured over nothing (or over a default white) reads as the opposite
+ * of what the page shows. That is the bug this signature exists to prevent.
  */
-function isDarkColor(color: string): boolean {
+function readRgb(color: string, under: Rgb): Rgb {
   const canvas = document.createElement("canvas");
   canvas.width = 1;
   canvas.height = 1;
   const ctx = canvas.getContext("2d", { willReadFrequently: true });
-  if (!ctx) return false;
+  if (!ctx) return under;
+  ctx.fillStyle = `rgb(${under[0]} ${under[1]} ${under[2]})`;
+  ctx.fillRect(0, 0, 1, 1);
   ctx.fillStyle = color;
   ctx.fillRect(0, 0, 1, 1);
-  const [r, g, b, a] = ctx.getImageData(0, 0, 1, 1).data;
-  // A translucent surface (the `glass` theme) is judged against the page it
-  // sits on, which for an unpainted canvas is whatever `bg` resolves over.
-  if (a === 0) return false;
-  return (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255 < 0.5;
+  const [r, g, b] = ctx.getImageData(0, 0, 1, 1).data;
+  return [r, g, b];
 }
+
+const isDarkColor = (rgb: Rgb): boolean =>
+  (0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2]) / 255 < 0.5;
+
+/**
+ * What the surface stack bottoms out on. The same assumption
+ * `tokens/lib/contrast.mjs` flattens against when it scores these pairs at
+ * build time, so the ceiling computed here and the gate that checks it are
+ * measuring the same colours.
+ */
+const ROOT: Record<string, Rgb> = {
+  light: [255, 255, 255],
+  dark: [0, 0, 0],
+};
+
+/**
+ * The hero headline is `content.primary` on `surface.sunken`, a pair the token
+ * build already scores as body text — so the canvas is held to the same bar
+ * rather than to the 3:1 that its size would allow. It is the one piece of
+ * text on the site whose backdrop *moves*, which is exactly when the stricter
+ * threshold earns its keep.
+ */
+const MIN_RATIO = 4.5;
 
 export function readPalette(element: Element): HeroPalette {
   const style = getComputedStyle(element);
@@ -58,6 +88,18 @@ export function readPalette(element: Element): HeroPalette {
     style.getPropertyValue(name).trim();
 
   const bg = read("--cmp-hero-bg");
+
+  /**
+   * The gradient's two stops, flattened down the stack they really sit on:
+   * `bg-accent` is `surface.base`, `bg` is `surface.sunken` over it, and both
+   * end on the page's root. Doing this in order is what makes the numbers
+   * below true for `glass`, where every one of those is translucent.
+   */
+  const root =
+    ROOT[element.getAttribute("data-appearance") ?? ""] ?? ROOT.light;
+  const base = readRgb(read("--cmp-hero-bg-accent"), root);
+  const sunken = readRgb(bg, base);
+  const fgRgb = readRgb(read("--cmp-hero-fg"), base);
 
   return {
     bg,
@@ -69,7 +111,16 @@ export function readPalette(element: Element): HeroPalette {
     glow: read("--cmp-hero-glow"),
     grid: read("--cmp-hero-grid"),
     strokeWidth: Math.max(1, parseFloat(read("--cmp-hero-stroke-width")) || 1),
-    isDark: isDarkColor(bg),
+    isDark: isDarkColor(sunken),
+    /**
+     * Both stops, because the canvas covers all of the gradient and the
+     * headline sits over the middle of it: the ceiling has to hold at
+     * whichever stop gives the text less room, not at an average of them.
+     */
+    maxInkAlpha: Math.min(
+      inkCeiling(sunken, fgRgb, MIN_RATIO),
+      inkCeiling(base, fgRgb, MIN_RATIO)
+    ),
   };
 }
 

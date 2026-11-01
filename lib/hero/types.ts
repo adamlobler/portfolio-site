@@ -27,6 +27,13 @@ export type HeroPalette = {
    * dark backdrop and removes it on a light one.
    */
   isDark: boolean;
+  /**
+   * The highest alpha the engine will let the finished frame composite at, so
+   * the headline in front of it keeps its contrast whatever the treatment
+   * painted. Derived from the hero's own tokens in `contrast.ts`; applied by
+   * the engine, so a treatment neither sets it nor has to respect it.
+   */
+  maxInkAlpha: number;
 };
 
 export type HeroFrame = {

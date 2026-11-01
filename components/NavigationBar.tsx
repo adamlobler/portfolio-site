@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/solid";
 
 import Socials from "./Socials";
-import ThemeSwitch from "./theme/ThemeSwitch";
+import ThemePanel from "./theme/ThemePanel";
 import Button from "./ui/Button";
 import { useDialog } from "../lib/a11y/dialog";
 
@@ -18,6 +18,7 @@ const navigationItems = [
 
 const NavigationBar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [themeOpen, setThemeOpen] = useState(false);
   const pathname = usePathname();
 
   /**
@@ -35,6 +36,17 @@ const NavigationBar = () => {
 
   /** A route change while the sheet is open means a link inside it was used. */
   useEffect(() => setIsOpen(false), [pathname]);
+
+  /**
+   * Only one overlay at a time. The scroll lock is reference counted so two
+   * would not fight over the body, but two focus traps would, and whichever
+   * mounted second would hold Tab inside itself while the first was still on
+   * screen behind it.
+   */
+  const openTheme = (next: boolean) => {
+    if (next) setIsOpen(false);
+    setThemeOpen(next);
+  };
 
   const current = (link: string) => (pathname === link ? "page" : undefined);
 
@@ -68,12 +80,15 @@ const NavigationBar = () => {
           </ul>
 
           <div className="flex items-center justify-center gap-inline-xs">
-            <ThemeSwitch />
+            <ThemePanel open={themeOpen} onOpenChange={openTheme} />
             <Button href="/contact" className="hidden md:inline-flex">
               Get in touch!
             </Button>
             <button
-              onClick={() => setIsOpen((open) => !open)}
+              onClick={() => {
+                setThemeOpen(false);
+                setIsOpen((open) => !open);
+              }}
               type="button"
               className="inline-flex items-center rounded-control p-2 text-accent-default md:hidden"
               aria-controls="navbar-sheet"

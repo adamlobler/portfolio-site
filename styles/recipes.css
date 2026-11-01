@@ -268,6 +268,48 @@
     box-shadow: var(--sem-shadow-flat);
   }
 
+  /* -- Portrait ---------------------------------------------------------- */
+  /**
+   * The plate the About cutout stands on. The image is transparent now, so this
+   * is what the portrait reads as — and `object-fit: contain`, not `cover`,
+   * because a cutout clipped at the crown is worse than one that sits short.
+   * The accent wash is a radial behind the subject rather than a flat fill, so
+   * the plate reads as a designed surface in the five opaque themes and still
+   * resolves to almost nothing in `brutalist`, where `accent.subtle` is close
+   * to the page.
+   */
+  .portrait {
+    position: relative;
+    display: grid;
+    overflow: hidden;
+    background-color: var(--cmp-portrait-bg);
+    background-image: radial-gradient(
+      120% 90% at 50% 100%,
+      var(--cmp-portrait-bg-accent) 0%,
+      transparent 70%
+    );
+    border-radius: var(--cmp-portrait-radius);
+    border-width: var(--cmp-portrait-border-width);
+    border-style: var(--cmp-portrait-border-style);
+    border-color: var(--cmp-portrait-border-color);
+    box-shadow: var(--cmp-portrait-shadow);
+    transition-property: background-color, border-color, box-shadow;
+    transition-duration: var(--cmp-portrait-duration);
+    transition-timing-function: var(--cmp-portrait-easing);
+  }
+
+  /* Same bargain as `.card`: a real blur only in `glass`, `0px` everywhere else. */
+  .portrait {
+    backdrop-filter: blur(var(--cmp-portrait-backdrop-blur));
+  }
+
+  .portrait > img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: bottom center;
+  }
+
   /* -- Tag --------------------------------------------------------------- */
   .tag {
     display: inline-flex;
@@ -392,14 +434,25 @@
      * Two ranges rather than one `clamp()`, because the original hero was two
      * ranges: 13vw while the headline wraps over three lines on a phone, then
      * 6vw once it fits on two. A single curve through both ends up either
-     * tiny on mobile or enormous on a tablet.
+     * tiny on mobile or enormous on a tablet. The `vw` coefficients stay
+     * literal because they are the *shape* of the curve; density scales them
+     * by `--cmp-hero-font-size-scale` and moves the two ends, so the headline
+     * still fills the viewport at every density instead of snapping to a step.
      */
-    font-size: clamp(2.75rem, 13vw, 5rem);
+    font-size: clamp(
+      var(--cmp-hero-font-size-min),
+      calc(13vw * var(--cmp-hero-font-size-scale)),
+      var(--cmp-hero-font-size-max)
+    );
   }
 
   @media (min-width: 48rem) {
     .hero__title {
-      font-size: clamp(3rem, 6vw, 100px);
+      font-size: clamp(
+        var(--cmp-hero-font-size-min-wide),
+        calc(6vw * var(--cmp-hero-font-size-scale)),
+        var(--cmp-hero-font-size-max-wide)
+      );
     }
   }
 
@@ -460,5 +513,322 @@
      the page rather than floating over it. */
   .nav-overlay {
     background-color: var(--cmp-nav-overlay-bg);
+  }
+
+  /* -- Theme selector ----------------------------------------------------- */
+
+  /**
+   * The scrim. Transparent on desktop, where the panel is a popover anchored
+   * under its trigger and the page behind it should stay readable; a dimmed
+   * backdrop below `md`, where the panel is a bottom sheet. It is a real
+   * element rather than an outside-click listener, so `useDialog`'s
+   * `onBackdropClick` is all the dismiss logic this needs.
+   */
+  .theme-scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background-color: color-mix(
+      in oklab,
+      var(--cmp-theme-panel-scrim) 55%,
+      transparent
+    );
+  }
+  @media (width >= 48rem) {
+    .theme-scrim {
+      align-items: flex-start;
+      justify-content: flex-end;
+      /* Hangs off the bar it was opened from — the nav sits at the document
+         top and is not sticky, so by the time the trigger is reachable the
+         page is at the top and a viewport-fixed offset is the bar's offset. */
+      padding: var(--cmp-theme-panel-offset-top) var(--sem-space-gutter);
+      background-color: transparent;
+    }
+  }
+
+  .theme-panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-theme-panel-gap);
+    width: 100%;
+    /* `dvh`, so a phone's collapsing address bar does not leave the sheet
+       taller than the screen it is pinned to. */
+    max-height: 85dvh;
+    overflow-y: auto;
+    padding: var(--cmp-theme-panel-pad);
+    background-color: var(--cmp-theme-panel-bg);
+    color: var(--cmp-theme-panel-fg);
+    border-width: var(--cmp-theme-panel-border-width);
+    border-style: var(--cmp-theme-panel-border-style);
+    border-color: var(--cmp-theme-panel-border-color);
+    border-start-start-radius: var(--cmp-theme-panel-radius);
+    border-start-end-radius: var(--cmp-theme-panel-radius);
+    box-shadow: var(--cmp-theme-panel-shadow);
+    backdrop-filter: blur(var(--cmp-theme-panel-backdrop-blur));
+    font-family: var(--cmp-theme-panel-font-family);
+  }
+  @media (width >= 48rem) {
+    .theme-panel {
+      width: min(24rem, 100%);
+      /* The popover hangs from the bar, so its room is what is left below it
+         — a flat `85dvh` would stop short of that and scroll for no reason. */
+      max-height: calc(
+        100dvh - var(--cmp-theme-panel-offset-top) - var(--sem-space-gutter)
+      );
+      border-radius: var(--cmp-theme-panel-radius);
+    }
+  }
+
+  /* Entrance only where motion is welcome; the panel is up either way. */
+  @media (prefers-reduced-motion: no-preference) {
+    .theme-panel {
+      animation: theme-panel-in var(--cmp-theme-panel-duration)
+        var(--cmp-theme-panel-easing) both;
+    }
+  }
+  @keyframes theme-panel-in {
+    from {
+      opacity: 0;
+      transform: translateY(var(--cmp-theme-panel-pad));
+    }
+  }
+
+  .theme-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-theme-panel-row-gap);
+  }
+
+  .theme-group__label {
+    color: var(--cmp-theme-panel-label-color);
+    font-size: var(--cmp-theme-panel-label-size);
+    font-weight: var(--cmp-theme-panel-label-weight);
+    letter-spacing: var(--cmp-theme-panel-label-tracking);
+    text-transform: uppercase;
+  }
+
+  /**
+   * One option, shared by the theme tiles and the segmented axes. Selection is
+   * an accent tint plus a heavier border rather than a solid fill: a fill
+   * would have to pick a readable label colour per theme, and `brutalist`
+   * (hairline black on white) and `glass` (translucent) pull that in opposite
+   * directions.
+   */
+  .theme-tile,
+  .theme-segment__item {
+    background-color: var(--cmp-theme-panel-option-bg);
+    color: var(--cmp-theme-panel-option-fg);
+    border-width: var(--cmp-theme-panel-option-border-width);
+    border-style: var(--cmp-theme-panel-option-border-style);
+    border-color: var(--cmp-theme-panel-option-border-color);
+    border-radius: var(--cmp-theme-panel-option-radius);
+    font-size: var(--cmp-theme-panel-option-font-size);
+    font-weight: var(--cmp-theme-panel-option-font-weight);
+    cursor: pointer;
+    transition:
+      background-color var(--cmp-theme-panel-duration)
+        var(--cmp-theme-panel-easing),
+      border-color var(--cmp-theme-panel-duration) var(--cmp-theme-panel-easing);
+  }
+  .theme-tile:hover,
+  .theme-segment__item:hover {
+    background-color: var(--cmp-theme-panel-option-bg-hover);
+    border-color: var(--cmp-theme-panel-option-border-color-hover);
+  }
+  .theme-tile[aria-checked="true"],
+  .theme-segment__item[aria-checked="true"] {
+    background-color: var(--cmp-theme-panel-option-bg-selected);
+    color: var(--cmp-theme-panel-option-fg-selected);
+    border-color: var(--cmp-theme-panel-option-border-color-selected);
+    border-width: var(--cmp-theme-panel-option-border-width-selected);
+  }
+
+  /**
+   * The theme list. One column, one theme per row: the swatch is the argument
+   * and the name only labels it, so a row needs nothing more. Three columns
+   * fit on paper and not in practice — at `spacious` the tiles squeeze the
+   * three chips against their own padding, which is the opposite of what a
+   * preview is for. The prose that used to sit beside each theme lives at
+   * `/playground`, next to the inspector that explains it properly.
+   */
+  .theme-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-theme-panel-row-gap);
+  }
+
+  .theme-tile {
+    display: flex;
+    align-items: center;
+    gap: var(--cmp-theme-panel-option-gap);
+    min-height: var(--cmp-theme-panel-option-min-height);
+    /* Less block padding than a standalone control: a list row is bounded by
+       its neighbours, and six of them at `option-pad` push the panel past the
+       viewport at the default density. `min-height` is still the real floor. */
+    padding: var(--cmp-theme-panel-row-gap) var(--cmp-theme-panel-option-pad);
+    text-align: start;
+  }
+  .theme-tile__name {
+    text-transform: capitalize;
+  }
+  /* One axis per row: its name on the left, its values on the right. */
+  .theme-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--cmp-theme-panel-option-gap);
+  }
+
+  /**
+   * The segment. `flex: 1 1 0` divides the row evenly between however many
+   * values the manifest declares, so three never wrap onto a second line and
+   * two never leave a ragged edge — including at `spacious`, where the same
+   * tokens make every control wider.
+   */
+  .theme-segment {
+    display: flex;
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    gap: var(--cmp-theme-panel-row-gap);
+    max-width: 60%;
+  }
+  .theme-segment__item {
+    flex: 1 1 0;
+    min-height: var(--cmp-theme-panel-option-min-height);
+    padding-inline: var(--cmp-theme-panel-option-pad);
+    text-align: center;
+    text-transform: capitalize;
+  }
+
+  /**
+   * The swatch. Its wrapper carries `data-theme`, so every `--sem-*` read
+   * below resolves in *that* theme — colour, radius, shadow and display face
+   * all at once, with nothing duplicated from the theme's JSON.
+   *
+   * This is the one recipe on the site that reads the semantic layer directly
+   * instead of going through `--cmp-*`, and it has to. A component token is
+   * declared on `:root`, which means its reference was already substituted
+   * there: `--cmp-theme-panel-swatch-accent: var(--sem-accent-default)` is a
+   * violet *value* by the time it inherits down, and a nested `data-theme`
+   * has nothing left to re-resolve. Reading `--sem-accent-default` at the
+   * point of use is what defers the lookup to the swatch's own context.
+   * The chip is sized in `em` rather than from a token, so it stays in
+   * proportion to the label beside it at every density.
+   */
+  .theme-swatch {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: var(--cmp-theme-panel-swatch-gap);
+  }
+  .theme-swatch__chip {
+    display: block;
+    width: 1.9em;
+    height: 1.9em;
+    border-radius: var(--sem-radius-control);
+    border-width: var(--sem-stroke-width-hairline);
+    border-style: var(--sem-stroke-style);
+    border-color: var(--sem-border-strong);
+  }
+  .theme-swatch__chip--accent {
+    background-color: var(--sem-accent-default);
+    box-shadow: var(--sem-shadow-raised);
+  }
+  .theme-swatch__chip--surface {
+    background-color: var(--sem-surface-raised);
+  }
+  /* The specimen is the chip that shows the non-colour half of a theme. */
+  .theme-swatch__chip--specimen {
+    display: grid;
+    place-items: center;
+    background-color: var(--sem-surface-raised);
+    color: var(--sem-content-primary);
+    font-family: var(--sem-font-display);
+    font-size: var(--sem-text-body2-size);
+    font-weight: var(--sem-weight-display);
+    line-height: 1;
+  }
+
+  .theme-panel__footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--cmp-theme-panel-option-gap);
+    padding-top: var(--cmp-theme-panel-row-gap);
+    border-top-width: var(--cmp-theme-panel-border-width);
+    border-top-style: var(--cmp-theme-panel-border-style);
+    border-top-color: var(--cmp-theme-panel-border-color);
+  }
+}
+
+/**
+ * The case-study article.
+ *
+ * `@tailwindcss/typography` registers `.prose` in the *utilities* layer, so a
+ * rule in `@layer components` above loses to it however specific it is — the
+ * layer wins before specificity is ever considered. These rules therefore sit
+ * in `utilities` too, where `.prose h2` (0,1,1) beats the plugin's
+ * `.prose :where(h2)` (0,1,0) no matter which file the bundler emits first.
+ * `.prose.prose` is the same trick for the container itself, whose plugin rule
+ * is an exact specificity tie.
+ */
+@layer utilities {
+  /**
+   * `@tailwindcss/typography` is loaded unconfigured (globals.css), so a case
+   * study inherits the plugin's own sizes: a 1rem `.prose` root with `em`
+   * headings off it. Those hang outside every axis, which left `/airtime` as
+   * the one page whose words did not move with `data-density`. These rules
+   * hand each element back to the ramp via `cmp.prose.*`.
+   *
+   * Plain descendant selectors are enough to win: the plugin writes
+   * `.prose :where(h2):not(…)`, and `:where()` contributes no specificity, so
+   * its rules score 0,1,0 against our 0,1,1.
+   */
+  .prose.prose {
+    font-size: var(--cmp-prose-body-size);
+    line-height: var(--cmp-prose-body-leading);
+  }
+
+  .prose p,
+  .prose li {
+    font-size: var(--cmp-prose-body-size);
+  }
+
+  .prose h1 {
+    font-size: var(--cmp-prose-h1-size);
+  }
+
+  .prose h2 {
+    font-size: var(--cmp-prose-h2-size);
+  }
+
+  .prose h3 {
+    font-size: var(--cmp-prose-h3-size);
+  }
+
+  .prose h4 {
+    font-size: var(--cmp-prose-h4-size);
+  }
+
+  /* `em` is the case studies' figcaption — see the `prose-em:*` run on [slug]. */
+  .prose em,
+  .prose figcaption {
+    font-size: var(--cmp-prose-caption-size);
+  }
+
+  .prose code,
+  .prose pre,
+  .prose kbd,
+  .prose table {
+    font-size: var(--cmp-prose-code-size);
+  }
+
+  .prose blockquote,
+  .prose [class~="lead"] {
+    font-size: var(--cmp-prose-lead-size);
   }
 }
