@@ -80,10 +80,10 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-hero-bg-accent: var(--sem-surface-base);
   --cmp-hero-fg: var(--sem-content-primary);
   --cmp-hero-fg-muted: var(--sem-content-secondary);
-  --cmp-hero-ink-primary: var(--sem-accent-default);
-  --cmp-hero-ink-secondary: var(--sem-surface-brand);
+  --cmp-hero-ink-primary: var(--sem-action-primary);
+  --cmp-hero-ink-secondary: var(--sem-accent-default);
   --cmp-hero-ink-tertiary: var(--sem-accent-strong);
-  --cmp-hero-glow: var(--sem-accent-subtle);
+  --cmp-hero-glow: var(--sem-accent-vivid);
   --cmp-hero-grid: var(--sem-border-subtle);
   --cmp-hero-stroke-width: var(--sem-stroke-width-emphasis);
   --cmp-hero-pad-x: var(--sem-space-gutter);

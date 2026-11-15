@@ -72,7 +72,7 @@ export const rays: Treatment<RaysOptions> = {
           );
           gradient.addColorStop(1, "transparent");
 
-          ctx.globalAlpha = palette.isDark ? 0.5 : 0.3;
+          ctx.globalAlpha = palette.isDark ? 0.5 : 0.55;
           ctx.fillStyle = gradient;
           ctx.beginPath();
           ctx.moveTo(ox, oy);

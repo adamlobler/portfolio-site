@@ -126,6 +126,7 @@ export const SEMANTIC_TOKENS = [
   "sem-accent-default",
   "sem-accent-strong",
   "sem-accent-subtle",
+  "sem-accent-vivid",
   "sem-action-primary",
   "sem-action-primary-active",
   "sem-action-primary-content",

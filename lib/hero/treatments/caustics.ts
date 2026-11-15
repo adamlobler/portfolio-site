@@ -111,7 +111,7 @@ export const caustics: Treatment<CausticsOptions> = {
         ctx.globalCompositeOperation = palette.isDark
           ? "lighter"
           : "source-over";
-        ctx.globalAlpha = palette.isDark ? 0.75 : 0.4;
+        ctx.globalAlpha = palette.isDark ? 0.75 : 0.68;
         ctx.imageSmoothingEnabled = true;
         ctx.imageSmoothingQuality = "high";
         ctx.drawImage(off, 0, 0, width, height);

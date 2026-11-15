@@ -122,6 +122,7 @@
   --sem-accent-default: var(--prim-color-violet-500);
   --sem-accent-strong: var(--prim-color-violet-600);
   --sem-accent-subtle: var(--prim-color-violet-50);
+  --sem-accent-vivid: var(--prim-color-violet-400);
 
   /* action */
   --sem-action-primary: var(--prim-color-violet-500);

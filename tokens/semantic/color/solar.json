@@ -74,6 +74,11 @@
             },
             "subtle": {
               "$value": "{prim.color.amber.100}"
+            },
+            "vivid": {
+              "$value": "{prim.color.amber.500}",
+              "$type": "color",
+              "$description": "A mark on the hero canvas, at display strength in both appearances. Not an accent: `accent.subtle` is a near-white tint in light and a near-black one in dark, which is right for a surface behind text and wrong for a glow painted on top of one — it made the light-mode hero white marks on a white page. This is the one role whose job is to be seen rather than to be sat on, so it holds its chroma either way."
             }
           },
           "action": {
@@ -257,6 +262,11 @@
             },
             "subtle": {
               "$value": "{prim.color.stone.800}"
+            },
+            "vivid": {
+              "$value": "{prim.color.amber.300}",
+              "$type": "color",
+              "$description": "See `solar.light.normal.accent.vivid`."
             }
           },
           "action": {

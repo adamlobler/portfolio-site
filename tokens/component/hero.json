@@ -1,7 +1,7 @@
 {
   "cmp": {
     "hero": {
-      "$description": "The homepage hero: a backdrop and a headline, replacing the hosted Spline scene. Every colour the 2D canvas paints with is one of these, read out of the cascade with `getComputedStyle` and re-read when an axis changes \u2014 so the animation is a live demo of the token system rather than a picture of one. `bg`/`bg-accent` are the two stops of the static gradient that is in the server HTML and stays put under reduced motion, with JS off, and while the canvas lazy-loads.",
+      "$description": "The homepage hero: a backdrop and a headline, replacing the hosted Spline scene. Every colour the 2D canvas paints with is one of these, read out of the cascade with `getComputedStyle` and re-read when an axis changes — so the animation is a live demo of the token system rather than a picture of one. `bg`/`bg-accent` are the two stops of the static gradient that is in the server HTML and stays put under reduced motion, with JS off, and while the canvas lazy-loads. The three inks are *display* colours, not content ones: `action.primary` and `accent.default` are the roles every theme answers at full strength, where `surface.brand` and `accent.strong` bottom out at pure black in terminal and brutalist and gave the canvas grey marks on a white page.",
       "bg": {
         "$value": "{sem.surface.sunken}",
         "$type": "color"
@@ -19,11 +19,11 @@
         "$type": "color"
       },
       "ink-primary": {
-        "$value": "{sem.accent.default}",
+        "$value": "{sem.action.primary}",
         "$type": "color"
       },
       "ink-secondary": {
-        "$value": "{sem.surface.brand}",
+        "$value": "{sem.accent.default}",
         "$type": "color"
       },
       "ink-tertiary": {
@@ -31,7 +31,7 @@
         "$type": "color"
       },
       "glow": {
-        "$value": "{sem.accent.subtle}",
+        "$value": "{sem.accent.vivid}",
         "$type": "color"
       },
       "grid": {

@@ -8,6 +8,7 @@
   --color-accent-default:           var(--sem-accent-default);
   --color-accent-strong:            var(--sem-accent-strong);
   --color-accent-subtle:            var(--sem-accent-subtle);
+  --color-accent-vivid:             var(--sem-accent-vivid);
   --color-action-primary:           var(--sem-action-primary);
   --color-action-primary-active:    var(--sem-action-primary-active);
   --color-action-primary-content:   var(--sem-action-primary-content);

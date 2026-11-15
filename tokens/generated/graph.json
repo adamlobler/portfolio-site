@@ -791,7 +791,7 @@
       "tailwind": null,
       "varies": [],
       "values": {
-        "*": "{sem.accent.subtle}"
+        "*": "{sem.accent.vivid}"
       }
     },
     "cmp-hero-grid": {
@@ -811,7 +811,7 @@
       "tailwind": null,
       "varies": [],
       "values": {
-        "*": "{sem.accent.default}"
+        "*": "{sem.action.primary}"
       }
     },
     "cmp-hero-ink-secondary": {
@@ -821,7 +821,7 @@
       "tailwind": null,
       "varies": [],
       "values": {
-        "*": "{sem.surface.brand}"
+        "*": "{sem.accent.default}"
       }
     },
     "cmp-hero-ink-tertiary": {
@@ -4846,6 +4846,32 @@
         "violet.light.normal": "{prim.color.violet.50}",
         "violet.dark.normal": "{prim.color.violet.800}",
         "*": "{prim.color.violet.50}"
+      }
+    },
+    "sem-accent-vivid": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "accent",
+      "tailwind": "--color-accent-vivid",
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.electric.500}",
+        "brutalist.dark.normal": "{prim.color.electric.300}",
+        "glass.light.normal": "{prim.color.azure.500}",
+        "glass.dark.normal": "{prim.color.azure.300}",
+        "slate.light.normal": "{prim.color.steel.500}",
+        "slate.dark.normal": "{prim.color.steel.400}",
+        "solar.light.normal": "{prim.color.amber.500}",
+        "solar.dark.normal": "{prim.color.amber.300}",
+        "terminal.light.normal": "{prim.color.phosphor.500}",
+        "terminal.dark.normal": "{prim.color.phosphor.300}",
+        "violet.light.normal": "{prim.color.violet.400}",
+        "violet.dark.normal": "{prim.color.violet.400}",
+        "*": "{prim.color.violet.400}"
       }
     },
     "sem-action-primary": {

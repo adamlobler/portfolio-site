@@ -84,7 +84,7 @@ export const slab: Treatment<SlabOptions> = {
 
             const inks = [palette.ink[0], palette.ink[1], palette.ink[2]];
             ctx.fillStyle = inks[Math.floor(roll * 997) % 3];
-            ctx.globalAlpha = palette.isDark ? 0.5 : 0.22;
+            ctx.globalAlpha = palette.isDark ? 0.5 : 0.42;
             ctx.fillRect(
               col * cell,
               row * cell,

@@ -79,7 +79,7 @@ export const scanline: Treatment<ScanlineOptions> = {
           }
 
           const level = Math.max(floor, rows[i]);
-          ctx.globalAlpha = palette.isDark ? level * 0.7 : level * 0.4;
+          ctx.globalAlpha = palette.isDark ? level * 0.7 : level * 0.62;
           ctx.strokeStyle = level > 0.6 ? palette.ink[0] : palette.grid;
           ctx.beginPath();
           ctx.moveTo(0, y + 0.5);

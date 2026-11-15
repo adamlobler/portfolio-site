@@ -146,6 +146,15 @@ export function createEngine({
    * keeps the static gradient underneath visible — the hero stays a canvas
    * over a gradient instead of becoming a flat field, and every pixel ends up
    * a bounded distance from a backdrop the token gate has already scored.
+   *
+   * Because this exists, a treatment should paint at the strength it wants
+   * and let the ceiling take it back. Every treatment used to hold itself to
+   * roughly half its dark-mode alpha on light backdrops, on the assumption
+   * that light needed protecting — but the ceiling is *higher* in light
+   * (0.56-0.71 across the six themes, against 0.44-0.61 in dark), because the
+   * headline is dark text with more room to spare. So the self-limiting was
+   * not protecting anything; it was only making light mode faint, and
+   * doing it in six places that could each drift from the gate.
    */
   const clampInk = () => {
     const ceiling = current.maxInkAlpha;

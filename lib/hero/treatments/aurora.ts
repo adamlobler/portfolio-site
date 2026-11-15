@@ -180,7 +180,7 @@ export const aurora: Treatment<AuroraOptions> = {
            * the dark half's alpha — same composition, same tokens, and the
            * headline keeps its contrast where three blobs happen to meet.
            */
-          ctx.globalAlpha = blob.alpha * (palette.isDark ? 1.15 : 0.4);
+          ctx.globalAlpha = blob.alpha * (palette.isDark ? 1.15 : 0.85);
           ctx.fillStyle = gradient;
           ctx.beginPath();
           ctx.arc(x, y, radius, 0, Math.PI * 2);

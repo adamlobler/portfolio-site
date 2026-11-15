@@ -32,6 +32,7 @@
   --sem-accent-default: var(--prim-color-electric-800);
   --sem-accent-strong: var(--prim-color-electric-900);
   --sem-accent-subtle: var(--prim-color-electric-100);
+  --sem-accent-vivid: var(--prim-color-electric-500);
 
   /* action */
   --sem-action-primary: var(--prim-color-electric-400);
@@ -104,6 +105,7 @@
   --sem-accent-default: var(--prim-color-electric-400);
   --sem-accent-strong: var(--prim-color-electric-300);
   --sem-accent-subtle: var(--prim-color-electric-900);
+  --sem-accent-vivid: var(--prim-color-electric-300);
 
   /* action */
   --sem-action-primary: var(--prim-color-electric-400);
@@ -178,6 +180,7 @@
   --sem-accent-default: var(--prim-color-azure-700);
   --sem-accent-strong: var(--prim-color-azure-800);
   --sem-accent-subtle: var(--prim-color-alpha-white-48);
+  --sem-accent-vivid: var(--prim-color-azure-500);
 
   /* action */
   --sem-action-primary: var(--prim-color-azure-700);
@@ -261,6 +264,7 @@
   --sem-accent-default: var(--prim-color-azure-300);
   --sem-accent-strong: var(--prim-color-azure-200);
   --sem-accent-subtle: var(--prim-color-alpha-white-8);
+  --sem-accent-vivid: var(--prim-color-azure-300);
 
   /* action */
   --sem-action-primary: var(--prim-color-azure-400);
@@ -344,6 +348,7 @@
   --sem-accent-default: var(--prim-color-steel-700);
   --sem-accent-strong: var(--prim-color-steel-800);
   --sem-accent-subtle: var(--prim-color-steel-50);
+  --sem-accent-vivid: var(--prim-color-steel-500);
 
   /* action */
   --sem-action-primary: var(--prim-color-steel-800);
@@ -421,6 +426,7 @@
   --sem-accent-default: var(--prim-color-steel-300);
   --sem-accent-strong: var(--prim-color-steel-200);
   --sem-accent-subtle: var(--prim-color-steel-900);
+  --sem-accent-vivid: var(--prim-color-steel-400);
 
   /* action */
   --sem-action-primary: var(--prim-color-steel-300);
@@ -496,6 +502,7 @@
   --sem-accent-default: var(--prim-color-amber-800);
   --sem-accent-strong: var(--prim-color-amber-900);
   --sem-accent-subtle: var(--prim-color-amber-100);
+  --sem-accent-vivid: var(--prim-color-amber-500);
 
   /* action */
   --sem-action-primary: var(--prim-color-amber-400);
@@ -575,6 +582,7 @@
   --sem-accent-default: var(--prim-color-amber-400);
   --sem-accent-strong: var(--prim-color-amber-300);
   --sem-accent-subtle: var(--prim-color-stone-800);
+  --sem-accent-vivid: var(--prim-color-amber-300);
 
   /* action */
   --sem-action-primary: var(--prim-color-amber-400);
@@ -653,6 +661,7 @@
   --sem-accent-default: var(--prim-color-phosphor-800);
   --sem-accent-strong: var(--prim-color-phosphor-900);
   --sem-accent-subtle: var(--prim-color-phosphor-100);
+  --sem-accent-vivid: var(--prim-color-phosphor-500);
 
   /* action */
   --sem-action-primary: var(--prim-color-phosphor-800);
@@ -733,6 +742,7 @@
   --sem-accent-default: var(--prim-color-phosphor-400);
   --sem-accent-strong: var(--prim-color-phosphor-300);
   --sem-accent-subtle: var(--prim-color-carbon-800);
+  --sem-accent-vivid: var(--prim-color-phosphor-300);
 
   /* action */
   --sem-action-primary: var(--prim-color-phosphor-400);
@@ -813,6 +823,7 @@
   --sem-accent-default: var(--prim-color-violet-500);
   --sem-accent-strong: var(--prim-color-violet-600);
   --sem-accent-subtle: var(--prim-color-violet-50);
+  --sem-accent-vivid: var(--prim-color-violet-400);
 
   /* action */
   --sem-action-primary: var(--prim-color-violet-500);
@@ -889,6 +900,7 @@
   --sem-accent-default: var(--prim-color-violet-300);
   --sem-accent-strong: var(--prim-color-violet-200);
   --sem-accent-subtle: var(--prim-color-violet-800);
+  --sem-accent-vivid: var(--prim-color-violet-400);
 
   /* action */
   --sem-action-primary: var(--prim-color-violet-400);
