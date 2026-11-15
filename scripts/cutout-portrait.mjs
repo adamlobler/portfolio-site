@@ -40,6 +40,19 @@ execFileSync("swift", ["scripts/cutout-portrait.swift", SOURCE, png], {
  * reaches one pixel further, so a handful of passes covers any edge the matte
  * can produce.
  */
+/**
+ * Buffer writes wrap modulo 256, so an out-of-range channel does not look wrong
+ * — it looks like a different, plausible colour. That is how the inflated
+ * averages above became a black stroke that was invisible on every dark plate I
+ * checked. Clamping fixes the symptom; counting the clamps is what keeps the
+ * cause from going quiet again, so a non-zero count fails the run.
+ */
+let clamped = 0;
+function byte(v) {
+  if (v < 0 || v > 255) clamped += 1;
+  return Math.max(0, Math.min(255, Math.round(v)));
+}
+
 function decontaminate(
   { data, width, height },
   { passes = 16, core = 254, floor = 12 }
@@ -85,10 +98,16 @@ function decontaminate(
             const j = yy * width + xx;
             const w = m[j];
             if (w === 0) continue;
+            // Colour is weighted by the same w the divisor sums. Adding it raw
+            // and dividing by a sum of fractional weights inflates the result
+            // past 255, and a Buffer write wraps rather than clamps — 1800
+            // becomes 8, which is how this once drew a black stroke around the
+            // whole silhouette, invisible on a dark plate and obvious on a
+            // light one.
             wsum += w;
-            r += c[0][j];
-            g += c[1][j];
-            b += c[2][j];
+            r += c[0][j] * w;
+            g += c[1][j] * w;
+            b += c[2][j] * w;
           }
         }
         if (wsum === 0) continue;
@@ -134,9 +153,9 @@ function decontaminate(
       continue;
     }
 
-    out[i * 4] = Math.round(c[0][i]);
-    out[i * 4 + 1] = Math.round(c[1][i]);
-    out[i * 4 + 2] = Math.round(c[2][i]);
+    out[i * 4] = byte(c[0][i]);
+    out[i * 4 + 1] = byte(c[1][i]);
+    out[i * 4 + 2] = byte(c[2][i]);
     repainted += 1;
   }
   console.log(
@@ -229,6 +248,12 @@ await sharp(trimmed.data)
 const meta = await sharp(OUTPUT).metadata();
 if (!meta.hasAlpha) {
   throw new Error(`${OUTPUT} came out opaque — the Vision mask did not apply`);
+}
+
+if (clamped > 0) {
+  throw new Error(
+    `${clamped} colour channel(s) landed outside 0-255 — the flood-fill average is wrong again, and a Buffer write would have wrapped them into a false colour`
+  );
 }
 
 console.log(
