@@ -801,7 +801,7 @@
       "tailwind": null,
       "varies": [],
       "values": {
-        "*": "{sem.border.subtle}"
+        "*": "{sem.accent.default}"
       }
     },
     "cmp-hero-ink-primary": {
@@ -821,7 +821,7 @@
       "tailwind": null,
       "varies": [],
       "values": {
-        "*": "{sem.accent.default}"
+        "*": "{sem.accent.vivid}"
       }
     },
     "cmp-hero-ink-tertiary": {
@@ -831,7 +831,7 @@
       "tailwind": null,
       "varies": [],
       "values": {
-        "*": "{sem.accent.strong}"
+        "*": "{sem.accent.default}"
       }
     },
     "cmp-hero-max-width": {

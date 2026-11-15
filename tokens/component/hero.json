@@ -1,7 +1,7 @@
 {
   "cmp": {
     "hero": {
-      "$description": "The homepage hero: a backdrop and a headline, replacing the hosted Spline scene. Every colour the 2D canvas paints with is one of these, read out of the cascade with `getComputedStyle` and re-read when an axis changes — so the animation is a live demo of the token system rather than a picture of one. `bg`/`bg-accent` are the two stops of the static gradient that is in the server HTML and stays put under reduced motion, with JS off, and while the canvas lazy-loads. The three inks are *display* colours, not content ones: `action.primary` and `accent.default` are the roles every theme answers at full strength, where `surface.brand` and `accent.strong` bottom out at pure black in terminal and brutalist and gave the canvas grey marks on a white page.",
+      "$description": "The homepage hero: a backdrop and a headline, replacing the hosted Spline scene. Every colour the 2D canvas paints with is one of these, read out of the cascade with `getComputedStyle` and re-read when an axis changes — so the animation is a live demo of the token system rather than a picture of one. `bg`/`bg-accent` are the two stops of the static gradient that is in the server HTML and stays put under reduced motion, with JS off, and while the canvas lazy-loads. Every colour here carries hue, which is the point: these are display roles, not content ones. The inks used to borrow `surface.brand` and `accent.strong`, which bottom out at pure black in terminal and brutalist, and `grid` borrowed `border.subtle` — but every `border.*` role points at the neutral ramp, so a grid drawn with it was grey by construction in all six themes, and chroma 0 in glass. That is most of the canvas in lattice, whose links are grid, and in scanline, whose dim rows are. `glow` and `grid` deliberately share a reference with an ink: a bloom is a mark blooming, and a rule is a mark at low alpha.",
       "bg": {
         "$value": "{sem.surface.sunken}",
         "$type": "color"
@@ -23,11 +23,11 @@
         "$type": "color"
       },
       "ink-secondary": {
-        "$value": "{sem.accent.default}",
+        "$value": "{sem.accent.vivid}",
         "$type": "color"
       },
       "ink-tertiary": {
-        "$value": "{sem.accent.strong}",
+        "$value": "{sem.accent.default}",
         "$type": "color"
       },
       "glow": {
@@ -35,7 +35,7 @@
         "$type": "color"
       },
       "grid": {
-        "$value": "{sem.border.subtle}",
+        "$value": "{sem.accent.default}",
         "$type": "color"
       },
       "stroke-width": {
