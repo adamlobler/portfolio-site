@@ -459,13 +459,25 @@
   .hero__actions {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    /**
+     * Stacked, the two buttons used to be their own widths — one as wide as
+     * "Get in touch!" and one as wide as "Discover projects" — which on a
+     * phone reads as two different kinds of control rather than two choices.
+     * Stretching makes them identical, and the column is given a width so
+     * they are identical at something comfortably wide instead of at
+     * whichever label happened to be longer.
+     */
+    align-items: stretch;
+    width: min(100%, 20rem);
     gap: var(--sem-space-inline-sm);
   }
 
   @media (min-width: 40rem) {
     .hero__actions {
       flex-direction: row;
+      /* Side by side, each button is its own label again. */
+      align-items: center;
+      width: auto;
     }
   }
 

@@ -52,11 +52,19 @@ const NavigationBar = () => {
 
   return (
     <nav className="site-nav" aria-label="Main">
-      <div className="container mx-auto flex max-w-page flex-wrap items-center justify-between">
-        <Link href="/" className="flex items-center">
-          <span className="text-button font-semibold whitespace-nowrap text-content-primary">
+      {/**
+       * `flex-nowrap`, with the descriptor hidden on the narrowest screens.
+       * Wrapping put the theme button and the hamburger on a second row under
+       * the wordmark, which is two rows of chrome before any content — and
+       * the bar cannot shrink its way out of it, because the wordmark is
+       * `whitespace-nowrap`. Dropping "| product designer" is what actually
+       * buys the room; it is the part a phone has least use for.
+       */}
+      <div className="container mx-auto flex max-w-page flex-nowrap items-center justify-between gap-inline-sm">
+        <Link href="/" className="flex min-w-0 items-center">
+          <span className="font-display text-button font-semibold whitespace-nowrap text-content-primary">
             Adam Lobler
-            <span className="font-medium text-content-muted">
+            <span className="hidden font-medium text-content-muted sm:inline">
               {" "}
               | product designer
             </span>
