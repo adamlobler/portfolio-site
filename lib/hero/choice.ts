@@ -17,7 +17,7 @@
 
 import { useSyncExternalStore } from "react";
 
-import { DEFAULT_TREATMENT_ID, isTreatmentId, type TreatmentId } from "./ids";
+import { isTreatmentId, type TreatmentId } from "./ids";
 
 export const HERO_COOKIE = "al-hero";
 const MAX_AGE = 60 * 60 * 24 * 365;
@@ -25,16 +25,23 @@ const MAX_AGE = 60 * 60 * 24 * 365;
 /** Same event for every subscriber, since a cookie fires nothing by itself. */
 const EVENT = "al-hero-change";
 
-let snapshot: TreatmentId = DEFAULT_TREATMENT_ID;
+let snapshot: TreatmentId | null = null;
 
-function read(): TreatmentId {
+/**
+ * `TreatmentId | null`, and the null is the point.
+ *
+ * The treatment a visitor gets when they have never picked one is now a
+ * function of the theme (`THEME_TREATMENT`), not a constant, so this has to be
+ * able to say "no opinion" rather than quietly answering with one. An invalid
+ * value folds into the same answer: a cookie naming a deleted treatment should
+ * fall through to the theme's pairing, not to a treatment nobody chose either.
+ */
+function read(): TreatmentId | null {
   const match = new RegExp(`(?:^|; )${HERO_COOKIE}=([^;]*)`).exec(
     document.cookie
   );
   const id = match ? decodeURIComponent(match[1]) : null;
-  // Validated against the registry, so a cookie naming a treatment that has
-  // since been deleted falls back instead of blanking the hero.
-  return isTreatmentId(id) ? id : DEFAULT_TREATMENT_ID;
+  return isTreatmentId(id) ? id : null;
 }
 
 function subscribe(listener: () => void): () => void {
@@ -53,10 +60,12 @@ export function setTreatmentChoice(id: string): void {
   window.dispatchEvent(new Event(EVENT));
 }
 
-export function useTreatmentChoice(): TreatmentId {
+export function useTreatmentChoice(): TreatmentId | null {
+  // The server snapshot is `null` because the server cannot read the cookie —
+  // deliberately, so every route stays static.
   return useSyncExternalStore(
     subscribe,
     () => snapshot,
-    () => DEFAULT_TREATMENT_ID
+    () => null
   );
 }

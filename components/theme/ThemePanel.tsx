@@ -9,7 +9,8 @@ import Button from "../ui/Button";
 import { useDialog } from "../../lib/a11y/dialog";
 import { AXIS_NAMES, type AxisName } from "../../lib/theme/axes";
 import { resetAxes, setAxis, useAxes } from "../../lib/theme/store";
-import { THEME_DENSITY } from "../../lib/theme/presets";
+import { THEME_DENSITY, THEME_TREATMENT } from "../../lib/theme/presets";
+import { setTreatmentChoice } from "../../lib/hero/choice";
 import type { Theme } from "../../tokens/generated/tokens";
 
 /**
@@ -88,6 +89,14 @@ export default function ThemePanel({ open, onOpenChange }: Props) {
   const pickTheme = (value: string) => {
     setAxis("theme", value as Theme);
     setAxis("density", THEME_DENSITY[value as Theme]);
+    /**
+     * And the hero animation, on the same terms as the density above it:
+     * picking a theme states the theme's whole opinion, and `/lab` owns the
+     * choice again the moment it is used. So this *overwrites* an earlier
+     * `/lab` pick rather than losing to it — the pairing is what the theme
+     * means, and a visitor who wants otherwise says so after.
+     */
+    setTreatmentChoice(THEME_TREATMENT[value as Theme]);
   };
 
   return (

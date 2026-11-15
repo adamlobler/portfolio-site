@@ -1,5 +1,5 @@
 /**
- * The three candidate hero treatments.
+ * The candidate hero treatments.
  *
  * `/lab` renders all of them side by side with an fps readout and writes the
  * visitor's pick to the preference in `lib/hero/choice`; the homepage reads
@@ -10,7 +10,12 @@
 import { aurora } from "./aurora";
 import { drift } from "./drift";
 import { lattice } from "./lattice";
-import { DEFAULT_TREATMENT_ID, TREATMENT_IDS, type TreatmentId } from "../ids";
+import { slab } from "./slab";
+import { scanline } from "./scanline";
+import { caustics } from "./caustics";
+import { rays } from "./rays";
+import { TREATMENT_IDS, type TreatmentId } from "../ids";
+import { DEFAULT_TREATMENT_ID } from "../../theme/presets";
 import type { Treatment } from "../types";
 
 /**
@@ -22,10 +27,15 @@ import type { Treatment } from "../types";
  * fails when an id declared in `ids.ts` has no treatment behind it, which is
  * the ratchet this map existed for in the first place.
  */
-const BY_ID = { aurora, drift, lattice } satisfies Record<
-  TreatmentId,
-  Treatment
->;
+const BY_ID = {
+  aurora,
+  drift,
+  lattice,
+  slab,
+  scanline,
+  caustics,
+  rays,
+} satisfies Record<TreatmentId, Treatment>;
 
 export type TreatmentMap = typeof BY_ID;
 
@@ -44,4 +54,4 @@ export function treatmentById(id: string): Treatment | undefined {
   return (BY_ID as Record<string, Treatment>)[id];
 }
 
-export { aurora, drift, lattice };
+export { aurora, drift, lattice, slab, scanline, caustics, rays };

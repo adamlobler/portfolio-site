@@ -77,8 +77,40 @@ export default function HeroCanvas({
   const posterRef = useRef(poster);
   posterRef.current = poster;
 
+  /**
+   * The treatment the engine is *running*, which lags the requested one by
+   * one fade.
+   *
+   * Picking a theme now swaps the treatment, and a swap is a teardown and a
+   * rebuild rather than the mid-flight recolour a theme change used to be. If
+   * the new engine were built in the same commit that cleared `is-painted`,
+   * both opacity changes would land together and the transition would never
+   * run — a flash, not a fade. So the canvas fades out first, and the rebuild
+   * waits for it, over the static gradient that is always underneath.
+   */
+  const [running, setRunning] = useState(treatmentId);
+
+  useEffect(() => {
+    if (treatmentId === running) return;
+    if (!canvas) {
+      setRunning(treatmentId);
+      return;
+    }
+    setPainted(false);
+    // The duration is the token's, read off the element, so this cannot drift
+    // from `--cmp-hero-duration` the way a hard-coded number would.
+    const seconds = parseFloat(
+      getComputedStyle(canvas).transitionDuration || "0"
+    );
+    const timer = window.setTimeout(
+      () => setRunning(treatmentId),
+      Number.isFinite(seconds) ? seconds * 1000 : 0
+    );
+    return () => window.clearTimeout(timer);
+  }, [treatmentId, running, canvas]);
+
   const treatment =
-    (treatmentId ? treatmentById(treatmentId) : undefined) ?? DEFAULT_TREATMENT;
+    (running ? treatmentById(running) : undefined) ?? DEFAULT_TREATMENT;
 
   /**
    * The palette the engine is *built* with, versus the palette it is *given*:
