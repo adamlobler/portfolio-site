@@ -1,7 +1,7 @@
 {
   "semColor": {
     "glass": {
-      "$description": "Semantic colour for the `glass` theme. Values are *only* references into the primitive layer \u2014 the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Translucency and blur. Raised surfaces are alpha primitives, not opaque fills \u2014 the only theme whose surfaces you can see through.",
+      "$description": "Semantic colour for the `glass` theme. Values are *only* references into the primitive layer — the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Translucency and blur. Raised surfaces are alpha primitives, not opaque fills — the only theme whose surfaces you can see through.",
       "light": {
         "normal": {
           "surface": {
@@ -26,6 +26,12 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.900}"
+            },
+            "showcase": {
+              "$value": "{prim.color.alpha.white-64}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.alpha.white-48}"
             }
           },
           "content": {
@@ -215,6 +221,12 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "showcase": {
+              "$value": "{prim.color.alpha.white-8}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.alpha.white-16}"
             }
           },
           "content": {

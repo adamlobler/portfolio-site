@@ -1341,7 +1341,7 @@
       "tailwind": null,
       "varies": [],
       "values": {
-        "*": "{sem.surface.raised}"
+        "*": "{sem.surface.showcase}"
       }
     },
     "cmp-portrait-bg-accent": {
@@ -1351,7 +1351,7 @@
       "tailwind": null,
       "varies": [],
       "values": {
-        "*": "{sem.accent.subtle}"
+        "*": "{sem.surface.showcase-accent}"
       }
     },
     "cmp-portrait-border-color": {
@@ -6290,6 +6290,58 @@
         "violet.dark.normal": "{prim.color.neutral.800}",
         "violet.dark.high": "{prim.color.neutral.900}",
         "*": "{prim.color.neutral.50}"
+      }
+    },
+    "sem-surface-showcase": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "surface",
+      "tailwind": "--color-surface-showcase",
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.electric.300}",
+        "brutalist.dark.normal": "{prim.color.electric.300}",
+        "glass.light.normal": "{prim.color.alpha.white-64}",
+        "glass.dark.normal": "{prim.color.alpha.white-8}",
+        "slate.light.normal": "{prim.color.steel.100}",
+        "slate.dark.normal": "{prim.color.steel.900}",
+        "solar.light.normal": "{prim.color.amber.200}",
+        "solar.dark.normal": "{prim.color.amber.950}",
+        "terminal.light.normal": "{prim.color.phosphor.100}",
+        "terminal.dark.normal": "{prim.color.carbon.900}",
+        "violet.light.normal": "{prim.color.violet.200}",
+        "violet.dark.normal": "{prim.color.violet.900}",
+        "*": "{prim.color.violet.200}"
+      }
+    },
+    "sem-surface-showcase-accent": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "surface",
+      "tailwind": "--color-surface-showcase-accent",
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.electric.400}",
+        "brutalist.dark.normal": "{prim.color.electric.400}",
+        "glass.light.normal": "{prim.color.alpha.white-48}",
+        "glass.dark.normal": "{prim.color.alpha.white-16}",
+        "slate.light.normal": "{prim.color.steel.200}",
+        "slate.dark.normal": "{prim.color.steel.800}",
+        "solar.light.normal": "{prim.color.amber.400}",
+        "solar.dark.normal": "{prim.color.amber.800}",
+        "terminal.light.normal": "{prim.color.phosphor.200}",
+        "terminal.dark.normal": "{prim.color.phosphor.900}",
+        "violet.light.normal": "{prim.color.violet.400}",
+        "violet.dark.normal": "{prim.color.violet.700}",
+        "*": "{prim.color.violet.400}"
       }
     },
     "sem-surface-sunken": {

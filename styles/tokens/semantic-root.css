@@ -103,6 +103,8 @@
   --sem-surface-brand-accent: var(--prim-color-violet-500);
   --sem-surface-overlay: var(--prim-color-white);
   --sem-surface-inverse: var(--prim-color-neutral-900);
+  --sem-surface-showcase: var(--prim-color-violet-200);
+  --sem-surface-showcase-accent: var(--prim-color-violet-400);
 
   /* content */
   --sem-content-primary: var(--prim-color-neutral-800);

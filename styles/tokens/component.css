@@ -137,8 +137,8 @@
   --cmp-nav-easing: var(--sem-motion-ease-standard);
 
   /* portrait */
-  --cmp-portrait-bg: var(--sem-surface-raised);
-  --cmp-portrait-bg-accent: var(--sem-accent-subtle);
+  --cmp-portrait-bg: var(--sem-surface-showcase);
+  --cmp-portrait-bg-accent: var(--sem-surface-showcase-accent);
   --cmp-portrait-border-color: var(--sem-border-subtle);
   --cmp-portrait-border-width: var(--sem-stroke-width-hairline);
   --cmp-portrait-border-style: var(--sem-stroke-style);

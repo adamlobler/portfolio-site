@@ -1,7 +1,7 @@
 {
   "semColor": {
     "solar": {
-      "$description": "Semantic colour for the `solar` theme. Values are *only* references into the primitive layer \u2014 the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Warm, large radius, glow shadows. Low-sun amber on a stone neutral.",
+      "$description": "Semantic colour for the `solar` theme. Values are *only* references into the primitive layer — the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Warm, large radius, glow shadows. Low-sun amber on a stone neutral.",
       "light": {
         "normal": {
           "surface": {
@@ -26,6 +26,12 @@
             },
             "inverse": {
               "$value": "{prim.color.stone.900}"
+            },
+            "showcase": {
+              "$value": "{prim.color.amber.200}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.amber.400}"
             }
           },
           "content": {
@@ -203,6 +209,12 @@
             },
             "inverse": {
               "$value": "{prim.color.stone.50}"
+            },
+            "showcase": {
+              "$value": "{prim.color.amber.950}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.amber.800}"
             }
           },
           "content": {

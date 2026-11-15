@@ -1,7 +1,7 @@
 {
   "semColor": {
     "terminal": {
-      "$description": "Semantic colour for the `terminal` theme. Values are *only* references into the primitive layer \u2014 the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. CRT phosphor. Dark is the real theme; light is a paper print-out of it.",
+      "$description": "Semantic colour for the `terminal` theme. Values are *only* references into the primitive layer — the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. CRT phosphor. Dark is the real theme; light is a paper print-out of it.",
       "light": {
         "normal": {
           "surface": {
@@ -26,6 +26,12 @@
             },
             "inverse": {
               "$value": "{prim.color.carbon.950}"
+            },
+            "showcase": {
+              "$value": "{prim.color.phosphor.100}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.phosphor.200}"
             }
           },
           "content": {
@@ -206,6 +212,12 @@
             },
             "inverse": {
               "$value": "{prim.color.phosphor.100}"
+            },
+            "showcase": {
+              "$value": "{prim.color.carbon.900}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.phosphor.900}"
             }
           },
           "content": {

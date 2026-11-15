@@ -1,7 +1,7 @@
 {
   "semColor": {
     "brutalist": {
-      "$description": "Semantic colour for the `brutalist` theme. Values are *only* references into the primitive layer \u2014 the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Zero radius, hard offset shadows, mono type, black hairlines. Electric yellow-green does the shouting.",
+      "$description": "Semantic colour for the `brutalist` theme. Values are *only* references into the primitive layer — the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Zero radius, hard offset shadows, mono type, black hairlines. Electric yellow-green does the shouting.",
       "light": {
         "normal": {
           "surface": {
@@ -26,6 +26,12 @@
             },
             "inverse": {
               "$value": "{prim.color.black}"
+            },
+            "showcase": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.electric.400}"
             }
           },
           "content": {
@@ -182,6 +188,12 @@
             },
             "inverse": {
               "$value": "{prim.color.white}"
+            },
+            "showcase": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.electric.400}"
             }
           },
           "content": {

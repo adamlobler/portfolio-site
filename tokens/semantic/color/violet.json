@@ -1,7 +1,7 @@
 {
   "semColor": {
     "violet": {
-      "$description": "Semantic colour for the `violet` theme. Values are *only* references into the primitive layer \u2014 the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Refined brand violet on the site's existing cool grey. The default theme.",
+      "$description": "Semantic colour for the `violet` theme. Values are *only* references into the primitive layer — the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Refined brand violet on the site's existing cool grey. The default theme.",
       "light": {
         "normal": {
           "surface": {
@@ -26,6 +26,12 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.900}"
+            },
+            "showcase": {
+              "$value": "{prim.color.violet.200}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.violet.400}"
             }
           },
           "content": {
@@ -194,6 +200,12 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "showcase": {
+              "$value": "{prim.color.violet.900}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.violet.700}"
             }
           },
           "content": {

@@ -31,6 +31,8 @@
   --color-surface-inverse:          var(--sem-surface-inverse);
   --color-surface-overlay:          var(--sem-surface-overlay);
   --color-surface-raised:           var(--sem-surface-raised);
+  --color-surface-showcase:         var(--sem-surface-showcase);
+  --color-surface-showcase-accent:  var(--sem-surface-showcase-accent);
   --color-surface-sunken:           var(--sem-surface-sunken);
   --container-page:                 var(--sem-measure-page);
   --container-prose:                var(--sem-measure-prose);

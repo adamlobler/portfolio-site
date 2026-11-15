@@ -194,6 +194,8 @@ export const SEMANTIC_TOKENS = [
   "sem-surface-inverse",
   "sem-surface-overlay",
   "sem-surface-raised",
+  "sem-surface-showcase",
+  "sem-surface-showcase-accent",
   "sem-surface-sunken",
   "sem-text-body1-leading",
   "sem-text-body1-size",

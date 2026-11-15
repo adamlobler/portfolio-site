@@ -1,7 +1,7 @@
 {
   "semColor": {
     "slate": {
-      "$description": "Semantic colour for the `slate` theme. Values are *only* references into the primitive layer \u2014 the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Neutral editorial. Low chroma, ink-blue accent, nothing shouts.",
+      "$description": "Semantic colour for the `slate` theme. Values are *only* references into the primitive layer — the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Neutral editorial. Low chroma, ink-blue accent, nothing shouts.",
       "light": {
         "normal": {
           "surface": {
@@ -26,6 +26,12 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.900}"
+            },
+            "showcase": {
+              "$value": "{prim.color.steel.100}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.steel.200}"
             }
           },
           "content": {
@@ -197,6 +203,12 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "showcase": {
+              "$value": "{prim.color.steel.900}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.steel.800}"
             }
           },
           "content": {
