@@ -58,6 +58,44 @@
   --default-mono-font-family: var(--sem-font-mono);
 }
 
+/**
+ * The display family on the heading ramp.
+ *
+ * `--sem-text-h*-family` is generated like every other sub-property of the
+ * ramp, but Tailwind's `--text-*` namespace only understands `--line-height`,
+ * `--letter-spacing` and `--font-weight` — a `--font-family` modifier is
+ * accepted into `@theme` and then emitted by nothing. So the tokens are bound
+ * here instead, by hand, reading exactly the variables the build produced:
+ * the ramp stays the single source and this stays a wiring detail rather than
+ * a second opinion about what a heading is.
+ *
+ * It is the utility rather than the tag, because heading level is a size
+ * decision here — `About` is an `h1` carrying `text-h3` — and the family
+ * belongs to the step on the ramp, not to the element.
+ *
+ * In five of the six themes `display` and `body` are the same family, so this
+ * changes nothing at all. `slate` is the one that splits them, which is how
+ * the gap surfaced: a serif hero over a page of sans headings.
+ */
+@utility text-h1 {
+  font-family: var(--sem-text-h1-family);
+}
+@utility text-h2 {
+  font-family: var(--sem-text-h2-family);
+}
+@utility text-h3 {
+  font-family: var(--sem-text-h3-family);
+}
+@utility text-h4 {
+  font-family: var(--sem-text-h4-family);
+}
+@utility text-h5 {
+  font-family: var(--sem-text-h5-family);
+}
+@utility text-h6 {
+  font-family: var(--sem-text-h6-family);
+}
+
 @layer base {
   /**
    * v4 changed the default border colour from `gray-200` to `currentColor`.

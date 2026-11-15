@@ -50,36 +50,42 @@
   --sem-text-h6-leading: var(--prim-font-leading-tight);
   --sem-text-h6-weight: var(--sem-weight-strong);
   --sem-text-h6-tracking: var(--sem-tracking-display);
+  --sem-text-h6-family: var(--sem-font-display);
   --sem-text-h6-size: var(--prim-font-size-22);
 
   /* text.h5 */
   --sem-text-h5-leading: var(--prim-font-leading-tight);
   --sem-text-h5-weight: var(--sem-weight-display);
   --sem-text-h5-tracking: var(--sem-tracking-display);
+  --sem-text-h5-family: var(--sem-font-display);
   --sem-text-h5-size: var(--prim-font-size-30);
 
   /* text.h4 */
   --sem-text-h4-leading: var(--prim-font-leading-tight);
   --sem-text-h4-weight: var(--sem-weight-display);
   --sem-text-h4-tracking: var(--sem-tracking-display);
+  --sem-text-h4-family: var(--sem-font-display);
   --sem-text-h4-size: var(--prim-font-size-34);
 
   /* text.h3 */
   --sem-text-h3-leading: var(--prim-font-leading-tight);
   --sem-text-h3-weight: var(--sem-weight-display);
   --sem-text-h3-tracking: var(--sem-tracking-display);
+  --sem-text-h3-family: var(--sem-font-display);
   --sem-text-h3-size: var(--prim-font-size-36);
 
   /* text.h2 */
   --sem-text-h2-leading: var(--prim-font-leading-tight);
   --sem-text-h2-weight: var(--sem-weight-display);
   --sem-text-h2-tracking: var(--sem-tracking-display);
+  --sem-text-h2-family: var(--sem-font-display);
   --sem-text-h2-size: var(--prim-font-size-44);
 
   /* text.h1 */
   --sem-text-h1-leading: var(--prim-font-leading-tight);
   --sem-text-h1-weight: var(--sem-weight-display);
   --sem-text-h1-tracking: var(--sem-tracking-display);
+  --sem-text-h1-family: var(--sem-font-display);
   --sem-text-h1-size: var(--prim-font-size-72);
 
   /* motion */

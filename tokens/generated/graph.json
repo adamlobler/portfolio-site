@@ -6578,6 +6578,16 @@
         "*": "{sem.weight.emphasis}"
       }
     },
+    "sem-text-h1-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-h1",
+      "tailwind": "--text-h1--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.display}"
+      }
+    },
     "sem-text-h1-leading": {
       "layer": "semantic",
       "type": "number",
@@ -6621,6 +6631,16 @@
       "varies": [],
       "values": {
         "*": "{sem.weight.display}"
+      }
+    },
+    "sem-text-h2-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-h2",
+      "tailwind": "--text-h2--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.display}"
       }
     },
     "sem-text-h2-leading": {
@@ -6668,6 +6688,16 @@
         "*": "{sem.weight.display}"
       }
     },
+    "sem-text-h3-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-h3",
+      "tailwind": "--text-h3--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.display}"
+      }
+    },
     "sem-text-h3-leading": {
       "layer": "semantic",
       "type": "number",
@@ -6711,6 +6741,16 @@
       "varies": [],
       "values": {
         "*": "{sem.weight.display}"
+      }
+    },
+    "sem-text-h4-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-h4",
+      "tailwind": "--text-h4--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.display}"
       }
     },
     "sem-text-h4-leading": {
@@ -6758,6 +6798,16 @@
         "*": "{sem.weight.display}"
       }
     },
+    "sem-text-h5-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-h5",
+      "tailwind": "--text-h5--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.display}"
+      }
+    },
     "sem-text-h5-leading": {
       "layer": "semantic",
       "type": "number",
@@ -6801,6 +6851,16 @@
       "varies": [],
       "values": {
         "*": "{sem.weight.display}"
+      }
+    },
+    "sem-text-h6-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-h6",
+      "tailwind": "--text-h6--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.display}"
       }
     },
     "sem-text-h6-leading": {

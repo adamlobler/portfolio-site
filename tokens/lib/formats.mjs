@@ -110,6 +110,7 @@ const TAILWIND_MAP = [
   [/^text-(.+)-leading$/, (_key, m) => `--text-${m[1]}--line-height`],
   [/^text-(.+)-weight$/, (_key, m) => `--text-${m[1]}--font-weight`],
   [/^text-(.+)-tracking$/, (_key, m) => `--text-${m[1]}--letter-spacing`],
+  [/^text-(.+)-family$/, (_key, m) => `--text-${m[1]}--font-family`],
 ];
 
 export function tailwindVarFor(key) {

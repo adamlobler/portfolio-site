@@ -1,8 +1,8 @@
 {
   "sem": {
-    "$description": "Axis-less semantics. These vary on nothing, so they are emitted once into plain `:root` \u2014 alongside the canonical defaults the build synthesises for every other semantic name.",
+    "$description": "Axis-less semantics. These vary on nothing, so they are emitted once into plain `:root` — alongside the canonical defaults the build synthesises for every other semantic name.",
     "text": {
-      "$description": "The type ramp's *shape*. Size now lives on the density axis \u2014 `semDim.<density>.text.*.size` \u2014 because how big body copy sets is part of how dense the page is, not a constant. Line heights are unitless ratios so one value holds across all three size slices, and weight and tracking resolve through `--sem-weight-*` / `--sem-tracking-*`, which the expression axis owns.",
+      "$description": "The type ramp's *shape*. Size now lives on the density axis — `semDim.<density>.text.*.size` — because how big body copy sets is part of how dense the page is, not a constant. Line heights are unitless ratios so one value holds across all three size slices, and weight and tracking resolve through `--sem-weight-*` / `--sem-tracking-*`, which the expression axis owns.",
       "overline": {
         "leading": {
           "$value": "{prim.font.leading.ratio-1-6}",
@@ -113,6 +113,10 @@
         "tracking": {
           "$value": "{sem.tracking.display}",
           "$type": "dimension"
+        },
+        "family": {
+          "$value": "{sem.font.display}",
+          "$type": "fontFamily"
         }
       },
       "h5": {
@@ -127,6 +131,10 @@
         "tracking": {
           "$value": "{sem.tracking.display}",
           "$type": "dimension"
+        },
+        "family": {
+          "$value": "{sem.font.display}",
+          "$type": "fontFamily"
         }
       },
       "h4": {
@@ -141,6 +149,10 @@
         "tracking": {
           "$value": "{sem.tracking.display}",
           "$type": "dimension"
+        },
+        "family": {
+          "$value": "{sem.font.display}",
+          "$type": "fontFamily"
         }
       },
       "h3": {
@@ -155,6 +167,10 @@
         "tracking": {
           "$value": "{sem.tracking.display}",
           "$type": "dimension"
+        },
+        "family": {
+          "$value": "{sem.font.display}",
+          "$type": "fontFamily"
         }
       },
       "h2": {
@@ -169,6 +185,10 @@
         "tracking": {
           "$value": "{sem.tracking.display}",
           "$type": "dimension"
+        },
+        "family": {
+          "$value": "{sem.font.display}",
+          "$type": "fontFamily"
         }
       },
       "h1": {
@@ -183,6 +203,10 @@
         "tracking": {
           "$value": "{sem.tracking.display}",
           "$type": "dimension"
+        },
+        "family": {
+          "$value": "{sem.font.display}",
+          "$type": "fontFamily"
         }
       }
     },
