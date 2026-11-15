@@ -634,7 +634,7 @@
   --sem-surface-brand-accent: var(--prim-color-carbon-950);
   --sem-surface-overlay: var(--prim-color-white);
   --sem-surface-inverse: var(--prim-color-carbon-950);
-  --sem-surface-showcase: var(--prim-color-phosphor-100);
+  --sem-surface-showcase: var(--prim-color-phosphor-200);
   --sem-surface-showcase-accent: var(--prim-color-phosphor-200);
 
   /* content */
@@ -714,7 +714,7 @@
   --sem-surface-brand-accent: var(--prim-color-carbon-900);
   --sem-surface-overlay: var(--prim-color-carbon-900);
   --sem-surface-inverse: var(--prim-color-phosphor-100);
-  --sem-surface-showcase: var(--prim-color-carbon-900);
+  --sem-surface-showcase: var(--prim-color-phosphor-900);
   --sem-surface-showcase-accent: var(--prim-color-phosphor-900);
 
   /* content */

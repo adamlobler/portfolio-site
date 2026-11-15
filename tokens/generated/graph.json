@@ -6311,8 +6311,8 @@
         "slate.dark.normal": "{prim.color.steel.900}",
         "solar.light.normal": "{prim.color.amber.200}",
         "solar.dark.normal": "{prim.color.amber.950}",
-        "terminal.light.normal": "{prim.color.phosphor.100}",
-        "terminal.dark.normal": "{prim.color.carbon.900}",
+        "terminal.light.normal": "{prim.color.phosphor.200}",
+        "terminal.dark.normal": "{prim.color.phosphor.900}",
         "violet.light.normal": "{prim.color.violet.200}",
         "violet.dark.normal": "{prim.color.violet.900}",
         "*": "{prim.color.violet.200}"

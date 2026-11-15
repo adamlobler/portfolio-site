@@ -28,7 +28,7 @@
               "$value": "{prim.color.carbon.950}"
             },
             "showcase": {
-              "$value": "{prim.color.phosphor.100}"
+              "$value": "{prim.color.phosphor.200}"
             },
             "showcase-accent": {
               "$value": "{prim.color.phosphor.200}"
@@ -214,7 +214,7 @@
               "$value": "{prim.color.phosphor.100}"
             },
             "showcase": {
-              "$value": "{prim.color.carbon.900}"
+              "$value": "{prim.color.phosphor.900}"
             },
             "showcase-accent": {
               "$value": "{prim.color.phosphor.900}"
