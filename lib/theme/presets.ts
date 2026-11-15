@@ -45,7 +45,7 @@ export const THEME_DENSITY: Record<Theme, Density> = {
 export const THEME_TREATMENT: Record<Theme, TreatmentId> = {
   violet: "aurora",
   slate: "lattice",
-  brutalist: "slab",
+  brutalist: "lattice",
   terminal: "scanline",
   solar: "rays",
   glass: "caustics",

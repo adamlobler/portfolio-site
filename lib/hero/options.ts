@@ -34,10 +34,38 @@ export type ThemeOptions = { [I in TreatmentId]?: Partial<OptionsFor<I>> };
 export const THEME_OPTIONS: Record<Theme, ThemeOptions> = {
   violet: {},
   slate: {},
-  brutalist: {},
+
+  /**
+   * brutalist and slate both run lattice, and the treatment is what makes
+   * that defensible rather than lazy: it strokes with
+   * `--cmp-hero-stroke-width`, a hairline in slate and three times that in
+   * brutalist, so the same geometry already reads soft or hard on the theme
+   * alone. These knobs push it the rest of the way — a wider grid reads as
+   * architecture where a tight one reads as texture, and the slower waves are
+   * there because the point of moving off `slab` was that a beat which
+   * repaints the whole field is tiring to sit in front of.
+   */
+  brutalist: { lattice: { spacing: 76, amplitude: 14, speed: 0.55 } },
+
   terminal: {},
   solar: {},
-  glass: {},
+
+  /**
+   * caustics at its defaults is three sine fields with a high threshold,
+   * which crops the field down to a few fat crests — soft shapes rather than
+   * the fine interference the treatment is named for. glass is the theme
+   * that can carry the busier version, so it gets more fields, a tighter
+   * spatial frequency and a much lower threshold, which is what actually
+   * controls the detail: it decides how much of the range lights up at all.
+   *
+   * `downscale` 3 rather than 4 because the extra fields are wasted if the
+   * field is then resampled coarsely enough to blur them back together. It
+   * is the one knob here with a real cost — the inner loop runs per offscreen
+   * pixel, so this is roughly 1.8x the per-frame work of the default.
+   */
+  glass: {
+    caustics: { bands: 5, frequency: 0.11, threshold: 0.18, downscale: 3 },
+  },
 };
 
 /**
