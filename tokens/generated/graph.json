@@ -5258,10 +5258,10 @@
         "contrast"
       ],
       "values": {
-        "brutalist.light.normal": "{prim.color.ink.300}",
-        "brutalist.light.high": "{prim.color.ink.600}",
-        "brutalist.dark.normal": "{prim.color.ink.800}",
-        "brutalist.dark.high": "{prim.color.ink.500}",
+        "brutalist.light.normal": "{prim.color.black}",
+        "brutalist.light.high": "{prim.color.black}",
+        "brutalist.dark.normal": "{prim.color.white}",
+        "brutalist.dark.high": "{prim.color.white}",
         "glass.light.normal": "{prim.color.alpha.white-48}",
         "glass.light.high": "{prim.color.neutral.300}",
         "glass.dark.normal": "{prim.color.alpha.white-8}",
@@ -5322,10 +5322,10 @@
         "contrast"
       ],
       "values": {
-        "brutalist.light.normal": "{prim.color.ink.700}",
-        "brutalist.light.high": "{prim.color.ink.800}",
-        "brutalist.dark.normal": "{prim.color.ink.300}",
-        "brutalist.dark.high": "{prim.color.ink.100}",
+        "brutalist.light.normal": "{prim.color.ink.900}",
+        "brutalist.light.high": "{prim.color.black}",
+        "brutalist.dark.normal": "{prim.color.ink.100}",
+        "brutalist.dark.high": "{prim.color.white}",
         "glass.light.normal": "{prim.color.neutral.600}",
         "glass.light.high": "{prim.color.neutral.700}",
         "glass.dark.normal": "{prim.color.neutral.400}",
@@ -5418,9 +5418,9 @@
         "contrast"
       ],
       "values": {
-        "brutalist.light.normal": "{prim.color.ink.800}",
+        "brutalist.light.normal": "{prim.color.black}",
         "brutalist.light.high": "{prim.color.black}",
-        "brutalist.dark.normal": "{prim.color.ink.100}",
+        "brutalist.dark.normal": "{prim.color.white}",
         "brutalist.dark.high": "{prim.color.white}",
         "glass.light.normal": "{prim.color.neutral.700}",
         "glass.light.high": "{prim.color.neutral.900}",

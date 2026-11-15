@@ -18,13 +18,13 @@
 
   /* content */
   --sem-content-primary: var(--prim-color-black);
-  --sem-content-secondary: var(--prim-color-ink-800);
-  --sem-content-muted: var(--prim-color-ink-700);
+  --sem-content-secondary: var(--prim-color-black);
+  --sem-content-muted: var(--prim-color-ink-900);
   --sem-content-on-brand: var(--prim-color-black);
   --sem-content-inverse: var(--prim-color-white);
 
   /* border */
-  --sem-border-subtle: var(--prim-color-ink-300);
+  --sem-border-subtle: var(--prim-color-black);
   --sem-border-default: var(--prim-color-black);
   --sem-border-strong: var(--prim-color-black);
 
@@ -53,10 +53,10 @@
 
   /* content */
   --sem-content-secondary: var(--prim-color-black);
-  --sem-content-muted: var(--prim-color-ink-800);
+  --sem-content-muted: var(--prim-color-black);
 
   /* border */
-  --sem-border-subtle: var(--prim-color-ink-600);
+  --sem-border-subtle: var(--prim-color-black);
 
   /* accent */
   --sem-accent-default: var(--prim-color-electric-900);
@@ -91,13 +91,13 @@
 
   /* content */
   --sem-content-primary: var(--prim-color-white);
-  --sem-content-secondary: var(--prim-color-ink-100);
-  --sem-content-muted: var(--prim-color-ink-300);
+  --sem-content-secondary: var(--prim-color-white);
+  --sem-content-muted: var(--prim-color-ink-100);
   --sem-content-on-brand: var(--prim-color-black);
   --sem-content-inverse: var(--prim-color-black);
 
   /* border */
-  --sem-border-subtle: var(--prim-color-ink-800);
+  --sem-border-subtle: var(--prim-color-white);
   --sem-border-default: var(--prim-color-white);
   --sem-border-strong: var(--prim-color-white);
 
@@ -126,10 +126,10 @@
 
   /* content */
   --sem-content-secondary: var(--prim-color-white);
-  --sem-content-muted: var(--prim-color-ink-100);
+  --sem-content-muted: var(--prim-color-white);
 
   /* border */
-  --sem-border-subtle: var(--prim-color-ink-500);
+  --sem-border-subtle: var(--prim-color-white);
 
   /* accent */
   --sem-accent-default: var(--prim-color-electric-300);

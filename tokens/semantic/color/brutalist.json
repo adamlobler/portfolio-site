@@ -40,10 +40,10 @@
               "$value": "{prim.color.black}"
             },
             "secondary": {
-              "$value": "{prim.color.ink.800}"
+              "$value": "{prim.color.black}"
             },
             "muted": {
-              "$value": "{prim.color.ink.700}"
+              "$value": "{prim.color.ink.900}"
             },
             "on-brand": {
               "$value": "{prim.color.black}"
@@ -55,7 +55,7 @@
           "border": {
             "$type": "color",
             "subtle": {
-              "$value": "{prim.color.ink.300}"
+              "$value": "{prim.color.black}"
             },
             "default": {
               "$value": "{prim.color.black}"
@@ -122,13 +122,13 @@
               "$value": "{prim.color.black}"
             },
             "muted": {
-              "$value": "{prim.color.ink.800}"
+              "$value": "{prim.color.black}"
             }
           },
           "border": {
             "$type": "color",
             "subtle": {
-              "$value": "{prim.color.ink.600}"
+              "$value": "{prim.color.black}"
             }
           },
           "accent": {
@@ -207,10 +207,10 @@
               "$value": "{prim.color.white}"
             },
             "secondary": {
-              "$value": "{prim.color.ink.100}"
+              "$value": "{prim.color.white}"
             },
             "muted": {
-              "$value": "{prim.color.ink.300}"
+              "$value": "{prim.color.ink.100}"
             },
             "on-brand": {
               "$value": "{prim.color.black}"
@@ -222,7 +222,7 @@
           "border": {
             "$type": "color",
             "subtle": {
-              "$value": "{prim.color.ink.800}"
+              "$value": "{prim.color.white}"
             },
             "default": {
               "$value": "{prim.color.white}"
@@ -289,13 +289,13 @@
               "$value": "{prim.color.white}"
             },
             "muted": {
-              "$value": "{prim.color.ink.100}"
+              "$value": "{prim.color.white}"
             }
           },
           "border": {
             "$type": "color",
             "subtle": {
-              "$value": "{prim.color.ink.500}"
+              "$value": "{prim.color.white}"
             }
           },
           "accent": {
