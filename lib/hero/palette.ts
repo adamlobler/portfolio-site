@@ -95,8 +95,18 @@ export function readPalette(element: Element): HeroPalette {
    * end on the page's root. Doing this in order is what makes the numbers
    * below true for `glass`, where every one of those is translucent.
    */
+  /**
+   * `closest`, not `getAttribute`: this is handed whatever element the canvas
+   * is scoped to, and only `<html>` is guaranteed to carry the attribute
+   * itself. A matrix cell or a canvas asked directly answered `null` and fell
+   * back to light, which flattened every dark palette against white and made
+   * `isDark` lie — quietly, since the colours themselves still read fine.
+   */
   const root =
-    ROOT[element.getAttribute("data-appearance") ?? ""] ?? ROOT.light;
+    ROOT[
+      element.closest("[data-appearance]")?.getAttribute("data-appearance") ??
+        ""
+    ] ?? ROOT.light;
   const base = readRgb(read("--cmp-hero-bg-accent"), root);
   const sunken = readRgb(bg, base);
   const fgRgb = readRgb(read("--cmp-hero-fg"), base);
@@ -147,15 +157,30 @@ export function canPaint(palette: HeroPalette): boolean {
   );
 }
 
-/** The palette for the current axis selection, re-read when any axis moves. */
-export function useHeroPalette(): HeroPalette | null {
+/**
+ * The palette for the axis selection *at `element`*, re-read when any axis
+ * moves.
+ *
+ * Scoped rather than global because `/lab`'s matrix paints six themes on one
+ * page: each cell carries its own `data-theme` and `data-cmp-scope`, and the
+ * component block is emitted under that attribute too (see `tokens/build.mjs`),
+ * so a cell resolves `--cmp-hero-*` in its own context. Passing
+ * `document.documentElement` — what the homepage's canvas effectively does
+ * through its own wrapper — is still the ordinary case and still correct.
+ *
+ * It keeps subscribing to `useAxes`, which watches `<html>`: a cell pins the
+ * theme but inherits appearance, contrast and density from the page, so the
+ * root is still what tells it when to re-read.
+ */
+export function useHeroPalette(element: Element | null): HeroPalette | null {
   const axes = useAxes();
   const [palette, setPalette] = useState<HeroPalette | null>(null);
 
   useEffect(() => {
-    const next = readPalette(document.documentElement);
+    if (!element) return;
+    const next = readPalette(element);
     setPalette(canPaint(next) ? next : null);
-  }, [axes]);
+  }, [axes, element]);
 
   return palette;
 }

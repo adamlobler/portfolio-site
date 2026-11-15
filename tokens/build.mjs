@@ -141,8 +141,8 @@ const sd = new StyleDictionary({
           format: "css/block",
           filter: byRoot("cmp"),
           options: {
-            selector: ":root",
-            note: "Component layer. Every value is a var() into the semantic layer, so this block varies on NO axis and is emitted once — flipping any data-* attribute re-resolves all of it through the cascade. That indirection is what turns 144 theoretical combinations into ~35 blocks of CSS.",
+            selector: ":root,\n[data-cmp-scope]",
+            note: "Component layer. Every value is a var() into the semantic layer, so this block varies on NO axis and is emitted once — flipping any data-* attribute re-resolves all of it through the cascade. That indirection is what turns 144 theoretical combinations into ~35 blocks of CSS.\n\nEmitted under a selector *list* rather than `:root` alone. A custom property declared on `:root` has already substituted its var() in `:root`'s context, so a nested `data-theme` has nothing left to re-resolve — the trap `.theme-swatch` dodges in recipes.css by reading `--sem-*` directly. An element carrying `data-cmp-scope` re-declares this identical block, which substitutes in *its* context instead, so a nested preview can paint a whole other theme through the component layer. It costs one block, not one per axis combination, and it is total rather than partial: the validator forbids a literal here, so every value is a bare reference and re-declaring re-resolves theme, appearance, contrast and density at once.",
           },
         },
         {

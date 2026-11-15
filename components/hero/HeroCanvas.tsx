@@ -32,8 +32,15 @@ export default function HeroCanvas({
   className?: string;
   onStats?: (stats: EngineStats) => void;
 }) {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
-  const palette = useHeroPalette();
+  /**
+   * The canvas node in state rather than a ref alone, because it is also the
+   * element the palette is read *from*: custom properties inherit, so a canvas
+   * inside a `data-cmp-scope` cell resolves that cell's theme, and one on the
+   * page resolves the page's. A ref would not re-render when the node arrives,
+   * so the first palette read would find nothing.
+   */
+  const [canvas, setCanvas] = useState<HTMLCanvasElement | null>(null);
+  const palette = useHeroPalette(canvas);
   const [painted, setPainted] = useState(false);
 
   // Kept in a ref so a new callback identity cannot tear the engine down.
@@ -55,7 +62,6 @@ export default function HeroCanvas({
   const ready = palette !== null;
 
   useEffect(() => {
-    const canvas = canvasRef.current;
     const initial = paletteRef.current;
     if (!canvas || !initial) return;
 
@@ -73,7 +79,7 @@ export default function HeroCanvas({
       engineRef.current = null;
       setPainted(false);
     };
-  }, [treatment, ready]);
+  }, [canvas, treatment, ready]);
 
   useEffect(() => {
     if (palette) engineRef.current?.setPalette(palette);
@@ -81,7 +87,7 @@ export default function HeroCanvas({
 
   return (
     <canvas
-      ref={canvasRef}
+      ref={setCanvas}
       aria-hidden="true"
       className={`hero__canvas${painted ? " is-painted" : ""}${
         className ? ` ${className}` : ""
