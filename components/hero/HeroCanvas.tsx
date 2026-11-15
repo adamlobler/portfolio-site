@@ -27,12 +27,18 @@ import { DEFAULT_TREATMENT, treatmentById } from "../../lib/hero/treatments";
 export default function HeroCanvas({
   treatmentId,
   options,
+  active = true,
+  poster,
   className,
   onStats,
 }: {
   treatmentId?: string;
   /** Already merged with the treatment's defaults — see `lib/hero/options`. */
   options?: TreatmentOptions;
+  /** False parks the loop without tearing the engine down. */
+  active?: boolean;
+  /** Paint a fixed number of steps once, instead of animating. */
+  poster?: { steps: number; dt: number };
   className?: string;
   onStats?: (stats: EngineStats) => void;
 }) {
@@ -61,6 +67,16 @@ export default function HeroCanvas({
   optionsRef.current = options;
   const optionsKey = JSON.stringify(options ?? null);
 
+  /**
+   * Both read at construction only. `active` is then driven through
+   * `setActive` so toggling a row does not rebuild seven engines, and
+   * `poster` is structural — a cell is a poster or it is not.
+   */
+  const activeRef = useRef(active);
+  activeRef.current = active;
+  const posterRef = useRef(poster);
+  posterRef.current = poster;
+
   const treatment =
     (treatmentId ? treatmentById(treatmentId) : undefined) ?? DEFAULT_TREATMENT;
 
@@ -83,6 +99,8 @@ export default function HeroCanvas({
       canvas,
       treatment,
       options: optionsRef.current,
+      active: activeRef.current,
+      poster: posterRef.current,
       palette: initial,
       onFirstFrame: () => setPainted(true),
       onStats: (stats) => statsRef.current?.(stats),
@@ -99,6 +117,10 @@ export default function HeroCanvas({
   useEffect(() => {
     if (palette) engineRef.current?.setPalette(palette);
   }, [palette]);
+
+  useEffect(() => {
+    engineRef.current?.setActive(active);
+  }, [active]);
 
   return (
     <canvas

@@ -37,6 +37,8 @@ export type EngineStats = {
 export type Engine = {
   /** Swap the palette in without restarting the treatment. */
   setPalette(palette: HeroPalette): void;
+  /** Turn the loop on or off; ANDed with on-screen and tab-visible. */
+  setActive(active: boolean): void;
   destroy(): void;
 };
 
@@ -55,6 +57,23 @@ export type EngineOptions = {
   onFirstFrame?: () => void;
   /** Called roughly twice a second, for `/lab`'s readout. */
   onStats?: (stats: EngineStats) => void;
+  /**
+   * Whether the loop may run at all, ANDed with on-screen and tab-visible.
+   * `/lab`'s theme matrix keeps one row of treatments live and the rest as
+   * posters, because forty-two rAF loops is not a bench, it is a stall.
+   */
+  active?: boolean;
+  /**
+   * Paint a fixed number of fixed-length steps and stop, instead of looping.
+   *
+   * Stepped rather than one frame at a chosen `time`, because a treatment may
+   * carry state between frames — `scanline`'s row buffer, `drift`'s trails —
+   * and a single frame at t=2.5 shows an empty buffer rather than the
+   * treatment. Fixed steps also make a poster reproducible, which is the
+   * whole point of a comparison grid: two cells that differ should differ
+   * because of their theme, not because of when they mounted.
+   */
+  poster?: { steps: number; dt: number };
 };
 
 export function createEngine({
@@ -64,9 +83,12 @@ export function createEngine({
   palette,
   onFirstFrame,
   onStats,
+  active = true,
+  poster,
 }: EngineOptions): Engine {
   const ctx = canvas.getContext("2d", { alpha: true });
-  if (!ctx) return { setPalette: () => {}, destroy: () => {} };
+  if (!ctx)
+    return { setPalette: () => {}, setActive: () => {}, destroy: () => {} };
 
   const renderer = treatment.create(options ?? treatment.defaults);
   let current = palette;
@@ -110,6 +132,9 @@ export function createEngine({
     // Treatments draw in CSS pixels and never see the ratio.
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     renderer.resize?.(width, height);
+    // A poster is a one-shot, so a resize has to redraw it or the cell keeps
+    // a bitmap scaled for the old box.
+    if (poster) renderPoster();
   };
 
   /**
@@ -192,8 +217,36 @@ export function createEngine({
     cancelAnimationFrame(frame);
   };
 
+  /**
+   * A poster: step the treatment forward from zero and leave the result on
+   * the canvas. No rAF is installed and the bitmap persists, so an inactive
+   * cell costs nothing at all once painted.
+   */
+  const renderPoster = () => {
+    if (destroyed || !poster || width === 0 || height === 0) return;
+    for (let i = 0; i < poster.steps; i += 1) {
+      renderer.draw({
+        ctx,
+        width,
+        height,
+        time: i * poster.dt,
+        dt: poster.dt,
+        palette: current,
+      });
+    }
+    clampInk();
+    if (!painted) {
+      painted = true;
+      onFirstFrame?.();
+    }
+  };
+
   const sync = () => {
-    if (visible && !document.hidden) run();
+    if (poster) {
+      renderPoster();
+      return;
+    }
+    if (active && visible && !document.hidden) run();
     else stop();
   };
 
@@ -218,6 +271,12 @@ export function createEngine({
   return {
     setPalette(next) {
       current = next;
+      // A poster has no loop to pick the new colours up, so it repaints.
+      if (poster) renderPoster();
+    },
+    setActive(next) {
+      active = next;
+      sync();
     },
     destroy() {
       destroyed = true;
