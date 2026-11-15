@@ -98,6 +98,30 @@
 
 @layer base {
   /**
+   * A heading element is a heading, whatever size it is wearing.
+   *
+   * The ramp utilities below carry the family too, but they only cover the
+   * elements that use them. The three service cards in About are `h3`s set at
+   * `text-subtitle1`, because a card title is smaller than a section title —
+   * and a size utility cannot tell a title from a paragraph, which is the
+   * whole problem: `text-subtitle1` is also the footer copy, the nav links and
+   * the project descriptions, all of which are `p` and must stay body.
+   *
+   * So the family comes off the element here and off the utility there. The
+   * two agree in every case that matters and the element rule is the one that
+   * catches a heading wearing a borrowed size, which is the case that kept
+   * slipping through.
+   */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--sem-font-display);
+  }
+
+  /**
    * v4 changed the default border colour from `gray-200` to `currentColor`.
    * Rather than pin the old value, point it at the token — which resolves to
    * the same colour in the default theme, and to the right one in every other.
