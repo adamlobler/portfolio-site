@@ -35,12 +35,13 @@ export const AXES = {
     values: ["compact", "comfortable", "spacious"],
     /**
      * Tracks the default theme, because `THEME_DENSITY` says glass was
-     * designed at `spacious`. The axes stay independent and any theme can be
-     * had at any density — but the *default selection* is one design, and a
-     * first visit should land on the same thing that picking glass in the
-     * panel produces rather than on a glass nobody chose.
+     * designed at `comfortable`. The axes stay independent and any theme can
+     * be had at any density — but the *default selection* is one design, and
+     * a first visit should land on the same thing that picking glass in the
+     * panel produces rather than on a glass nobody chose. Move glass's
+     * density and this moves with it.
      */
-    default: "spacious",
+    default: "comfortable",
     description: "Spacing and control sizing only. Touches no colour.",
   },
   contrast: {

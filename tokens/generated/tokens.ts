@@ -47,7 +47,7 @@ export const AXES = {
       "comfortable",
       "spacious"
     ],
-    "default": "spacious",
+    "default": "comfortable",
     "description": "Spacing and control sizing only. Touches no colour."
   },
   "contrast": {
@@ -67,7 +67,7 @@ export const AXES = {
 export const AXIS_DEFAULTS = {
   "theme": "glass",
   "appearance": "light",
-  "density": "spacious",
+  "density": "comfortable",
   "contrast": "normal"
 } as const;
 

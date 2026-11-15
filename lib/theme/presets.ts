@@ -20,10 +20,10 @@ import { AXIS_DEFAULTS } from "./axes";
 export const THEME_DENSITY: Record<Theme, Density> = {
   violet: "comfortable",
   slate: "comfortable",
-  brutalist: "compact",
+  brutalist: "spacious",
   terminal: "compact",
   solar: "spacious",
-  glass: "spacious",
+  glass: "comfortable",
 };
 
 /**

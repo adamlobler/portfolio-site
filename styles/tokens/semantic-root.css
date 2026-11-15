@@ -20,73 +20,73 @@
   --sem-text-button-leading: var(--prim-font-leading-relaxed);
   --sem-text-button-weight: var(--sem-weight-emphasis);
   --sem-text-button-tracking: var(--sem-tracking-body);
-  --sem-text-button-size: var(--prim-font-size-15);
+  --sem-text-button-size: var(--prim-font-size-14);
 
   /* text.body2 */
   --sem-text-body2-leading: var(--prim-font-leading-ratio-2);
   --sem-text-body2-weight: var(--sem-weight-strong);
   --sem-text-body2-tracking: var(--sem-tracking-body);
-  --sem-text-body2-size: var(--prim-font-size-15);
+  --sem-text-body2-size: var(--prim-font-size-14);
 
   /* text.body1 */
   --sem-text-body1-leading: var(--prim-font-leading-ratio-1-6);
   --sem-text-body1-weight: var(--sem-weight-body);
   --sem-text-body1-tracking: var(--sem-tracking-body);
-  --sem-text-body1-size: var(--prim-font-size-18);
+  --sem-text-body1-size: var(--prim-font-size-16);
 
   /* text.subtitle2 */
   --sem-text-subtitle2-leading: var(--prim-font-leading-normal);
   --sem-text-subtitle2-weight: var(--sem-weight-body);
   --sem-text-subtitle2-tracking: var(--sem-tracking-body);
-  --sem-text-subtitle2-size: var(--prim-font-size-18);
+  --sem-text-subtitle2-size: var(--prim-font-size-16);
 
   /* text.subtitle1 */
   --sem-text-subtitle1-leading: var(--prim-font-leading-ratio-1-6);
   --sem-text-subtitle1-weight: var(--sem-weight-body);
   --sem-text-subtitle1-tracking: var(--sem-tracking-body);
-  --sem-text-subtitle1-size: var(--prim-font-size-20);
+  --sem-text-subtitle1-size: var(--prim-font-size-18);
 
   /* text.h6 */
   --sem-text-h6-leading: var(--prim-font-leading-tight);
   --sem-text-h6-weight: var(--sem-weight-strong);
   --sem-text-h6-tracking: var(--sem-tracking-display);
   --sem-text-h6-family: var(--sem-font-display);
-  --sem-text-h6-size: var(--prim-font-size-24);
+  --sem-text-h6-size: var(--prim-font-size-22);
 
   /* text.h5 */
   --sem-text-h5-leading: var(--prim-font-leading-tight);
   --sem-text-h5-weight: var(--sem-weight-display);
   --sem-text-h5-tracking: var(--sem-tracking-display);
   --sem-text-h5-family: var(--sem-font-display);
-  --sem-text-h5-size: var(--prim-font-size-34);
+  --sem-text-h5-size: var(--prim-font-size-30);
 
   /* text.h4 */
   --sem-text-h4-leading: var(--prim-font-leading-tight);
   --sem-text-h4-weight: var(--sem-weight-display);
   --sem-text-h4-tracking: var(--sem-tracking-display);
   --sem-text-h4-family: var(--sem-font-display);
-  --sem-text-h4-size: var(--prim-font-size-38);
+  --sem-text-h4-size: var(--prim-font-size-34);
 
   /* text.h3 */
   --sem-text-h3-leading: var(--prim-font-leading-tight);
   --sem-text-h3-weight: var(--sem-weight-display);
   --sem-text-h3-tracking: var(--sem-tracking-display);
   --sem-text-h3-family: var(--sem-font-display);
-  --sem-text-h3-size: var(--prim-font-size-40);
+  --sem-text-h3-size: var(--prim-font-size-36);
 
   /* text.h2 */
   --sem-text-h2-leading: var(--prim-font-leading-tight);
   --sem-text-h2-weight: var(--sem-weight-display);
   --sem-text-h2-tracking: var(--sem-tracking-display);
   --sem-text-h2-family: var(--sem-font-display);
-  --sem-text-h2-size: var(--prim-font-size-48);
+  --sem-text-h2-size: var(--prim-font-size-44);
 
   /* text.h1 */
   --sem-text-h1-leading: var(--prim-font-leading-tight);
   --sem-text-h1-weight: var(--sem-weight-display);
   --sem-text-h1-tracking: var(--sem-tracking-display);
   --sem-text-h1-family: var(--sem-font-display);
-  --sem-text-h1-size: var(--prim-font-size-84);
+  --sem-text-h1-size: var(--prim-font-size-72);
 
   /* motion */
   --sem-motion-duration-fast: var(--prim-duration-fast);
@@ -144,34 +144,34 @@
   --sem-focus-ring: var(--prim-color-azure-600);
 
   /* space */
-  --sem-space-gutter: var(--prim-space-10);
-  --sem-space-section: var(--prim-space-40);
-  --sem-space-stack-xs: var(--prim-space-3);
-  --sem-space-stack-sm: var(--prim-space-4);
-  --sem-space-stack-md: var(--prim-space-6);
-  --sem-space-stack-lg: var(--prim-space-12);
-  --sem-space-stack-xl: var(--prim-space-24);
-  --sem-space-inline-xs: var(--prim-space-3);
-  --sem-space-inline-sm: var(--prim-space-4);
-  --sem-space-inline-md: var(--prim-space-8);
+  --sem-space-gutter: var(--prim-space-6);
+  --sem-space-section: var(--prim-space-24);
+  --sem-space-stack-xs: var(--prim-space-2);
+  --sem-space-stack-sm: var(--prim-space-3);
+  --sem-space-stack-md: var(--prim-space-4);
+  --sem-space-stack-lg: var(--prim-space-8);
+  --sem-space-stack-xl: var(--prim-space-16);
+  --sem-space-inline-xs: var(--prim-space-2);
+  --sem-space-inline-sm: var(--prim-space-3);
+  --sem-space-inline-md: var(--prim-space-6);
 
   /* control */
-  --sem-control-height-sm: var(--prim-space-10);
-  --sem-control-height-md: var(--prim-space-12);
-  --sem-control-height-lg: var(--prim-space-16);
-  --sem-control-pad-x: var(--prim-space-8);
-  --sem-control-pad-y: var(--prim-space-5);
+  --sem-control-height-sm: var(--prim-space-8);
+  --sem-control-height-md: var(--prim-space-10);
+  --sem-control-height-lg: var(--prim-space-14);
+  --sem-control-pad-x: var(--prim-space-6);
+  --sem-control-pad-y: var(--prim-space-4);
 
   /* block */
-  --sem-block-pad: var(--prim-space-7);
-  --sem-block-nav-height: var(--prim-space-24);
+  --sem-block-pad: var(--prim-space-5);
+  --sem-block-nav-height: var(--prim-space-20);
 
   /* display */
-  --sem-display-hero-min: var(--prim-font-size-44);
-  --sem-display-hero-max: var(--prim-font-size-80);
-  --sem-display-hero-min-wide: var(--prim-font-size-48);
-  --sem-display-hero-max-wide: var(--prim-font-size-100);
-  --sem-display-hero-scale: var(--prim-scale-100);
+  --sem-display-hero-min: var(--prim-font-size-40);
+  --sem-display-hero-max: var(--prim-font-size-72);
+  --sem-display-hero-min-wide: var(--prim-font-size-44);
+  --sem-display-hero-max-wide: var(--prim-font-size-88);
+  --sem-display-hero-scale: var(--prim-scale-94);
 
   /* radius */
   --sem-radius-control: var(--prim-radius-lg);
