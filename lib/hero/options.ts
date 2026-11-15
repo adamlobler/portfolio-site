@@ -36,16 +36,23 @@ export const THEME_OPTIONS: Record<Theme, ThemeOptions> = {
   slate: {},
 
   /**
-   * brutalist and slate both run lattice, and the treatment is what makes
-   * that defensible rather than lazy: it strokes with
-   * `--cmp-hero-stroke-width`, a hairline in slate and three times that in
-   * brutalist, so the same geometry already reads soft or hard on the theme
-   * alone. These knobs push it the rest of the way — a wider grid reads as
-   * architecture where a tight one reads as texture, and the slower waves are
-   * there because the point of moving off `slab` was that a beat which
-   * repaints the whole field is tiring to sit in front of.
+   * slab is brutalist's treatment, turned down.
+   *
+   * What made it tiring was never the blocks, it was the beat: the whole
+   * field changes at once on `floor(time / beat)`, and at full strength that
+   * is a hard cut across the entire backdrop twice a second. Both knobs
+   * address the jump rather than the look — `intensity` shrinks how far the
+   * frame travels when it changes, `beat` makes it change half as often —
+   * so the composition keeps the hard edges that are the point.
+   *
+   * The lattice entry stays because the options are keyed on the *pair*, not
+   * on what a theme currently ships: it is what the matrix's brutalist x
+   * lattice cell previews, and dropping it would make that cell a lie.
    */
-  brutalist: { lattice: { spacing: 76, amplitude: 14, speed: 0.55 } },
+  brutalist: {
+    slab: { intensity: 0.5, beat: 1.1 },
+    lattice: { spacing: 76, amplitude: 14, speed: 0.55 },
+  },
 
   terminal: {},
   solar: {},

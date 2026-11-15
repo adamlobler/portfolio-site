@@ -24,6 +24,15 @@ export type SlabOptions = {
   fill: number;
   /** Whether a block may span two cells on one axis. */
   spans: boolean;
+  /**
+   * Multiplies the alpha every block is drawn at, 0..1.
+   *
+   * A knob rather than a constant because this is the one thing about slab
+   * that has to be tunable per theme. The whole composition changes on the
+   * beat, so unlike a continuous treatment its contrast decides not how
+   * strong it looks but how hard the jump is to sit in front of.
+   */
+  intensity: number;
 };
 
 /**
@@ -42,9 +51,9 @@ export const slab: Treatment<SlabOptions> = {
   blurb:
     "Hard-edged blocks snapping to a grid and jumping on a beat — no blur, no falloff, no easing.",
 
-  defaults: { spacing: 64, beat: 0.5, fill: 0.16, spans: true },
+  defaults: { spacing: 64, beat: 0.5, fill: 0.16, spans: true, intensity: 1 },
 
-  create({ spacing, beat, fill, spans }) {
+  create({ spacing, beat, fill, spans, intensity }) {
     return {
       draw({ ctx, width, height, time, pointer, palette }: HeroFrame) {
         ctx.clearRect(0, 0, width, height);
@@ -97,7 +106,7 @@ export const slab: Treatment<SlabOptions> = {
 
             const inks = [palette.ink[0], palette.ink[1], palette.ink[2]];
             ctx.fillStyle = inks[Math.floor(roll * 997) % 3];
-            ctx.globalAlpha = palette.isDark ? 0.5 : 0.42;
+            ctx.globalAlpha = (palette.isDark ? 0.5 : 0.42) * intensity;
             ctx.fillRect(
               col * cell,
               row * cell,
