@@ -22,7 +22,7 @@ export const AXES = {
       "solar",
       "glass"
     ],
-    "default": "violet",
+    "default": "glass",
     "description": "Palette *and* expression: radius, shadow language, type family, tracking."
   },
   "appearance": {
@@ -47,7 +47,7 @@ export const AXES = {
       "comfortable",
       "spacious"
     ],
-    "default": "comfortable",
+    "default": "spacious",
     "description": "Spacing and control sizing only. Touches no colour."
   },
   "contrast": {
@@ -65,9 +65,9 @@ export const AXES = {
 } as const;
 
 export const AXIS_DEFAULTS = {
-  "theme": "violet",
+  "theme": "glass",
   "appearance": "light",
-  "density": "comfortable",
+  "density": "spacious",
   "contrast": "normal"
 } as const;
 

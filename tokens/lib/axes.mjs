@@ -17,7 +17,7 @@ export const AXES = {
     /** Source root these values partition. */
     root: ["semColor", "semExpr"],
     values: ["violet", "slate", "brutalist", "terminal", "solar", "glass"],
-    default: "violet",
+    default: "glass",
     description:
       "Palette *and* expression: radius, shadow language, type family, tracking.",
   },
@@ -33,7 +33,14 @@ export const AXES = {
     attribute: "data-density",
     root: ["semDim"],
     values: ["compact", "comfortable", "spacious"],
-    default: "comfortable",
+    /**
+     * Tracks the default theme, because `THEME_DENSITY` says glass was
+     * designed at `spacious`. The axes stay independent and any theme can be
+     * had at any density — but the *default selection* is one design, and a
+     * first visit should land on the same thing that picking glass in the
+     * panel produces rather than on a glass nobody chose.
+     */
+    default: "spacious",
     description: "Spacing and control sizing only. Touches no colour.",
   },
   contrast: {
