@@ -832,3 +832,83 @@
     font-size: var(--cmp-prose-lead-size);
   }
 }
+
+/* ---------------------------------------------------------------------------
+   Theme matrix — the `/lab` grid of every theme against every treatment.
+
+   `data-cmp-scope` on each cell is what makes the grid possible at all: the
+   component layer is emitted for `:root` *and* that attribute, so a cell
+   re-resolves `--cmp-hero-*` against its own `data-theme` instead of
+   inheriting the page's already-substituted values.
+
+   The opaque floor is not cosmetic. `glass` builds its surfaces out of
+   translucent black and white, and `readPalette` flattens what it reads
+   against whatever is behind it — without a solid cell background the glass
+   row would measure the lab page's own appearance, decide `isDark` from it,
+   and pick the wrong blend mode. The one row that most needs the grid to be
+   honest is the one that would quietly break it.
+   --------------------------------------------------------------------------- */
+.hero-matrix {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sem-space-stack-sm);
+}
+
+.hero-matrix__head,
+.hero-matrix__row {
+  display: grid;
+  grid-template-columns: minmax(9rem, 1fr) repeat(7, minmax(0, 1fr));
+  gap: var(--sem-space-inline-sm);
+  align-items: center;
+}
+
+.hero-matrix__label {
+  font: var(--sem-type-caption);
+  color: var(--sem-content-muted);
+  text-align: center;
+}
+
+.hero-matrix__theme {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sem-space-stack-xs);
+  align-items: flex-start;
+}
+
+.hero-matrix__cell {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--sem-radius-sm);
+  background-color: var(--sem-surface-base);
+  /* The same gradient the hero's server markup paints, so a cell shows what
+     the treatment sits on rather than the treatment alone. */
+  background-image: linear-gradient(
+    to bottom,
+    var(--cmp-hero-bg),
+    var(--sem-surface-base)
+  );
+  outline: var(--sem-border-width-thin) solid transparent;
+  outline-offset: 2px;
+}
+
+.hero-matrix__cell.is-paired {
+  outline-color: var(--sem-accent-default);
+}
+
+/* No rules for the canvas itself: `HeroCanvas` always carries `hero__canvas`,
+   which already fills its positioned parent and already owns the fade. */
+
+@media (max-width: 60rem) {
+  .hero-matrix__head {
+    display: none;
+  }
+
+  .hero-matrix__row {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .hero-matrix__theme {
+    grid-column: 1 / -1;
+  }
+}

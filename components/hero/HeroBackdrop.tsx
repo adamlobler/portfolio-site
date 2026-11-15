@@ -33,6 +33,9 @@ export default function HeroBackdrop() {
   const axes = useAxes();
   if (reduced) return null;
   return (
-    <HeroCanvas treatmentId={choice ?? THEME_TREATMENT[axes.theme as Theme]} />
+    <HeroCanvas
+      treatmentId={choice ?? THEME_TREATMENT[axes.theme as Theme]}
+      theme={axes.theme as Theme}
+    />
   );
 }

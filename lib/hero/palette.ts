@@ -45,7 +45,7 @@ const VARS = [
  * token measured over nothing (or over a default white) reads as the opposite
  * of what the page shows. That is the bug this signature exists to prevent.
  */
-function readRgb(color: string, under: Rgb): Rgb {
+export function readRgb(color: string, under: Rgb): Rgb {
   const canvas = document.createElement("canvas");
   canvas.width = 1;
   canvas.height = 1;

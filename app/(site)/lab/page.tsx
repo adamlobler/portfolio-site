@@ -3,12 +3,13 @@ import path from "node:path";
 import type { Metadata } from "next";
 
 import LabBench from "../../../components/hero/LabBench";
+import ThemeMatrix from "../../../components/hero/ThemeMatrix";
 import { TREATMENTS } from "../../../lib/hero/treatments";
 
 export const metadata: Metadata = {
   title: "Hero lab",
   description:
-    "Three candidate hero treatments running side by side, with frame cost and the theme axes wired up — the bench the homepage hero was picked on.",
+    "Seven hero treatments against six themes, plus a bench with frame cost and the theme axes wired up — where the homepage hero pairings were picked.",
 };
 
 /**
@@ -33,19 +34,25 @@ export default function LabPage() {
       <header className="flex flex-col gap-stack-md">
         <p className="text-overline uppercase text-content-muted">Hero lab</p>
         <h1 className="text-h3 text-content-primary md:text-h2">
-          Three candidate heroes
+          Seven heroes, six themes
         </h1>
         <p className="text-body1 max-w-prose text-content-secondary">
           The homepage used to run a hosted Spline scene: a three.js runtime, a
           WASM module and a remote scene file, all of it on the critical path
           and none of it aware of the theme. These are its replacements — 2D
           canvas, no dependencies, and every colour read live from{" "}
-          <code>--cmp-hero-*</code>. Change any axis below and all three repaint
+          <code>--cmp-hero-*</code>. Change any axis below and they repaint
           mid-animation, because the palette is pushed into the running loop
           rather than the loop being restarted.
         </p>
         <p className="text-body2 max-w-prose text-content-muted">
-          All three share one engine: device pixel ratio capped at 1.5, a single{" "}
+          Each theme ships one of them, and the grid below is how that pairing
+          was chosen: the same treatment is a different animation in every row,
+          because the colours, the stroke width and the measured background that
+          decides its blend mode all come from the theme.
+        </p>
+        <p className="text-body2 max-w-prose text-content-muted">
+          They share one engine: device pixel ratio capped at 1.5, a single{" "}
           <code>requestAnimationFrame</code> loop each, paused by an{" "}
           <code>IntersectionObserver</code> when off screen and by{" "}
           <code>visibilitychange</code> when the tab is hidden. Under{" "}
@@ -53,6 +60,8 @@ export default function LabPage() {
           the hero is its static gradient, which is the same two tokens.
         </p>
       </header>
+
+      <ThemeMatrix />
 
       <LabBench sizes={sizes} />
     </div>

@@ -59,8 +59,17 @@ export const slab: Treatment<SlabOptions> = {
           ? "lighter"
           : "source-over";
 
-        const cols = Math.ceil(width / spacing);
-        const rows = Math.ceil(height / spacing);
+        /**
+         * The grid is capped to a minimum number of columns rather than held
+         * at a flat pixel size. At 64px a hero gets a dozen columns and a
+         * `/lab` thumbnail gets two — so the poster meant to preview the hero
+         * showed one rectangle in a corner and looked broken. Taking the
+         * smaller of the two keeps the composition recognisable at any size
+         * without turning the hero into a chessboard.
+         */
+        const cell = Math.min(spacing, width / 6, height / 4);
+        const cols = Math.ceil(width / cell);
+        const rows = Math.ceil(height / cell);
         const step = Math.floor(time / beat);
 
         for (let row = 0; row < rows; row += 1) {
@@ -77,10 +86,10 @@ export const slab: Treatment<SlabOptions> = {
             ctx.fillStyle = inks[Math.floor(roll * 997) % 3];
             ctx.globalAlpha = palette.isDark ? 0.5 : 0.22;
             ctx.fillRect(
-              col * spacing,
-              row * spacing,
-              spacing * (wide ? 2 : 1),
-              spacing * (tall ? 2 : 1)
+              col * cell,
+              row * cell,
+              cell * (wide ? 2 : 1),
+              cell * (tall ? 2 : 1)
             );
           }
         }

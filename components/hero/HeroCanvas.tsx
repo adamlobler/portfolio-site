@@ -10,6 +10,9 @@ import {
 import { useHeroPalette } from "../../lib/hero/palette";
 import type { TreatmentOptions } from "../../lib/hero/types";
 import { DEFAULT_TREATMENT, treatmentById } from "../../lib/hero/treatments";
+import { resolveOptions } from "../../lib/hero/options";
+import { isTreatmentId } from "../../lib/hero/ids";
+import type { Theme } from "../../tokens/generated/tokens";
 
 /**
  * The canvas, and only the canvas.
@@ -26,6 +29,7 @@ import { DEFAULT_TREATMENT, treatmentById } from "../../lib/hero/treatments";
  */
 export default function HeroCanvas({
   treatmentId,
+  theme,
   options,
   active = true,
   poster,
@@ -33,7 +37,13 @@ export default function HeroCanvas({
   onStats,
 }: {
   treatmentId?: string;
-  /** Already merged with the treatment's defaults — see `lib/hero/options`. */
+  /**
+   * Whose tuning to apply. Passed in rather than read off the DOM because the
+   * matrix previews a theme per *cell*, and a cell's theme is not the page's.
+   * `options` overrides it outright, for a caller driving knobs directly.
+   */
+  theme?: Theme;
+  /** Overrides the per-theme tuning entirely; merged with no defaults. */
   options?: TreatmentOptions;
   /** False parks the loop without tearing the engine down. */
   active?: boolean;
@@ -63,9 +73,6 @@ export default function HeroCanvas({
    * us a new object every render, and depending on that would rebuild the
    * engine on every render instead of when a knob actually moves.
    */
-  const optionsRef = useRef(options);
-  optionsRef.current = options;
-  const optionsKey = JSON.stringify(options ?? null);
 
   /**
    * Both read at construction only. `active` is then driven through
@@ -111,6 +118,15 @@ export default function HeroCanvas({
 
   const treatment =
     (running ? treatmentById(running) : undefined) ?? DEFAULT_TREATMENT;
+
+  const resolved =
+    options ??
+    (theme && running && isTreatmentId(running)
+      ? resolveOptions(theme, running)
+      : undefined);
+  const optionsRef = useRef(resolved);
+  optionsRef.current = resolved;
+  const optionsKey = JSON.stringify(resolved ?? null);
 
   /**
    * The palette the engine is *built* with, versus the palette it is *given*:

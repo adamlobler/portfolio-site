@@ -13,6 +13,8 @@
  * `putImageData` ignores the transform the engine sets for DPR and would land
  * in device pixels on a CSS-pixel canvas.
  */
+import type { Rgb } from "../contrast";
+import { readRgb } from "../palette";
 import type { HeroFrame, Treatment } from "../types";
 
 export type CausticsOptions = {
@@ -36,6 +38,10 @@ export const caustics: Treatment<CausticsOptions> = {
 
   create({ bands, speed, frequency, threshold, downscale }) {
     const off = document.createElement("canvas");
+    /** Cache keyed on the ink string: resolving it costs a 1x1 canvas and a
+     *  `getImageData`, which is not a per-frame price. */
+    let inkKey = "";
+    let ink: Rgb = [255, 255, 255];
     const offCtx = off.getContext("2d", { willReadFrequently: true });
     let image: ImageData | null = null;
     let width = 0;
@@ -55,16 +61,22 @@ export const caustics: Treatment<CausticsOptions> = {
         if (!offCtx || !image) return;
 
         /**
-         * The ink is read once per frame and parsed by the browser rather
-         * than by us: `fillStyle` round-trips any colour the tokens are
-         * written in — `oklch()` included — to an `rgb()` string we can take
-         * numbers out of, which is the same trick `palette.readRgb` uses.
+         * This needs the ink as three numbers, because it writes pixels
+         * rather than calling `fill`. It used to read `fillStyle` back and
+         * pull digits out with a regex, on the assumption that the canvas
+         * serialises every colour to `rgb()`. It does not: the tokens are
+         * `oklch()` and come back as `oklch()`, so the regex never matched
+         * and every cell fell through to white — which looked plausible
+         * enough on one theme and showed up the moment six were side by side.
+         *
+         * `readRgb` is the palette's own resolver: fill a pixel and read it,
+         * letting the browser parse whatever the token is written in.
          */
-        offCtx.fillStyle = palette.ink[0];
-        const parsed = /(\d+),\s*(\d+),\s*(\d+)/.exec(offCtx.fillStyle);
-        const r = parsed ? Number(parsed[1]) : 255;
-        const g = parsed ? Number(parsed[2]) : 255;
-        const b = parsed ? Number(parsed[3]) : 255;
+        if (inkKey !== palette.ink[0]) {
+          inkKey = palette.ink[0];
+          ink = readRgb(inkKey, palette.isDark ? [0, 0, 0] : [255, 255, 255]);
+        }
+        const [r, g, b] = ink;
 
         const data = image.data;
         const t = time * speed;
