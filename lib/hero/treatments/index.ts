@@ -13,7 +13,25 @@ import { lattice } from "./lattice";
 import { DEFAULT_TREATMENT_ID, TREATMENT_IDS, type TreatmentId } from "../ids";
 import type { Treatment } from "../types";
 
-const BY_ID: Record<TreatmentId, Treatment> = { aurora, drift, lattice };
+/**
+ * `satisfies` rather than `: Record<TreatmentId, Treatment>`, and the
+ * difference is load-bearing. The annotation would widen every entry to
+ * `Treatment<TreatmentOptions>` and throw away which options belong to which
+ * treatment, so a per-theme map could hand `lattice` an aurora knob and `tsc`
+ * would shrug. `satisfies` keeps each entry's own literal type *and* still
+ * fails when an id declared in `ids.ts` has no treatment behind it, which is
+ * the ratchet this map existed for in the first place.
+ */
+const BY_ID = { aurora, drift, lattice } satisfies Record<
+  TreatmentId,
+  Treatment
+>;
+
+export type TreatmentMap = typeof BY_ID;
+
+/** The option type of one treatment, by id — the key to a per-theme map that
+ *  cannot mix up whose knobs are whose. */
+export type OptionsFor<I extends TreatmentId> = TreatmentMap[I]["defaults"];
 
 /** In the order `/lab` shows them, which is the order the ids are declared. */
 export const TREATMENTS: readonly Treatment[] = TREATMENT_IDS.map(

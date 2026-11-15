@@ -105,13 +105,32 @@ const BLOBS: Blob[] = [
   },
 ];
 
-export const aurora: Treatment = {
+export type AuroraOptions = {
+  /**
+   * How many of the blobs in the table above are used, from the top. The
+   * table stays fixed because each entry names its own ink tokens for both
+   * appearances, which is not a number a theme can tune — but a theme may ask
+   * for fewer, and fewer reads calmer.
+   */
+  count: number;
+  /** Multiplies every Lissajous frequency; the irrational ratios are fixed. */
+  speed: number;
+  /** How far centres sweep from the middle, as a fraction of each axis. */
+  spreadX: number;
+  spreadY: number;
+  /** Blob radius as a fraction of the long edge. */
+  scale: number;
+};
+
+export const aurora: Treatment<AuroraOptions> = {
   id: "aurora",
   label: "Aurora",
   blurb:
     "Six soft gradient blobs on Lissajous paths — the nearest thing to the old 3D scene, in about sixty lines.",
 
-  create() {
+  defaults: { count: 6, speed: 1, spreadX: 0.52, spreadY: 0.42, scale: 0.62 },
+
+  create({ count, speed, spreadX, spreadY, scale }) {
     return {
       draw({ ctx, width, height, time, palette }: HeroFrame) {
         ctx.clearRect(0, 0, width, height);
@@ -126,7 +145,7 @@ export const aurora: Treatment = {
          */
         ctx.globalCompositeOperation = palette.isDark ? "lighter" : "multiply";
 
-        for (const blob of BLOBS) {
+        for (const blob of BLOBS.slice(0, count)) {
           /**
            * The centres sweep past the half-way mark on both axes, so the
            * light reaches the left and right edges of a wide hero instead of
@@ -135,17 +154,20 @@ export const aurora: Treatment = {
            */
           const x =
             width *
-            (0.5 + 0.52 * Math.sin(time * blob.fx * Math.PI + blob.phase));
+            (0.5 +
+              spreadX *
+                Math.sin(time * blob.fx * speed * Math.PI + blob.phase));
           const y =
             height *
             (0.5 +
-              0.42 * Math.cos(time * blob.fy * Math.PI + blob.phase * 1.3));
+              spreadY *
+                Math.cos(time * blob.fy * speed * Math.PI + blob.phase * 1.3));
           /**
            * Sized off the long edge rather than the diagonal, so a 2560px
            * hero gets proportionally wider blobs instead of the same ones
            * with more gap between them.
            */
-          const radius = Math.max(width, height) * blob.size * 0.62;
+          const radius = Math.max(width, height) * blob.size * scale;
 
           const gradient = ctx.createRadialGradient(x, y, 0, x, y, radius);
           gradient.addColorStop(0, blob.ink(palette));

@@ -57,10 +57,30 @@ export type HeroRenderer = {
 
 import type { TreatmentId } from "./ids";
 
-export type Treatment = {
+/**
+ * A treatment's knobs.
+ *
+ * Numbers and booleans only, deliberately. These are read out of a per-theme
+ * map and shown in `/lab`, so every one of them has to be inspectable and
+ * interpolatable without a treatment-specific editor — the moment a knob is a
+ * function or a colour, the map stops being something you can read and tune.
+ * Colour never belongs here anyway: it comes from the palette.
+ */
+export type TreatmentOptions = Record<string, number | boolean>;
+
+export type Treatment<O extends TreatmentOptions = TreatmentOptions> = {
   id: TreatmentId;
   label: string;
   /** One line, shown in `/lab` next to the canvas. */
   blurb: string;
-  create(): HeroRenderer;
+  /**
+   * The complete, defaulted option set.
+   *
+   * Stated as a field rather than as `??` fallbacks inside `create`, so
+   * `create` is always handed a whole object and can never disagree with a
+   * per-theme override about what a missing knob means. That disagreement is
+   * exactly what a `create(opts?: Partial<O>)` signature invites.
+   */
+  defaults: O;
+  create(options: O): HeroRenderer;
 };

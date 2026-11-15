@@ -22,7 +22,7 @@
  * `dt` is clamped to 50ms: after a pause, a treatment integrating velocity
  * would otherwise advance a full second in a single step.
  */
-import type { HeroPalette, Treatment } from "./types";
+import type { HeroPalette, Treatment, TreatmentOptions } from "./types";
 
 const MAX_DPR = 1.5;
 const MAX_DT = 0.05;
@@ -43,6 +43,13 @@ export type Engine = {
 export type EngineOptions = {
   canvas: HTMLCanvasElement;
   treatment: Treatment;
+  /**
+   * The treatment's knobs, already merged with its defaults. The engine does
+   * no merging of its own: a half-filled object here would be a treatment
+   * reading `undefined` as a number, which canvas turns into a silently blank
+   * frame rather than an error.
+   */
+  options?: TreatmentOptions;
   palette: HeroPalette;
   /** Called once, after the first frame has been painted. */
   onFirstFrame?: () => void;
@@ -53,6 +60,7 @@ export type EngineOptions = {
 export function createEngine({
   canvas,
   treatment,
+  options,
   palette,
   onFirstFrame,
   onStats,
@@ -60,7 +68,7 @@ export function createEngine({
   const ctx = canvas.getContext("2d", { alpha: true });
   if (!ctx) return { setPalette: () => {}, destroy: () => {} };
 
-  const renderer = treatment.create();
+  const renderer = treatment.create(options ?? treatment.defaults);
   let current = palette;
   let width = 0;
   let height = 0;

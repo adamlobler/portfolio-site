@@ -12,24 +12,34 @@
  */
 import type { HeroFrame, Treatment } from "../types";
 
-const SPACING = 54; // CSS px between nodes
-const AMPLITUDE = 11; // how far a node may be pushed from its cell
+export type LatticeOptions = {
+  /** CSS px between nodes. Larger reads as architecture, smaller as texture. */
+  spacing: number;
+  /** How far a node may be pushed from its cell, in CSS px. */
+  amplitude: number;
+  /** Multiplies both wave speeds; the ratio between them is fixed. */
+  speed: number;
+  /** Displacement above which a node switches to the third ink. 0..1. */
+  crest: number;
+};
 
-export const lattice: Treatment = {
+export const lattice: Treatment<LatticeOptions> = {
   id: "lattice",
   label: "Lattice",
   blurb:
     "A dot grid displaced by two travelling waves, linked with the theme's own stroke width.",
 
-  create() {
+  defaults: { spacing: 54, amplitude: 11, speed: 1, crest: 0.72 },
+
+  create({ spacing, amplitude, speed, crest }) {
     return {
       draw({ ctx, width, height, time, palette }: HeroFrame) {
         ctx.clearRect(0, 0, width, height);
 
-        const cols = Math.ceil(width / SPACING) + 1;
-        const rows = Math.ceil(height / SPACING) + 1;
-        const offsetX = (width - (cols - 1) * SPACING) / 2;
-        const offsetY = (height - (rows - 1) * SPACING) / 2;
+        const cols = Math.ceil(width / spacing) + 1;
+        const rows = Math.ceil(height / spacing) + 1;
+        const offsetX = (width - (cols - 1) * spacing) / 2;
+        const offsetY = (height - (rows - 1) * spacing) / 2;
 
         ctx.lineWidth = palette.strokeWidth;
         ctx.lineCap = "round";
@@ -39,19 +49,19 @@ export const lattice: Treatment = {
           let previous: { x: number; y: number; a: number } | null = null;
 
           for (let col = 0; col < cols; col += 1) {
-            const baseX = offsetX + col * SPACING;
-            const baseY = offsetY + row * SPACING;
+            const baseX = offsetX + col * spacing;
+            const baseY = offsetY + row * spacing;
 
             // Two waves at different speeds and angles: where they agree the
             // grid bulges, where they cancel it sits still.
             const a =
-              Math.sin(baseX * 0.012 + time * 0.9) *
-              Math.cos(baseY * 0.014 - time * 0.6);
-            const b = Math.sin((baseX + baseY) * 0.006 + time * 0.35);
+              Math.sin(baseX * 0.012 + time * 0.9 * speed) *
+              Math.cos(baseY * 0.014 - time * 0.6 * speed);
+            const b = Math.sin((baseX + baseY) * 0.006 + time * 0.35 * speed);
             const amount = (a + b) / 2;
 
-            const x = baseX + amount * AMPLITUDE;
-            const y = baseY + b * AMPLITUDE;
+            const x = baseX + amount * amplitude;
+            const y = baseY + b * amplitude;
             const strength = Math.abs(amount);
 
             if (previous) {
@@ -67,7 +77,7 @@ export const lattice: Treatment = {
             // The third ink only appears on the crests, so the accent reads as
             // an event rather than as a colour the grid is painted in.
             ctx.fillStyle =
-              strength > 0.72
+              strength > crest
                 ? palette.ink[2]
                 : palette.ink[(row + col) % 2 === 0 ? 0 : 1];
             ctx.beginPath();

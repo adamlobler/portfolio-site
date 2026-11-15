@@ -8,6 +8,7 @@ import {
   type EngineStats,
 } from "../../lib/hero/engine";
 import { useHeroPalette } from "../../lib/hero/palette";
+import type { TreatmentOptions } from "../../lib/hero/types";
 import { DEFAULT_TREATMENT, treatmentById } from "../../lib/hero/treatments";
 
 /**
@@ -25,10 +26,13 @@ import { DEFAULT_TREATMENT, treatmentById } from "../../lib/hero/treatments";
  */
 export default function HeroCanvas({
   treatmentId,
+  options,
   className,
   onStats,
 }: {
   treatmentId?: string;
+  /** Already merged with the treatment's defaults — see `lib/hero/options`. */
+  options?: TreatmentOptions;
   className?: string;
   onStats?: (stats: EngineStats) => void;
 }) {
@@ -46,6 +50,16 @@ export default function HeroCanvas({
   // Kept in a ref so a new callback identity cannot tear the engine down.
   const statsRef = useRef(onStats);
   statsRef.current = onStats;
+
+  /**
+   * Options are read through a ref and keyed on their *contents*, not their
+   * identity: a caller that builds `{...defaults, ...overrides}` inline hands
+   * us a new object every render, and depending on that would rebuild the
+   * engine on every render instead of when a knob actually moves.
+   */
+  const optionsRef = useRef(options);
+  optionsRef.current = options;
+  const optionsKey = JSON.stringify(options ?? null);
 
   const treatment =
     (treatmentId ? treatmentById(treatmentId) : undefined) ?? DEFAULT_TREATMENT;
@@ -68,6 +82,7 @@ export default function HeroCanvas({
     const engine = createEngine({
       canvas,
       treatment,
+      options: optionsRef.current,
       palette: initial,
       onFirstFrame: () => setPainted(true),
       onStats: (stats) => statsRef.current?.(stats),
@@ -79,7 +94,7 @@ export default function HeroCanvas({
       engineRef.current = null;
       setPainted(false);
     };
-  }, [canvas, treatment, ready]);
+  }, [canvas, treatment, optionsKey, ready]);
 
   useEffect(() => {
     if (palette) engineRef.current?.setPalette(palette);

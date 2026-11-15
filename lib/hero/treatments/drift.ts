@@ -24,13 +24,21 @@ type Particle = {
   ink: number;
 };
 
-/** Particles per square pixel, and the range it is allowed to produce. */
-const DENSITY = 1 / 7000;
-const MIN_PARTICLES = 60;
-const MAX_PARTICLES = 360;
-
-const SPEED = 46; // CSS px per second
-const FADE = 0.055; // how much of the previous frame is erased
+export type DriftOptions = {
+  /** Particles per square pixel, clamped by `minCount` / `maxCount`. */
+  density: number;
+  minCount: number;
+  maxCount: number;
+  /** CSS px per second. */
+  speed: number;
+  /**
+   * How much of the previous frame is erased each frame. This *is* the trail
+   * length: the trails exist because the canvas is never cleared, only faded,
+   * so a smaller number means longer smears and a larger one means the field
+   * reads as moving dots.
+   */
+  fade: number;
+};
 
 function field(x: number, y: number, t: number): number {
   return (
@@ -41,13 +49,21 @@ function field(x: number, y: number, t: number): number {
   );
 }
 
-export const drift: Treatment = {
+export const drift: Treatment<DriftOptions> = {
   id: "drift",
   label: "Drift",
   blurb:
     "Particles advected by a sine flow field, leaving decaying trails. Three ink tokens, one hairline each.",
 
-  create() {
+  defaults: {
+    density: 1 / 7000,
+    minCount: 60,
+    maxCount: 360,
+    speed: 46,
+    fade: 0.055,
+  },
+
+  create({ density, minCount, maxCount, speed, fade }) {
     let particles: Particle[] = [];
     let width = 0;
     let height = 0;
@@ -67,7 +83,7 @@ export const drift: Treatment = {
         width = w;
         height = h;
         const target = Math.round(
-          Math.min(MAX_PARTICLES, Math.max(MIN_PARTICLES, w * h * DENSITY))
+          Math.min(maxCount, Math.max(minCount, w * h * density))
         );
         particles = Array.from({ length: target }, (_, i) => {
           const p = { x: 0, y: 0, px: 0, py: 0, age: 0, life: 0, ink: 0 };
@@ -80,7 +96,7 @@ export const drift: Treatment = {
 
       draw({ ctx, width: w, height: h, time, dt, palette }: HeroFrame) {
         ctx.globalCompositeOperation = "destination-out";
-        ctx.fillStyle = `rgba(0, 0, 0, ${FADE})`;
+        ctx.fillStyle = `rgba(0, 0, 0, ${fade})`;
         ctx.fillRect(0, 0, w, h);
 
         ctx.globalCompositeOperation = "source-over";
@@ -92,8 +108,8 @@ export const drift: Treatment = {
           const angle = field(p.x, p.y, time);
           p.px = p.x;
           p.py = p.y;
-          p.x += Math.cos(angle) * SPEED * dt;
-          p.y += Math.sin(angle) * SPEED * dt;
+          p.x += Math.cos(angle) * speed * dt;
+          p.y += Math.sin(angle) * speed * dt;
           p.age += dt;
 
           const offscreen =
