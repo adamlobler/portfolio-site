@@ -6311,8 +6311,8 @@
         "slate.dark.normal": "{prim.color.steel.900}",
         "solar.light.normal": "{prim.color.amber.200}",
         "solar.dark.normal": "{prim.color.amber.950}",
-        "terminal.light.normal": "{prim.color.phosphor.200}",
-        "terminal.dark.normal": "{prim.color.phosphor.900}",
+        "terminal.light.normal": "{prim.color.phosphor.800}",
+        "terminal.dark.normal": "{prim.color.phosphor.400}",
         "violet.light.normal": "{prim.color.violet.200}",
         "violet.dark.normal": "{prim.color.violet.900}",
         "*": "{prim.color.violet.200}"
@@ -6337,8 +6337,8 @@
         "slate.dark.normal": "{prim.color.steel.800}",
         "solar.light.normal": "{prim.color.amber.400}",
         "solar.dark.normal": "{prim.color.amber.800}",
-        "terminal.light.normal": "{prim.color.phosphor.200}",
-        "terminal.dark.normal": "{prim.color.phosphor.900}",
+        "terminal.light.normal": "{prim.color.phosphor.800}",
+        "terminal.dark.normal": "{prim.color.phosphor.400}",
         "violet.light.normal": "{prim.color.violet.400}",
         "violet.dark.normal": "{prim.color.violet.700}",
         "*": "{prim.color.violet.400}"

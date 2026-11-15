@@ -28,10 +28,10 @@
               "$value": "{prim.color.carbon.950}"
             },
             "showcase": {
-              "$value": "{prim.color.phosphor.200}"
+              "$value": "{prim.color.phosphor.800}"
             },
             "showcase-accent": {
-              "$value": "{prim.color.phosphor.200}"
+              "$value": "{prim.color.phosphor.800}"
             }
           },
           "content": {
@@ -214,10 +214,10 @@
               "$value": "{prim.color.phosphor.100}"
             },
             "showcase": {
-              "$value": "{prim.color.phosphor.900}"
+              "$value": "{prim.color.phosphor.400}"
             },
             "showcase-accent": {
-              "$value": "{prim.color.phosphor.900}"
+              "$value": "{prim.color.phosphor.400}"
             }
           },
           "content": {
