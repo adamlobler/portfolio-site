@@ -53,27 +53,23 @@ const NavigationBar = () => {
   return (
     <nav className="site-nav" aria-label="Main">
       {/**
-       * `flex-nowrap`, with the descriptor hidden on the narrowest screens.
-       * Wrapping put the theme button and the hamburger on a second row under
-       * the wordmark, which is two rows of chrome before any content — and
-       * the bar cannot shrink its way out of it, because the wordmark is
-       * `whitespace-nowrap`. Dropping "| product designer" is what actually
-       * buys the room; it is the part a phone has least use for.
+       * `flex-nowrap`: wrapping put the theme button and the hamburger on a
+       * second row under the wordmark, which is two rows of chrome before any
+       * content. The wordmark stacks instead — see `.site-nav__wordmark`.
        */}
       <div className="container mx-auto flex max-w-page flex-nowrap items-center justify-between gap-inline-sm">
         <Link href="/" className="flex min-w-0 items-center">
-          <span className="font-display text-button font-semibold whitespace-nowrap text-content-primary">
-            Adam Lobler
-            <span className="hidden font-medium text-content-muted sm:inline">
-              {" "}
-              | product designer
+          <span className="site-nav__wordmark font-display text-button font-semibold text-content-primary">
+            <span className="site-nav__name">Adam Lobler</span>
+            <span className="site-nav__role font-medium text-content-muted">
+              product designer
             </span>
           </span>
         </Link>
 
         <div className="flex items-center justify-center">
           {/* Desktop navigation */}
-          <ul className="mr-8 hidden items-center gap-inline-md md:flex">
+          <ul className="site-nav__links mr-8 items-center gap-inline-md">
             {navigationItems.map((item) => (
               <li key={item.link}>
                 <Link
@@ -89,7 +85,7 @@ const NavigationBar = () => {
 
           <div className="flex items-center justify-center gap-inline-xs">
             <ThemePanel open={themeOpen} onOpenChange={openTheme} />
-            <Button href="/contact" className="hidden md:inline-flex">
+            <Button href="/contact" className="site-nav__cta whitespace-nowrap">
               Get in touch!
             </Button>
             <button
@@ -98,7 +94,7 @@ const NavigationBar = () => {
                 setIsOpen((open) => !open);
               }}
               type="button"
-              className="inline-flex items-center rounded-control p-2 text-accent-default md:hidden"
+              className="site-nav__toggle items-center rounded-control p-2 text-accent-default"
               aria-controls="navbar-sheet"
               aria-expanded={isOpen}
               aria-label={isOpen ? "Close menu" : "Open menu"}
@@ -124,7 +120,7 @@ const NavigationBar = () => {
         onClick={onBackdropClick}
         className={
           isOpen
-            ? "nav-overlay flex h-screen w-full flex-col items-center justify-center gap-stack-lg px-gutter pb-12 md:hidden"
+            ? "site-nav__sheet nav-overlay flex h-screen w-full flex-col items-center justify-center gap-stack-lg px-gutter pb-12"
             : "hidden"
         }
       >

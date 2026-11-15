@@ -521,6 +521,98 @@
     color: var(--cmp-nav-fg-active);
   }
 
+  /**
+   * The wordmark: two lines on a phone, one line with a rule between them
+   * once there is room.
+   *
+   * The descriptor used to be hidden outright below `sm`, which kept the bar
+   * to one row but threw away the half that says what the name does. Stacking
+   * keeps both and costs nothing, because the bar's height on a phone is set
+   * by the 44px touch targets beside it, not by this.
+   *
+   * The separator is drawn by `::before` rather than typed into the markup,
+   * so it exists only in the layout that has two things to separate.
+   */
+  .site-nav__wordmark {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    line-height: var(--prim-font-leading-tight);
+  }
+
+  .site-nav__name,
+  .site-nav__role {
+    white-space: nowrap;
+  }
+
+  @media (min-width: 40rem) {
+    .site-nav__wordmark {
+      flex-direction: row;
+      align-items: baseline;
+      gap: 0.5ch;
+    }
+    .site-nav__role::before {
+      content: "|";
+      margin-right: 0.5ch;
+    }
+  }
+
+  /**
+   * When the desktop row appears, which depends on density as well as width.
+   *
+   * The links and the call to action used to switch on at `md` regardless.
+   * But `spacious` sets larger type and more padding, so the same 768px that
+   * fits comfortably overlapped the wordmark onto the first link by 52px and
+   * wrapped the button onto two lines. The breakpoint is a guess about
+   * whether the content fits, and the content's width is on the density axis,
+   * so the guess has to be too.
+   *
+   * Written as display rules here rather than as stacked variants on three
+   * elements in the component, so the bar's two halves can never disagree
+   * about which layout is showing — a toggle without a sheet, or both at once.
+   */
+  /**
+   * Every rule here is anchored to `:root` on purpose. `.button` and
+   * Tailwind's `.flex` are single-class `display` rules too, so an unanchored
+   * `.site-nav__cta { display: none }` would tie with them and be settled by
+   * whichever file the bundler emitted last — which is not a thing to leave
+   * to chance when the failure mode is a button that will not hide.
+   */
+  :root .site-nav__links,
+  :root .site-nav__cta {
+    display: none;
+  }
+
+  :root .site-nav__toggle {
+    display: inline-flex;
+  }
+
+  @media (min-width: 48rem) {
+    :root:not([data-density="spacious"]) .site-nav__links {
+      display: flex;
+    }
+    :root:not([data-density="spacious"]) .site-nav__cta {
+      display: inline-flex;
+    }
+    :root:not([data-density="spacious"]) .site-nav__toggle,
+    :root:not([data-density="spacious"]) .site-nav__sheet {
+      display: none;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    :root .site-nav__links {
+      display: flex;
+    }
+    :root .site-nav__cta {
+      display: inline-flex;
+    }
+    :root .site-nav__toggle,
+    :root .site-nav__sheet {
+      display: none;
+    }
+  }
+
   /* The mobile sheet. Opaque where the bar is translucent, because it covers
      the page rather than floating over it. */
   .nav-overlay {
