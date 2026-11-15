@@ -46,7 +46,7 @@ export const slab: Treatment<SlabOptions> = {
 
   create({ spacing, beat, fill, spans }) {
     return {
-      draw({ ctx, width, height, time, palette }: HeroFrame) {
+      draw({ ctx, width, height, time, pointer, palette }: HeroFrame) {
         ctx.clearRect(0, 0, width, height);
 
         /**
@@ -74,8 +74,21 @@ export const slab: Treatment<SlabOptions> = {
 
         for (let row = 0; row < rows; row += 1) {
           for (let col = 0; col < cols; col += 1) {
+            /**
+             * The pointer raises the fill rate near it rather than lighting
+             * a cell outright, so blocks still appear and disappear on the
+             * beat. Lighting them directly would give a soft halo tracking
+             * the mouse, which is every other treatment's idea and the
+             * opposite of this one's.
+             */
+            const cx = (col + 0.5) * cell;
+            const cy = (row + 0.5) * cell;
+            const near = Math.max(
+              0,
+              1 - Math.hypot(cx - pointer.x, cy - pointer.y) / (cell * 4)
+            );
             const roll = hash(col, row, step);
-            if (roll > fill) continue;
+            if (roll > fill + near * near * pointer.strength * 0.5) continue;
 
             // Re-use the same roll for the block's own decisions, so a cell
             // needs one hash rather than three.

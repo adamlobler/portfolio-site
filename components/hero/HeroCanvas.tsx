@@ -174,6 +174,9 @@ export default function HeroCanvas({
     <canvas
       ref={setCanvas}
       aria-hidden="true"
+      /* Which treatment is on screen, for `/lab` and for answering "why does
+         this theme look like that" without instrumenting the engine. */
+      data-treatment={treatment.id}
       className={`hero__canvas${painted ? " is-painted" : ""}${
         className ? ` ${className}` : ""
       }`}

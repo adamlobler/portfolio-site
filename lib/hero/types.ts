@@ -36,8 +36,31 @@ export type HeroPalette = {
   maxInkAlpha: number;
 };
 
+/**
+ * Where the pointer is, in the canvas's own CSS pixels.
+ *
+ * Eased by the engine rather than sampled raw: a `pointermove` stream is
+ * jumpy and arrives at its own rate, and a treatment that reads it directly
+ * would stutter on a slow frame and teleport after a pause.
+ *
+ * `strength` is the knob a treatment should actually reach for. It is 0 when
+ * there is no pointer — never moved, left the window, a touch device, a
+ * poster — and rises to 1 while one is present, so the same code covers "no
+ * mouse" and "mouse just left" without a treatment testing for either. At
+ * `strength` 0 the coordinates are the canvas centre, so a treatment that
+ * forgets to scale by it degrades to something centred rather than something
+ * stuck in a corner.
+ */
+export type HeroPointer = {
+  x: number;
+  y: number;
+  strength: number;
+};
+
 export type HeroFrame = {
   ctx: CanvasRenderingContext2D;
+  /** Eased pointer position; see `HeroPointer`. */
+  pointer: HeroPointer;
   /** CSS pixels — the context is pre-scaled by the device pixel ratio. */
   width: number;
   height: number;

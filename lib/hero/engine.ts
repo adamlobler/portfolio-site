@@ -22,10 +22,25 @@
  * `dt` is clamped to 50ms: after a pause, a treatment integrating velocity
  * would otherwise advance a full second in a single step.
  */
-import type { HeroPalette, Treatment, TreatmentOptions } from "./types";
+import type {
+  HeroPalette,
+  HeroPointer,
+  Treatment,
+  TreatmentOptions,
+} from "./types";
 
 const MAX_DPR = 1.5;
 const MAX_DT = 0.05;
+
+/**
+ * Seconds for the eased pointer to cover ~63% of the distance to the real
+ * one. Low enough to feel attached to the hand, high enough that a treatment
+ * integrating it never sees a jump.
+ */
+const POINTER_TAU = 0.16;
+
+/** Seconds for `strength` to fall to ~37% once the pointer leaves. */
+const POINTER_RELEASE = 0.45;
 
 export type EngineStats = {
   /** Smoothed frames per second. */
@@ -105,8 +120,72 @@ export function createEngine({
   let statsAt = 0;
   let painted = false;
 
+  /**
+   * The pointer, in three parts: where it last actually was (`aimX/aimY`, in
+   * client coordinates), where the treatments are told it is (`pointer`, in
+   * canvas CSS pixels, eased), and whether there is one at all.
+   *
+   * Client coordinates rather than canvas ones because the hero scrolls: a
+   * position converted once at event time would slide out of place the moment
+   * the page moved under a still mouse. The conversion happens per frame
+   * instead, against a rect the engine already has to know.
+   */
+  let aimX = 0;
+  let aimY = 0;
+  let aiming = false;
+  let rectLeft = 0;
+  let rectTop = 0;
+  const pointer: HeroPointer = { x: 0, y: 0, strength: 0 };
+
+  /**
+   * Only where a pointer can exist. On a touch device `pointermove` fires on
+   * tap and would leave the animation frozen around wherever the last tap
+   * landed — worse than not following at all. A poster has no loop to read
+   * it in and must stay reproducible, so it never listens either.
+   */
+  const tracks =
+    !poster &&
+    typeof window.matchMedia === "function" &&
+    window.matchMedia("(pointer: fine)").matches;
+
+  const onPointerMove = (event: PointerEvent) => {
+    aimX = event.clientX;
+    aimY = event.clientY;
+    aiming = true;
+  };
+
+  const onPointerGone = () => {
+    aiming = false;
+  };
+
+  /**
+   * Ease toward the aim and fold the framerate out of it. `1 - exp(-dt/tau)`
+   * rather than a flat `0.1` per frame, so the follow feels the same at 30fps
+   * as at 120 and a long frame cannot overshoot.
+   */
+  const trackPointer = (dt: number) => {
+    const centreX = width / 2;
+    const centreY = height / 2;
+    if (!tracks) {
+      pointer.x = centreX;
+      pointer.y = centreY;
+      pointer.strength = 0;
+      return;
+    }
+    const targetX = aiming ? aimX - rectLeft : centreX;
+    const targetY = aiming ? aimY - rectTop : centreY;
+    const ease = 1 - Math.exp(-dt / POINTER_TAU);
+    pointer.x += (targetX - pointer.x) * ease;
+    pointer.y += (targetY - pointer.y) * ease;
+    const release =
+      1 - Math.exp(-dt / (aiming ? POINTER_TAU : POINTER_RELEASE));
+    pointer.strength += ((aiming ? 1 : 0) - pointer.strength) * release;
+  };
+
   const resize = () => {
     const rect = canvas.getBoundingClientRect();
+    rectLeft = rect.left;
+    rectTop = rect.top;
     const next = {
       w: Math.max(1, Math.round(rect.width)),
       h: Math.max(1, Math.round(rect.height)),
@@ -180,12 +259,21 @@ export function createEngine({
     const dt = last === 0 ? 1 / 60 : Math.min((now - last) / 1000, MAX_DT);
     last = now;
     const began = performance.now();
+    if (tracks && aiming) {
+      // One rect read per frame, and only while a pointer is actually being
+      // followed, so an idle hero does no layout work for this at all.
+      const rect = canvas.getBoundingClientRect();
+      rectLeft = rect.left;
+      rectTop = rect.top;
+    }
+    trackPointer(dt);
     renderer.draw({
       ctx,
       width,
       height,
       time: (now - start) / 1000,
       dt,
+      pointer,
       palette: current,
     });
     clampInk();
@@ -240,6 +328,9 @@ export function createEngine({
         height,
         time: i * poster.dt,
         dt: poster.dt,
+        // Fixed and inert: a poster is a comparison, so it must not depend on
+        // where the mouse happened to be when the grid rendered.
+        pointer: { x: width / 2, y: height / 2, strength: 0 },
         palette: current,
       });
     }
@@ -274,6 +365,13 @@ export function createEngine({
   intersectionObserver.observe(canvas);
 
   document.addEventListener("visibilitychange", sync);
+  if (tracks) {
+    window.addEventListener("pointermove", onPointerMove, { passive: true });
+    // `pointerout` on the document fires when the pointer leaves the window
+    // entirely; `blur` covers tabbing or switching away with it still inside.
+    document.addEventListener("pointerout", onPointerGone);
+    window.addEventListener("blur", onPointerGone);
+  }
 
   sync();
 
@@ -293,6 +391,11 @@ export function createEngine({
       resizeObserver.disconnect();
       intersectionObserver.disconnect();
       document.removeEventListener("visibilitychange", sync);
+      if (tracks) {
+        window.removeEventListener("pointermove", onPointerMove);
+        document.removeEventListener("pointerout", onPointerGone);
+        window.removeEventListener("blur", onPointerGone);
+      }
     },
   };
 }

@@ -56,7 +56,7 @@ export const caustics: Treatment<CausticsOptions> = {
         image = offCtx ? offCtx.createImageData(off.width, off.height) : null;
       },
 
-      draw({ ctx, time, palette }: HeroFrame) {
+      draw({ ctx, time, pointer, palette }: HeroFrame) {
         ctx.clearRect(0, 0, width, height);
         if (!offCtx || !image) return;
 
@@ -81,6 +81,16 @@ export const caustics: Treatment<CausticsOptions> = {
         const data = image.data;
         const t = time * speed;
 
+        /**
+         * The pointer in offscreen coordinates, since the field is computed
+         * at `1 / downscale` and comparing it against CSS pixels would put
+         * the disturbance a quarter of the way across the canvas from the
+         * mouse.
+         */
+        const pxOff = pointer.x / downscale;
+        const pyOff = pointer.y / downscale;
+        const reach = Math.max(off.width, off.height) * 0.45;
+
         for (let y = 0; y < off.height; y += 1) {
           for (let x = 0; x < off.width; x += 1) {
             let sum = 0;
@@ -95,6 +105,19 @@ export const caustics: Treatment<CausticsOptions> = {
 
             // Fold the sum to 0..1, then bias so only the crests light up —
             // caustics are bright lines on a dark field, not a grey wash.
+            /**
+             * A radial ripple centred on the pointer, added as *phase* rather
+             * than as brightness: brightness would paint a glowing disc on top
+             * of the water, where a phase shift makes the existing crests bend
+             * around the pointer, which is what a disturbance in water
+             * actually does.
+             */
+            const pd = Math.hypot(x - pxOff, y - pyOff);
+            if (pointer.strength > 0.01 && pd < reach) {
+              const ripple = (1 - pd / reach) ** 2 * pointer.strength;
+              sum += Math.sin(pd * 0.55 - t * 2.4) * ripple * bands * 0.9;
+            }
+
             const level = Math.abs(sum) / (bands * 2);
             const lit = Math.max(0, (level - threshold) / (1 - threshold));
 

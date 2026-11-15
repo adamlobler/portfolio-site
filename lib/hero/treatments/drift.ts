@@ -94,7 +94,15 @@ export const drift: Treatment<DriftOptions> = {
         });
       },
 
-      draw({ ctx, width: w, height: h, time, dt, palette }: HeroFrame) {
+      draw({
+        ctx,
+        width: w,
+        height: h,
+        time,
+        dt,
+        pointer,
+        palette,
+      }: HeroFrame) {
         ctx.globalCompositeOperation = "destination-out";
         ctx.fillStyle = `rgba(0, 0, 0, ${fade})`;
         ctx.fillRect(0, 0, w, h);
@@ -105,7 +113,18 @@ export const drift: Treatment<DriftOptions> = {
 
         for (let i = 0; i < particles.length; i += 1) {
           const p = particles[i];
-          const angle = field(p.x, p.y, time);
+          /**
+           * The flow field decides where a particle goes; the pointer only
+           * bends it. Adding a velocity instead would let a fast mouse fling
+           * particles off screen and empty the hero — bending the angle
+           * keeps every particle moving at the one speed the treatment has,
+           * so the field swirls without ever losing its density.
+           */
+          const px = p.x - pointer.x;
+          const py = p.y - pointer.y;
+          const near = Math.max(0, 1 - Math.hypot(px, py) / 220);
+          const angle =
+            field(p.x, p.y, time) + near * near * pointer.strength * 1.6;
           p.px = p.x;
           p.py = p.y;
           p.x += Math.cos(angle) * speed * dt;

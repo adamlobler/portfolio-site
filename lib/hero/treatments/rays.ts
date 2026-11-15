@@ -43,13 +43,24 @@ export const rays: Treatment<RaysOptions> = {
 
   create({ spokes, speed, width: wedgeWidth, originX, originY, reach }) {
     return {
-      draw({ ctx, width, height, time, palette }: HeroFrame) {
+      draw({ ctx, width, height, time, pointer, palette }: HeroFrame) {
         ctx.clearRect(0, 0, width, height);
 
         ctx.globalCompositeOperation = palette.isDark ? "lighter" : "multiply";
 
-        const ox = width * originX;
-        const oy = height * originY;
+        /**
+         * The origin is the one thing worth attaching to the pointer here:
+         * these are rays from a light source, so moving the source is the
+         * only response that means anything. It leans toward the pointer
+         * rather than sitting on it, because an origin dragged inside the
+         * frame turns the sunburst into a pinwheel — the same reason the
+         * default puts it off-canvas.
+         */
+        const restX = width * originX;
+        const restY = height * originY;
+        const lean = pointer.strength * 0.4;
+        const ox = restX + (pointer.x - restX) * lean;
+        const oy = restY + (pointer.y - restY) * lean;
         const radius = Math.hypot(width, height) * reach;
         const slice = (Math.PI * 2) / spokes;
         const spin = time * speed * Math.PI * 2;

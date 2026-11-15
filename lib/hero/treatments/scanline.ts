@@ -54,7 +54,7 @@ export const scanline: Treatment<ScanlineOptions> = {
         rows = new Float32Array(Math.ceil(h / spacing) + 1);
       },
 
-      draw({ ctx, time, dt, palette }: HeroFrame) {
+      draw({ ctx, time, dt, pointer, palette }: HeroFrame) {
         ctx.clearRect(0, 0, width, height);
 
         // Exponential decay, framerate-independent: a paused tab that resumes
@@ -78,7 +78,19 @@ export const scanline: Treatment<ScanlineOptions> = {
             rows[i] = Math.max(rows[i], 1 - behind / band);
           }
 
-          const level = Math.max(floor, rows[i]);
+          /**
+           * The pointer lights its own rows rather than steering the sweep.
+           * Moving the band would fight the decay that *is* the effect —
+           * the trail would smear wherever the mouse went — so this adds a
+           * second, stationary source of energy instead, and the same decay
+           * carries it.
+           */
+          const near = Math.max(0, 1 - Math.abs(y - pointer.y) / (band * 0.8));
+          const level = Math.max(
+            floor,
+            rows[i],
+            near * near * pointer.strength
+          );
           ctx.globalAlpha = palette.isDark ? level * 0.7 : level * 0.62;
           ctx.strokeStyle = level > 0.6 ? palette.ink[0] : palette.grid;
           ctx.beginPath();

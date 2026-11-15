@@ -132,7 +132,7 @@ export const aurora: Treatment<AuroraOptions> = {
 
   create({ count, speed, spreadX, spreadY, scale }) {
     return {
-      draw({ ctx, width, height, time, palette }: HeroFrame) {
+      draw({ ctx, width, height, time, pointer, palette }: HeroFrame) {
         ctx.clearRect(0, 0, width, height);
 
         /**
@@ -169,7 +169,17 @@ export const aurora: Treatment<AuroraOptions> = {
            */
           const radius = Math.max(width, height) * blob.size * scale;
 
-          const gradient = ctx.createRadialGradient(x, y, 0, x, y, radius);
+          /**
+           * Parallax rather than attraction: each blob shifts by its own
+           * depth, the big near ones most, so the field separates instead of
+           * sliding as one sheet. Against the pointer, which is what makes
+           * it read as depth rather than as the whole hero being dragged.
+           */
+          const depth = blob.size * pointer.strength * 0.45;
+          const px = x - (pointer.x - width / 2) * depth;
+          const py = y - (pointer.y - height / 2) * depth;
+
+          const gradient = ctx.createRadialGradient(px, py, 0, px, py, radius);
           gradient.addColorStop(0, blob.ink(palette));
           gradient.addColorStop(1, "transparent");
 
@@ -183,7 +193,7 @@ export const aurora: Treatment<AuroraOptions> = {
           ctx.globalAlpha = blob.alpha * (palette.isDark ? 1.15 : 0.85);
           ctx.fillStyle = gradient;
           ctx.beginPath();
-          ctx.arc(x, y, radius, 0, Math.PI * 2);
+          ctx.arc(px, py, radius, 0, Math.PI * 2);
           ctx.fill();
         }
 

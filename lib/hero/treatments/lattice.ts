@@ -33,7 +33,7 @@ export const lattice: Treatment<LatticeOptions> = {
 
   create({ spacing, amplitude, speed, crest }) {
     return {
-      draw({ ctx, width, height, time, palette }: HeroFrame) {
+      draw({ ctx, width, height, time, pointer, palette }: HeroFrame) {
         ctx.clearRect(0, 0, width, height);
 
         const cols = Math.ceil(width / spacing) + 1;
@@ -60,9 +60,23 @@ export const lattice: Treatment<LatticeOptions> = {
             const b = Math.sin((baseX + baseY) * 0.006 + time * 0.35 * speed);
             const amount = (a + b) / 2;
 
-            const x = baseX + amount * amplitude;
-            const y = baseY + b * amplitude;
-            const strength = Math.abs(amount);
+            /**
+             * A local bulge, falling off over roughly three cells. Nodes are
+             * pushed *away* from the pointer, so the grid opens around it
+             * like something being leaned on rather than closing on it —
+             * and the falloff is what keeps this a disturbance in a grid
+             * instead of a cursor with a grid attached.
+             */
+            const dx = baseX - pointer.x;
+            const dy = baseY - pointer.y;
+            const reach = spacing * 3;
+            const near = Math.max(0, 1 - Math.hypot(dx, dy) / reach);
+            const push = near * near * pointer.strength * amplitude * 2.2;
+            const dist = Math.hypot(dx, dy) || 1;
+
+            const x = baseX + amount * amplitude + (dx / dist) * push;
+            const y = baseY + b * amplitude + (dy / dist) * push;
+            const strength = Math.min(1, Math.abs(amount) + near * near);
 
             if (previous) {
               ctx.globalAlpha = 0.18 + strength * 0.35;
