@@ -1504,6 +1504,16 @@
         "*": "{sem.text.subtitle2.size}"
       }
     },
+    "cmp-prose-heading-family": {
+      "layer": "component",
+      "type": "fontFamily",
+      "group": "prose",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.font.display}"
+      }
+    },
     "cmp-prose-lead-size": {
       "layer": "component",
       "type": "dimension",

@@ -418,6 +418,7 @@ export const COMPONENT_TOKENS = [
   "cmp-prose-h2-size",
   "cmp-prose-h3-size",
   "cmp-prose-h4-size",
+  "cmp-prose-heading-family",
   "cmp-prose-lead-size",
   "cmp-section-gap",
   "cmp-section-max-width",

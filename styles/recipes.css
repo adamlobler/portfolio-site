@@ -798,6 +798,15 @@
     font-size: var(--cmp-prose-body-size);
   }
 
+  /* Every heading in a case study, on the display family — see
+     `cmp.prose.heading-family` for why this does not follow the sizes. */
+  .prose h1,
+  .prose h2,
+  .prose h3,
+  .prose h4 {
+    font-family: var(--cmp-prose-heading-family);
+  }
+
   .prose h1 {
     font-size: var(--cmp-prose-h1-size);
   }

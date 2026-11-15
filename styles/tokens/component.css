@@ -155,6 +155,7 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-prose-body-size: var(--sem-text-body1-size);
   --cmp-prose-body-leading: var(--sem-text-body1-leading);
   --cmp-prose-lead-size: var(--sem-text-subtitle1-size);
+  --cmp-prose-heading-family: var(--sem-font-display);
   --cmp-prose-h1-size: var(--sem-text-h4-size);
   --cmp-prose-h2-size: var(--sem-text-h6-size);
   --cmp-prose-h3-size: var(--sem-text-subtitle1-size);
