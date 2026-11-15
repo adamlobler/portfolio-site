@@ -6266,7 +6266,7 @@
       ],
       "values": {
         "brutalist.light.normal": "{prim.color.white}",
-        "brutalist.dark.normal": "{prim.color.ink.900}",
+        "brutalist.dark.normal": "{prim.color.black}",
         "glass.light.normal": "{prim.color.alpha.white-80}",
         "glass.light.high": "{prim.color.white}",
         "glass.dark.normal": "{prim.color.alpha.black-64}",

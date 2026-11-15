@@ -189,7 +189,8 @@
               "$value": "{prim.color.electric.300}"
             },
             "overlay": {
-              "$value": "{prim.color.ink.900}"
+              "$value": "{prim.color.black}",
+              "$description": "Flat with `surface.base`, not lifted above it. Every other theme tints an overlay a step lighter so it reads as floating; brutalist has no elevation to express — it already flattens `raised` onto `base` in light — and a navbar a shade off black over a black page read as a grey band rather than as a bar. What separates it from the page is `border.subtle`, which in this theme is a full-strength rule."
             },
             "inverse": {
               "$value": "{prim.color.white}"

@@ -84,7 +84,7 @@
   --sem-surface-sunken: var(--prim-color-black);
   --sem-surface-brand: var(--prim-color-electric-300);
   --sem-surface-brand-accent: var(--prim-color-electric-300);
-  --sem-surface-overlay: var(--prim-color-ink-900);
+  --sem-surface-overlay: var(--prim-color-black);
   --sem-surface-inverse: var(--prim-color-white);
   --sem-surface-showcase: var(--prim-color-electric-300);
   --sem-surface-showcase-accent: var(--prim-color-electric-400);
