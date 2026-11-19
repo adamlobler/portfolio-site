@@ -16,6 +16,8 @@ export type TokenNode = {
   layer: Layer;
   type: string | null;
   group: string | null;
+  /** The first path segment of `group`: `button-primary` sits in `button`. */
+  family: string | null;
   /** The Tailwind theme variable this maps onto, for semantic tokens. */
   tailwind: string | null;
   /** Axes the token's value depends on. Empty for an axis-free token. */
@@ -120,3 +122,143 @@ export function describeSlice(node: TokenNode, slice: string): string {
 }
 
 export { AXES };
+
+/* ---------------------------------------------------------------------------
+ * Structure, rather than one chain at a time.
+ *
+ * `chainFor` answers "where does this one token come from", which is what the
+ * inspector asks. The figure on the playground asks the opposite question —
+ * what shape is the whole graph — so it needs edges in bulk, in both
+ * directions, and aggregated to something a person can actually look at.
+ * ------------------------------------------------------------------------ */
+
+export type Edge = { from: string; to: string };
+
+/**
+ * Every reference edge in the system, as a union across *all* axis slices
+ * rather than the ones a given selection resolves to.
+ *
+ * Deliberate: `sem-surface-base` points at `prim-color-white` under one theme
+ * and `prim-color-neutral-950` under another, and both are real structure. A
+ * selection-filtered graph would redraw itself on every axis flip and would
+ * understate the fan-out, which is the thing worth showing. The active
+ * selection is drawn as emphasis on top of this, not as a filter of it.
+ */
+export const allEdges: () => Edge[] = memo(() => {
+  const edges: Edge[] = [];
+  const seen = new Set<string>();
+
+  for (const from of TOKEN_NAMES) {
+    for (const value of Object.values(NODES[from].values)) {
+      for (const to of refsIn(value)) {
+        // A reference to something outside the graph would be a build bug,
+        // but the figure should not be the thing that crashes over it.
+        if (!NODES[to]) continue;
+        const key = `${from}>${to}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        edges.push({ from, to });
+      }
+    }
+  }
+  return edges;
+});
+
+/** `token -> the tokens it references`, deduped. */
+export const forwardIndex: () => Record<string, string[]> = memo(() =>
+  indexBy(allEdges(), "from", "to")
+);
+
+/**
+ * `token -> the tokens that reference it`. The JSON carries forward edges
+ * only, so this is derived; it is what makes "17 component tokens sit on this
+ * one primitive" answerable.
+ */
+export const reverseIndex: () => Record<string, string[]> = memo(() =>
+  indexBy(allEdges(), "to", "from")
+);
+
+function indexBy(
+  edges: Edge[],
+  key: "from" | "to",
+  value: "from" | "to"
+): Record<string, string[]> {
+  const out: Record<string, string[]> = {};
+  for (const edge of edges) (out[edge[key]] ??= []).push(edge[value]);
+  return out;
+}
+
+/**
+ * The transitive closure around one token, following every edge rather than
+ * `chainFor`'s first one. Both sets exclude `name` itself so a caller can tell
+ * "the node you are on" from "everything it touches".
+ */
+export function traceFrom(name: string): {
+  up: Set<string>;
+  down: Set<string>;
+} {
+  return {
+    down: walk(name, forwardIndex()),
+    up: walk(name, reverseIndex()),
+  };
+}
+
+function walk(start: string, index: Record<string, string[]>): Set<string> {
+  const out = new Set<string>();
+  const queue = [...(index[start] ?? [])];
+
+  while (queue.length) {
+    const next = queue.pop() as string;
+    if (next === start || out.has(next)) continue;
+    out.add(next);
+    queue.push(...(index[next] ?? []));
+  }
+  return out;
+}
+
+export const groupKey = (name: string) =>
+  `${NODES[name].layer}:${NODES[name].group ?? "ungrouped"}`;
+
+/**
+ * A family's key, namespaced away from `groupKey` because the two collide:
+ * the `button` family contains a `button` group (the shared base tokens that
+ * every variant sits on), and they are different rows.
+ */
+export const familyKey = (name: string) =>
+  `fam:${NODES[name].layer}:${NODES[name].family ?? "ungrouped"}`;
+
+/**
+ * Which groups each family contains, within a given set of tokens.
+ *
+ * A family with one group is not worth a row of its own — `card` would just
+ * be a box around `card` — so callers use this to decide where to start the
+ * nesting. Six families branch today: `button`, `tag`, `theme-panel`, the
+ * primitive `color` and `font` ramps, and the semantic `text` ramp.
+ */
+export function familiesIn(names: Iterable<string>): Map<string, Set<string>> {
+  const out = new Map<string, Set<string>>();
+  for (const name of names) {
+    const key = familyKey(name);
+    const groups = out.get(key) ?? new Set<string>();
+    groups.add(groupKey(name));
+    out.set(key, groups);
+  }
+  return out;
+}
+
+/**
+ * Module-scope memo. The input is a static JSON import, so every derivation
+ * here is computed once per process and then free — which matters because the
+ * figure recomputes highlights on hover.
+ */
+function memo<T>(compute: () => T): () => T {
+  let value: T | undefined;
+  let done = false;
+  return () => {
+    if (!done) {
+      value = compute();
+      done = true;
+    }
+    return value as T;
+  };
+}
