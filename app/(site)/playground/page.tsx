@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import AxisControls from "../../../components/playground/AxisControls";
 import ComponentGallery from "../../../components/playground/ComponentGallery";
+import TokenGraph from "../../../components/playground/TokenGraph";
 import TokenInspector from "../../../components/playground/TokenInspector";
 import { AXES, AXIS_NAMES } from "../../../lib/theme/axes";
 import { NODES, TOKEN_NAMES } from "../../../lib/theme/graph";
@@ -57,6 +58,24 @@ export default function PlaygroundPage() {
       <ComponentGallery />
 
       <section className="flex flex-col gap-stack-md">
+        <h2 className="text-h5 text-content-primary">Token graph</h2>
+        <p className="text-body2 max-w-prose text-content-muted">
+          Every reference in the system at once — {layerCounts.component}{" "}
+          component tokens resting on {layerCounts.semantic} semantic ones
+          resting on {layerCounts.primitive} primitives. Grouped until you open
+          a group, and drawn from the union of all {combinations} slices rather
+          than the current one, because a semantic token points somewhere
+          different per theme and all of those edges are real. The shape is the
+          argument: the outer columns are axis-free and the middle one carries
+          every axis.
+        </p>
+        <TokenGraph />
+      </section>
+
+      {/* `scroll-mt` here rather than on the inspector: this is what a token
+          handed down from the graph scrolls to, and it has to clear the
+          sticky navbar. */}
+      <section className="flex scroll-mt-24 flex-col gap-stack-md">
         <h2 className="text-h5 text-content-primary">Token inspector</h2>
         <p className="text-body2 max-w-prose text-content-muted">
           Every custom property the page has, with the value the browser

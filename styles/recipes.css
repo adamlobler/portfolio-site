@@ -339,6 +339,13 @@
     color: var(--cmp-tag-solid-fg);
   }
 
+  /* A tag used as a button that is present but not currently available. Kept
+     readable rather than ghosted: it still has to say what it would do. */
+  .tag[disabled] {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+
   /* -- Hero -------------------------------------------------------------- */
   /**
    * The homepage hero, where the Spline scene used to be.
@@ -1023,5 +1030,244 @@
 
   .hero-matrix__theme {
     grid-column: 1 / -1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Token graph (playground)
+
+   Node fills are always `--sem-surface-raised` with the layer carried by the
+   stroke, rather than a filled-by-layer scheme. That is a contrast decision:
+   surface-raised against content-primary is a pair the build's contrast gate
+   already checks in all 24 colour worlds, whereas text on an accent fill is
+   not, and this figure has to stay legible under every theme including the
+   high-contrast deltas.
+   -------------------------------------------------------------------------- */
+
+.token-graph__svg {
+  display: block;
+  /* The figure is fixed-geometry and wider than a phone; the wrapper scrolls
+     rather than squashing it, so strand thickness stays comparable. */
+  min-width: 42rem;
+  /* Fills the column it is given, up to a point: past ~60rem the whole figure
+     just scales up and the labels get silly, so it stops growing and the
+     section gutters take the rest. */
+  width: 100%;
+  max-width: 60rem;
+  height: auto;
+  overflow: visible;
+}
+
+.token-graph__column-label {
+  fill: var(--sem-content-muted);
+  font-family: var(--sem-font-body);
+  font-size: var(--sem-text-overline-size);
+  letter-spacing: var(--sem-text-overline-tracking);
+  text-transform: uppercase;
+}
+
+.token-graph__link {
+  fill: none;
+  stroke: var(--sem-border-strong);
+  stroke-linecap: round;
+  opacity: 0.4;
+  transition:
+    opacity var(--sem-motion-duration-fast) var(--sem-motion-ease-standard),
+    stroke var(--sem-motion-duration-fast) var(--sem-motion-ease-standard);
+}
+
+.token-graph__link[data-dim="true"] {
+  opacity: 0.08;
+}
+
+.token-graph__node {
+  cursor: pointer;
+  /* `transform` carries the row to its new place when something above it
+     opens; `opacity` is the hover dimming, which is quicker on purpose. */
+  transition:
+    transform var(--sem-motion-duration-medium) var(--sem-motion-ease-standard),
+    opacity var(--sem-motion-duration-fast) var(--sem-motion-ease-standard);
+}
+
+/* A row that did not exist a moment ago — the children of a group you just
+   opened. It runs once, when the element is created, and deliberately carries
+   no `fill-mode`: holding the end state would freeze `opacity` and the hover
+   dimming would stop working on everything that has ever animated. */
+.token-graph__node[data-leaf="true"],
+.token-graph__node[data-kind="group"] {
+  animation: token-graph-enter var(--sem-motion-duration-medium)
+    var(--sem-motion-ease-entrance);
+}
+
+@keyframes token-graph-enter {
+  from {
+    opacity: 0;
+    translate: -6px 0;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* Same for a strand with no previous position to slide from: the per-token
+   references that only exist once a group is open. */
+.token-graph__link {
+  animation: token-graph-fade var(--sem-motion-duration-medium)
+    var(--sem-motion-ease-entrance);
+}
+
+@keyframes token-graph-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.token-graph__node[data-dim="true"] {
+  opacity: 0.25;
+}
+
+.token-graph__rect {
+  fill: var(--sem-surface-raised);
+  stroke: var(--sem-border-default);
+  stroke-width: 1;
+}
+
+.token-graph__node[data-layer="component"] .token-graph__rect {
+  stroke: var(--sem-accent-strong);
+}
+
+.token-graph__node[data-layer="semantic"] .token-graph__rect {
+  stroke: var(--sem-accent-default);
+}
+
+.token-graph__node[data-layer="primitive"] .token-graph__rect {
+  stroke: var(--sem-accent-subtle);
+}
+
+/* An open group keeps its row as the thing you click to close, so it reads as
+   a header rather than as one more node: inverted fill, children inset under
+   it. */
+.token-graph__node[data-open="true"] .token-graph__rect {
+  fill: var(--sem-surface-inverse);
+  stroke: var(--sem-accent-vivid);
+}
+
+.token-graph__node[data-open="true"] .token-graph__label,
+.token-graph__node[data-open="true"] .token-graph__caret {
+  fill: var(--sem-content-inverse);
+}
+
+.token-graph__node[data-leaf="true"] .token-graph__rect {
+  fill: var(--sem-surface-sunken);
+}
+
+/* A family row is the component itself, so it carries a little more weight
+   than the variant rows nested inside it. */
+.token-graph__node[data-kind="family"] .token-graph__rect {
+  stroke-width: 1.5;
+}
+
+.token-graph__node[data-kind="family"] .token-graph__label {
+  font-weight: var(--sem-text-button-weight);
+}
+
+.token-graph__caret {
+  fill: var(--sem-content-muted);
+  font-size: var(--sem-text-overline-size);
+  dominant-baseline: middle;
+  text-anchor: start;
+  pointer-events: none;
+}
+
+.token-graph__node:hover .token-graph__rect,
+.token-graph__node:focus-visible .token-graph__rect {
+  stroke: var(--sem-accent-vivid);
+  stroke-width: 2;
+}
+
+/* The `<g>` is what takes focus, so the ring has to be drawn on the rect. */
+.token-graph__node:focus {
+  outline: none;
+}
+
+.token-graph__node:focus-visible .token-graph__rect {
+  outline: var(--sem-stroke-width-emphasis) solid var(--sem-focus-ring);
+  outline-offset: 2px;
+}
+
+.token-graph__label {
+  fill: var(--sem-content-primary);
+  font-family: var(--sem-font-mono);
+  font-size: var(--sem-text-caption-size);
+  dominant-baseline: middle;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+.token-graph__node[data-leaf="true"] .token-graph__label {
+  fill: var(--sem-content-secondary);
+  font-size: var(--sem-text-overline-size);
+  text-anchor: start;
+}
+
+.token-graph__key {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 2px;
+  background: var(--sem-surface-raised);
+  border: 2px solid var(--sem-border-default);
+}
+
+.token-graph__key[data-layer="component"] {
+  border-color: var(--sem-accent-strong);
+}
+
+.token-graph__key[data-layer="semantic"] {
+  border-color: var(--sem-accent-default);
+}
+
+.token-graph__key[data-layer="primitive"] {
+  border-color: var(--sem-accent-subtle);
+}
+
+.token-graph[data-reduced-motion="true"] .token-graph__link,
+.token-graph[data-reduced-motion="true"] .token-graph__node {
+  transition: none;
+  animation: none;
+}
+
+/* Dimming is a contrast decision, so it answers to the contrast axis: at
+   `high` the unrelated nodes stay comfortably readable and only recede. */
+[data-contrast="high"] .token-graph__node[data-dim="true"] {
+  opacity: 0.55;
+}
+
+[data-contrast="high"] .token-graph__link[data-dim="true"] {
+  opacity: 0.2;
+}
+
+/* A token arriving from the graph above. The row is already the only thing in
+   a filtered list, but "the list changed under you" is not the same as "this
+   is the row you clicked", so it says so for a moment. */
+.token-row[data-arrived="true"] {
+  animation: token-row-arrive 1.4s var(--sem-motion-ease-exit) both;
+}
+
+@keyframes token-row-arrive {
+  from {
+    background: var(--sem-accent-subtle);
+    box-shadow: inset 2px 0 0 0 var(--sem-accent-vivid);
+  }
+  to {
+    background: transparent;
+    box-shadow: inset 2px 0 0 0 transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .token-row[data-arrived="true"] {
+    animation: none;
+    box-shadow: inset 2px 0 0 0 var(--sem-accent-vivid);
   }
 }

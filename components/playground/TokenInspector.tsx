@@ -1,8 +1,17 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 
+import { usePrefersReducedMotion } from "../../lib/theme/motion";
 import { useAxes } from "../../lib/theme/store";
+import { INSPECT_EVENT } from "./TokenGraph";
 import {
   LAYERS,
   NODES,
@@ -49,6 +58,10 @@ export default function TokenInspector() {
   const [layer, setLayer] = useState<Layer | "all">("all");
   const [expanded, setExpanded] = useState<string | null>(null);
   const [resolved, setResolved] = useState<Record<string, string>>({});
+  const [arrived, setArrived] = useState<string | null>(null);
+  const reducedMotion = usePrefersReducedMotion();
+  const sectionRef = useRef<HTMLElement>(null);
+  const pending = useRef<string | null>(null);
 
   /**
    * Re-read on every axis change. The attributes are already on `<html>` by
@@ -59,13 +72,85 @@ export default function TokenInspector() {
     setResolved(readComputed(TOKEN_NAMES));
   }, [axes]);
 
+  /**
+   * The graph above hands a token down here rather than duplicating the row.
+   * A `CustomEvent` on `document` instead of a context: there is no provider
+   * anywhere in this app — `lib/theme/store.ts` makes the DOM the store — and
+   * both components stay usable on their own this way.
+   */
+  useEffect(() => {
+    const onInspect = (event: Event) => {
+      const name = (event as CustomEvent<{ name: string }>).detail?.name;
+      if (!name || !NODES[name]) return;
+      pending.current = name;
+      setQuery(name);
+      setLayer("all");
+      setExpanded(name);
+      setArrived(name);
+    };
+
+    document.addEventListener(INSPECT_EVENT, onInspect);
+    return () => document.removeEventListener(INSPECT_EVENT, onInspect);
+  }, []);
+
+  /**
+   * Where an arriving token lands.
+   *
+   * It scrolls to the top of the *section*, not to the row, and the difference
+   * is the whole fix: setting the query drops the list from 615 rows to one or
+   * two, the page loses several thousand pixels, and a `block: "center"` on
+   * the row then can't be honoured — the scroll clamps to the bottom of a
+   * now-short document and you arrive looking at the footer with no idea what
+   * happened. The section header is a fixed landmark, so every handoff lands
+   * in the same place, with the search box showing the name you clicked and
+   * the row right under it.
+   *
+   * `useLayoutEffect` because the filtered list has to be in the DOM before
+   * anything measures it, and the flash is left to CSS.
+   */
+  useLayoutEffect(() => {
+    const name = pending.current;
+    if (!name) return;
+    pending.current = null;
+
+    // The page owns the `<h2>` above this component, so aim one level up when
+    // there is a level to aim at: landing on the heading rather than just
+    // under it is the difference between "the page moved" and "here is the
+    // token you clicked". Falls back to this section wherever it has no
+    // wrapper of its own.
+    const landing = sectionRef.current?.parentElement ?? sectionRef.current;
+    landing?.scrollIntoView({
+      block: "start",
+      behavior: reducedMotion ? "auto" : "smooth",
+    });
+  }, [arrived, reducedMotion]);
+
+  /** The flash is a one-shot: clear it so re-clicking the same token re-fires. */
+  useEffect(() => {
+    if (!arrived) return;
+    const timer = window.setTimeout(() => setArrived(null), 1400);
+    return () => window.clearTimeout(timer);
+  }, [arrived]);
+
+  const onFilterChange = useCallback((value: string) => {
+    setQuery(value);
+    setArrived(null);
+  }, []);
+
   const rows = useMemo(() => {
     const needle = query.trim().toLowerCase();
     return TOKEN_NAMES.filter((name) => {
       const node = NODES[name];
       if (layer !== "all" && node.layer !== layer) return false;
       if (!needle) return true;
-      return name.includes(needle) || (node.group ?? "").includes(needle);
+      // `family` as well as `group`: typing `button` should reach the shared
+      // base and all three variants, because they are one component. Without
+      // it that only worked by accident, because the names share a prefix.
+      return (
+        name.includes(needle) ||
+        (node.group ?? "").includes(needle) ||
+        (node.family ?? "").includes(needle)
+      );
     });
   }, [query, layer]);
 
@@ -80,7 +165,8 @@ export default function TokenInspector() {
 
   return (
     <section
-      className="flex w-full flex-col gap-stack-md"
+      ref={sectionRef}
+      className="flex w-full scroll-mt-24 flex-col gap-stack-md"
       aria-label="Token inspector"
     >
       <div className="flex flex-wrap items-center gap-inline-sm">
@@ -91,7 +177,7 @@ export default function TokenInspector() {
           <input
             type="search"
             value={query}
-            onChange={(event) => setQuery(event.target.value)}
+            onChange={(event) => onFilterChange(event.target.value)}
             placeholder="surface, button, radius…"
             className="min-h-[var(--cmp-input-min-height)] rounded-control border border-border-default bg-surface-raised px-control-pad-x text-body2 text-content-primary placeholder:text-content-muted"
           />
@@ -122,6 +208,11 @@ export default function TokenInspector() {
         </div>
       </div>
 
+      {/* The jump is visual; this is the same arrival, announced. */}
+      <p aria-live="polite" className="sr-only">
+        {arrived ? `--${arrived} opened in the token inspector` : ""}
+      </p>
+
       <p className="text-caption text-content-muted">
         {rows.length} of {TOKEN_NAMES.length} tokens · values read from the live
         cascade, chains from the authored JSON
@@ -135,7 +226,12 @@ export default function TokenInspector() {
           const chain = isOpen ? chainFor(name, axes) : [];
 
           return (
-            <li key={name} className="py-stack-sm">
+            <li
+              key={name}
+              id={`token-row-${name}`}
+              data-arrived={arrived === name ? "true" : undefined}
+              className="token-row py-stack-sm scroll-mt-24"
+            >
               <button
                 type="button"
                 onClick={() => setExpanded(isOpen ? null : name)}
