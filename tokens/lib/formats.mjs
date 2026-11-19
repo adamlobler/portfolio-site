@@ -191,7 +191,22 @@ export const jsonGraph = ({ dictionary, options }) => {
     const node = (nodes[name] ??= {
       layer: root.layer,
       type: token.$type ?? null,
+      /**
+       * `group` is the whole path tail joined up — `button-primary` — which is
+       * the name a reader wants on a swatch. `family` is the first segment of
+       * that tail on its own: `cmp.button.primary.bg` and `cmp.button.radius`
+       * are both `button`.
+       *
+       * Both are emitted because neither can be recovered from the other. A
+       * reader cannot split `group` back apart — `theme-panel-option` would
+       * come out as `theme`, and `theme-panel` is one path segment — and
+       * `family` alone loses which variant a token belongs to. A component
+       * with variants is one component in the source (one file, one subtree,
+       * a shared base plus per-variant skins), and this is what carries that
+       * fact out of the build.
+       */
       group: token.path.slice(1 + root.axisDepth, -1).join("-") || null,
+      family: token.path[1 + root.axisDepth] ?? null,
       tailwind:
         root.layer === "semantic" ? tailwindVarFor(semanticKey(name)) : null,
       varies: [],

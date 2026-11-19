@@ -8,6 +8,7 @@
       "layer": "component",
       "type": "color",
       "group": "band",
+      "family": "band",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -18,6 +19,7 @@
       "layer": "component",
       "type": "color",
       "group": "band",
+      "family": "band",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -28,6 +30,7 @@
       "layer": "component",
       "type": "color",
       "group": "band",
+      "family": "band",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -38,6 +41,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "band",
+      "family": "band",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -48,6 +52,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "band",
+      "family": "band",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -58,6 +63,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "band",
+      "family": "band",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -68,6 +74,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "band",
+      "family": "band",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -78,6 +85,7 @@
       "layer": "component",
       "type": "strokeStyle",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -88,6 +96,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -98,6 +107,7 @@
       "layer": "component",
       "type": "duration",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -108,6 +118,7 @@
       "layer": "component",
       "type": "cubicBezier",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -118,6 +129,7 @@
       "layer": "component",
       "type": "fontFamily",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -128,6 +140,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -138,6 +151,7 @@
       "layer": "component",
       "type": "fontWeight",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -148,6 +162,7 @@
       "layer": "component",
       "type": "number",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -158,6 +173,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -168,6 +184,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-on-brand",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -178,6 +195,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-on-brand",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -188,6 +206,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-on-brand",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -198,6 +217,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-on-brand",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -208,6 +228,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-on-brand",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -218,6 +239,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "button-on-brand",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -228,6 +250,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "button-on-brand",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -238,6 +261,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -248,6 +272,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -258,6 +283,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-primary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -268,6 +294,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-primary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -278,6 +305,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-primary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -288,6 +316,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-primary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -298,6 +327,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-primary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -308,6 +338,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "button-primary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -318,6 +349,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "button-primary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -328,6 +360,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -338,6 +371,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-secondary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -348,6 +382,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-secondary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -358,6 +393,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-secondary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -368,6 +404,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-secondary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -378,6 +415,7 @@
       "layer": "component",
       "type": "color",
       "group": "button-secondary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -388,6 +426,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "button-secondary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -398,6 +437,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "button-secondary",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -408,6 +448,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "button",
+      "family": "button",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -418,6 +459,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -428,6 +470,7 @@
       "layer": "component",
       "type": "color",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -438,6 +481,7 @@
       "layer": "component",
       "type": "color",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -448,6 +492,7 @@
       "layer": "component",
       "type": "color",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -458,6 +503,7 @@
       "layer": "component",
       "type": "strokeStyle",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -468,6 +514,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -478,6 +525,7 @@
       "layer": "component",
       "type": "duration",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -488,6 +536,7 @@
       "layer": "component",
       "type": "cubicBezier",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -498,6 +547,7 @@
       "layer": "component",
       "type": "color",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -508,6 +558,7 @@
       "layer": "component",
       "type": "color",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -518,6 +569,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -528,6 +580,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -538,6 +591,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -548,6 +602,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -558,6 +613,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "card",
+      "family": "card",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -568,6 +624,7 @@
       "layer": "component",
       "type": "color",
       "group": "focus",
+      "family": "focus",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -578,6 +635,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "focus",
+      "family": "focus",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -588,6 +646,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "focus",
+      "family": "focus",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -598,6 +657,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "focus",
+      "family": "focus",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -608,6 +668,7 @@
       "layer": "component",
       "type": "color",
       "group": "heading",
+      "family": "heading",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -618,6 +679,7 @@
       "layer": "component",
       "type": "fontFamily",
       "group": "heading",
+      "family": "heading",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -628,6 +690,7 @@
       "layer": "component",
       "type": "fontWeight",
       "group": "heading",
+      "family": "heading",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -638,6 +701,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "heading",
+      "family": "heading",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -648,6 +712,7 @@
       "layer": "component",
       "type": "color",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -658,6 +723,7 @@
       "layer": "component",
       "type": "color",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -668,6 +734,7 @@
       "layer": "component",
       "type": "duration",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -678,6 +745,7 @@
       "layer": "component",
       "type": "cubicBezier",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -688,6 +756,7 @@
       "layer": "component",
       "type": "color",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -698,6 +767,7 @@
       "layer": "component",
       "type": "color",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -708,6 +778,7 @@
       "layer": "component",
       "type": "fontFamily",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -718,6 +789,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -728,6 +800,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -738,6 +811,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -748,6 +822,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -758,6 +833,7 @@
       "layer": "component",
       "type": "number",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -768,6 +844,7 @@
       "layer": "component",
       "type": "fontWeight",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -778,6 +855,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -788,6 +866,7 @@
       "layer": "component",
       "type": "color",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -798,6 +877,7 @@
       "layer": "component",
       "type": "color",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -808,6 +888,7 @@
       "layer": "component",
       "type": "color",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -818,6 +899,7 @@
       "layer": "component",
       "type": "color",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -828,6 +910,7 @@
       "layer": "component",
       "type": "color",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -838,6 +921,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -848,6 +932,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -858,6 +943,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -868,6 +954,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "hero",
+      "family": "hero",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -878,6 +965,7 @@
       "layer": "component",
       "type": "color",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -888,6 +976,7 @@
       "layer": "component",
       "type": "color",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -898,6 +987,7 @@
       "layer": "component",
       "type": "color",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -908,6 +998,7 @@
       "layer": "component",
       "type": "color",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -918,6 +1009,7 @@
       "layer": "component",
       "type": "strokeStyle",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -928,6 +1020,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -938,6 +1031,7 @@
       "layer": "component",
       "type": "color",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -948,6 +1042,7 @@
       "layer": "component",
       "type": "fontFamily",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -958,6 +1053,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -968,6 +1064,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -978,6 +1075,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -988,6 +1086,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -998,6 +1097,7 @@
       "layer": "component",
       "type": "color",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1008,6 +1108,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1018,6 +1119,7 @@
       "layer": "component",
       "type": "color",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1028,6 +1130,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "input",
+      "family": "input",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1038,6 +1141,7 @@
       "layer": "component",
       "type": "duration",
       "group": "link",
+      "family": "link",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1048,6 +1152,7 @@
       "layer": "component",
       "type": "color",
       "group": "link",
+      "family": "link",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1058,6 +1163,7 @@
       "layer": "component",
       "type": "color",
       "group": "link",
+      "family": "link",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1068,6 +1174,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1078,6 +1185,7 @@
       "layer": "component",
       "type": "color",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1088,6 +1196,7 @@
       "layer": "component",
       "type": "color",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1098,6 +1207,7 @@
       "layer": "component",
       "type": "strokeStyle",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1108,6 +1218,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1118,6 +1229,7 @@
       "layer": "component",
       "type": "duration",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1128,6 +1240,7 @@
       "layer": "component",
       "type": "cubicBezier",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1138,6 +1251,7 @@
       "layer": "component",
       "type": "color",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1148,6 +1262,7 @@
       "layer": "component",
       "type": "color",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1158,6 +1273,7 @@
       "layer": "component",
       "type": "color",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1168,6 +1284,7 @@
       "layer": "component",
       "type": "fontFamily",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1178,6 +1295,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1188,6 +1306,7 @@
       "layer": "component",
       "type": "fontWeight",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1198,6 +1317,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1208,6 +1328,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1218,6 +1339,7 @@
       "layer": "component",
       "type": "color",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1228,6 +1350,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1238,6 +1361,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1248,6 +1372,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "nav",
+      "family": "nav",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1258,6 +1383,7 @@
       "layer": "component",
       "type": "color",
       "group": "page",
+      "family": "page",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1268,6 +1394,7 @@
       "layer": "component",
       "type": "color",
       "group": "page",
+      "family": "page",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1278,6 +1405,7 @@
       "layer": "component",
       "type": "fontFamily",
       "group": "page",
+      "family": "page",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1288,6 +1416,7 @@
       "layer": "component",
       "type": "fontWeight",
       "group": "page",
+      "family": "page",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1298,6 +1427,7 @@
       "layer": "component",
       "type": "color",
       "group": "page",
+      "family": "page",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1308,6 +1438,7 @@
       "layer": "component",
       "type": "color",
       "group": "page",
+      "family": "page",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1318,6 +1449,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "page",
+      "family": "page",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1328,6 +1460,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "portrait",
+      "family": "portrait",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1338,6 +1471,7 @@
       "layer": "component",
       "type": "color",
       "group": "portrait",
+      "family": "portrait",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1348,6 +1482,7 @@
       "layer": "component",
       "type": "color",
       "group": "portrait",
+      "family": "portrait",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1358,6 +1493,7 @@
       "layer": "component",
       "type": "color",
       "group": "portrait",
+      "family": "portrait",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1368,6 +1504,7 @@
       "layer": "component",
       "type": "strokeStyle",
       "group": "portrait",
+      "family": "portrait",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1378,6 +1515,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "portrait",
+      "family": "portrait",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1388,6 +1526,7 @@
       "layer": "component",
       "type": "duration",
       "group": "portrait",
+      "family": "portrait",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1398,6 +1537,7 @@
       "layer": "component",
       "type": "cubicBezier",
       "group": "portrait",
+      "family": "portrait",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1408,6 +1548,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "portrait",
+      "family": "portrait",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1418,6 +1559,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "portrait",
+      "family": "portrait",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1428,6 +1570,7 @@
       "layer": "component",
       "type": "number",
       "group": "prose",
+      "family": "prose",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1438,6 +1581,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "prose",
+      "family": "prose",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1448,6 +1592,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "prose",
+      "family": "prose",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1458,6 +1603,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "prose",
+      "family": "prose",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1468,6 +1614,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "prose",
+      "family": "prose",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1478,6 +1625,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "prose",
+      "family": "prose",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1488,6 +1636,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "prose",
+      "family": "prose",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1498,6 +1647,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "prose",
+      "family": "prose",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1508,6 +1658,7 @@
       "layer": "component",
       "type": "fontFamily",
       "group": "prose",
+      "family": "prose",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1518,6 +1669,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "prose",
+      "family": "prose",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1528,6 +1680,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "section",
+      "family": "section",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1538,6 +1691,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "section",
+      "family": "section",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1548,6 +1702,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "section",
+      "family": "section",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1558,6 +1713,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "section",
+      "family": "section",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1568,6 +1724,7 @@
       "layer": "component",
       "type": "color",
       "group": "social",
+      "family": "social",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1578,6 +1735,7 @@
       "layer": "component",
       "type": "duration",
       "group": "social",
+      "family": "social",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1588,6 +1746,7 @@
       "layer": "component",
       "type": "cubicBezier",
       "group": "social",
+      "family": "social",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1598,6 +1757,7 @@
       "layer": "component",
       "type": "color",
       "group": "social",
+      "family": "social",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1608,6 +1768,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "social",
+      "family": "social",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1618,6 +1779,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "social",
+      "family": "social",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1628,6 +1790,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "social",
+      "family": "social",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1638,6 +1801,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "social",
+      "family": "social",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1648,6 +1812,7 @@
       "layer": "component",
       "type": "strokeStyle",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1658,6 +1823,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1668,6 +1834,7 @@
       "layer": "component",
       "type": "fontFamily",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1678,6 +1845,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1688,6 +1856,7 @@
       "layer": "component",
       "type": "fontWeight",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1698,6 +1867,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1708,6 +1878,7 @@
       "layer": "component",
       "type": "number",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1718,6 +1889,7 @@
       "layer": "component",
       "type": "color",
       "group": "tag-outline",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1728,6 +1900,7 @@
       "layer": "component",
       "type": "color",
       "group": "tag-outline",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1738,6 +1911,7 @@
       "layer": "component",
       "type": "color",
       "group": "tag-outline",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1748,6 +1922,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1758,6 +1933,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1768,6 +1944,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1778,6 +1955,7 @@
       "layer": "component",
       "type": "color",
       "group": "tag-solid",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1788,6 +1966,7 @@
       "layer": "component",
       "type": "color",
       "group": "tag-solid",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1798,6 +1977,7 @@
       "layer": "component",
       "type": "color",
       "group": "tag-solid",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1808,6 +1988,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "tag",
+      "family": "tag",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1818,6 +1999,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1828,6 +2010,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1838,6 +2021,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1848,6 +2032,7 @@
       "layer": "component",
       "type": "strokeStyle",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1858,6 +2043,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1868,6 +2054,7 @@
       "layer": "component",
       "type": "number",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1878,6 +2065,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1888,6 +2076,7 @@
       "layer": "component",
       "type": "duration",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1898,6 +2087,7 @@
       "layer": "component",
       "type": "cubicBezier",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1908,6 +2098,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1918,6 +2109,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1928,6 +2120,7 @@
       "layer": "component",
       "type": "fontFamily",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1938,6 +2131,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1948,6 +2142,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1958,6 +2153,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1968,6 +2164,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1978,6 +2175,7 @@
       "layer": "component",
       "type": "fontWeight",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1988,6 +2186,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -1998,6 +2197,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2008,6 +2208,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2018,6 +2219,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2028,6 +2230,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2038,6 +2241,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2048,6 +2252,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2058,6 +2263,7 @@
       "layer": "component",
       "type": "strokeStyle",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2068,6 +2274,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2078,6 +2285,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2088,6 +2296,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2098,6 +2307,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2108,6 +2318,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2118,6 +2329,7 @@
       "layer": "component",
       "type": "fontWeight",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2128,6 +2340,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2138,6 +2351,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2148,6 +2362,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2158,6 +2373,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel-option",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2168,6 +2384,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2178,6 +2395,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2188,6 +2406,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2198,6 +2417,7 @@
       "layer": "component",
       "type": "color",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2208,6 +2428,7 @@
       "layer": "component",
       "type": "shadow",
       "group": "theme-panel",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2218,6 +2439,7 @@
       "layer": "component",
       "type": "dimension",
       "group": "theme-panel-swatch",
+      "family": "theme-panel",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2228,6 +2450,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "blur",
+      "family": "blur",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2238,6 +2461,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "blur",
+      "family": "blur",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2248,6 +2472,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "blur",
+      "family": "blur",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2258,6 +2483,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "blur",
+      "family": "blur",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2268,6 +2494,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "blur",
+      "family": "blur",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2278,6 +2505,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2288,6 +2516,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2298,6 +2527,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2308,6 +2538,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2318,6 +2549,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2328,6 +2560,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2338,6 +2571,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2348,6 +2582,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2358,6 +2593,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2368,6 +2604,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2378,6 +2615,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2388,6 +2626,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2398,6 +2637,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2408,6 +2648,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2418,6 +2659,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2428,6 +2670,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2438,6 +2681,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2448,6 +2692,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-alpha",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2458,6 +2703,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2468,6 +2714,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2478,6 +2725,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2488,6 +2736,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2498,6 +2747,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2508,6 +2758,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2518,6 +2769,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2528,6 +2780,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2538,6 +2791,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2548,6 +2802,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2558,6 +2813,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-amber",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2568,6 +2824,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2578,6 +2835,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2588,6 +2846,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2598,6 +2857,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2608,6 +2868,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2618,6 +2879,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2628,6 +2890,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2638,6 +2901,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2648,6 +2912,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2658,6 +2923,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2668,6 +2934,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-azure",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2678,6 +2945,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2688,6 +2956,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2698,6 +2967,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2708,6 +2978,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2718,6 +2989,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2728,6 +3000,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2738,6 +3011,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2748,6 +3022,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2758,6 +3033,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2768,6 +3044,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2778,6 +3055,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2788,6 +3066,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-carbon",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2798,6 +3077,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2808,6 +3088,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2818,6 +3099,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2828,6 +3110,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2838,6 +3121,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2848,6 +3132,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2858,6 +3143,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2868,6 +3154,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2878,6 +3165,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2888,6 +3176,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2898,6 +3187,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-electric",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2908,6 +3198,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2918,6 +3209,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2928,6 +3220,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2938,6 +3231,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2948,6 +3242,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2958,6 +3253,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2968,6 +3264,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2978,6 +3275,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2988,6 +3286,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -2998,6 +3297,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3008,6 +3308,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-ink",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3018,6 +3319,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3028,6 +3330,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3038,6 +3341,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3048,6 +3352,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3058,6 +3363,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3068,6 +3374,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3078,6 +3385,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3088,6 +3396,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3098,6 +3407,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3108,6 +3418,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3118,6 +3429,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-neutral",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3128,6 +3440,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3138,6 +3451,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3148,6 +3462,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3158,6 +3473,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3168,6 +3484,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3178,6 +3495,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3188,6 +3506,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3198,6 +3517,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3208,6 +3528,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3218,6 +3539,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3228,6 +3550,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-phosphor",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3238,6 +3561,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3248,6 +3572,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3258,6 +3583,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3268,6 +3594,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3278,6 +3605,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3288,6 +3616,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3298,6 +3627,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3308,6 +3638,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3318,6 +3649,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3328,6 +3660,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3338,6 +3671,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-steel",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3348,6 +3682,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3358,6 +3693,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3368,6 +3704,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3378,6 +3715,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3388,6 +3726,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3398,6 +3737,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3408,6 +3748,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3418,6 +3759,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3428,6 +3770,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3438,6 +3781,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3448,6 +3792,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-stone",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3458,6 +3803,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3468,6 +3814,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3478,6 +3825,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3488,6 +3836,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3498,6 +3847,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3508,6 +3858,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3518,6 +3869,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3528,6 +3880,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3538,6 +3891,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3548,6 +3902,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3558,6 +3913,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3568,6 +3924,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color-violet",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3578,6 +3935,7 @@
       "layer": "primitive",
       "type": "color",
       "group": "color",
+      "family": "color",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3588,6 +3946,7 @@
       "layer": "primitive",
       "type": "duration",
       "group": "duration",
+      "family": "duration",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3598,6 +3957,7 @@
       "layer": "primitive",
       "type": "duration",
       "group": "duration",
+      "family": "duration",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3608,6 +3968,7 @@
       "layer": "primitive",
       "type": "duration",
       "group": "duration",
+      "family": "duration",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3618,6 +3979,7 @@
       "layer": "primitive",
       "type": "duration",
       "group": "duration",
+      "family": "duration",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3628,6 +3990,7 @@
       "layer": "primitive",
       "type": "duration",
       "group": "duration",
+      "family": "duration",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3638,6 +4001,7 @@
       "layer": "primitive",
       "type": "cubicBezier",
       "group": "easing",
+      "family": "easing",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3648,6 +4012,7 @@
       "layer": "primitive",
       "type": "cubicBezier",
       "group": "easing",
+      "family": "easing",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3658,6 +4023,7 @@
       "layer": "primitive",
       "type": "cubicBezier",
       "group": "easing",
+      "family": "easing",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3668,6 +4034,7 @@
       "layer": "primitive",
       "type": "cubicBezier",
       "group": "easing",
+      "family": "easing",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3678,6 +4045,7 @@
       "layer": "primitive",
       "type": "fontFamily",
       "group": "font-family",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3688,6 +4056,7 @@
       "layer": "primitive",
       "type": "fontFamily",
       "group": "font-family",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3698,6 +4067,7 @@
       "layer": "primitive",
       "type": "fontFamily",
       "group": "font-family",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3708,6 +4078,7 @@
       "layer": "primitive",
       "type": "number",
       "group": "font-leading",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3718,6 +4089,7 @@
       "layer": "primitive",
       "type": "number",
       "group": "font-leading",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3728,6 +4100,7 @@
       "layer": "primitive",
       "type": "number",
       "group": "font-leading",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3738,6 +4111,7 @@
       "layer": "primitive",
       "type": "number",
       "group": "font-leading",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3748,6 +4122,7 @@
       "layer": "primitive",
       "type": "number",
       "group": "font-leading",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3758,6 +4133,7 @@
       "layer": "primitive",
       "type": "number",
       "group": "font-leading",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3768,6 +4144,7 @@
       "layer": "primitive",
       "type": "number",
       "group": "font-leading",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3778,6 +4155,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3788,6 +4166,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3798,6 +4177,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3808,6 +4188,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3818,6 +4199,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3828,6 +4210,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3838,6 +4221,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3848,6 +4232,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3858,6 +4243,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3868,6 +4254,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3878,6 +4265,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3888,6 +4276,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3898,6 +4287,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3908,6 +4298,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3918,6 +4309,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3928,6 +4320,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3938,6 +4331,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3948,6 +4342,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3958,6 +4353,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3968,6 +4364,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3978,6 +4375,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3988,6 +4386,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -3998,6 +4397,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4008,6 +4408,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4018,6 +4419,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4028,6 +4430,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4038,6 +4441,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-size",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4048,6 +4452,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-tracking",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4058,6 +4463,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-tracking",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4068,6 +4474,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-tracking",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4078,6 +4485,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-tracking",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4088,6 +4496,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-tracking",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4098,6 +4507,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "font-tracking",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4108,6 +4518,7 @@
       "layer": "primitive",
       "type": "fontWeight",
       "group": "font-weight",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4118,6 +4529,7 @@
       "layer": "primitive",
       "type": "fontWeight",
       "group": "font-weight",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4128,6 +4540,7 @@
       "layer": "primitive",
       "type": "fontWeight",
       "group": "font-weight",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4138,6 +4551,7 @@
       "layer": "primitive",
       "type": "fontWeight",
       "group": "font-weight",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4148,6 +4562,7 @@
       "layer": "primitive",
       "type": "fontWeight",
       "group": "font-weight",
+      "family": "font",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4158,6 +4573,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4168,6 +4584,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4178,6 +4595,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4188,6 +4606,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4198,6 +4617,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4208,6 +4628,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4218,6 +4639,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4228,6 +4650,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4238,6 +4661,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4248,6 +4672,7 @@
       "layer": "primitive",
       "type": "number",
       "group": "scale",
+      "family": "scale",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4258,6 +4683,7 @@
       "layer": "primitive",
       "type": "number",
       "group": "scale",
+      "family": "scale",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4268,6 +4694,7 @@
       "layer": "primitive",
       "type": "number",
       "group": "scale",
+      "family": "scale",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4278,6 +4705,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4288,6 +4716,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4298,6 +4727,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4308,6 +4738,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4318,6 +4749,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4328,6 +4760,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4338,6 +4771,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4348,6 +4782,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4358,6 +4793,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4368,6 +4804,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4378,6 +4815,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4388,6 +4826,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4398,6 +4837,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4408,6 +4848,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4418,6 +4859,7 @@
       "layer": "primitive",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4428,6 +4870,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "size",
+      "family": "size",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4438,6 +4881,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "size",
+      "family": "size",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4448,6 +4892,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "size",
+      "family": "size",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4458,6 +4903,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "size",
+      "family": "size",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4468,6 +4914,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "size",
+      "family": "size",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4478,6 +4925,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "size",
+      "family": "size",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4488,6 +4936,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4498,6 +4947,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4508,6 +4958,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4518,6 +4969,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4528,6 +4980,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4538,6 +4991,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4548,6 +5002,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4558,6 +5013,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4568,6 +5024,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4578,6 +5035,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4588,6 +5046,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4598,6 +5057,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4608,6 +5068,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4618,6 +5079,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4628,6 +5090,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4638,6 +5101,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4648,6 +5112,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4658,6 +5123,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4668,6 +5134,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4678,6 +5145,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "stroke",
+      "family": "stroke",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4688,6 +5156,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "stroke",
+      "family": "stroke",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4698,6 +5167,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "stroke",
+      "family": "stroke",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4708,6 +5178,7 @@
       "layer": "primitive",
       "type": "strokeStyle",
       "group": "stroke-style",
+      "family": "stroke-style",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4718,6 +5189,7 @@
       "layer": "primitive",
       "type": "strokeStyle",
       "group": "stroke-style",
+      "family": "stroke-style",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4728,6 +5200,7 @@
       "layer": "primitive",
       "type": "strokeStyle",
       "group": "stroke-style",
+      "family": "stroke-style",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4738,6 +5211,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "stroke",
+      "family": "stroke",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4748,6 +5222,7 @@
       "layer": "primitive",
       "type": "dimension",
       "group": "stroke",
+      "family": "stroke",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -4758,6 +5233,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "accent",
+      "family": "accent",
       "tailwind": "--color-accent-default",
       "varies": [
         "theme",
@@ -4796,6 +5272,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "accent",
+      "family": "accent",
       "tailwind": "--color-accent-strong",
       "varies": [
         "theme",
@@ -4834,6 +5311,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "accent",
+      "family": "accent",
       "tailwind": "--color-accent-subtle",
       "varies": [
         "theme",
@@ -4862,6 +5340,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "accent",
+      "family": "accent",
       "tailwind": "--color-accent-vivid",
       "varies": [
         "theme",
@@ -4888,6 +5367,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "action",
+      "family": "action",
       "tailwind": "--color-action-primary",
       "varies": [
         "theme",
@@ -4926,6 +5406,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "action",
+      "family": "action",
       "tailwind": "--color-action-primary-active",
       "varies": [
         "theme",
@@ -4964,6 +5445,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "action",
+      "family": "action",
       "tailwind": "--color-action-primary-content",
       "varies": [
         "theme",
@@ -4991,6 +5473,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "action",
+      "family": "action",
       "tailwind": "--color-action-primary-hover",
       "varies": [
         "theme",
@@ -5029,6 +5512,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "action",
+      "family": "action",
       "tailwind": "--color-action-secondary",
       "varies": [
         "theme",
@@ -5065,6 +5549,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "action",
+      "family": "action",
       "tailwind": "--color-action-secondary-active",
       "varies": [
         "theme",
@@ -5094,6 +5579,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "action",
+      "family": "action",
       "tailwind": "--color-action-secondary-content",
       "varies": [
         "theme",
@@ -5130,6 +5616,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "action",
+      "family": "action",
       "tailwind": "--color-action-secondary-hover",
       "varies": [
         "theme",
@@ -5159,6 +5646,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "block",
+      "family": "block",
       "tailwind": "--spacing-block-nav-height",
       "varies": [
         "density"
@@ -5174,6 +5662,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "block",
+      "family": "block",
       "tailwind": "--spacing-block-pad",
       "varies": [
         "density"
@@ -5189,6 +5678,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "border",
+      "family": "border",
       "tailwind": "--color-border-default",
       "varies": [
         "theme",
@@ -5225,6 +5715,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "border",
+      "family": "border",
       "tailwind": "--color-border-strong",
       "varies": [
         "theme",
@@ -5261,6 +5752,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "border",
+      "family": "border",
       "tailwind": "--color-border-subtle",
       "varies": [
         "theme",
@@ -5299,6 +5791,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "content",
+      "family": "content",
       "tailwind": "--color-content-inverse",
       "varies": [
         "theme",
@@ -5325,6 +5818,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "content",
+      "family": "content",
       "tailwind": "--color-content-muted",
       "varies": [
         "theme",
@@ -5363,6 +5857,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "content",
+      "family": "content",
       "tailwind": "--color-content-on-brand",
       "varies": [
         "theme",
@@ -5391,6 +5886,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "content",
+      "family": "content",
       "tailwind": "--color-content-primary",
       "varies": [
         "theme",
@@ -5421,6 +5917,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "content",
+      "family": "content",
       "tailwind": "--color-content-secondary",
       "varies": [
         "theme",
@@ -5459,6 +5956,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "control",
+      "family": "control",
       "tailwind": "--spacing-control-height-lg",
       "varies": [
         "density"
@@ -5474,6 +5972,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "control",
+      "family": "control",
       "tailwind": "--spacing-control-height-md",
       "varies": [
         "density"
@@ -5489,6 +5988,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "control",
+      "family": "control",
       "tailwind": "--spacing-control-height-sm",
       "varies": [
         "density"
@@ -5504,6 +6004,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "control",
+      "family": "control",
       "tailwind": "--spacing-control-pad-x",
       "varies": [
         "density"
@@ -5519,6 +6020,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "control",
+      "family": "control",
       "tailwind": "--spacing-control-pad-y",
       "varies": [
         "density"
@@ -5534,6 +6036,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "display",
+      "family": "display",
       "tailwind": null,
       "varies": [
         "density"
@@ -5549,6 +6052,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "display",
+      "family": "display",
       "tailwind": null,
       "varies": [
         "density"
@@ -5564,6 +6068,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "display",
+      "family": "display",
       "tailwind": null,
       "varies": [
         "density"
@@ -5579,6 +6084,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "display",
+      "family": "display",
       "tailwind": null,
       "varies": [
         "density"
@@ -5594,6 +6100,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "display",
+      "family": "display",
       "tailwind": null,
       "varies": [
         "density"
@@ -5609,6 +6116,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "focus",
+      "family": "focus",
       "tailwind": "--color-focus-ring",
       "varies": [
         "theme",
@@ -5647,6 +6155,7 @@
       "layer": "semantic",
       "type": "fontFamily",
       "group": "font",
+      "family": "font",
       "tailwind": "--font-body",
       "varies": [
         "theme"
@@ -5665,6 +6174,7 @@
       "layer": "semantic",
       "type": "fontFamily",
       "group": "font",
+      "family": "font",
       "tailwind": "--font-display",
       "varies": [
         "theme"
@@ -5683,6 +6193,7 @@
       "layer": "semantic",
       "type": "fontFamily",
       "group": "font",
+      "family": "font",
       "tailwind": "--font-mono",
       "varies": [
         "theme"
@@ -5701,6 +6212,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "material",
+      "family": "material",
       "tailwind": "--blur-surface",
       "varies": [
         "theme"
@@ -5719,6 +6231,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "measure",
+      "family": "measure",
       "tailwind": "--container-page",
       "varies": [],
       "values": {
@@ -5729,6 +6242,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "measure",
+      "family": "measure",
       "tailwind": "--container-prose",
       "varies": [],
       "values": {
@@ -5739,6 +6253,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "measure",
+      "family": "measure",
       "tailwind": "--container-wide",
       "varies": [],
       "values": {
@@ -5749,6 +6264,7 @@
       "layer": "semantic",
       "type": "duration",
       "group": "motion",
+      "family": "motion",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -5759,6 +6275,7 @@
       "layer": "semantic",
       "type": "duration",
       "group": "motion",
+      "family": "motion",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -5769,6 +6286,7 @@
       "layer": "semantic",
       "type": "duration",
       "group": "motion",
+      "family": "motion",
       "tailwind": null,
       "varies": [],
       "values": {
@@ -5779,6 +6297,7 @@
       "layer": "semantic",
       "type": "cubicBezier",
       "group": "motion",
+      "family": "motion",
       "tailwind": "--ease-entrance",
       "varies": [],
       "values": {
@@ -5789,6 +6308,7 @@
       "layer": "semantic",
       "type": "cubicBezier",
       "group": "motion",
+      "family": "motion",
       "tailwind": "--ease-exit",
       "varies": [],
       "values": {
@@ -5799,6 +6319,7 @@
       "layer": "semantic",
       "type": "cubicBezier",
       "group": "motion",
+      "family": "motion",
       "tailwind": "--ease-standard",
       "varies": [],
       "values": {
@@ -5809,6 +6330,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": "--radius-card",
       "varies": [
         "theme"
@@ -5827,6 +6349,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": "--radius-control",
       "varies": [
         "theme"
@@ -5845,6 +6368,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "radius",
+      "family": "radius",
       "tailwind": "--radius-pill",
       "varies": [
         "theme"
@@ -5863,6 +6387,7 @@
       "layer": "semantic",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": "--shadow-flat",
       "varies": [
         "theme"
@@ -5881,6 +6406,7 @@
       "layer": "semantic",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": "--shadow-focus",
       "varies": [
         "theme"
@@ -5899,6 +6425,7 @@
       "layer": "semantic",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": "--shadow-overlay",
       "varies": [
         "theme"
@@ -5917,6 +6444,7 @@
       "layer": "semantic",
       "type": "shadow",
       "group": "shadow",
+      "family": "shadow",
       "tailwind": "--shadow-raised",
       "varies": [
         "theme"
@@ -5935,6 +6463,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": "--spacing-gutter",
       "varies": [
         "density"
@@ -5950,6 +6479,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": "--spacing-inline-md",
       "varies": [
         "density"
@@ -5965,6 +6495,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": "--spacing-inline-sm",
       "varies": [
         "density"
@@ -5980,6 +6511,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": "--spacing-inline-xs",
       "varies": [
         "density"
@@ -5995,6 +6527,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": "--spacing-section",
       "varies": [
         "density"
@@ -6010,6 +6543,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": "--spacing-stack-lg",
       "varies": [
         "density"
@@ -6025,6 +6559,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": "--spacing-stack-md",
       "varies": [
         "density"
@@ -6040,6 +6575,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": "--spacing-stack-sm",
       "varies": [
         "density"
@@ -6055,6 +6591,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": "--spacing-stack-xl",
       "varies": [
         "density"
@@ -6070,6 +6607,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "space",
+      "family": "space",
       "tailwind": "--spacing-stack-xs",
       "varies": [
         "density"
@@ -6085,6 +6623,7 @@
       "layer": "semantic",
       "type": "strokeStyle",
       "group": "stroke",
+      "family": "stroke",
       "tailwind": null,
       "varies": [
         "theme"
@@ -6103,6 +6642,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "stroke",
+      "family": "stroke",
       "tailwind": null,
       "varies": [
         "theme"
@@ -6121,6 +6661,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "stroke",
+      "family": "stroke",
       "tailwind": null,
       "varies": [
         "theme"
@@ -6139,6 +6680,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "surface",
+      "family": "surface",
       "tailwind": "--color-surface-base",
       "varies": [
         "theme",
@@ -6172,6 +6714,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "surface",
+      "family": "surface",
       "tailwind": "--color-surface-brand",
       "varies": [
         "theme",
@@ -6207,6 +6750,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "surface",
+      "family": "surface",
       "tailwind": "--color-surface-brand-accent",
       "varies": [
         "theme",
@@ -6242,6 +6786,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "surface",
+      "family": "surface",
       "tailwind": "--color-surface-inverse",
       "varies": [
         "theme",
@@ -6268,6 +6813,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "surface",
+      "family": "surface",
       "tailwind": "--color-surface-overlay",
       "varies": [
         "theme",
@@ -6296,6 +6842,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "surface",
+      "family": "surface",
       "tailwind": "--color-surface-raised",
       "varies": [
         "theme",
@@ -6332,6 +6879,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "surface",
+      "family": "surface",
       "tailwind": "--color-surface-showcase",
       "varies": [
         "theme",
@@ -6358,6 +6906,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "surface",
+      "family": "surface",
       "tailwind": "--color-surface-showcase-accent",
       "varies": [
         "theme",
@@ -6384,6 +6933,7 @@
       "layer": "semantic",
       "type": "color",
       "group": "surface",
+      "family": "surface",
       "tailwind": "--color-surface-sunken",
       "varies": [
         "theme",
@@ -6412,6 +6962,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-body1",
+      "family": "text",
       "tailwind": "--text-body1--line-height",
       "varies": [],
       "values": {
@@ -6422,6 +6973,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-body1",
+      "family": "text",
       "tailwind": "--text-body1",
       "varies": [
         "density"
@@ -6437,6 +6989,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-body1",
+      "family": "text",
       "tailwind": "--text-body1--letter-spacing",
       "varies": [],
       "values": {
@@ -6447,6 +7000,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-body1",
+      "family": "text",
       "tailwind": "--text-body1--font-weight",
       "varies": [],
       "values": {
@@ -6457,6 +7011,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-body2",
+      "family": "text",
       "tailwind": "--text-body2--line-height",
       "varies": [],
       "values": {
@@ -6467,6 +7022,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-body2",
+      "family": "text",
       "tailwind": "--text-body2",
       "varies": [
         "density"
@@ -6482,6 +7038,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-body2",
+      "family": "text",
       "tailwind": "--text-body2--letter-spacing",
       "varies": [],
       "values": {
@@ -6492,6 +7049,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-body2",
+      "family": "text",
       "tailwind": "--text-body2--font-weight",
       "varies": [],
       "values": {
@@ -6502,6 +7060,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-button",
+      "family": "text",
       "tailwind": "--text-button--line-height",
       "varies": [],
       "values": {
@@ -6512,6 +7071,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-button",
+      "family": "text",
       "tailwind": "--text-button",
       "varies": [
         "density"
@@ -6527,6 +7087,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-button",
+      "family": "text",
       "tailwind": "--text-button--letter-spacing",
       "varies": [],
       "values": {
@@ -6537,6 +7098,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-button",
+      "family": "text",
       "tailwind": "--text-button--font-weight",
       "varies": [],
       "values": {
@@ -6547,6 +7109,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-caption",
+      "family": "text",
       "tailwind": "--text-caption--line-height",
       "varies": [],
       "values": {
@@ -6557,6 +7120,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-caption",
+      "family": "text",
       "tailwind": "--text-caption",
       "varies": [
         "density"
@@ -6572,6 +7136,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-caption",
+      "family": "text",
       "tailwind": "--text-caption--letter-spacing",
       "varies": [],
       "values": {
@@ -6582,6 +7147,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-caption",
+      "family": "text",
       "tailwind": "--text-caption--font-weight",
       "varies": [],
       "values": {
@@ -6592,6 +7158,7 @@
       "layer": "semantic",
       "type": "fontFamily",
       "group": "text-h1",
+      "family": "text",
       "tailwind": "--text-h1--font-family",
       "varies": [],
       "values": {
@@ -6602,6 +7169,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-h1",
+      "family": "text",
       "tailwind": "--text-h1--line-height",
       "varies": [],
       "values": {
@@ -6612,6 +7180,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h1",
+      "family": "text",
       "tailwind": "--text-h1",
       "varies": [
         "density"
@@ -6627,6 +7196,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h1",
+      "family": "text",
       "tailwind": "--text-h1--letter-spacing",
       "varies": [],
       "values": {
@@ -6637,6 +7207,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-h1",
+      "family": "text",
       "tailwind": "--text-h1--font-weight",
       "varies": [],
       "values": {
@@ -6647,6 +7218,7 @@
       "layer": "semantic",
       "type": "fontFamily",
       "group": "text-h2",
+      "family": "text",
       "tailwind": "--text-h2--font-family",
       "varies": [],
       "values": {
@@ -6657,6 +7229,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-h2",
+      "family": "text",
       "tailwind": "--text-h2--line-height",
       "varies": [],
       "values": {
@@ -6667,6 +7240,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h2",
+      "family": "text",
       "tailwind": "--text-h2",
       "varies": [
         "density"
@@ -6682,6 +7256,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h2",
+      "family": "text",
       "tailwind": "--text-h2--letter-spacing",
       "varies": [],
       "values": {
@@ -6692,6 +7267,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-h2",
+      "family": "text",
       "tailwind": "--text-h2--font-weight",
       "varies": [],
       "values": {
@@ -6702,6 +7278,7 @@
       "layer": "semantic",
       "type": "fontFamily",
       "group": "text-h3",
+      "family": "text",
       "tailwind": "--text-h3--font-family",
       "varies": [],
       "values": {
@@ -6712,6 +7289,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-h3",
+      "family": "text",
       "tailwind": "--text-h3--line-height",
       "varies": [],
       "values": {
@@ -6722,6 +7300,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h3",
+      "family": "text",
       "tailwind": "--text-h3",
       "varies": [
         "density"
@@ -6737,6 +7316,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h3",
+      "family": "text",
       "tailwind": "--text-h3--letter-spacing",
       "varies": [],
       "values": {
@@ -6747,6 +7327,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-h3",
+      "family": "text",
       "tailwind": "--text-h3--font-weight",
       "varies": [],
       "values": {
@@ -6757,6 +7338,7 @@
       "layer": "semantic",
       "type": "fontFamily",
       "group": "text-h4",
+      "family": "text",
       "tailwind": "--text-h4--font-family",
       "varies": [],
       "values": {
@@ -6767,6 +7349,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-h4",
+      "family": "text",
       "tailwind": "--text-h4--line-height",
       "varies": [],
       "values": {
@@ -6777,6 +7360,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h4",
+      "family": "text",
       "tailwind": "--text-h4",
       "varies": [
         "density"
@@ -6792,6 +7376,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h4",
+      "family": "text",
       "tailwind": "--text-h4--letter-spacing",
       "varies": [],
       "values": {
@@ -6802,6 +7387,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-h4",
+      "family": "text",
       "tailwind": "--text-h4--font-weight",
       "varies": [],
       "values": {
@@ -6812,6 +7398,7 @@
       "layer": "semantic",
       "type": "fontFamily",
       "group": "text-h5",
+      "family": "text",
       "tailwind": "--text-h5--font-family",
       "varies": [],
       "values": {
@@ -6822,6 +7409,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-h5",
+      "family": "text",
       "tailwind": "--text-h5--line-height",
       "varies": [],
       "values": {
@@ -6832,6 +7420,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h5",
+      "family": "text",
       "tailwind": "--text-h5",
       "varies": [
         "density"
@@ -6847,6 +7436,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h5",
+      "family": "text",
       "tailwind": "--text-h5--letter-spacing",
       "varies": [],
       "values": {
@@ -6857,6 +7447,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-h5",
+      "family": "text",
       "tailwind": "--text-h5--font-weight",
       "varies": [],
       "values": {
@@ -6867,6 +7458,7 @@
       "layer": "semantic",
       "type": "fontFamily",
       "group": "text-h6",
+      "family": "text",
       "tailwind": "--text-h6--font-family",
       "varies": [],
       "values": {
@@ -6877,6 +7469,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-h6",
+      "family": "text",
       "tailwind": "--text-h6--line-height",
       "varies": [],
       "values": {
@@ -6887,6 +7480,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h6",
+      "family": "text",
       "tailwind": "--text-h6",
       "varies": [
         "density"
@@ -6902,6 +7496,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-h6",
+      "family": "text",
       "tailwind": "--text-h6--letter-spacing",
       "varies": [],
       "values": {
@@ -6912,6 +7507,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-h6",
+      "family": "text",
       "tailwind": "--text-h6--font-weight",
       "varies": [],
       "values": {
@@ -6922,6 +7518,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-overline",
+      "family": "text",
       "tailwind": "--text-overline--line-height",
       "varies": [],
       "values": {
@@ -6932,6 +7529,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-overline",
+      "family": "text",
       "tailwind": "--text-overline",
       "varies": [
         "density"
@@ -6947,6 +7545,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-overline",
+      "family": "text",
       "tailwind": "--text-overline--letter-spacing",
       "varies": [],
       "values": {
@@ -6957,6 +7556,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-overline",
+      "family": "text",
       "tailwind": "--text-overline--font-weight",
       "varies": [],
       "values": {
@@ -6967,6 +7567,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-subtitle1",
+      "family": "text",
       "tailwind": "--text-subtitle1--line-height",
       "varies": [],
       "values": {
@@ -6977,6 +7578,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-subtitle1",
+      "family": "text",
       "tailwind": "--text-subtitle1",
       "varies": [
         "density"
@@ -6992,6 +7594,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-subtitle1",
+      "family": "text",
       "tailwind": "--text-subtitle1--letter-spacing",
       "varies": [],
       "values": {
@@ -7002,6 +7605,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-subtitle1",
+      "family": "text",
       "tailwind": "--text-subtitle1--font-weight",
       "varies": [],
       "values": {
@@ -7012,6 +7616,7 @@
       "layer": "semantic",
       "type": "number",
       "group": "text-subtitle2",
+      "family": "text",
       "tailwind": "--text-subtitle2--line-height",
       "varies": [],
       "values": {
@@ -7022,6 +7627,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-subtitle2",
+      "family": "text",
       "tailwind": "--text-subtitle2",
       "varies": [
         "density"
@@ -7037,6 +7643,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "text-subtitle2",
+      "family": "text",
       "tailwind": "--text-subtitle2--letter-spacing",
       "varies": [],
       "values": {
@@ -7047,6 +7654,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "text-subtitle2",
+      "family": "text",
       "tailwind": "--text-subtitle2--font-weight",
       "varies": [],
       "values": {
@@ -7057,6 +7665,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "tracking",
+      "family": "tracking",
       "tailwind": "--tracking-body",
       "varies": [
         "theme"
@@ -7075,6 +7684,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "tracking",
+      "family": "tracking",
       "tailwind": "--tracking-caps",
       "varies": [
         "theme"
@@ -7093,6 +7703,7 @@
       "layer": "semantic",
       "type": "dimension",
       "group": "tracking",
+      "family": "tracking",
       "tailwind": "--tracking-display",
       "varies": [
         "theme"
@@ -7111,6 +7722,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "weight",
+      "family": "weight",
       "tailwind": "--font-weight-body",
       "varies": [
         "theme"
@@ -7129,6 +7741,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "weight",
+      "family": "weight",
       "tailwind": "--font-weight-display",
       "varies": [
         "theme"
@@ -7147,6 +7760,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "weight",
+      "family": "weight",
       "tailwind": "--font-weight-emphasis",
       "varies": [
         "theme"
@@ -7165,6 +7779,7 @@
       "layer": "semantic",
       "type": "fontWeight",
       "group": "weight",
+      "family": "weight",
       "tailwind": "--font-weight-strong",
       "varies": [
         "theme"
