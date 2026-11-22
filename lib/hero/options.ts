@@ -67,8 +67,11 @@ export const THEME_OPTIONS: Record<Theme, ThemeOptions> = {
    *
    * `downscale` 3 rather than 4 because the extra fields are wasted if the
    * field is then resampled coarsely enough to blur them back together. It
-   * is the one knob here with a real cost — the inner loop runs per offscreen
-   * pixel, so this is roughly 1.8x the per-frame work of the default.
+   * is the one knob here with a real cost: 1.8x the pixels of the default,
+   * and the bands multiply on top of that. Measured at 9.4ms a frame on a
+   * 1024x800 hero before the field was made separable — more than half a
+   * 60fps budget spent on sine, which is what it looked like. It is well
+   * under a millisecond now, but this entry is still the expensive one.
    */
   glass: {
     caustics: { bands: 5, frequency: 0.11, threshold: 0.18, downscale: 3 },

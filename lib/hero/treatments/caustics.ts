@@ -6,6 +6,12 @@
  * as a pattern. The same trick aurora uses for its Lissajous paths, applied to
  * a field instead of to six centres.
  *
+ * The field is separable: each band adds a function of x and a function of
+ * y and nothing that mixes them, so the per-pixel sum is a lookup into two
+ * small tables rebuilt once a frame. Written the obvious way instead, this
+ * is the most expensive treatment by an order of magnitude, and `glass`
+ * — five bands at a third scale — is the configuration that shows it.
+ *
  * Computed into a quarter-size offscreen canvas and drawn back up with
  * smoothing on, which buys the blur for free — a real `filter: blur()` on a
  * full-size canvas is the single most expensive thing this engine could do.
@@ -46,6 +52,19 @@ export const caustics: Treatment<CausticsOptions> = {
     let image: ImageData | null = null;
     let width = 0;
     let height = 0;
+    /**
+     * The field, one axis at a time.
+     *
+     * Every band contributes `sin(x * fx + t)` and `cos(y * fy - t)`, and
+     * neither term knows about the other axis — so the sum at a pixel is just
+     * the x column's total plus the y row's total. These hold those totals,
+     * rebuilt once per frame and then read, not recomputed, per pixel. It is
+     * the difference between `2 * bands * w * h` trig calls a frame and
+     * `bands * (w + h)`: at glass's five bands and a 342x267 field, 913,000
+     * becomes 3,000.
+     */
+    let colSum = new Float32Array(0);
+    let rowSum = new Float32Array(0);
 
     return {
       resize(w, h) {
@@ -54,6 +73,8 @@ export const caustics: Treatment<CausticsOptions> = {
         off.width = Math.max(1, Math.ceil(w / downscale));
         off.height = Math.max(1, Math.ceil(h / downscale));
         image = offCtx ? offCtx.createImageData(off.width, off.height) : null;
+        colSum = new Float32Array(off.width);
+        rowSum = new Float32Array(off.height);
       },
 
       draw({ ctx, time, pointer, palette }: HeroFrame) {
@@ -91,41 +112,71 @@ export const caustics: Treatment<CausticsOptions> = {
         const pyOff = pointer.y / downscale;
         const reach = Math.max(off.width, off.height) * 0.45;
 
+        // Irrational-ish ratios per band, so the fields never resolve into a
+        // repeating tile. Summed per column and per row once, here, rather
+        // than per pixel below.
+        colSum.fill(0);
+        rowSum.fill(0);
+        for (let i = 0; i < bands; i += 1) {
+          const fx = frequency * (1 + i * 0.37);
+          const fy = frequency * (1 + i * 0.51);
+          const px = t * (0.7 + i * 0.13);
+          const py = t * (0.5 + i * 0.19);
+          for (let x = 0; x < off.width; x += 1)
+            colSum[x] += Math.sin(x * fx + px);
+          for (let y = 0; y < off.height; y += 1)
+            rowSum[y] += Math.cos(y * fy - py);
+        }
+
+        /**
+         * The pointer ripple is the one part that is *not* separable — it is
+         * radial, so it needs a real distance — and it is also the part that
+         * is usually not there at all. Hoisting the test out of the loop is
+         * what keeps the idle case honest: `Math.hypot` per pixel, every
+         * frame, to multiply by a strength of zero was most of what the
+         * ripple cost.
+         */
+        const rippling = pointer.strength > 0.01;
+        const reachSq = reach * reach;
+        const scale = 1 / (bands * 2);
+        const span = 1 - threshold;
+
         for (let y = 0; y < off.height; y += 1) {
+          const row = rowSum[y];
+          const dy = y - pyOff;
+          const dySq = dy * dy;
+          const base = y * off.width * 4;
           for (let x = 0; x < off.width; x += 1) {
-            let sum = 0;
-            for (let i = 0; i < bands; i += 1) {
-              // Irrational-ish ratios per band, so the fields never resolve
-              // into a repeating tile.
-              const fx = frequency * (1 + i * 0.37);
-              const fy = frequency * (1 + i * 0.51);
-              sum += Math.sin(x * fx + t * (0.7 + i * 0.13));
-              sum += Math.cos(y * fy - t * (0.5 + i * 0.19));
+            let sum = colSum[x] + row;
+
+            /**
+             * Added as *phase* rather than as brightness: brightness would
+             * paint a glowing disc on top of the water, where a phase shift
+             * makes the existing crests bend around the pointer, which is
+             * what a disturbance in water actually does.
+             */
+            if (rippling) {
+              const dx = x - pxOff;
+              const dSq = dx * dx + dySq;
+              if (dSq < reachSq) {
+                const pd = Math.sqrt(dSq);
+                const ripple = (1 - pd / reach) ** 2 * pointer.strength;
+                sum += Math.sin(pd * 0.55 - t * 2.4) * ripple * bands * 0.9;
+              }
             }
 
             // Fold the sum to 0..1, then bias so only the crests light up —
             // caustics are bright lines on a dark field, not a grey wash.
-            /**
-             * A radial ripple centred on the pointer, added as *phase* rather
-             * than as brightness: brightness would paint a glowing disc on top
-             * of the water, where a phase shift makes the existing crests bend
-             * around the pointer, which is what a disturbance in water
-             * actually does.
-             */
-            const pd = Math.hypot(x - pxOff, y - pyOff);
-            if (pointer.strength > 0.01 && pd < reach) {
-              const ripple = (1 - pd / reach) ** 2 * pointer.strength;
-              sum += Math.sin(pd * 0.55 - t * 2.4) * ripple * bands * 0.9;
-            }
+            const level = (sum < 0 ? -sum : sum) * scale;
+            const lit = level > threshold ? (level - threshold) / span : 0;
 
-            const level = Math.abs(sum) / (bands * 2);
-            const lit = Math.max(0, (level - threshold) / (1 - threshold));
-
-            const o = (y * off.width + x) * 4;
+            const o = base + x * 4;
             data[o] = r;
             data[o + 1] = g;
             data[o + 2] = b;
-            data[o + 3] = Math.round(lit * lit * 255);
+            // `+ 0.5 | 0` rather than `Math.round`: same result for a
+            // non-negative alpha, without the call.
+            data[o + 3] = (lit * lit * 255 + 0.5) | 0;
           }
         }
 
