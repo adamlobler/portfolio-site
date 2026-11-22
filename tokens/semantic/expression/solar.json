@@ -86,6 +86,29 @@
         "blur": {
           "$value": "{prim.blur.none}"
         }
+      },
+      "selection": {
+        "$description": "Selection is a pill. The underline is switched off rather than rounded off: a straight rule under a fully rounded tab is the shape and the indicator disagreeing.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.100}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.full}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.glow-sm}",
+          "$type": "shadow"
+        }
       }
     }
   }

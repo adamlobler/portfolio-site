@@ -1,7 +1,7 @@
 {
   "cmp": {
     "theme-panel": {
-      "$description": "The navbar theme selector: the floating panel, one option per theme, and the swatch inside each option. The swatch is the interesting part — its wrapper carries its own `data-theme`, so the semantic layer re-scopes inside it and every option paints itself in the theme it offers. That only works because these are plain semantic references: the swatch reads `--sem-accent-default` for whichever theme is nearest up the tree, not a copy of violet's value.",
+      "$description": "The navbar theme selector: the floating panel and the swatch inside each option. The options themselves are `cmp.radio-group`, shared with the playground's chips \u2014 a tile in this panel and a chip on that page are the same control with different amounts of room. The swatch is the interesting part — its wrapper carries its own `data-theme`, so the semantic layer re-scopes inside it and every option paints itself in the theme it offers. That only works because these are plain semantic references: the swatch reads `--sem-accent-default` for whichever theme is nearest up the tree, not a copy of violet's value.",
       "bg":                 { "$value": "{sem.surface.overlay}", "$type": "color" },
       "fg":                 { "$value": "{sem.content.primary}", "$type": "color" },
       "fg-muted":           { "$value": "{sem.content.muted}", "$type": "color" },
@@ -27,27 +27,6 @@
 
       "scrim":              { "$value": "{sem.surface.inverse}", "$type": "color" },
       "offset-top":         { "$value": "{sem.block.nav-height}", "$type": "dimension" },
-
-      "option": {
-        "$description": "One theme tile, and one item of the appearance / density / contrast segments. A single `pad` rather than the usual x/y pair: a tile is square-ish and a segment pill is sized by `flex`, so the horizontal control padding would only overflow the row at `spacious`. Selected state is carried by border weight and accent tint rather than a fill, so it survives `brutalist` (hairline black) and `glass` (translucent) without either going illegible.",
-        "bg":                { "$value": "{sem.surface.base}", "$type": "color" },
-        "bg-hover":          { "$value": "{sem.surface.raised}", "$type": "color" },
-        "bg-selected":       { "$value": "{sem.accent.subtle}", "$type": "color" },
-        "fg":                { "$value": "{sem.content.secondary}", "$type": "color" },
-        "fg-selected":       { "$value": "{sem.content.primary}", "$type": "color" },
-        "border-color":      { "$value": "{sem.border.subtle}", "$type": "color" },
-        "border-color-hover":{ "$value": "{sem.border.default}", "$type": "color" },
-        "border-color-selected": { "$value": "{sem.accent.default}", "$type": "color" },
-        "border-width":      { "$value": "{sem.stroke.width-hairline}", "$type": "dimension" },
-        "border-width-selected": { "$value": "{sem.stroke.width-emphasis}", "$type": "dimension" },
-        "border-style":      { "$value": "{sem.stroke.style}", "$type": "strokeStyle" },
-        "radius":            { "$value": "{sem.radius.control}", "$type": "dimension" },
-        "pad":               { "$value": "{sem.control.pad-y}", "$type": "dimension" },
-        "gap":               { "$value": "{sem.space.inline-sm}", "$type": "dimension" },
-        "font-size":         { "$value": "{sem.text.body2.size}", "$type": "dimension" },
-        "font-weight":       { "$value": "{sem.weight.emphasis}", "$type": "fontWeight" },
-        "min-height":        { "$value": "{sem.control.height-md}", "$type": "dimension" }
-      },
 
       "swatch": {
         "$description": "Only the gap lives here. Everything the swatch paints with — colour, radius, shadow, display face — is read straight from `--sem-*` in the recipe instead, and the comment there explains why: a `--cmp-*` declared on `:root` has already resolved its reference in `:root`'s context, so a nested `data-theme` cannot change it any more. The chip's size is not a token at all: it is `em`, so the swatch stays proportional to the label it sits next to at every density, which `control.height-sm` did not — that one is sized for a thumb, and this is a preview.",

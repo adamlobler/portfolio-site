@@ -86,6 +86,29 @@
         "blur": {
           "$value": "{prim.blur.none}"
         }
+      },
+      "selection": {
+        "$description": "Selection is a filled block with a heavy rule and a hard offset shadow. Nothing here is subtle, because nothing in brutalist is.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.100}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.heavy}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.none}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.hard-sm}",
+          "$type": "shadow"
+        }
       }
     }
   }

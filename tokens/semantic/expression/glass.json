@@ -5,7 +5,7 @@
       "radius": {
         "$type": "dimension",
         "control": {
-          "$value": "{prim.radius.lg}"
+          "$value": "{prim.radius.xl}"
         },
         "card": {
           "$value": "{prim.radius.2xl}"
@@ -85,6 +85,29 @@
         "$type": "dimension",
         "blur": {
           "$value": "{prim.blur.lg}"
+        }
+      },
+      "selection": {
+        "$description": "Selection is a floating translucent pill. The indicator is off and the shadow carries its inset highlight, so a chosen control reads as lifted rather than marked. `glass-sm`, not the `raised` shadow a card uses: a 32px drop under a 32px-tall tab is a card's weight on a control, and it needs more room than a strip has.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.100}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.xl}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.glass-sm}",
+          "$type": "shadow"
         }
       }
     }

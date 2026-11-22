@@ -165,6 +165,16 @@
         "$value": "1344px"
       }
     },
+    "opacity": {
+      "$type": "number",
+      "$description": "On and off, as a number. The expression layer needs a way to say a theme does not use a part at all \u2014 the tint under a selected control, say \u2014 and a reference to `0` or `1` keeps that a token decision rather than a rule the recipe hard-codes. A colour could not do the job: expression is partitioned on theme alone, so a value stated there has to be right in both light and dark.",
+      "0": {
+        "$value": "0"
+      },
+      "100": {
+        "$value": "1"
+      }
+    },
     "scale": {
       "$type": "number",
       "$description": "Unitless multipliers, as percentages of full size. Used where a value is fluid rather than a step \u2014 the hero headline's `vw` term, which density scales instead of replacing, so the headline keeps filling the viewport at every density.",

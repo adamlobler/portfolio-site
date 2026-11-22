@@ -86,6 +86,29 @@
         "blur": {
           "$value": "{prim.blur.none}"
         }
+      },
+      "selection": {
+        "$description": "Selection is a dashed box with a phosphor glow — the ring draws with `stroke.style`, which only terminal sets to `dashed`, so the cursor-box idiom falls out of the theme rather than being drawn for it. The underline is off on purpose: a ring and a bottom rule meet along the same edge, and two dashed strokes a pixel apart read as a mistake rather than as emphasis.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.0}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.hairline}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.none}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.phosphor-sm}",
+          "$type": "shadow"
+        }
       }
     }
   }

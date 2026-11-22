@@ -163,6 +163,36 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-prose-caption-size: var(--sem-text-body2-size);
   --cmp-prose-code-size: var(--sem-text-body2-size);
 
+  /* radio-group */
+  --cmp-radio-group-gap: var(--sem-space-inline-xs);
+  --cmp-radio-group-row-gap: var(--sem-space-stack-xs);
+  --cmp-radio-group-font-family: var(--sem-font-body);
+  --cmp-radio-group-duration: var(--sem-motion-duration-fast);
+  --cmp-radio-group-easing: var(--sem-motion-ease-standard);
+
+  /* radio-group.option */
+  --cmp-radio-group-option-bg: var(--sem-surface-base);
+  --cmp-radio-group-option-bg-hover: var(--sem-surface-raised);
+  --cmp-radio-group-option-bg-selected: var(--sem-accent-subtle);
+  --cmp-radio-group-option-fg: var(--sem-content-secondary);
+  --cmp-radio-group-option-fg-hover: var(--sem-content-primary);
+  --cmp-radio-group-option-fg-selected: var(--sem-content-primary);
+  --cmp-radio-group-option-border-color: var(--sem-border-subtle);
+  --cmp-radio-group-option-border-color-hover: var(--sem-border-default);
+  --cmp-radio-group-option-border-color-selected: var(--sem-accent-default);
+  --cmp-radio-group-option-border-width: var(--sem-stroke-width-hairline);
+  --cmp-radio-group-option-border-style: var(--sem-stroke-style);
+  --cmp-radio-group-option-pad: var(--sem-control-pad-y);
+  --cmp-radio-group-option-gap: var(--sem-space-inline-sm);
+  --cmp-radio-group-option-min-height: var(--sem-control-height-md);
+  --cmp-radio-group-option-font-size: var(--sem-text-body2-size);
+  --cmp-radio-group-option-font-weight: var(--sem-weight-emphasis);
+  --cmp-radio-group-option-radius: var(--sem-selection-radius);
+  --cmp-radio-group-option-indicator-width: var(--sem-selection-indicator-width);
+  --cmp-radio-group-option-ring-width: var(--sem-selection-ring-width);
+  --cmp-radio-group-option-fill-opacity: var(--sem-selection-fill-opacity);
+  --cmp-radio-group-option-shadow-selected: var(--sem-selection-shadow);
+
   /* social */
   --cmp-social-bg: var(--sem-content-on-brand);
   --cmp-social-fg: var(--sem-surface-brand);
@@ -204,6 +234,37 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-focus-ring-width: var(--sem-stroke-width-emphasis);
   --cmp-focus-ring-offset: var(--sem-space-stack-xs);
   --cmp-focus-ring-shadow: var(--sem-shadow-focus);
+
+  /* tabs */
+  --cmp-tabs-gap: var(--sem-space-inline-xs);
+  --cmp-tabs-pad: var(--sem-space-stack-xs);
+  --cmp-tabs-border-color: var(--sem-border-subtle);
+  --cmp-tabs-border-width: var(--sem-stroke-width-hairline);
+  --cmp-tabs-border-style: var(--sem-stroke-style);
+  --cmp-tabs-font-family: var(--sem-font-body);
+  --cmp-tabs-duration: var(--sem-motion-duration-fast);
+  --cmp-tabs-easing: var(--sem-motion-ease-standard);
+
+  /* tabs.tab */
+  --cmp-tabs-tab-bg: var(--sem-surface-base);
+  --cmp-tabs-tab-bg-hover: var(--sem-surface-raised);
+  --cmp-tabs-tab-bg-selected: var(--sem-accent-subtle);
+  --cmp-tabs-tab-fg: var(--sem-content-secondary);
+  --cmp-tabs-tab-fg-hover: var(--sem-content-primary);
+  --cmp-tabs-tab-fg-selected: var(--sem-content-primary);
+  --cmp-tabs-tab-border-color-selected: var(--sem-accent-default);
+  --cmp-tabs-tab-indicator-width: var(--sem-selection-indicator-width);
+  --cmp-tabs-tab-ring-width: var(--sem-selection-ring-width);
+  --cmp-tabs-tab-fill-opacity: var(--sem-selection-fill-opacity);
+  --cmp-tabs-tab-shadow-selected: var(--sem-selection-shadow);
+  --cmp-tabs-tab-radius: var(--sem-selection-radius);
+  --cmp-tabs-tab-pad-x: var(--sem-control-pad-x);
+  --cmp-tabs-tab-pad-y: var(--sem-control-pad-y);
+  --cmp-tabs-tab-min-height: var(--sem-control-height-md);
+  --cmp-tabs-tab-font-size: var(--sem-text-button-size);
+  --cmp-tabs-tab-font-weight: var(--sem-text-button-weight);
+  --cmp-tabs-tab-font-weight-selected: var(--sem-weight-emphasis);
+  --cmp-tabs-tab-tracking: var(--sem-text-button-tracking);
 
   /* tag.outline */
   --cmp-tag-outline-bg: var(--sem-surface-base);
@@ -252,25 +313,6 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-theme-panel-desc-leading: var(--sem-text-caption-leading);
   --cmp-theme-panel-scrim: var(--sem-surface-inverse);
   --cmp-theme-panel-offset-top: var(--sem-block-nav-height);
-
-  /* theme-panel.option */
-  --cmp-theme-panel-option-bg: var(--sem-surface-base);
-  --cmp-theme-panel-option-bg-hover: var(--sem-surface-raised);
-  --cmp-theme-panel-option-bg-selected: var(--sem-accent-subtle);
-  --cmp-theme-panel-option-fg: var(--sem-content-secondary);
-  --cmp-theme-panel-option-fg-selected: var(--sem-content-primary);
-  --cmp-theme-panel-option-border-color: var(--sem-border-subtle);
-  --cmp-theme-panel-option-border-color-hover: var(--sem-border-default);
-  --cmp-theme-panel-option-border-color-selected: var(--sem-accent-default);
-  --cmp-theme-panel-option-border-width: var(--sem-stroke-width-hairline);
-  --cmp-theme-panel-option-border-width-selected: var(--sem-stroke-width-emphasis);
-  --cmp-theme-panel-option-border-style: var(--sem-stroke-style);
-  --cmp-theme-panel-option-radius: var(--sem-radius-control);
-  --cmp-theme-panel-option-pad: var(--sem-control-pad-y);
-  --cmp-theme-panel-option-gap: var(--sem-space-inline-sm);
-  --cmp-theme-panel-option-font-size: var(--sem-text-body2-size);
-  --cmp-theme-panel-option-font-weight: var(--sem-weight-emphasis);
-  --cmp-theme-panel-option-min-height: var(--sem-control-height-md);
 
   /* theme-panel.swatch */
   --cmp-theme-panel-swatch-gap: var(--sem-space-inline-xs);

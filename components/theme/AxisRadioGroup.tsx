@@ -1,5 +1,6 @@
 "use client";
 
+import RadioGroup, { type RadioGroupProps } from "../ui/RadioGroup";
 import { AXES, type AxisName } from "../../lib/theme/axes";
 import { setAxis, useAxes } from "../../lib/theme/store";
 import { THEMES } from "../../tokens/generated/tokens";
@@ -16,89 +17,49 @@ const THEME_DESCRIPTIONS = Object.fromEntries(
   THEMES.map((theme) => [theme.id, theme.description])
 );
 
-/** Literal class names only — Tailwind runs `source(none)` with no safelist. */
-const GROUP_CLASS = {
-  tag: "flex flex-wrap gap-inline-xs",
-  swatch: "theme-list",
-  segment: "theme-segment",
-} as const;
-
 type Props = {
   axis: AxisName;
-  /**
-   * `tag` is the playground's inline chips; `swatch` a grid tile with its
-   * preview above the name; `segment` one pill of an inline segmented row.
-   */
-  variant?: keyof typeof GROUP_CLASS;
-  /**
-   * Shortens the visible label — `compact` reads as `S` in a segment narrow
-   * enough to hold three of them. The full value stays the accessible name,
-   * so what a screen reader announces is still the axis value itself.
-   */
-  label?: (value: string) => string;
+  variant?: RadioGroupProps["variant"];
+  format?: RadioGroupProps["format"];
   /** Applied instead of a plain write — `theme` sets density alongside it. */
   onPick?: (value: string) => void;
-  /** Rendered inside each option, before the label. */
-  children?: (value: string) => React.ReactNode;
+  children?: RadioGroupProps["children"];
 };
 
 /**
- * The generic one-axis radio group, shared by the playground's `AxisControls`
- * and the navbar's `ThemePanel`.
+ * `components/ui/RadioGroup`, bound to one axis of the generated manifest.
  *
- * It reads its values from the generated manifest rather than taking them as a
- * prop, which is the whole point: the same manifest emits the CSS selectors
- * and the bootstrap script, so no control on the site can offer a value the
+ * The split is the point: the primitive is a choice between values and knows
+ * nothing about themes, and this is the twenty lines that make a choice *about
+ * an axis* — where the values come from, what writing one means, and what the
+ * tooltip says. Anything on the site that needs a radio group now gets one
+ * without inheriting any of that.
+ *
+ * It still reads its values from the manifest rather than taking them as a
+ * prop, which is the part worth keeping: the same manifest emits the CSS
+ * selectors and the bootstrap script, so no control here can offer a value the
  * stylesheet does not implement, or miss one it does.
  */
 export default function AxisRadioGroup({
   axis,
-  variant = "tag",
-  label,
+  variant = "chip",
+  format,
   onPick,
   children,
 }: Props) {
   const axes = useAxes();
-  const values = AXES[axis].values as readonly string[];
 
   return (
-    <div role="radiogroup" aria-label={axis} className={GROUP_CLASS[variant]}>
-      {values.map((value) => {
-        const active = axes[axis] === value;
-        const className =
-          variant === "swatch"
-            ? "theme-tile"
-            : variant === "segment"
-              ? "theme-segment__item"
-              : active
-                ? "tag tag--solid cursor-pointer"
-                : "tag tag--outline cursor-pointer hover:border-border-strong";
-
-        return (
-          <button
-            key={value}
-            type="button"
-            role="radio"
-            aria-checked={active}
-            aria-label={value}
-            onClick={() => (onPick ? onPick(value) : set(axis, value))}
-            title={THEME_DESCRIPTIONS[value] ?? value}
-            /**
-             * The control is itself token-driven — it has to be, or the one
-             * component on the page nobody would think to check would be the
-             * one that stops responding.
-             */
-            className={className}
-          >
-            {children?.(value)}
-            {variant === "swatch" ? (
-              <span className="theme-tile__name">{value}</span>
-            ) : (
-              (label?.(value) ?? value)
-            )}
-          </button>
-        );
-      })}
-    </div>
+    <RadioGroup
+      label={axis}
+      values={AXES[axis].values as readonly string[]}
+      value={axes[axis]}
+      onValueChange={(value) => (onPick ? onPick(value) : set(axis, value))}
+      variant={variant}
+      format={format}
+      describe={(value) => THEME_DESCRIPTIONS[value] ?? value}
+    >
+      {children}
+    </RadioGroup>
   );
 }

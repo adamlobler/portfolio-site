@@ -33,7 +33,7 @@
           "$value": "{prim.shadow.none}"
         },
         "raised": {
-          "$value": "{prim.shadow.soft-sm}"
+          "$value": "{prim.shadow.soft-md}"
         },
         "overlay": {
           "$value": "{prim.shadow.soft-md}"
@@ -85,6 +85,29 @@
         "$type": "dimension",
         "blur": {
           "$value": "{prim.blur.none}"
+        }
+      },
+      "selection": {
+        "$description": "Selection is a hairline underline and nothing else. Slate says everything at the quietest weight that still says it.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.0}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.hairline}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.xs}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
         }
       }
     }

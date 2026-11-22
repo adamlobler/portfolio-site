@@ -1,0 +1,68 @@
+{
+  "cmp": {
+    "radio-group": {
+      "$description": "One choice from a short list of them, in all three presentations — the inline chips on the playground, the theme tiles in the navbar panel, and the segmented rows under them. They were three sets of tokens on two components before; a tile and a chip differ in how much room they have, not in what being chosen means. What chosen *looks* like is `sem.selection.*`, the same group the tab strip reads, so the control that switches the theme and the control that switches a panel agree with each other in every theme.",
+      "gap": { "$value": "{sem.space.inline-xs}", "$type": "dimension" },
+      "row-gap": { "$value": "{sem.space.stack-xs}", "$type": "dimension" },
+      "font-family": { "$value": "{sem.font.body}", "$type": "fontFamily" },
+      "duration": {
+        "$value": "{sem.motion.duration-fast}",
+        "$type": "duration"
+      },
+      "easing": {
+        "$value": "{sem.motion.ease-standard}",
+        "$type": "cubicBezier"
+      },
+
+      "option": {
+        "$description": "One value. `pad` is a single number rather than the usual x/y pair: a tile is a row bounded by its neighbours and a segment pill is sized by `flex`, so a separate horizontal control padding only ever overflowed the panel at `spacious`.",
+        "bg": { "$value": "{sem.surface.base}", "$type": "color" },
+        "bg-hover": { "$value": "{sem.surface.raised}", "$type": "color" },
+        "bg-selected": { "$value": "{sem.accent.subtle}", "$type": "color" },
+        "fg": { "$value": "{sem.content.secondary}", "$type": "color" },
+        "fg-hover": { "$value": "{sem.content.primary}", "$type": "color" },
+        "fg-selected": { "$value": "{sem.content.primary}", "$type": "color" },
+        "border-color": { "$value": "{sem.border.subtle}", "$type": "color" },
+        "border-color-hover": {
+          "$value": "{sem.border.default}",
+          "$type": "color"
+        },
+        "border-color-selected": {
+          "$value": "{sem.accent.default}",
+          "$type": "color"
+        },
+        "border-width": {
+          "$value": "{sem.stroke.width-hairline}",
+          "$type": "dimension"
+        },
+        "border-style": { "$value": "{sem.stroke.style}", "$type": "strokeStyle" },
+        "pad": { "$value": "{sem.control.pad-y}", "$type": "dimension" },
+        "gap": { "$value": "{sem.space.inline-sm}", "$type": "dimension" },
+        "min-height": {
+          "$value": "{sem.control.height-md}",
+          "$type": "dimension"
+        },
+        "font-size": { "$value": "{sem.text.body2.size}", "$type": "dimension" },
+        "font-weight": { "$value": "{sem.weight.emphasis}", "$type": "fontWeight" },
+
+        "radius": { "$value": "{sem.selection.radius}", "$type": "dimension" },
+        "indicator-width": {
+          "$value": "{sem.selection.indicator-width}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{sem.selection.ring-width}",
+          "$type": "dimension"
+        },
+        "fill-opacity": {
+          "$value": "{sem.selection.fill-opacity}",
+          "$type": "number"
+        },
+        "shadow-selected": {
+          "$value": "{sem.selection.shadow}",
+          "$type": "shadow"
+        }
+      }
+    }
+  }
+}

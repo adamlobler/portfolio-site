@@ -218,6 +218,10 @@
   --prim-size-measure-wide: 1000px;
   --prim-size-container-page: 1344px;
 
+  /* opacity */
+  --prim-opacity-0: 0;
+  --prim-opacity-100: 1;
+
   /* scale */
   --prim-scale-88: 0.88;
   --prim-scale-94: 0.94;
@@ -250,6 +254,7 @@
   --prim-shadow-phosphor-sm: 0 0 6px 0 oklch(0.78 0.19 146 / 0.45);
   --prim-shadow-phosphor-md: 0 0 20px -2px oklch(0.78 0.19 146 / 0.5);
   --prim-shadow-phosphor-lg: 0 0 48px -8px oklch(0.78 0.19 146 / 0.55);
+  --prim-shadow-glass-sm: 0 2px 6px -2px oklch(0.22 0.03 232 / 0.28), inset 0 1px 0 0 oklch(1 0 0 / 0.14);
   --prim-shadow-glass-md: 0 8px 32px -8px oklch(0.22 0.03 232 / 0.4), inset 0 1px 0 0 oklch(1 0 0 / 0.14);
   --prim-shadow-glass-lg: 0 24px 64px -16px oklch(0.22 0.03 232 / 0.5), inset 0 1px 0 0 oklch(1 0 0 / 0.18);
 

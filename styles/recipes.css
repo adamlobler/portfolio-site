@@ -728,33 +728,128 @@
    * (hairline black on white) and `glass` (translucent) pull that in opposite
    * directions.
    */
-  .theme-tile,
-  .theme-segment__item {
-    background-color: var(--cmp-theme-panel-option-bg);
-    color: var(--cmp-theme-panel-option-fg);
-    border-width: var(--cmp-theme-panel-option-border-width);
-    border-style: var(--cmp-theme-panel-option-border-style);
-    border-color: var(--cmp-theme-panel-option-border-color);
-    border-radius: var(--cmp-theme-panel-option-radius);
-    font-size: var(--cmp-theme-panel-option-font-size);
-    font-weight: var(--cmp-theme-panel-option-font-weight);
+  /**
+   * The radio group, in three presentations.
+   *
+   * `chip` wraps inline, `tile` is a column of rows with space for a preview,
+   * `segment` is one connected row sized by `flex`. They share everything but
+   * how much room they have, which is why they share one set of tokens.
+   *
+   * Selection is the same three layers the tab strip has — a fill, a bottom
+   * indicator and a ring — off the same `sem.selection.*` group, so the
+   * control that picks the theme shows "chosen" the way the theme it picks
+   * says to.
+   */
+  .radio-group {
+    display: flex;
+    font-family: var(--cmp-radio-group-font-family);
+  }
+  .radio-group--chip {
+    flex-wrap: wrap;
+    gap: var(--cmp-radio-group-gap);
+  }
+  .radio-group--tile {
+    flex-direction: column;
+    gap: var(--cmp-radio-group-row-gap);
+  }
+  .radio-group--segment {
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    gap: var(--cmp-radio-group-row-gap);
+    max-width: 60%;
+  }
+
+  .radio-group__option {
+    position: relative;
+    /* The fill sits at `z-index: -1`; without a stacking context here it would
+       go behind the group instead of behind the label. */
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--cmp-radio-group-option-gap);
+    min-height: var(--cmp-radio-group-option-min-height);
+    background-color: var(--cmp-radio-group-option-bg);
+    color: var(--cmp-radio-group-option-fg);
+    border-width: var(--cmp-radio-group-option-border-width);
+    border-style: var(--cmp-radio-group-option-border-style);
+    border-color: var(--cmp-radio-group-option-border-color);
+    border-radius: var(--cmp-radio-group-option-radius);
+    font-size: var(--cmp-radio-group-option-font-size);
+    font-weight: var(--cmp-radio-group-option-font-weight);
     cursor: pointer;
+    outline: var(--cmp-radio-group-option-ring-width)
+      var(--cmp-radio-group-option-border-style) transparent;
+    outline-offset: calc(-1 * var(--cmp-radio-group-option-ring-width));
+    box-shadow: var(--sem-shadow-flat);
     transition:
-      background-color var(--cmp-theme-panel-duration)
-        var(--cmp-theme-panel-easing),
-      border-color var(--cmp-theme-panel-duration) var(--cmp-theme-panel-easing);
+      background-color var(--cmp-radio-group-duration)
+        var(--cmp-radio-group-easing),
+      box-shadow var(--cmp-radio-group-duration) var(--cmp-radio-group-easing),
+      outline-color var(--cmp-radio-group-duration)
+        var(--cmp-radio-group-easing),
+      border-color var(--cmp-radio-group-duration) var(--cmp-radio-group-easing),
+      color var(--cmp-radio-group-duration) var(--cmp-radio-group-easing);
   }
-  .theme-tile:hover,
-  .theme-segment__item:hover {
-    background-color: var(--cmp-theme-panel-option-bg-hover);
-    border-color: var(--cmp-theme-panel-option-border-color-hover);
+  .radio-group__option::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background-color: var(--cmp-radio-group-option-bg-selected);
+    /* Not transitioned — see the note on `.tabs__tab::before`. */
+    opacity: 0;
   }
-  .theme-tile[aria-checked="true"],
-  .theme-segment__item[aria-checked="true"] {
-    background-color: var(--cmp-theme-panel-option-bg-selected);
-    color: var(--cmp-theme-panel-option-fg-selected);
-    border-color: var(--cmp-theme-panel-option-border-color-selected);
-    border-width: var(--cmp-theme-panel-option-border-width-selected);
+  /* The indicator is an `::after` bar rather than one thickened edge of the
+     border, which would reflow the label by its own width. */
+  .radio-group__option::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: var(--cmp-radio-group-option-indicator-width);
+    border-end-start-radius: inherit;
+    border-end-end-radius: inherit;
+    background-color: transparent;
+    transition: background-color var(--cmp-radio-group-duration)
+      var(--cmp-radio-group-easing);
+  }
+
+  .radio-group__option--chip,
+  .radio-group__option--segment {
+    padding-inline: var(--cmp-radio-group-option-pad);
+    justify-content: center;
+    text-align: center;
+  }
+  .radio-group__option--segment {
+    flex: 1 1 0;
+  }
+  .radio-group__option--tile {
+    /* Less block padding than a standalone control: a list row is bounded by
+       its neighbours, and six of them at `pad` push the panel past the
+       viewport at the default density. `min-height` is still the real floor. */
+    padding: var(--cmp-radio-group-row-gap) var(--cmp-radio-group-option-pad);
+    text-align: start;
+  }
+  .radio-group__label {
+    text-transform: capitalize;
+  }
+
+  .radio-group__option:hover {
+    background-color: var(--cmp-radio-group-option-bg-hover);
+    color: var(--cmp-radio-group-option-fg-hover);
+    border-color: var(--cmp-radio-group-option-border-color-hover);
+  }
+  .radio-group__option[aria-checked="true"] {
+    color: var(--cmp-radio-group-option-fg-selected);
+    border-color: var(--cmp-radio-group-option-border-color-selected);
+    outline-color: var(--cmp-radio-group-option-border-color-selected);
+    box-shadow: var(--cmp-radio-group-option-shadow-selected);
+  }
+  .radio-group__option[aria-checked="true"]::before {
+    opacity: var(--cmp-radio-group-option-fill-opacity);
+  }
+  .radio-group__option[aria-checked="true"]::after {
+    background-color: var(--cmp-radio-group-option-border-color-selected);
   }
 
   /**
@@ -764,54 +859,16 @@
    * three chips against their own padding, which is the opposite of what a
    * preview is for. The prose that used to sit beside each theme lives at
    * `/playground`, next to the inspector that explains it properly.
+   *
+   * The tiles themselves are `.radio-group--tile` above; what is left here is
+   * the row the panel wraps each axis in.
    */
-  .theme-list {
-    display: flex;
-    flex-direction: column;
-    gap: var(--cmp-theme-panel-row-gap);
-  }
-
-  .theme-tile {
-    display: flex;
-    align-items: center;
-    gap: var(--cmp-theme-panel-option-gap);
-    min-height: var(--cmp-theme-panel-option-min-height);
-    /* Less block padding than a standalone control: a list row is bounded by
-       its neighbours, and six of them at `option-pad` push the panel past the
-       viewport at the default density. `min-height` is still the real floor. */
-    padding: var(--cmp-theme-panel-row-gap) var(--cmp-theme-panel-option-pad);
-    text-align: start;
-  }
-  .theme-tile__name {
-    text-transform: capitalize;
-  }
   /* One axis per row: its name on the left, its values on the right. */
   .theme-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: var(--cmp-theme-panel-option-gap);
-  }
-
-  /**
-   * The segment. `flex: 1 1 0` divides the row evenly between however many
-   * values the manifest declares, so three never wrap onto a second line and
-   * two never leave a ragged edge — including at `spacious`, where the same
-   * tokens make every control wider.
-   */
-  .theme-segment {
-    display: flex;
-    flex: 1 1 auto;
-    justify-content: flex-end;
-    gap: var(--cmp-theme-panel-row-gap);
-    max-width: 60%;
-  }
-  .theme-segment__item {
-    flex: 1 1 0;
-    min-height: var(--cmp-theme-panel-option-min-height);
-    padding-inline: var(--cmp-theme-panel-option-pad);
-    text-align: center;
-    text-transform: capitalize;
+    gap: var(--cmp-radio-group-option-gap);
   }
 
   /**
@@ -868,11 +925,166 @@
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: var(--cmp-theme-panel-option-gap);
+    gap: var(--cmp-radio-group-option-gap);
     padding-top: var(--cmp-theme-panel-row-gap);
     border-top-width: var(--cmp-theme-panel-border-width);
     border-top-style: var(--cmp-theme-panel-border-style);
     border-top-color: var(--cmp-theme-panel-border-color);
+  }
+
+  /**
+   * The tab strip.
+   *
+   * Two things here are load-bearing and neither is obvious.
+   *
+   * `display` on the panel: a recipe sits in `@layer components`, so any
+   * Tailwind utility beats it — put `flex` on a panel and it beats
+   * `[hidden] { display: none }` too, and every panel renders at once. So the
+   * panel owns its own display here and carries no display utility in the
+   * markup; its internal layout stays on its children, where it already was.
+   *
+   * The list scrolls rather than wraps. Three labels at `spacious` are wider
+   * than a phone, and a strip that wraps to two rows shifts the panel under it
+   * every time the selection moves between rows.
+   */
+  .tabs {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-tabs-gap);
+    font-family: var(--cmp-tabs-font-family);
+  }
+
+  /* The rule lives here, not on the scroll container, so it keeps the content
+     column's width — the list is deliberately wider than it. */
+  .tabs__bar {
+    border-bottom-width: var(--cmp-tabs-border-width);
+    border-bottom-style: var(--cmp-tabs-border-style);
+    border-bottom-color: var(--cmp-tabs-border-color);
+  }
+
+  .tabs__list {
+    display: flex;
+    gap: var(--cmp-tabs-gap);
+    /* `overflow-x` makes this a scroll container, and a scroll container
+       clips. A selected tab's shadow lives outside its own box — brutalist's
+       is offset down and to the right, glass's spreads on every side — so the
+       strip pads itself by the shadow's room and takes the padding straight
+       back off as margin. Without it the first tab's shadow is sliced down
+       its left edge and the last one's down its right, which is exactly how
+       it looked before this existed. The bottom padding was already here for
+       the rule and does the same job. */
+    padding: var(--cmp-tabs-pad);
+    margin-top: calc(-1 * var(--cmp-tabs-pad));
+    margin-inline: calc(-1 * var(--cmp-tabs-pad));
+    overflow-x: auto;
+    /* The strip is three items the user can see the ends of; a scrollbar under
+       it would be a second horizontal rule next to the real one. */
+    scrollbar-width: none;
+  }
+  .tabs__list::-webkit-scrollbar {
+    display: none;
+  }
+
+  /**
+   * A tab is three layers, and each theme uses the ones it believes in.
+   *
+   *   fill       a `::before` tint, `opacity: 0` until selected and then only
+   *              as far as `--cmp-tabs-tab-fill-opacity` — which is `0` in the
+   *              themes whose idiom is a rule rather than a chip
+   *   indicator  the bottom border, `0` wide in the rounded themes, so
+   *              `solar` and `glass` have no underline at all rather than a
+   *              straight rule under a pill
+   *   ring       an outline, `0` wide everywhere but `terminal`, where it
+   *              draws with `--cmp-tabs-border-style` and comes out dashed
+   *
+   * …plus the theme's own shadow language on selection: nothing in violet and
+   * slate, a hard offset in brutalist, a phosphor glow in terminal.
+   *
+   * No rule below names a theme, and none can: every one of those decisions is
+   * a `sem.selection.*` token the expression layer answers once per theme.
+   */
+  .tabs__tab {
+    position: relative;
+    /* The fill sits at `z-index: -1`, which without a stacking context here
+       would put it behind the strip itself. */
+    isolation: isolate;
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--cmp-tabs-tab-min-height);
+    padding-inline: var(--cmp-tabs-tab-pad-x);
+    padding-block: var(--cmp-tabs-tab-pad-y);
+    background-color: var(--cmp-tabs-tab-bg);
+    color: var(--cmp-tabs-tab-fg);
+    border-radius: var(--cmp-tabs-tab-radius);
+    font-size: var(--cmp-tabs-tab-font-size);
+    font-weight: var(--cmp-tabs-tab-font-weight);
+    letter-spacing: var(--cmp-tabs-tab-tracking);
+    white-space: nowrap;
+    cursor: pointer;
+    /* Declared at full width and transparent, not grown on selection: a
+       border that appears would move the label by its own width, and
+       brutalist's is 4px. */
+    border-bottom-width: var(--cmp-tabs-tab-indicator-width);
+    border-bottom-style: var(--cmp-tabs-border-style);
+    border-bottom-color: transparent;
+    /* `outline` rather than a second border, so the ring costs no layout; the
+       negative offset pulls it inside the tab instead of around it. */
+    outline: var(--cmp-tabs-tab-ring-width) var(--cmp-tabs-border-style)
+      transparent;
+    outline-offset: calc(-1 * var(--cmp-tabs-tab-ring-width));
+    box-shadow: var(--sem-shadow-flat);
+    transition:
+      background-color var(--cmp-tabs-duration) var(--cmp-tabs-easing),
+      border-color var(--cmp-tabs-duration) var(--cmp-tabs-easing),
+      outline-color var(--cmp-tabs-duration) var(--cmp-tabs-easing),
+      box-shadow var(--cmp-tabs-duration) var(--cmp-tabs-easing),
+      color var(--cmp-tabs-duration) var(--cmp-tabs-easing);
+  }
+  .tabs__tab::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background-color: var(--cmp-tabs-tab-bg-selected);
+    /* The tint is the theme's `accent.subtle`, which is right in light and
+       dark; whether this theme uses a tint at all is the opacity, which the
+       expression layer owns. A colour could not say that — expression is
+       partitioned on theme alone and would have to be wrong in one
+       appearance. */
+    /* No transition on this one, deliberately. `opacity` reading an
+       unregistered custom property does not re-resolve when the property
+       changes under it: flip the theme with a tab already selected and the
+       fill stays at the old theme's value until something else invalidates
+       it. The selection itself still animates — colour, border and shadow all
+       transition above. */
+    opacity: 0;
+  }
+  .tabs__tab:hover {
+    background-color: var(--cmp-tabs-tab-bg-hover);
+    color: var(--cmp-tabs-tab-fg-hover);
+  }
+  .tabs__tab[aria-selected="true"] {
+    color: var(--cmp-tabs-tab-fg-selected);
+    border-bottom-color: var(--cmp-tabs-tab-border-color-selected);
+    outline-color: var(--cmp-tabs-tab-border-color-selected);
+    box-shadow: var(--cmp-tabs-tab-shadow-selected);
+    font-weight: var(--cmp-tabs-tab-font-weight-selected);
+  }
+  .tabs__tab[aria-selected="true"]::before {
+    opacity: var(--cmp-tabs-tab-fill-opacity);
+  }
+
+  .tabs__panel {
+    display: flex;
+    flex-direction: column;
+  }
+  /* Last, so it wins inside the layer — see the note above about why `hidden`
+     cannot be left to a utility. */
+  .tabs__panel[hidden] {
+    display: none;
   }
 }
 

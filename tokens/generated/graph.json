@@ -1676,6 +1676,292 @@
         "*": "{sem.text.subtitle1.size}"
       }
     },
+    "cmp-radio-group-duration": {
+      "layer": "component",
+      "type": "duration",
+      "group": "radio-group",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.motion.duration-fast}"
+      }
+    },
+    "cmp-radio-group-easing": {
+      "layer": "component",
+      "type": "cubicBezier",
+      "group": "radio-group",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.motion.ease-standard}"
+      }
+    },
+    "cmp-radio-group-font-family": {
+      "layer": "component",
+      "type": "fontFamily",
+      "group": "radio-group",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.font.body}"
+      }
+    },
+    "cmp-radio-group-gap": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "radio-group",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.space.inline-xs}"
+      }
+    },
+    "cmp-radio-group-option-bg": {
+      "layer": "component",
+      "type": "color",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.surface.base}"
+      }
+    },
+    "cmp-radio-group-option-bg-hover": {
+      "layer": "component",
+      "type": "color",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.surface.raised}"
+      }
+    },
+    "cmp-radio-group-option-bg-selected": {
+      "layer": "component",
+      "type": "color",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.accent.subtle}"
+      }
+    },
+    "cmp-radio-group-option-border-color": {
+      "layer": "component",
+      "type": "color",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.border.subtle}"
+      }
+    },
+    "cmp-radio-group-option-border-color-hover": {
+      "layer": "component",
+      "type": "color",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.border.default}"
+      }
+    },
+    "cmp-radio-group-option-border-color-selected": {
+      "layer": "component",
+      "type": "color",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.accent.default}"
+      }
+    },
+    "cmp-radio-group-option-border-style": {
+      "layer": "component",
+      "type": "strokeStyle",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.style}"
+      }
+    },
+    "cmp-radio-group-option-border-width": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.width-hairline}"
+      }
+    },
+    "cmp-radio-group-option-fg": {
+      "layer": "component",
+      "type": "color",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.secondary}"
+      }
+    },
+    "cmp-radio-group-option-fg-hover": {
+      "layer": "component",
+      "type": "color",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.primary}"
+      }
+    },
+    "cmp-radio-group-option-fg-selected": {
+      "layer": "component",
+      "type": "color",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.primary}"
+      }
+    },
+    "cmp-radio-group-option-fill-opacity": {
+      "layer": "component",
+      "type": "number",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.selection.fill-opacity}"
+      }
+    },
+    "cmp-radio-group-option-font-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.body2.size}"
+      }
+    },
+    "cmp-radio-group-option-font-weight": {
+      "layer": "component",
+      "type": "fontWeight",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.weight.emphasis}"
+      }
+    },
+    "cmp-radio-group-option-gap": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.space.inline-sm}"
+      }
+    },
+    "cmp-radio-group-option-indicator-width": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.selection.indicator-width}"
+      }
+    },
+    "cmp-radio-group-option-min-height": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.control.height-md}"
+      }
+    },
+    "cmp-radio-group-option-pad": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.control.pad-y}"
+      }
+    },
+    "cmp-radio-group-option-radius": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.selection.radius}"
+      }
+    },
+    "cmp-radio-group-option-ring-width": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.selection.ring-width}"
+      }
+    },
+    "cmp-radio-group-option-shadow-selected": {
+      "layer": "component",
+      "type": "shadow",
+      "group": "radio-group-option",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.selection.shadow}"
+      }
+    },
+    "cmp-radio-group-row-gap": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "radio-group",
+      "family": "radio-group",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.space.stack-xs}"
+      }
+    },
     "cmp-section-gap": {
       "layer": "component",
       "type": "dimension",
@@ -1806,6 +2092,303 @@
       "varies": [],
       "values": {
         "*": "{sem.control.height-lg}"
+      }
+    },
+    "cmp-tabs-border-color": {
+      "layer": "component",
+      "type": "color",
+      "group": "tabs",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.border.subtle}"
+      }
+    },
+    "cmp-tabs-border-style": {
+      "layer": "component",
+      "type": "strokeStyle",
+      "group": "tabs",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.style}"
+      }
+    },
+    "cmp-tabs-border-width": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.width-hairline}"
+      }
+    },
+    "cmp-tabs-duration": {
+      "layer": "component",
+      "type": "duration",
+      "group": "tabs",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.motion.duration-fast}"
+      }
+    },
+    "cmp-tabs-easing": {
+      "layer": "component",
+      "type": "cubicBezier",
+      "group": "tabs",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.motion.ease-standard}"
+      }
+    },
+    "cmp-tabs-font-family": {
+      "layer": "component",
+      "type": "fontFamily",
+      "group": "tabs",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.font.body}"
+      }
+    },
+    "cmp-tabs-gap": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.space.inline-xs}"
+      }
+    },
+    "cmp-tabs-pad": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.space.stack-xs}"
+      }
+    },
+    "cmp-tabs-tab-bg": {
+      "layer": "component",
+      "type": "color",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.surface.base}"
+      }
+    },
+    "cmp-tabs-tab-bg-hover": {
+      "layer": "component",
+      "type": "color",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.surface.raised}"
+      }
+    },
+    "cmp-tabs-tab-bg-selected": {
+      "layer": "component",
+      "type": "color",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.accent.subtle}"
+      }
+    },
+    "cmp-tabs-tab-border-color-selected": {
+      "layer": "component",
+      "type": "color",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.accent.default}"
+      }
+    },
+    "cmp-tabs-tab-fg": {
+      "layer": "component",
+      "type": "color",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.secondary}"
+      }
+    },
+    "cmp-tabs-tab-fg-hover": {
+      "layer": "component",
+      "type": "color",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.primary}"
+      }
+    },
+    "cmp-tabs-tab-fg-selected": {
+      "layer": "component",
+      "type": "color",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.content.primary}"
+      }
+    },
+    "cmp-tabs-tab-fill-opacity": {
+      "layer": "component",
+      "type": "number",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.selection.fill-opacity}"
+      }
+    },
+    "cmp-tabs-tab-font-size": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.button.size}"
+      }
+    },
+    "cmp-tabs-tab-font-weight": {
+      "layer": "component",
+      "type": "fontWeight",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.button.weight}"
+      }
+    },
+    "cmp-tabs-tab-font-weight-selected": {
+      "layer": "component",
+      "type": "fontWeight",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.weight.emphasis}"
+      }
+    },
+    "cmp-tabs-tab-indicator-width": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.selection.indicator-width}"
+      }
+    },
+    "cmp-tabs-tab-min-height": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.control.height-md}"
+      }
+    },
+    "cmp-tabs-tab-pad-x": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.control.pad-x}"
+      }
+    },
+    "cmp-tabs-tab-pad-y": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.control.pad-y}"
+      }
+    },
+    "cmp-tabs-tab-radius": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.selection.radius}"
+      }
+    },
+    "cmp-tabs-tab-ring-width": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.selection.ring-width}"
+      }
+    },
+    "cmp-tabs-tab-shadow-selected": {
+      "layer": "component",
+      "type": "shadow",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.selection.shadow}"
+      }
+    },
+    "cmp-tabs-tab-tracking": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "tabs-tab",
+      "family": "tabs",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "{sem.text.button.tracking}"
       }
     },
     "cmp-tag-border-style": {
@@ -2191,193 +2774,6 @@
       "varies": [],
       "values": {
         "*": "{sem.block.nav-height}"
-      }
-    },
-    "cmp-theme-panel-option-bg": {
-      "layer": "component",
-      "type": "color",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.surface.base}"
-      }
-    },
-    "cmp-theme-panel-option-bg-hover": {
-      "layer": "component",
-      "type": "color",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.surface.raised}"
-      }
-    },
-    "cmp-theme-panel-option-bg-selected": {
-      "layer": "component",
-      "type": "color",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.accent.subtle}"
-      }
-    },
-    "cmp-theme-panel-option-border-color": {
-      "layer": "component",
-      "type": "color",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.border.subtle}"
-      }
-    },
-    "cmp-theme-panel-option-border-color-hover": {
-      "layer": "component",
-      "type": "color",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.border.default}"
-      }
-    },
-    "cmp-theme-panel-option-border-color-selected": {
-      "layer": "component",
-      "type": "color",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.accent.default}"
-      }
-    },
-    "cmp-theme-panel-option-border-style": {
-      "layer": "component",
-      "type": "strokeStyle",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.stroke.style}"
-      }
-    },
-    "cmp-theme-panel-option-border-width": {
-      "layer": "component",
-      "type": "dimension",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.stroke.width-hairline}"
-      }
-    },
-    "cmp-theme-panel-option-border-width-selected": {
-      "layer": "component",
-      "type": "dimension",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.stroke.width-emphasis}"
-      }
-    },
-    "cmp-theme-panel-option-fg": {
-      "layer": "component",
-      "type": "color",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.content.secondary}"
-      }
-    },
-    "cmp-theme-panel-option-fg-selected": {
-      "layer": "component",
-      "type": "color",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.content.primary}"
-      }
-    },
-    "cmp-theme-panel-option-font-size": {
-      "layer": "component",
-      "type": "dimension",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.text.body2.size}"
-      }
-    },
-    "cmp-theme-panel-option-font-weight": {
-      "layer": "component",
-      "type": "fontWeight",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.weight.emphasis}"
-      }
-    },
-    "cmp-theme-panel-option-gap": {
-      "layer": "component",
-      "type": "dimension",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.space.inline-sm}"
-      }
-    },
-    "cmp-theme-panel-option-min-height": {
-      "layer": "component",
-      "type": "dimension",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.control.height-md}"
-      }
-    },
-    "cmp-theme-panel-option-pad": {
-      "layer": "component",
-      "type": "dimension",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.control.pad-y}"
-      }
-    },
-    "cmp-theme-panel-option-radius": {
-      "layer": "component",
-      "type": "dimension",
-      "group": "theme-panel-option",
-      "family": "theme-panel",
-      "tailwind": null,
-      "varies": [],
-      "values": {
-        "*": "{sem.radius.control}"
       }
     },
     "cmp-theme-panel-pad": {
@@ -4569,6 +4965,28 @@
         "*": "600"
       }
     },
+    "prim-opacity-0": {
+      "layer": "primitive",
+      "type": "number",
+      "group": "opacity",
+      "family": "opacity",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "0"
+      }
+    },
+    "prim-opacity-100": {
+      "layer": "primitive",
+      "type": "number",
+      "group": "opacity",
+      "family": "opacity",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "1"
+      }
+    },
     "prim-radius-2xl": {
       "layer": "primitive",
       "type": "dimension",
@@ -4721,6 +5139,17 @@
       "varies": [],
       "values": {
         "*": "0 8px 32px -8px oklch(0.22 0.03 232 / 0.4), inset 0 1px 0 0 oklch(1 0 0 / 0.14)"
+      }
+    },
+    "prim-shadow-glass-sm": {
+      "layer": "primitive",
+      "type": "shadow",
+      "group": "shadow",
+      "family": "shadow",
+      "tailwind": null,
+      "varies": [],
+      "values": {
+        "*": "0 2px 6px -2px oklch(0.22 0.03 232 / 0.28), inset 0 1px 0 0 oklch(1 0 0 / 0.14)"
       }
     },
     "prim-shadow-glow-lg": {
@@ -6356,12 +6785,12 @@
       ],
       "values": {
         "brutalist": "{prim.radius.none}",
-        "glass": "{prim.radius.lg}",
+        "glass": "{prim.radius.xl}",
         "slate": "{prim.radius.xs}",
         "solar": "{prim.radius.xl}",
         "terminal": "{prim.radius.none}",
-        "violet": "{prim.radius.xs}",
-        "*": "{prim.radius.lg}"
+        "violet": "{prim.radius.md}",
+        "*": "{prim.radius.xl}"
       }
     },
     "sem-radius-pill": {
@@ -6381,6 +6810,101 @@
         "terminal": "{prim.radius.none}",
         "violet": "{prim.radius.full}",
         "*": "{prim.radius.full}"
+      }
+    },
+    "sem-selection-fill-opacity": {
+      "layer": "semantic",
+      "type": "number",
+      "group": "selection",
+      "family": "selection",
+      "tailwind": null,
+      "varies": [
+        "theme"
+      ],
+      "values": {
+        "brutalist": "{prim.opacity.100}",
+        "glass": "{prim.opacity.100}",
+        "slate": "{prim.opacity.0}",
+        "solar": "{prim.opacity.100}",
+        "terminal": "{prim.opacity.0}",
+        "violet": "{prim.opacity.0}",
+        "*": "{prim.opacity.100}"
+      }
+    },
+    "sem-selection-indicator-width": {
+      "layer": "semantic",
+      "type": "dimension",
+      "group": "selection",
+      "family": "selection",
+      "tailwind": null,
+      "varies": [
+        "theme"
+      ],
+      "values": {
+        "brutalist": "{prim.stroke.heavy}",
+        "glass": "{prim.stroke.0}",
+        "slate": "{prim.stroke.hairline}",
+        "solar": "{prim.stroke.0}",
+        "terminal": "{prim.stroke.0}",
+        "violet": "{prim.stroke.thin}",
+        "*": "{prim.stroke.0}"
+      }
+    },
+    "sem-selection-radius": {
+      "layer": "semantic",
+      "type": "dimension",
+      "group": "selection",
+      "family": "selection",
+      "tailwind": null,
+      "varies": [
+        "theme"
+      ],
+      "values": {
+        "brutalist": "{prim.radius.none}",
+        "glass": "{prim.radius.xl}",
+        "slate": "{prim.radius.xs}",
+        "solar": "{prim.radius.full}",
+        "terminal": "{prim.radius.none}",
+        "violet": "{prim.radius.xs}",
+        "*": "{prim.radius.xl}"
+      }
+    },
+    "sem-selection-ring-width": {
+      "layer": "semantic",
+      "type": "dimension",
+      "group": "selection",
+      "family": "selection",
+      "tailwind": null,
+      "varies": [
+        "theme"
+      ],
+      "values": {
+        "brutalist": "{prim.stroke.0}",
+        "glass": "{prim.stroke.0}",
+        "slate": "{prim.stroke.0}",
+        "solar": "{prim.stroke.0}",
+        "terminal": "{prim.stroke.hairline}",
+        "violet": "{prim.stroke.0}",
+        "*": "{prim.stroke.0}"
+      }
+    },
+    "sem-selection-shadow": {
+      "layer": "semantic",
+      "type": "shadow",
+      "group": "selection",
+      "family": "selection",
+      "tailwind": null,
+      "varies": [
+        "theme"
+      ],
+      "values": {
+        "brutalist": "{prim.shadow.hard-sm}",
+        "glass": "{prim.shadow.glass-sm}",
+        "slate": "{prim.shadow.none}",
+        "solar": "{prim.shadow.glow-sm}",
+        "terminal": "{prim.shadow.phosphor-sm}",
+        "violet": "{prim.shadow.none}",
+        "*": "{prim.shadow.glass-sm}"
       }
     },
     "sem-shadow-flat": {
@@ -6452,7 +6976,7 @@
       "values": {
         "brutalist": "{prim.shadow.hard-md}",
         "glass": "{prim.shadow.glass-md}",
-        "slate": "{prim.shadow.soft-sm}",
+        "slate": "{prim.shadow.soft-md}",
         "solar": "{prim.shadow.glow-md}",
         "terminal": "{prim.shadow.phosphor-sm}",
         "violet": "{prim.shadow.soft-md}",

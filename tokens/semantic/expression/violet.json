@@ -5,7 +5,7 @@
       "radius": {
         "$type": "dimension",
         "control": {
-          "$value": "{prim.radius.xs}"
+          "$value": "{prim.radius.md}"
         },
         "card": {
           "$value": "{prim.radius.md}"
@@ -85,6 +85,29 @@
         "$type": "dimension",
         "blur": {
           "$value": "{prim.blur.none}"
+        }
+      },
+      "selection": {
+        "$description": "Selection is an underline. The fill is off: violet states the choice with a rule under the label, not a chip around it.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.0}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.thin}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.xs}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
         }
       }
     }

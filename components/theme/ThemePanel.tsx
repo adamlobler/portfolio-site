@@ -139,7 +139,7 @@ export default function ThemePanel({ open, onOpenChange }: Props) {
                   <span className="theme-group__label">Theme</span>
                   <AxisRadioGroup
                     axis="theme"
-                    variant="swatch"
+                    variant="tile"
                     onPick={pickTheme}
                   >
                     {/**
@@ -187,7 +187,7 @@ export default function ThemePanel({ open, onOpenChange }: Props) {
                     <AxisRadioGroup
                       axis={axis}
                       variant="segment"
-                      label={shorten(axis)}
+                      format={shorten(axis)}
                     />
                   </div>
                 ))}

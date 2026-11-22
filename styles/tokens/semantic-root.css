@@ -174,7 +174,7 @@
   --sem-display-hero-scale: var(--prim-scale-94);
 
   /* radius */
-  --sem-radius-control: var(--prim-radius-lg);
+  --sem-radius-control: var(--prim-radius-xl);
   --sem-radius-card: var(--prim-radius-2xl);
   --sem-radius-pill: var(--prim-radius-full);
 
@@ -207,4 +207,11 @@
 
   /* material */
   --sem-material-blur: var(--prim-blur-lg);
+
+  /* selection */
+  --sem-selection-fill-opacity: var(--prim-opacity-100);
+  --sem-selection-indicator-width: var(--prim-stroke-0);
+  --sem-selection-ring-width: var(--prim-stroke-0);
+  --sem-selection-radius: var(--prim-radius-xl);
+  --sem-selection-shadow: var(--prim-shadow-glass-sm);
 }

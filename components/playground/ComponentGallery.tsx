@@ -1,4 +1,6 @@
 import Socials from "../Socials";
+import RadioGroupSample from "./RadioGroupSample";
+import TabsSample from "./TabsSample";
 import Button from "../ui/Button";
 import Card from "../ui/Card";
 import Tag from "../ui/Tag";
@@ -49,6 +51,11 @@ export default function ComponentGallery() {
     <div className="flex w-full flex-col gap-section">
       <section className="flex flex-col gap-stack-md" aria-label="Buttons">
         <h3 className="text-h6 text-content-primary">Buttons</h3>
+        <p className="text-body2 max-w-prose text-content-muted">
+          Two variants × three sizes from one <code>cva()</code> table of class
+          names, with colour, padding, radius and shadow each coming off a
+          different axis.
+        </p>
         <div className="flex flex-wrap items-center gap-inline-sm">
           <Button>Primary lg</Button>
           <Button size="md">Primary md</Button>
@@ -62,15 +69,14 @@ export default function ComponentGallery() {
           </Button>
           <Button disabled>Disabled</Button>
         </div>
-        <p className="text-caption text-content-muted">
-          Two variants × three sizes, from one <code>cva()</code> table of class
-          names. Colour comes off theme × appearance × contrast, padding off
-          density, radius and shadow off theme.
-        </p>
       </section>
 
       <section className="flex flex-col gap-stack-md" aria-label="Brand band">
         <h3 className="text-h6 text-content-primary">Brand band</h3>
+        <p className="text-body2 max-w-prose text-content-muted">
+          Two stops and one label — a theme that points both stops at the same
+          semantic gets a flat band out of the same two lines of CSS.
+        </p>
         <div className="band rounded-card">
           <div className="band__inner">
             <p className="text-subtitle1">Looking for help with design?</p>
@@ -82,15 +88,14 @@ export default function ComponentGallery() {
             </div>
           </div>
         </div>
-        <p className="text-caption text-content-muted">
-          Two stops and one label. A theme that points both stops at the same
-          semantic gets a flat band out of the same two lines of CSS — which is
-          what brutalist, terminal and every high-contrast block do.
-        </p>
       </section>
 
       <section className="flex flex-col gap-stack-md" aria-label="Tags">
         <h3 className="text-h6 text-content-primary">Tags</h3>
+        <p className="text-body2 max-w-prose text-content-muted">
+          The case-study chip, outline and solid, hard-edged in brutalist and
+          pill-shaped in solar with nothing in the component changing.
+        </p>
         <div className="flex flex-wrap items-center gap-inline-xs">
           <Tag>Design systems</Tag>
           <Tag>UX research</Tag>
@@ -99,8 +104,32 @@ export default function ComponentGallery() {
         </div>
       </section>
 
+      <section className="flex flex-col gap-stack-md" aria-label="Radio group">
+        <h3 className="text-h6 text-content-primary">Radio group</h3>
+        <p className="text-body2 max-w-prose text-content-muted">
+          One choice from a short list, in three presentations — chips, tiles
+          and a segment — and the component the axis controls at the top of this
+          page and the navbar&rsquo;s theme panel are both built from.
+        </p>
+        <RadioGroupSample />
+      </section>
+
+      <section className="flex flex-col gap-stack-md" aria-label="Tabs">
+        <h3 className="text-h6 text-content-primary">Tabs</h3>
+        <p className="text-body2 max-w-prose text-content-muted">
+          Selection is a fill, a bottom indicator and a ring, and each theme
+          answers through <code>sem.selection.*</code> which of the three it
+          uses — so flipping a theme changes the idiom, not the colour.
+        </p>
+        <TabsSample />
+      </section>
+
       <section className="flex flex-col gap-stack-md" aria-label="Cards">
         <h3 className="text-h6 text-content-primary">Cards</h3>
+        <p className="text-body2 max-w-prose text-content-muted">
+          One recipe and three tones, whose fill is a semantic surface — which
+          is how glass turns every card translucent without the card knowing.
+        </p>
         <div className="grid gap-inline-md md:grid-cols-3">
           <Card>
             <h4 className="text-subtitle1 text-content-primary">Raised</h4>
@@ -132,6 +161,10 @@ export default function ComponentGallery() {
 
       <section className="flex flex-col gap-stack-md" aria-label="Surfaces">
         <h3 className="text-h6 text-content-primary">Surfaces</h3>
+        <p className="text-body2 max-w-prose text-content-muted">
+          The stack every component paints on, from base to the two brand stops,
+          re-pointed per theme and per appearance.
+        </p>
         <div className="grid gap-inline-xs sm:grid-cols-5">
           {SURFACES.map(([surface, background, foreground]) => (
             <div
@@ -146,6 +179,11 @@ export default function ComponentGallery() {
 
       <section className="flex flex-col gap-stack-md" aria-label="Type ramp">
         <h3 className="text-h6 text-content-primary">Type ramp</h3>
+        <p className="text-body2 max-w-prose text-content-muted">
+          One utility per step, each carrying size, leading, weight and tracking
+          — so slate renders this in a serif and terminal in mono with no class
+          changing.
+        </p>
         <div className="flex flex-col gap-stack-xs">
           {TYPE_RAMP.map(([label, className]) => (
             <div
@@ -161,11 +199,6 @@ export default function ComponentGallery() {
             </div>
           ))}
         </div>
-        <p className="text-caption text-content-muted">
-          One utility per ramp step, each carrying size, leading, weight and
-          tracking — so the slate theme renders this in a serif and terminal in
-          mono with no class changing.
-        </p>
       </section>
     </div>
   );

@@ -39,13 +39,20 @@
 
   /* material */
   --sem-material-blur: var(--prim-blur-none);
+
+  /* selection */
+  --sem-selection-fill-opacity: var(--prim-opacity-100);
+  --sem-selection-indicator-width: var(--prim-stroke-heavy);
+  --sem-selection-ring-width: var(--prim-stroke-0);
+  --sem-selection-radius: var(--prim-radius-none);
+  --sem-selection-shadow: var(--prim-shadow-hard-sm);
 }
 
 /* theme: glass */
 [data-theme="glass"] {
 
   /* radius */
-  --sem-radius-control: var(--prim-radius-lg);
+  --sem-radius-control: var(--prim-radius-xl);
   --sem-radius-card: var(--prim-radius-2xl);
   --sem-radius-pill: var(--prim-radius-full);
 
@@ -78,6 +85,13 @@
 
   /* material */
   --sem-material-blur: var(--prim-blur-lg);
+
+  /* selection */
+  --sem-selection-fill-opacity: var(--prim-opacity-100);
+  --sem-selection-indicator-width: var(--prim-stroke-0);
+  --sem-selection-ring-width: var(--prim-stroke-0);
+  --sem-selection-radius: var(--prim-radius-xl);
+  --sem-selection-shadow: var(--prim-shadow-glass-sm);
 }
 
 /* theme: slate */
@@ -95,7 +109,7 @@
 
   /* shadow */
   --sem-shadow-flat: var(--prim-shadow-none);
-  --sem-shadow-raised: var(--prim-shadow-soft-sm);
+  --sem-shadow-raised: var(--prim-shadow-soft-md);
   --sem-shadow-overlay: var(--prim-shadow-soft-md);
   --sem-shadow-focus: var(--prim-shadow-soft-sm);
 
@@ -117,6 +131,13 @@
 
   /* material */
   --sem-material-blur: var(--prim-blur-none);
+
+  /* selection */
+  --sem-selection-fill-opacity: var(--prim-opacity-0);
+  --sem-selection-indicator-width: var(--prim-stroke-hairline);
+  --sem-selection-ring-width: var(--prim-stroke-0);
+  --sem-selection-radius: var(--prim-radius-xs);
+  --sem-selection-shadow: var(--prim-shadow-none);
 }
 
 /* theme: solar */
@@ -156,6 +177,13 @@
 
   /* material */
   --sem-material-blur: var(--prim-blur-none);
+
+  /* selection */
+  --sem-selection-fill-opacity: var(--prim-opacity-100);
+  --sem-selection-indicator-width: var(--prim-stroke-0);
+  --sem-selection-ring-width: var(--prim-stroke-0);
+  --sem-selection-radius: var(--prim-radius-full);
+  --sem-selection-shadow: var(--prim-shadow-glow-sm);
 }
 
 /* theme: terminal */
@@ -195,13 +223,20 @@
 
   /* material */
   --sem-material-blur: var(--prim-blur-none);
+
+  /* selection */
+  --sem-selection-fill-opacity: var(--prim-opacity-0);
+  --sem-selection-indicator-width: var(--prim-stroke-0);
+  --sem-selection-ring-width: var(--prim-stroke-hairline);
+  --sem-selection-radius: var(--prim-radius-none);
+  --sem-selection-shadow: var(--prim-shadow-phosphor-sm);
 }
 
 /* theme: violet */
 [data-theme="violet"] {
 
   /* radius */
-  --sem-radius-control: var(--prim-radius-xs);
+  --sem-radius-control: var(--prim-radius-md);
   --sem-radius-card: var(--prim-radius-md);
   --sem-radius-pill: var(--prim-radius-full);
 
@@ -234,4 +269,11 @@
 
   /* material */
   --sem-material-blur: var(--prim-blur-none);
+
+  /* selection */
+  --sem-selection-fill-opacity: var(--prim-opacity-0);
+  --sem-selection-indicator-width: var(--prim-stroke-thin);
+  --sem-selection-ring-width: var(--prim-stroke-0);
+  --sem-selection-radius: var(--prim-radius-xs);
+  --sem-selection-shadow: var(--prim-shadow-none);
 }

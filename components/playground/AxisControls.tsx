@@ -17,6 +17,26 @@ import Button from "../ui/Button";
  * The button row itself lives in `components/theme/AxisRadioGroup`, shared
  * with the navbar panel — one radio implementation, two presentations.
  */
+/**
+ * The axis descriptions in `tokens/lib/axes.mjs` are written in Markdown —
+ * `*emphasis*` and `` `code` `` — because that is what a manifest read by
+ * humans and by the build should be. They were being dropped into a `<span>`
+ * verbatim, so the playground showed the asterisks and the backticks.
+ *
+ * Two inline forms is the whole grammar those strings use, so this is a split
+ * on the delimiters rather than a Markdown dependency. Nothing is parsed as
+ * HTML and nothing is set as HTML.
+ */
+function inline(text: string): React.ReactNode[] {
+  return text.split(/(`[^`]+`|\*[^*]+\*)/g).map((part, i) => {
+    if (part.startsWith("`") && part.endsWith("`") && part.length > 1)
+      return <code key={i}>{part.slice(1, -1)}</code>;
+    if (part.startsWith("*") && part.endsWith("*") && part.length > 1)
+      return <em key={i}>{part.slice(1, -1)}</em>;
+    return part;
+  });
+}
+
 export default function AxisControls() {
   const axes = useAxes();
 
@@ -37,7 +57,7 @@ export default function AxisControls() {
                 </span>
               </span>
               <span className="text-body2 text-content-secondary">
-                {axis.description}
+                {inline(axis.description)}
               </span>
             </legend>
 
