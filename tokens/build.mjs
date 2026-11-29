@@ -204,7 +204,7 @@ console.log(
 // ---------------------------------------------------------------------------
 // Gate 2 — contrast, across all 24 colour worlds.
 // ---------------------------------------------------------------------------
-const { failures, warnings, checked } = checkContrast(sd.tokens, {
+const { failures, warnings, regressions, checked } = checkContrast(sd.tokens, {
   strictApca: STRICT_APCA,
 });
 if (failures.length) {
@@ -214,14 +214,38 @@ if (failures.length) {
   );
   process.exit(1);
 }
+/* After the WCAG gate, because a WCAG failure is the stronger statement and
+   should be the first thing on screen. */
+const backwards = regressions.filter((r) => r.severity === "fail");
+if (backwards.length) {
+  console.error(
+    `\n✗ Contrast direction: ${backwards.length} pair(s) are less legible under ` +
+      `high contrast and land below target.\n${reportContrast(backwards)}\n`
+  );
+  process.exit(1);
+}
 console.log(
   `✓ Contrast: ${checked} pairs across ${AXES.theme.values.length} themes x ` +
     `${AXES.appearance.values.length} appearances x ${AXES.contrast.values.length} contrast levels pass WCAG.`
+);
+console.log(
+  "✓ Contrast direction: high contrast never drops a pair below its target."
 );
 if (warnings.length) {
   console.warn(
     `\n⚠ APCA advisory: ${warnings.length} pair(s) pass WCAG but fall short of the APCA target.\n` +
       `${reportContrast(warnings)}\n  (run with --strict-apca to fail the build on these)\n`
+  );
+}
+/* Its own section, deliberately after the APCA wall and never inside it. A
+   41-line advisory list is where the brutalist regression hid for as long as
+   it did; a direction problem folded into that list is a direction problem
+   nobody reads. */
+const spent = regressions.filter((r) => r.severity === "warn");
+if (spent.length) {
+  console.warn(
+    `\n⚠ Contrast direction advisory: ${spent.length} pair(s) score lower under ` +
+      `high contrast but stay above target.\n${reportContrast(spent)}\n`
   );
 }
 

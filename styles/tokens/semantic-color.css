@@ -13,6 +13,7 @@
   --sem-surface-brand-accent: var(--prim-color-electric-300);
   --sem-surface-overlay: var(--prim-color-white);
   --sem-surface-inverse: var(--prim-color-black);
+  --sem-surface-scrim: var(--prim-color-black);
   --sem-surface-showcase: var(--prim-color-electric-300);
   --sem-surface-showcase-accent: var(--prim-color-electric-400);
 
@@ -39,6 +40,7 @@
   --sem-action-primary-hover: var(--prim-color-electric-300);
   --sem-action-primary-active: var(--prim-color-electric-500);
   --sem-action-primary-content: var(--prim-color-black);
+  --sem-action-primary-border: var(--prim-color-electric-400);
   --sem-action-secondary: var(--prim-color-white);
   --sem-action-secondary-hover: var(--prim-color-ink-100);
   --sem-action-secondary-active: var(--prim-color-ink-200);
@@ -63,9 +65,10 @@
   --sem-accent-strong: var(--prim-color-black);
 
   /* action */
-  --sem-action-primary: var(--prim-color-electric-500);
-  --sem-action-primary-hover: var(--prim-color-electric-400);
-  --sem-action-primary-active: var(--prim-color-electric-600);
+  --sem-action-primary: var(--prim-color-electric-300);
+  --sem-action-primary-hover: var(--prim-color-electric-200);
+  --sem-action-primary-active: var(--prim-color-electric-400);
+  --sem-action-primary-border: var(--prim-color-black);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-electric-800);
@@ -86,6 +89,7 @@
   --sem-surface-brand-accent: var(--prim-color-electric-300);
   --sem-surface-overlay: var(--prim-color-black);
   --sem-surface-inverse: var(--prim-color-white);
+  --sem-surface-scrim: var(--prim-color-black);
   --sem-surface-showcase: var(--prim-color-electric-300);
   --sem-surface-showcase-accent: var(--prim-color-electric-400);
 
@@ -112,6 +116,7 @@
   --sem-action-primary-hover: var(--prim-color-electric-300);
   --sem-action-primary-active: var(--prim-color-electric-500);
   --sem-action-primary-content: var(--prim-color-black);
+  --sem-action-primary-border: var(--prim-color-electric-400);
   --sem-action-secondary: var(--prim-color-black);
   --sem-action-secondary-hover: var(--prim-color-ink-900);
   --sem-action-secondary-active: var(--prim-color-ink-800);
@@ -139,8 +144,7 @@
   --sem-action-primary: var(--prim-color-electric-300);
   --sem-action-primary-hover: var(--prim-color-electric-200);
   --sem-action-primary-active: var(--prim-color-electric-400);
-  --sem-action-secondary-hover: var(--prim-color-ink-800);
-  --sem-action-secondary-active: var(--prim-color-ink-700);
+  --sem-action-primary-border: var(--prim-color-white);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-electric-200);
@@ -161,6 +165,7 @@
   --sem-surface-brand-accent: var(--prim-color-azure-800);
   --sem-surface-overlay: var(--prim-color-alpha-white-80);
   --sem-surface-inverse: var(--prim-color-neutral-900);
+  --sem-surface-scrim: var(--prim-color-neutral-950);
   --sem-surface-showcase: var(--prim-color-alpha-white-64);
   --sem-surface-showcase-accent: var(--prim-color-alpha-white-48);
 
@@ -187,6 +192,7 @@
   --sem-action-primary-hover: var(--prim-color-azure-800);
   --sem-action-primary-active: var(--prim-color-azure-900);
   --sem-action-primary-content: var(--prim-color-white);
+  --sem-action-primary-border: var(--prim-color-azure-700);
   --sem-action-secondary: var(--prim-color-alpha-white-48);
   --sem-action-secondary-hover: var(--prim-color-alpha-white-64);
   --sem-action-secondary-active: var(--prim-color-alpha-white-80);
@@ -225,9 +231,10 @@
   --sem-action-primary: var(--prim-color-azure-800);
   --sem-action-primary-hover: var(--prim-color-azure-700);
   --sem-action-primary-active: var(--prim-color-azure-900);
-  --sem-action-secondary: var(--prim-color-neutral-100);
-  --sem-action-secondary-hover: var(--prim-color-neutral-200);
-  --sem-action-secondary-active: var(--prim-color-neutral-300);
+  --sem-action-primary-border: var(--prim-color-neutral-800);
+  --sem-action-secondary: var(--prim-color-white);
+  --sem-action-secondary-hover: var(--prim-color-neutral-50);
+  --sem-action-secondary-active: var(--prim-color-neutral-100);
   --sem-action-secondary-content: var(--prim-color-neutral-900);
 
   /* focus */
@@ -245,6 +252,7 @@
   --sem-surface-brand-accent: var(--prim-color-azure-900);
   --sem-surface-overlay: var(--prim-color-alpha-black-64);
   --sem-surface-inverse: var(--prim-color-neutral-50);
+  --sem-surface-scrim: var(--prim-color-neutral-950);
   --sem-surface-showcase: var(--prim-color-alpha-white-8);
   --sem-surface-showcase-accent: var(--prim-color-alpha-white-16);
 
@@ -271,6 +279,7 @@
   --sem-action-primary-hover: var(--prim-color-azure-300);
   --sem-action-primary-active: var(--prim-color-azure-500);
   --sem-action-primary-content: var(--prim-color-neutral-950);
+  --sem-action-primary-border: var(--prim-color-azure-400);
   --sem-action-secondary: var(--prim-color-alpha-white-8);
   --sem-action-secondary-hover: var(--prim-color-alpha-white-16);
   --sem-action-secondary-active: var(--prim-color-alpha-white-24);
@@ -309,9 +318,10 @@
   --sem-action-primary: var(--prim-color-azure-300);
   --sem-action-primary-hover: var(--prim-color-azure-200);
   --sem-action-primary-active: var(--prim-color-azure-400);
-  --sem-action-secondary: var(--prim-color-neutral-800);
-  --sem-action-secondary-hover: var(--prim-color-neutral-700);
-  --sem-action-secondary-active: var(--prim-color-neutral-600);
+  --sem-action-primary-border: var(--prim-color-neutral-200);
+  --sem-action-secondary: var(--prim-color-neutral-900);
+  --sem-action-secondary-hover: var(--prim-color-neutral-800);
+  --sem-action-secondary-active: var(--prim-color-neutral-700);
   --sem-action-secondary-content: var(--prim-color-neutral-50);
 
   /* focus */
@@ -329,6 +339,7 @@
   --sem-surface-brand-accent: var(--prim-color-steel-700);
   --sem-surface-overlay: var(--prim-color-white);
   --sem-surface-inverse: var(--prim-color-neutral-900);
+  --sem-surface-scrim: var(--prim-color-neutral-950);
   --sem-surface-showcase: var(--prim-color-steel-100);
   --sem-surface-showcase-accent: var(--prim-color-steel-200);
 
@@ -355,6 +366,7 @@
   --sem-action-primary-hover: var(--prim-color-steel-700);
   --sem-action-primary-active: var(--prim-color-steel-900);
   --sem-action-primary-content: var(--prim-color-white);
+  --sem-action-primary-border: var(--prim-color-steel-800);
   --sem-action-secondary: var(--prim-color-neutral-50);
   --sem-action-secondary-hover: var(--prim-color-neutral-100);
   --sem-action-secondary-active: var(--prim-color-neutral-200);
@@ -389,8 +401,11 @@
   --sem-action-primary: var(--prim-color-steel-900);
   --sem-action-primary-hover: var(--prim-color-steel-800);
   --sem-action-primary-active: var(--prim-color-neutral-900);
-  --sem-action-secondary: var(--prim-color-neutral-200);
+  --sem-action-primary-border: var(--prim-color-neutral-800);
+  --sem-action-secondary: var(--prim-color-white);
   --sem-action-secondary-content: var(--prim-color-neutral-900);
+  --sem-action-secondary-hover: var(--prim-color-neutral-50);
+  --sem-action-secondary-active: var(--prim-color-neutral-100);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-steel-800);
@@ -407,6 +422,7 @@
   --sem-surface-brand-accent: var(--prim-color-steel-900);
   --sem-surface-overlay: var(--prim-color-neutral-800);
   --sem-surface-inverse: var(--prim-color-neutral-50);
+  --sem-surface-scrim: var(--prim-color-neutral-950);
   --sem-surface-showcase: var(--prim-color-steel-900);
   --sem-surface-showcase-accent: var(--prim-color-steel-800);
 
@@ -433,6 +449,7 @@
   --sem-action-primary-hover: var(--prim-color-steel-200);
   --sem-action-primary-active: var(--prim-color-steel-400);
   --sem-action-primary-content: var(--prim-color-neutral-950);
+  --sem-action-primary-border: var(--prim-color-steel-300);
   --sem-action-secondary: var(--prim-color-neutral-800);
   --sem-action-secondary-hover: var(--prim-color-neutral-700);
   --sem-action-secondary-active: var(--prim-color-neutral-600);
@@ -465,8 +482,11 @@
   --sem-action-primary: var(--prim-color-steel-200);
   --sem-action-primary-hover: var(--prim-color-steel-100);
   --sem-action-primary-active: var(--prim-color-steel-300);
-  --sem-action-secondary: var(--prim-color-neutral-600);
+  --sem-action-primary-border: var(--prim-color-neutral-200);
+  --sem-action-secondary: var(--prim-color-neutral-900);
   --sem-action-secondary-content: var(--prim-color-neutral-50);
+  --sem-action-secondary-hover: var(--prim-color-neutral-800);
+  --sem-action-secondary-active: var(--prim-color-neutral-700);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-steel-200);
@@ -483,6 +503,7 @@
   --sem-surface-brand-accent: var(--prim-color-amber-200);
   --sem-surface-overlay: var(--prim-color-white);
   --sem-surface-inverse: var(--prim-color-stone-900);
+  --sem-surface-scrim: var(--prim-color-stone-950);
   --sem-surface-showcase: var(--prim-color-amber-200);
   --sem-surface-showcase-accent: var(--prim-color-amber-400);
 
@@ -509,6 +530,7 @@
   --sem-action-primary-hover: var(--prim-color-amber-300);
   --sem-action-primary-active: var(--prim-color-amber-500);
   --sem-action-primary-content: var(--prim-color-stone-950);
+  --sem-action-primary-border: var(--prim-color-amber-400);
   --sem-action-secondary: var(--prim-color-stone-100);
   --sem-action-secondary-hover: var(--prim-color-stone-200);
   --sem-action-secondary-active: var(--prim-color-stone-300);
@@ -545,8 +567,11 @@
   --sem-action-primary: var(--prim-color-amber-300);
   --sem-action-primary-hover: var(--prim-color-amber-200);
   --sem-action-primary-active: var(--prim-color-amber-400);
-  --sem-action-secondary: var(--prim-color-stone-200);
+  --sem-action-primary-border: var(--prim-color-stone-900);
+  --sem-action-secondary: var(--prim-color-stone-50);
   --sem-action-secondary-content: var(--prim-color-stone-950);
+  --sem-action-secondary-hover: var(--prim-color-stone-100);
+  --sem-action-secondary-active: var(--prim-color-stone-200);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-amber-800);
@@ -563,6 +588,7 @@
   --sem-surface-brand-accent: var(--prim-color-amber-700);
   --sem-surface-overlay: var(--prim-color-stone-900);
   --sem-surface-inverse: var(--prim-color-stone-50);
+  --sem-surface-scrim: var(--prim-color-stone-950);
   --sem-surface-showcase: var(--prim-color-amber-950);
   --sem-surface-showcase-accent: var(--prim-color-amber-800);
 
@@ -589,6 +615,7 @@
   --sem-action-primary-hover: var(--prim-color-amber-300);
   --sem-action-primary-active: var(--prim-color-amber-500);
   --sem-action-primary-content: var(--prim-color-stone-950);
+  --sem-action-primary-border: var(--prim-color-amber-400);
   --sem-action-secondary: var(--prim-color-stone-800);
   --sem-action-secondary-hover: var(--prim-color-stone-700);
   --sem-action-secondary-active: var(--prim-color-stone-900);
@@ -624,8 +651,11 @@
   --sem-action-primary: var(--prim-color-amber-300);
   --sem-action-primary-hover: var(--prim-color-amber-200);
   --sem-action-primary-active: var(--prim-color-amber-400);
+  --sem-action-primary-border: var(--prim-color-stone-200);
   --sem-action-secondary: var(--prim-color-stone-900);
   --sem-action-secondary-content: var(--prim-color-stone-50);
+  --sem-action-secondary-hover: var(--prim-color-stone-800);
+  --sem-action-secondary-active: var(--prim-color-stone-950);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-amber-200);
@@ -642,6 +672,7 @@
   --sem-surface-brand-accent: var(--prim-color-carbon-950);
   --sem-surface-overlay: var(--prim-color-white);
   --sem-surface-inverse: var(--prim-color-carbon-950);
+  --sem-surface-scrim: var(--prim-color-carbon-950);
   --sem-surface-showcase: var(--prim-color-phosphor-800);
   --sem-surface-showcase-accent: var(--prim-color-phosphor-800);
 
@@ -668,6 +699,7 @@
   --sem-action-primary-hover: var(--prim-color-phosphor-700);
   --sem-action-primary-active: var(--prim-color-phosphor-900);
   --sem-action-primary-content: var(--prim-color-white);
+  --sem-action-primary-border: var(--prim-color-phosphor-800);
   --sem-action-secondary: var(--prim-color-carbon-100);
   --sem-action-secondary-hover: var(--prim-color-carbon-200);
   --sem-action-secondary-active: var(--prim-color-carbon-300);
@@ -705,8 +737,11 @@
   --sem-action-primary: var(--prim-color-phosphor-900);
   --sem-action-primary-hover: var(--prim-color-phosphor-800);
   --sem-action-primary-active: var(--prim-color-carbon-950);
-  --sem-action-secondary: var(--prim-color-carbon-200);
+  --sem-action-primary-border: var(--prim-color-carbon-900);
+  --sem-action-secondary: var(--prim-color-carbon-50);
   --sem-action-secondary-content: var(--prim-color-carbon-950);
+  --sem-action-secondary-hover: var(--prim-color-carbon-100);
+  --sem-action-secondary-active: var(--prim-color-carbon-200);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-phosphor-900);
@@ -723,6 +758,7 @@
   --sem-surface-brand-accent: var(--prim-color-carbon-900);
   --sem-surface-overlay: var(--prim-color-carbon-900);
   --sem-surface-inverse: var(--prim-color-phosphor-100);
+  --sem-surface-scrim: var(--prim-color-carbon-950);
   --sem-surface-showcase: var(--prim-color-phosphor-400);
   --sem-surface-showcase-accent: var(--prim-color-phosphor-400);
 
@@ -749,6 +785,7 @@
   --sem-action-primary-hover: var(--prim-color-phosphor-300);
   --sem-action-primary-active: var(--prim-color-phosphor-500);
   --sem-action-primary-content: var(--prim-color-carbon-950);
+  --sem-action-primary-border: var(--prim-color-phosphor-400);
   --sem-action-secondary: var(--prim-color-carbon-900);
   --sem-action-secondary-hover: var(--prim-color-carbon-800);
   --sem-action-secondary-active: var(--prim-color-carbon-950);
@@ -786,8 +823,11 @@
   --sem-action-primary: var(--prim-color-phosphor-300);
   --sem-action-primary-hover: var(--prim-color-phosphor-200);
   --sem-action-primary-active: var(--prim-color-phosphor-400);
+  --sem-action-primary-border: var(--prim-color-white);
   --sem-action-secondary: var(--prim-color-carbon-950);
   --sem-action-secondary-content: var(--prim-color-phosphor-200);
+  --sem-action-secondary-hover: var(--prim-color-carbon-900);
+  --sem-action-secondary-active: var(--prim-color-black);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-phosphor-200);
@@ -804,6 +844,7 @@
   --sem-surface-brand-accent: var(--prim-color-violet-500);
   --sem-surface-overlay: var(--prim-color-white);
   --sem-surface-inverse: var(--prim-color-neutral-900);
+  --sem-surface-scrim: var(--prim-color-neutral-950);
   --sem-surface-showcase: var(--prim-color-violet-200);
   --sem-surface-showcase-accent: var(--prim-color-violet-400);
 
@@ -830,6 +871,7 @@
   --sem-action-primary-hover: var(--prim-color-violet-400);
   --sem-action-primary-active: var(--prim-color-violet-600);
   --sem-action-primary-content: var(--prim-color-white);
+  --sem-action-primary-border: var(--prim-color-violet-500);
   --sem-action-secondary: var(--prim-color-neutral-100);
   --sem-action-secondary-hover: var(--prim-color-neutral-200);
   --sem-action-secondary-active: var(--prim-color-neutral-300);
@@ -863,8 +905,11 @@
   --sem-action-primary: var(--prim-color-violet-600);
   --sem-action-primary-hover: var(--prim-color-violet-500);
   --sem-action-primary-active: var(--prim-color-violet-700);
-  --sem-action-secondary: var(--prim-color-neutral-200);
+  --sem-action-primary-border: var(--prim-color-neutral-800);
+  --sem-action-secondary: var(--prim-color-neutral-50);
   --sem-action-secondary-content: var(--prim-color-neutral-900);
+  --sem-action-secondary-hover: var(--prim-color-neutral-100);
+  --sem-action-secondary-active: var(--prim-color-neutral-200);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-violet-600);
@@ -881,6 +926,7 @@
   --sem-surface-brand-accent: var(--prim-color-violet-600);
   --sem-surface-overlay: var(--prim-color-neutral-800);
   --sem-surface-inverse: var(--prim-color-neutral-50);
+  --sem-surface-scrim: var(--prim-color-neutral-950);
   --sem-surface-showcase: var(--prim-color-violet-900);
   --sem-surface-showcase-accent: var(--prim-color-violet-700);
 
@@ -907,6 +953,7 @@
   --sem-action-primary-hover: var(--prim-color-violet-500);
   --sem-action-primary-active: var(--prim-color-violet-600);
   --sem-action-primary-content: var(--prim-color-white);
+  --sem-action-primary-border: var(--prim-color-violet-400);
   --sem-action-secondary: var(--prim-color-neutral-700);
   --sem-action-secondary-hover: var(--prim-color-neutral-600);
   --sem-action-secondary-active: var(--prim-color-neutral-500);
@@ -939,10 +986,13 @@
   /* action */
   --sem-action-primary: var(--prim-color-violet-200);
   --sem-action-primary-hover: var(--prim-color-violet-100);
-  --sem-action-primary-active: var(--prim-color-violet-300);
+  --sem-action-primary-active: var(--prim-color-violet-50);
   --sem-action-primary-content: var(--prim-color-neutral-900);
-  --sem-action-secondary: var(--prim-color-neutral-600);
+  --sem-action-primary-border: var(--prim-color-neutral-200);
+  --sem-action-secondary: var(--prim-color-neutral-800);
   --sem-action-secondary-content: var(--prim-color-neutral-50);
+  --sem-action-secondary-hover: var(--prim-color-neutral-700);
+  --sem-action-secondary-active: var(--prim-color-neutral-600);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-violet-200);

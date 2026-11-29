@@ -40,8 +40,13 @@
     font-weight: var(--cmp-button-font-weight);
     line-height: var(--cmp-button-leading);
     letter-spacing: var(--cmp-button-tracking);
+    /* Capitals in `brutalist` and `terminal`, words as written in the other
+       four. A theme that sets its controls in capitals does it to every
+       button, not only the loud one — half a voice reads as a mistake. */
+    text-transform: var(--cmp-button-case);
     text-align: center;
-    transition-property: background-color, border-color, box-shadow, color;
+    transition-property:
+      background-color, border-color, box-shadow, color, transform;
     transition-duration: var(--cmp-button-duration);
     transition-timing-function: var(--cmp-button-easing);
   }
@@ -56,8 +61,23 @@
     background-color: var(--cmp-button-primary-bg-hover);
     box-shadow: var(--cmp-button-primary-shadow-hover);
   }
+  /**
+   * What pressing means, per theme — and there are three answers, which is
+   * the point of it being a token.
+   *
+   *   sink     violet and slate lose the shadow they were resting on
+   *   travel   brutalist moves into its own offset, which shrinks from 5px
+   *            to 2px to meet it, so the corner closes
+   *   bloom    terminal and solar get brighter, because a lamp does not dim
+   *            when you touch it; glass settles back to its resting pane
+   *
+   * Every variant runs these same three states; `secondary` runs them one
+   * rung quieter, which is the hierarchy. See the press rule below the
+   * variants for the travel.
+   */
   .btn--primary:active {
     background-color: var(--cmp-button-primary-bg-active);
+    box-shadow: var(--cmp-button-primary-shadow-press);
   }
 
   .btn--secondary {
@@ -72,6 +92,7 @@
   }
   .btn--secondary:active {
     background-color: var(--cmp-button-secondary-bg-active);
+    box-shadow: var(--cmp-button-secondary-shadow-press);
   }
 
   /**
@@ -92,6 +113,37 @@
   }
   .btn--on-brand:active {
     background-color: var(--cmp-button-on-brand-bg-active);
+    box-shadow: var(--cmp-button-on-brand-shadow-press);
+  }
+
+  /**
+   * The press travel, once, for every variant — each one reading the distance
+   * its own tier states. It is a single rule rather than three because the
+   * three variants are not three behaviours: they are one behaviour at two
+   * emphases, and a theme that moves its primary moves its secondary the same
+   * way. Brutalist is the only theme that spends anything here, and it spends
+   * a different number per tier, because the corner only closes if the button
+   * travels exactly the difference between the offset it rests on and the one
+   * it presses to — 5px to 2px for a primary, 2px to nothing for a secondary.
+   *
+   * `transform` rather than `margin` or `top`, so it costs no layout, and
+   * under `no-preference` because it is decoration: the shadow change alone
+   * still reports the press to anyone who has asked the page to hold still.
+   */
+  @media (prefers-reduced-motion: no-preference) {
+    .btn--primary:active,
+    .btn--on-brand:active {
+      transform: translate(
+        var(--cmp-button-primary-press-offset),
+        var(--cmp-button-primary-press-offset)
+      );
+    }
+    .btn--secondary:active {
+      transform: translate(
+        var(--cmp-button-secondary-press-offset),
+        var(--cmp-button-secondary-press-offset)
+      );
+    }
   }
 
   /**
@@ -114,9 +166,14 @@
     --btn-min-height: var(--sem-control-height-lg);
   }
 
+  /* Flat, whatever the theme rests its actions on. Elevation is the promise
+     that pressing this does something, and brutalist's 5px offset makes that
+     promise loudly — a disabled button sitting on one reads as a button you
+     have not managed to hit yet. Opacity alone does not take it back. */
   .btn[aria-disabled="true"],
   .btn:disabled {
     opacity: 0.55;
+    box-shadow: var(--sem-shadow-flat);
     pointer-events: none;
   }
 
@@ -707,6 +764,138 @@
     }
   }
 
+  /**
+   * The modal: a titled dialog over a scrim, with a way out in its corner.
+   *
+   * Full screen below the breakpoint and a centred card above it. Not a
+   * bottom sheet like `.theme-panel`, and the difference is what each one is
+   * dismissed by: the panel hangs off the trigger that opened it and is
+   * dismissed by clicking back out of it, so covering half the screen is the
+   * point. A modal covers all of it, which means a tap on the page behind is
+   * not a way out anyone can see — hence the title bar, and the button in it.
+   */
+  .modal-scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    align-items: stretch;
+    justify-content: stretch;
+    background-color: color-mix(
+      in oklab,
+      var(--cmp-modal-scrim) 55%,
+      transparent
+    );
+  }
+  @media (width >= 48rem) {
+    .modal-scrim {
+      align-items: center;
+      justify-content: center;
+      padding: var(--sem-space-gutter);
+    }
+  }
+
+  .modal {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /* The scrim is `inset: 0`, so a full-bleed card is exactly the viewport —
+       and a hair over it on a fractional device pixel, which is a horizontal
+       scrollbar on the page behind. */
+    max-width: 100%;
+    /* `dvh`, so a phone's collapsing address bar cannot leave the card taller
+       than the screen it is pinned to. */
+    max-height: 100dvh;
+    background-color: var(--cmp-modal-bg);
+    color: var(--cmp-modal-fg);
+    box-shadow: var(--cmp-modal-shadow);
+    backdrop-filter: blur(var(--cmp-modal-backdrop-blur));
+    font-family: var(--cmp-modal-font-family);
+  }
+  @media (width >= 48rem) {
+    .modal {
+      width: min(34rem, 100%);
+      max-height: calc(100dvh - 2 * var(--sem-space-gutter));
+      border-width: var(--cmp-modal-border-width);
+      border-style: var(--cmp-modal-border-style);
+      border-color: var(--cmp-modal-border-color);
+      border-radius: var(--cmp-modal-radius);
+    }
+  }
+
+  /* Entrance only where motion is welcome; the dialog is up either way. */
+  @media (prefers-reduced-motion: no-preference) {
+    .modal {
+      animation: modal-in var(--cmp-modal-duration) var(--cmp-modal-easing) both;
+    }
+  }
+  @keyframes modal-in {
+    from {
+      opacity: 0;
+      transform: translateY(var(--cmp-modal-pad));
+    }
+  }
+
+  .modal__header {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--cmp-modal-gap);
+    padding: var(--cmp-modal-pad);
+    border-bottom-width: var(--cmp-modal-divider-width);
+    border-bottom-style: var(--cmp-modal-border-style);
+    border-bottom-color: var(--cmp-modal-divider-color);
+  }
+
+  .modal__title {
+    color: var(--cmp-modal-title-color);
+    font-family: var(--cmp-modal-title-family);
+    font-size: var(--cmp-modal-title-size);
+    font-weight: var(--cmp-modal-title-weight);
+  }
+
+  .modal__close {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: var(--cmp-modal-close-size);
+    height: var(--cmp-modal-close-size);
+    border-radius: var(--cmp-modal-close-radius);
+    color: var(--cmp-modal-close-fg);
+    transition:
+      color var(--cmp-modal-duration) var(--cmp-modal-easing),
+      background-color var(--cmp-modal-duration) var(--cmp-modal-easing);
+  }
+  .modal__close:hover {
+    color: var(--cmp-modal-close-fg-hover);
+    background-color: var(--cmp-modal-close-bg-hover);
+  }
+
+  /* The only part that scrolls, so the title bar and the footer stay put
+     while a long body moves under them. */
+  .modal__body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-modal-gap);
+    min-height: 0;
+    overflow-y: auto;
+    padding: var(--cmp-modal-pad);
+  }
+
+  .modal__footer {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--cmp-modal-gap);
+    padding: var(--cmp-modal-pad);
+    border-top-width: var(--cmp-modal-divider-width);
+    border-top-style: var(--cmp-modal-border-style);
+    border-top-color: var(--cmp-modal-divider-color);
+  }
+
   .theme-group {
     display: flex;
     flex-direction: column;
@@ -901,6 +1090,13 @@
     border-style: var(--sem-stroke-style);
     border-color: var(--sem-border-strong);
   }
+  /* The swatch at chip scale: one accent, round, inside a name chip. Six of
+     those fit a row where six three-part swatches would be a column. */
+  .theme-swatch__chip--dot {
+    width: 0.9em;
+    height: 0.9em;
+    border-radius: var(--prim-radius-full);
+  }
   .theme-swatch__chip--accent {
     background-color: var(--sem-accent-default);
     box-shadow: var(--sem-shadow-raised);
@@ -957,9 +1153,58 @@
   /* The rule lives here, not on the scroll container, so it keeps the content
      column's width — the list is deliberately wider than it. */
   .tabs__bar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-tabs-bar-gap);
     border-bottom-width: var(--cmp-tabs-border-width);
     border-bottom-style: var(--cmp-tabs-border-style);
     border-bottom-color: var(--cmp-tabs-border-color);
+  }
+
+  /**
+   * The bar, pinned while a panel scrolls under it.
+   *
+   * `top: 0` with no offset because `.site-nav` is `position: relative` — it
+   * scrolls away, so there is no chrome above this to clear. `z-index` stays
+   * under the nav's 50, so the nav passes over the bar on its way out rather
+   * than under it.
+   */
+  .tabs__bar--sticky {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    /* The `::before` is the background, so it needs a stacking context of its
+       own or it paints behind the page instead of behind the bar. */
+    isolation: isolate;
+    padding-block: var(--cmp-tabs-bar-pad-block);
+  }
+  /**
+   * The background, bled past the content column on both sides.
+   *
+   * Not `background-color` on the bar: the bar's box *is* the content column,
+   * but `.tabs__list` inside it takes `--cmp-tabs-pad` back off as negative
+   * inline margin to give a selected tab's shadow room. A background on the
+   * box alone leaves that overhang transparent, and panel content scrolls
+   * through the two strips either side of the strip.
+   */
+  .tabs__bar--sticky::before {
+    content: "";
+    position: absolute;
+    inset: 0 calc(-1 * var(--cmp-tabs-pad));
+    z-index: -1;
+    background-color: var(--cmp-tabs-bar-bg);
+  }
+  /**
+   * A pinned panel's floor: whatever the viewport has left under the bar.
+   *
+   * Not a design decision, so not a token — `--tabs-bar-height` is the bar's
+   * measured height, written by `Tabs` from the same ResizeObserver that sets
+   * `scroll-padding-top`, because it changes with density, with the theme's
+   * control sizing and with the width the toolbar wraps at. The fallback is
+   * `0px`, so a panel is simply full-height until the measurement lands.
+   */
+  .tabs__bar--sticky ~ .tabs__panel {
+    min-height: calc(100dvh - var(--tabs-bar-height, 0px));
   }
 
   .tabs__list {

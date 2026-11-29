@@ -27,6 +27,10 @@
             "inverse": {
               "$value": "{prim.color.stone.900}"
             },
+            "scrim": {
+              "$value": "{prim.color.stone.950}",
+              "$type": "color"
+            },
             "showcase": {
               "$value": "{prim.color.amber.200}"
             },
@@ -94,6 +98,10 @@
             },
             "primary-content": {
               "$value": "{prim.color.stone.950}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.amber.400}",
+              "$type": "color"
             },
             "secondary": {
               "$value": "{prim.color.stone.100}"
@@ -175,11 +183,24 @@
             "primary-active": {
               "$value": "{prim.color.amber.400}"
             },
+            "primary-border": {
+              "$value": "{prim.color.stone.900}",
+              "$type": "color"
+            },
             "secondary": {
-              "$value": "{prim.color.stone.200}"
+              "$value": "{prim.color.stone.50}",
+              "$type": "color"
             },
             "secondary-content": {
               "$value": "{prim.color.stone.950}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.stone.100}",
+              "$type": "color"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.stone.200}",
+              "$type": "color"
             }
           },
           "focus": {
@@ -214,6 +235,10 @@
             },
             "inverse": {
               "$value": "{prim.color.stone.50}"
+            },
+            "scrim": {
+              "$value": "{prim.color.stone.950}",
+              "$type": "color"
             },
             "showcase": {
               "$value": "{prim.color.amber.950}"
@@ -282,6 +307,10 @@
             },
             "primary-content": {
               "$value": "{prim.color.stone.950}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.amber.400}",
+              "$type": "color"
             },
             "secondary": {
               "$value": "{prim.color.stone.800}"
@@ -360,11 +389,24 @@
             "primary-active": {
               "$value": "{prim.color.amber.400}"
             },
+            "primary-border": {
+              "$value": "{prim.color.stone.200}",
+              "$type": "color"
+            },
             "secondary": {
-              "$value": "{prim.color.stone.900}"
+              "$value": "{prim.color.stone.900}",
+              "$type": "color"
             },
             "secondary-content": {
               "$value": "{prim.color.stone.50}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.stone.800}",
+              "$type": "color"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.stone.950}",
+              "$type": "color"
             }
           },
           "focus": {

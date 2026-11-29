@@ -27,6 +27,10 @@
             "inverse": {
               "$value": "{prim.color.black}"
             },
+            "scrim": {
+              "$value": "{prim.color.black}",
+              "$type": "color"
+            },
             "showcase": {
               "$value": "{prim.color.electric.300}"
             },
@@ -95,6 +99,10 @@
             "primary-content": {
               "$value": "{prim.color.black}"
             },
+            "primary-border": {
+              "$value": "{prim.color.electric.400}",
+              "$type": "color"
+            },
             "secondary": {
               "$value": "{prim.color.white}"
             },
@@ -143,13 +151,18 @@
           "action": {
             "$type": "color",
             "primary": {
-              "$value": "{prim.color.electric.500}"
+              "$value": "{prim.color.electric.300}"
             },
             "primary-hover": {
-              "$value": "{prim.color.electric.400}"
+              "$value": "{prim.color.electric.200}"
             },
             "primary-active": {
-              "$value": "{prim.color.electric.600}"
+              "$value": "{prim.color.electric.400}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.black}",
+              "$type": "color",
+              "$description": "The edge a filled primary gains at high contrast. `normal` paints it the fill's own colour, so it is invisible there; here it is the theme's strong border, which is what frees `action.primary` to move toward its label instead of away from the page."
             }
           },
           "focus": {
@@ -166,7 +179,8 @@
             "brand-accent": {
               "$value": "{prim.color.electric.200}"
             }
-          }
+          },
+          "$description": "High contrast here is deliberately identical to `dark/high` for the primary action: 300 / 200 / 400 in both. The label is black in all four of this theme's worlds, so the fill has to be light enough to carry it — and once that is true in light, the appearance stops mattering. It used to darken instead (400 → 500), which separated the button from the white page and took the label from Lc 61 down to 48: the axis making its own control harder to read. The black 2px edge does the separating now."
         }
       },
       "dark": {
@@ -194,6 +208,10 @@
             },
             "inverse": {
               "$value": "{prim.color.white}"
+            },
+            "scrim": {
+              "$value": "{prim.color.black}",
+              "$type": "color"
             },
             "showcase": {
               "$value": "{prim.color.electric.300}"
@@ -263,6 +281,10 @@
             "primary-content": {
               "$value": "{prim.color.black}"
             },
+            "primary-border": {
+              "$value": "{prim.color.electric.400}",
+              "$type": "color"
+            },
             "secondary": {
               "$value": "{prim.color.black}"
             },
@@ -319,11 +341,9 @@
             "primary-active": {
               "$value": "{prim.color.electric.400}"
             },
-            "secondary-hover": {
-              "$value": "{prim.color.ink.800}"
-            },
-            "secondary-active": {
-              "$value": "{prim.color.ink.700}"
+            "primary-border": {
+              "$value": "{prim.color.white}",
+              "$type": "color"
             }
           },
           "focus": {

@@ -17,9 +17,9 @@
 
   /* shadow */
   --sem-shadow-flat: var(--prim-shadow-none);
-  --sem-shadow-raised: var(--prim-shadow-hard-md);
-  --sem-shadow-overlay: var(--prim-shadow-hard-lg);
-  --sem-shadow-focus: var(--prim-shadow-hard-sm);
+  --sem-shadow-raised: var(--prim-shadow-hard-md-ink);
+  --sem-shadow-overlay: var(--prim-shadow-hard-lg-ink);
+  --sem-shadow-focus: var(--prim-shadow-hard-sm-ink);
 
   /* font */
   --sem-font-display: var(--prim-font-family-mono);
@@ -45,7 +45,19 @@
   --sem-selection-indicator-width: var(--prim-stroke-heavy);
   --sem-selection-ring-width: var(--prim-stroke-0);
   --sem-selection-radius: var(--prim-radius-none);
-  --sem-selection-shadow: var(--prim-shadow-hard-sm);
+  --sem-selection-shadow: var(--prim-shadow-hard-sm-ink);
+
+  /* action */
+  --sem-action-primary-shadow-rest: var(--prim-shadow-hard-md-ink);
+  --sem-action-primary-shadow-hover: var(--prim-shadow-hard-lg-ink);
+  --sem-action-primary-shadow-press: var(--prim-shadow-hard-sm-ink);
+  --sem-action-primary-press-offset: var(--prim-press-md);
+  --sem-action-secondary-shadow-rest: var(--prim-shadow-hard-sm-ink);
+  --sem-action-secondary-shadow-hover: var(--prim-shadow-hard-md-ink);
+  --sem-action-secondary-shadow-press: var(--prim-shadow-none);
+  --sem-action-secondary-press-offset: var(--prim-press-sm);
+  --sem-action-case: var(--prim-text-transform-uppercase);
+  --sem-action-tracking: var(--prim-font-tracking-widest);
 }
 
 /* theme: glass */
@@ -92,6 +104,18 @@
   --sem-selection-ring-width: var(--prim-stroke-0);
   --sem-selection-radius: var(--prim-radius-xl);
   --sem-selection-shadow: var(--prim-shadow-glass-sm);
+
+  /* action */
+  --sem-action-primary-shadow-rest: var(--prim-shadow-glass-sm);
+  --sem-action-primary-shadow-hover: var(--prim-shadow-glass-md);
+  --sem-action-primary-shadow-press: var(--prim-shadow-glass-sm);
+  --sem-action-primary-press-offset: var(--prim-press-none);
+  --sem-action-secondary-shadow-rest: var(--prim-shadow-none);
+  --sem-action-secondary-shadow-hover: var(--prim-shadow-glass-sm);
+  --sem-action-secondary-shadow-press: var(--prim-shadow-none);
+  --sem-action-secondary-press-offset: var(--prim-press-none);
+  --sem-action-case: var(--prim-text-transform-none);
+  --sem-action-tracking: var(--prim-font-tracking-wide);
 }
 
 /* theme: slate */
@@ -138,6 +162,18 @@
   --sem-selection-ring-width: var(--prim-stroke-0);
   --sem-selection-radius: var(--prim-radius-xs);
   --sem-selection-shadow: var(--prim-shadow-none);
+
+  /* action */
+  --sem-action-primary-shadow-rest: var(--prim-shadow-none);
+  --sem-action-primary-shadow-hover: var(--prim-shadow-soft-md);
+  --sem-action-primary-shadow-press: var(--prim-shadow-none);
+  --sem-action-primary-press-offset: var(--prim-press-none);
+  --sem-action-secondary-shadow-rest: var(--prim-shadow-none);
+  --sem-action-secondary-shadow-hover: var(--prim-shadow-soft-sm);
+  --sem-action-secondary-shadow-press: var(--prim-shadow-none);
+  --sem-action-secondary-press-offset: var(--prim-press-none);
+  --sem-action-case: var(--prim-text-transform-none);
+  --sem-action-tracking: var(--prim-font-tracking-none);
 }
 
 /* theme: solar */
@@ -184,6 +220,18 @@
   --sem-selection-ring-width: var(--prim-stroke-0);
   --sem-selection-radius: var(--prim-radius-full);
   --sem-selection-shadow: var(--prim-shadow-glow-sm);
+
+  /* action */
+  --sem-action-primary-shadow-rest: var(--prim-shadow-glow-sm);
+  --sem-action-primary-shadow-hover: var(--prim-shadow-glow-md);
+  --sem-action-primary-shadow-press: var(--prim-shadow-glow-lg);
+  --sem-action-primary-press-offset: var(--prim-press-none);
+  --sem-action-secondary-shadow-rest: var(--prim-shadow-none);
+  --sem-action-secondary-shadow-hover: var(--prim-shadow-glow-sm);
+  --sem-action-secondary-shadow-press: var(--prim-shadow-glow-md);
+  --sem-action-secondary-press-offset: var(--prim-press-none);
+  --sem-action-case: var(--prim-text-transform-none);
+  --sem-action-tracking: var(--prim-font-tracking-wider);
 }
 
 /* theme: terminal */
@@ -230,6 +278,18 @@
   --sem-selection-ring-width: var(--prim-stroke-hairline);
   --sem-selection-radius: var(--prim-radius-none);
   --sem-selection-shadow: var(--prim-shadow-phosphor-sm);
+
+  /* action */
+  --sem-action-primary-shadow-rest: var(--prim-shadow-phosphor-sm);
+  --sem-action-primary-shadow-hover: var(--prim-shadow-phosphor-md);
+  --sem-action-primary-shadow-press: var(--prim-shadow-phosphor-lg);
+  --sem-action-primary-press-offset: var(--prim-press-none);
+  --sem-action-secondary-shadow-rest: var(--prim-shadow-none);
+  --sem-action-secondary-shadow-hover: var(--prim-shadow-phosphor-sm);
+  --sem-action-secondary-shadow-press: var(--prim-shadow-phosphor-md);
+  --sem-action-secondary-press-offset: var(--prim-press-none);
+  --sem-action-case: var(--prim-text-transform-uppercase);
+  --sem-action-tracking: var(--prim-font-tracking-widest);
 }
 
 /* theme: violet */
@@ -276,4 +336,16 @@
   --sem-selection-ring-width: var(--prim-stroke-0);
   --sem-selection-radius: var(--prim-radius-xs);
   --sem-selection-shadow: var(--prim-shadow-none);
+
+  /* action */
+  --sem-action-primary-shadow-rest: var(--prim-shadow-soft-sm);
+  --sem-action-primary-shadow-hover: var(--prim-shadow-soft-md);
+  --sem-action-primary-shadow-press: var(--prim-shadow-none);
+  --sem-action-primary-press-offset: var(--prim-press-none);
+  --sem-action-secondary-shadow-rest: var(--prim-shadow-none);
+  --sem-action-secondary-shadow-hover: var(--prim-shadow-soft-sm);
+  --sem-action-secondary-shadow-press: var(--prim-shadow-none);
+  --sem-action-secondary-press-offset: var(--prim-press-none);
+  --sem-action-case: var(--prim-text-transform-none);
+  --sem-action-tracking: var(--prim-font-tracking-wide);
 }

@@ -21,9 +21,11 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-button-primary-bg-hover: var(--sem-action-primary-hover);
   --cmp-button-primary-bg-active: var(--sem-action-primary-active);
   --cmp-button-primary-fg: var(--sem-action-primary-content);
-  --cmp-button-primary-border-color: var(--sem-action-primary);
-  --cmp-button-primary-shadow: var(--sem-shadow-flat);
-  --cmp-button-primary-shadow-hover: var(--sem-shadow-raised);
+  --cmp-button-primary-border-color: var(--sem-action-primary-border);
+  --cmp-button-primary-shadow: var(--sem-action-primary-shadow-rest);
+  --cmp-button-primary-shadow-hover: var(--sem-action-primary-shadow-hover);
+  --cmp-button-primary-shadow-press: var(--sem-action-primary-shadow-press);
+  --cmp-button-primary-press-offset: var(--sem-action-primary-press-offset);
 
   /* button.secondary */
   --cmp-button-secondary-bg: var(--sem-action-secondary);
@@ -31,8 +33,10 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-button-secondary-bg-active: var(--sem-action-secondary-active);
   --cmp-button-secondary-fg: var(--sem-action-secondary-content);
   --cmp-button-secondary-border-color: var(--sem-border-default);
-  --cmp-button-secondary-shadow: var(--sem-shadow-flat);
-  --cmp-button-secondary-shadow-hover: var(--sem-shadow-flat);
+  --cmp-button-secondary-shadow: var(--sem-action-secondary-shadow-rest);
+  --cmp-button-secondary-shadow-hover: var(--sem-action-secondary-shadow-hover);
+  --cmp-button-secondary-shadow-press: var(--sem-action-secondary-shadow-press);
+  --cmp-button-secondary-press-offset: var(--sem-action-secondary-press-offset);
 
   /* button.on-brand */
   --cmp-button-on-brand-bg: var(--sem-content-on-brand);
@@ -40,8 +44,10 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-button-on-brand-bg-active: var(--sem-content-on-brand);
   --cmp-button-on-brand-fg: var(--sem-surface-brand);
   --cmp-button-on-brand-border-color: var(--sem-content-on-brand);
-  --cmp-button-on-brand-shadow: var(--sem-shadow-flat);
-  --cmp-button-on-brand-shadow-hover: var(--sem-shadow-raised);
+  --cmp-button-on-brand-shadow: var(--sem-action-primary-shadow-rest);
+  --cmp-button-on-brand-shadow-hover: var(--sem-action-primary-shadow-hover);
+  --cmp-button-on-brand-shadow-press: var(--sem-action-primary-shadow-press);
+  --cmp-button-on-brand-press-offset: var(--sem-action-primary-press-offset);
 
   /* button */
   --cmp-button-radius: var(--sem-radius-control);
@@ -52,7 +58,8 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-button-font-weight: var(--sem-text-button-weight);
   --cmp-button-font-family: var(--sem-font-body);
   --cmp-button-leading: var(--sem-text-button-leading);
-  --cmp-button-tracking: var(--sem-text-button-tracking);
+  --cmp-button-tracking: var(--sem-action-tracking);
+  --cmp-button-case: var(--sem-action-case);
   --cmp-button-border-width: var(--sem-stroke-width-hairline);
   --cmp-button-border-style: var(--sem-stroke-style);
   --cmp-button-duration: var(--sem-motion-duration-slow);
@@ -117,6 +124,39 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-input-font-family: var(--sem-font-body);
   --cmp-input-ring-color: var(--sem-focus-ring);
   --cmp-input-ring-width: var(--sem-stroke-width-emphasis);
+
+  /* modal */
+  --cmp-modal-bg: var(--sem-surface-overlay);
+  --cmp-modal-fg: var(--sem-content-primary);
+  --cmp-modal-border-color: var(--sem-border-subtle);
+  --cmp-modal-border-width: var(--sem-stroke-width-hairline);
+  --cmp-modal-border-style: var(--sem-stroke-style);
+  --cmp-modal-radius: var(--sem-radius-card);
+  --cmp-modal-pad: var(--sem-space-stack-md);
+  --cmp-modal-gap: var(--sem-space-stack-md);
+  --cmp-modal-shadow: var(--sem-shadow-overlay);
+  --cmp-modal-backdrop-blur: var(--sem-material-blur);
+  --cmp-modal-font-family: var(--sem-font-body);
+  --cmp-modal-duration: var(--sem-motion-duration-fast);
+  --cmp-modal-easing: var(--sem-motion-ease-entrance);
+  --cmp-modal-scrim: var(--sem-surface-scrim);
+
+  /* modal.title */
+  --cmp-modal-title-color: var(--sem-content-primary);
+  --cmp-modal-title-size: var(--sem-text-subtitle1-size);
+  --cmp-modal-title-weight: var(--sem-text-subtitle1-weight);
+  --cmp-modal-title-family: var(--sem-font-display);
+
+  /* modal.close */
+  --cmp-modal-close-size: var(--sem-control-height-sm);
+  --cmp-modal-close-radius: var(--sem-radius-control);
+  --cmp-modal-close-fg: var(--sem-content-muted);
+  --cmp-modal-close-fg-hover: var(--sem-content-primary);
+  --cmp-modal-close-bg-hover: var(--sem-surface-raised);
+
+  /* modal.divider */
+  --cmp-modal-divider-color: var(--sem-border-subtle);
+  --cmp-modal-divider-width: var(--sem-stroke-width-hairline);
 
   /* nav */
   --cmp-nav-bg: var(--sem-surface-overlay);
@@ -245,6 +285,11 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-tabs-duration: var(--sem-motion-duration-fast);
   --cmp-tabs-easing: var(--sem-motion-ease-standard);
 
+  /* tabs.bar */
+  --cmp-tabs-bar-bg: var(--sem-surface-base);
+  --cmp-tabs-bar-pad-block: var(--sem-space-stack-xs);
+  --cmp-tabs-bar-gap: var(--sem-space-stack-xs);
+
   /* tabs.tab */
   --cmp-tabs-tab-bg: var(--sem-surface-base);
   --cmp-tabs-tab-bg-hover: var(--sem-surface-raised);
@@ -311,7 +356,7 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-theme-panel-label-tracking: var(--sem-tracking-caps);
   --cmp-theme-panel-desc-size: var(--sem-text-caption-size);
   --cmp-theme-panel-desc-leading: var(--sem-text-caption-leading);
-  --cmp-theme-panel-scrim: var(--sem-surface-inverse);
+  --cmp-theme-panel-scrim: var(--sem-surface-scrim);
   --cmp-theme-panel-offset-top: var(--sem-block-nav-height);
 
   /* theme-panel.swatch */

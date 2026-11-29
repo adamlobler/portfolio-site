@@ -9,7 +9,6 @@ import {
   useState,
 } from "react";
 
-import { usePrefersReducedMotion } from "../../lib/theme/motion";
 import { useAxes } from "../../lib/theme/store";
 import { INSPECT_EVENT } from "./TokenGraph";
 import {
@@ -59,7 +58,6 @@ export default function TokenInspector() {
   const [expanded, setExpanded] = useState<string | null>(null);
   const [resolved, setResolved] = useState<Record<string, string>>({});
   const [arrived, setArrived] = useState<string | null>(null);
-  const reducedMotion = usePrefersReducedMotion();
   const sectionRef = useRef<HTMLElement>(null);
   const pending = useRef<string | null>(null);
 
@@ -119,11 +117,41 @@ export default function TokenInspector() {
     // token you clicked". Falls back to this section wherever it has no
     // wrapper of its own.
     const landing = sectionRef.current?.parentElement ?? sectionRef.current;
-    landing?.scrollIntoView({
-      block: "start",
-      behavior: reducedMotion ? "auto" : "smooth",
+
+    /**
+     * One frame later, not now.
+     *
+     * The same dispatch that hands this component a token also switches the
+     * tab, and the panel it switches away from is the graph — several
+     * thousand pixels of it, above this one in the document. Scrolling inside
+     * the layout effect aims at where this section is while that height still
+     * counts; the browser then hides it, everything below moves up by it, and
+     * the scroll that was correct when it started finishes well past the
+     * heading. So the scroll is issued on the next frame, and again on the
+     * one after it: the document between here and the top is still settling —
+     * the strip is pinned, so a panel has a `min-height` that depends on the
+     * bar's measured height, and that measurement arrives on its own frame.
+     * Re-issuing is idempotent once it has, and costs nothing when it had
+     * already landed.
+     *
+     * Instant, not smooth, and not because of the animation: a smooth scroll
+     * is an animation the browser abandons when the thing it is scrolling
+     * toward moves, which is exactly what a tab switch does to it. It was
+     * stopping two hundred pixels short, or overshooting by three hundred,
+     * depending on when the layout settled. There is nothing to animate
+     * across anyway — the panel under it is being replaced wholesale.
+     *
+     * Not cancelled on cleanup, deliberately: `pending` is consumed above, so
+     * in development React's second pass through this effect finds nothing to
+     * do — and a cleanup that cancelled the frame would cancel the only scroll
+     * anyone scheduled. A stray frame after unmount does nothing.
+     */
+    const land = () => landing?.scrollIntoView({ block: "start" });
+    requestAnimationFrame(() => {
+      land();
+      requestAnimationFrame(land);
     });
-  }, [arrived, reducedMotion]);
+  }, [arrived]);
 
   /** The flash is a one-shot: clear it so re-clicking the same token re-fires. */
   useEffect(() => {

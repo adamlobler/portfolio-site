@@ -1,0 +1,44 @@
+{
+  "cmp": {
+    "modal": {
+      "$description": "A dialog with a title bar and a close button, over a scrim. The one generic overlay on the site: it owns the frame and the way out, and whatever it is showing is its children. `theme-panel` is deliberately not built on it — that one is a popover hanging off the navbar trigger, with no title and no close button, dismissed by clicking away from it. This is the opposite shape: it takes the middle of the screen, says what it is, and has to be closeable with a tap on something, because below the popover breakpoint it covers everything.",
+      "bg":                 { "$value": "{sem.surface.overlay}", "$type": "color" },
+      "fg":                 { "$value": "{sem.content.primary}", "$type": "color" },
+      "border-color":       { "$value": "{sem.border.subtle}", "$type": "color" },
+      "border-width":       { "$value": "{sem.stroke.width-hairline}", "$type": "dimension" },
+      "border-style":       { "$value": "{sem.stroke.style}", "$type": "strokeStyle" },
+      "radius":             { "$value": "{sem.radius.card}", "$type": "dimension" },
+      "pad":                { "$value": "{sem.space.stack-md}", "$type": "dimension" },
+      "gap":                { "$value": "{sem.space.stack-md}", "$type": "dimension" },
+      "shadow":             { "$value": "{sem.shadow.overlay}", "$type": "shadow" },
+      "backdrop-blur":      { "$value": "{sem.material.blur}", "$type": "dimension" },
+      "font-family":        { "$value": "{sem.font.body}", "$type": "fontFamily" },
+      "duration":           { "$value": "{sem.motion.duration-fast}", "$type": "duration" },
+      "easing":             { "$value": "{sem.motion.ease-entrance}", "$type": "cubicBezier" },
+      "scrim":              { "$value": "{sem.surface.scrim}", "$type": "color" },
+
+      "title": {
+        "$description": "The modal's own name, which is also its accessible name — the recipe wires `aria-labelledby` to this element, so there is exactly one place a dialog says what it is.",
+        "color":            { "$value": "{sem.content.primary}", "$type": "color" },
+        "size":             { "$value": "{sem.text.subtitle1.size}", "$type": "dimension" },
+        "weight":           { "$value": "{sem.text.subtitle1.weight}", "$type": "fontWeight" },
+        "family":           { "$value": "{sem.font.display}", "$type": "fontFamily" }
+      },
+
+      "close": {
+        "$description": "The way out. Sized from `control.height-sm` rather than the icon, because it is a thumb target on the full-screen presentation and the icon inside it is 1em.",
+        "size":             { "$value": "{sem.control.height-sm}", "$type": "dimension" },
+        "radius":           { "$value": "{sem.radius.control}", "$type": "dimension" },
+        "fg":               { "$value": "{sem.content.muted}", "$type": "color" },
+        "fg-hover":         { "$value": "{sem.content.primary}", "$type": "color" },
+        "bg-hover":         { "$value": "{sem.surface.raised}", "$type": "color" }
+      },
+
+      "divider": {
+        "$description": "Under the title bar, so a long body scrolling under the header still reads as being under it.",
+        "color":            { "$value": "{sem.border.subtle}", "$type": "color" },
+        "width":            { "$value": "{sem.stroke.width-hairline}", "$type": "dimension" }
+      }
+    }
+  }
+}

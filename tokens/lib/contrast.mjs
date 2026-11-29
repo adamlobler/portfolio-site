@@ -15,6 +15,19 @@
  *     for light-on-dark, but still a draft inside WCAG 3, so it reports rather
  *     than blocks. `--strict-apca` promotes its warnings to failures.
  *
+ * And a third judgement, on the contrast *axis* rather than on one world:
+ *
+ *   direction — `high` contrast exists to make things easier to see, so a pair
+ *     that scores **worse** under `high` than under `normal` is the axis doing
+ *     the opposite of its job. That is a **failure** when it also leaves the
+ *     pair under its target, and an advisory when the pair stays above it.
+ *     The second tier is not pedantry deferred: high contrast legitimately
+ *     trades a little label contrast for surface separation — pushing
+ *     `action.secondary` off a white page costs its dark label ten points it
+ *     can easily afford — and a rule that forbade that would force every such
+ *     surface back to blending into the page. Scored on APCA only; WCAG is too
+ *     coarse for its direction to mean anything.
+ *
  * Translucency is composited, not ignored: the `glass` theme's surfaces are
  * alpha primitives, and measuring those un-composited would score a
  * see-through panel against nothing. Each colour is flattened down its real
@@ -74,6 +87,23 @@ const PAIRS = [
   ["action.secondary-content", "action.secondary-active", "control"],
   ["border.strong", "surface.base", "nontext"],
   ["focus.ring", "surface.base", "nontext"],
+];
+
+/**
+ * Scored for *direction* only, never against a floor.
+ *
+ * These are the other half of what high contrast is for: not "can you read the
+ * label" but "can you see the control at all". They are deliberately kept out
+ * of `PAIRS`, because against an absolute threshold they are meaningless — a
+ * secondary button is *supposed* to sit a shade off the page (all twelve cells
+ * score under the 3.0 non-text floor), and brutalist's and solar's yellow
+ * primaries sit under it too. Their edge comes from a border, not from fill
+ * luminance. What they can say is whether `high` moved them the right way,
+ * which is exactly what the direction check asks.
+ */
+const DIRECTIONAL = [
+  [["action.primary", "action.primary-border"], "surface.base", "nontext"],
+  [["action.secondary", "border.default"], "surface.base", "nontext"],
 ];
 
 /** WCAG is the gate; APCA is advisory unless --strict-apca. */
@@ -158,9 +188,22 @@ function wcagRatio(a, b) {
 
 const apcaLc = (fg, bg) => Math.abs(APCAcontrast(sRGBtoY(fg), sRGBtoY(bg)));
 
+/** The floor-scored pairs and the direction-only ones, in one pass. */
+const SWEEP = [
+  ...PAIRS.map(([fg, bg, kind]) => [[fg], bg, kind, true]),
+  ...DIRECTIONAL.map(([fg, bg, kind]) => [[fg].flat(), bg, kind, false]),
+];
+
+/** Lc below which a drop is noise rather than a direction. The report rounds
+ *  to whole numbers, so anything under a point cannot be shown anyway. */
+const DIRECTION_EPSILON = 1;
+
 export function checkContrast(tokens, { strictApca = false } = {}) {
   const failures = [];
   const warnings = [];
+  /** Every score, so the axis can be read across afterwards. Keyed on the
+   *  contrast *value* rather than a boolean, so a third level would work. */
+  const scores = new Map();
   let checked = 0;
 
   for (const theme of AXES.theme.values) {
@@ -168,12 +211,15 @@ export function checkContrast(tokens, { strictApca = false } = {}) {
       for (const contrast of AXES.contrast.values) {
         const combo = { theme, appearance, contrast };
         const where = `${theme}/${appearance}/${contrast}`;
-        for (const [fgName, bgName, kind] of PAIRS) {
+        for (const [fgNames, bgName, kind, floored] of SWEEP) {
           const limit = THRESHOLDS[kind];
-          let fg, bg;
+          const fgName = fgNames.join(" / ");
+          let fgs, bg;
           try {
             bg = flatten(tokens, combo, bgName);
-            fg = composite(parse(semanticValue(tokens, combo, fgName)), bg);
+            fgs = fgNames.map((name) =>
+              composite(parse(semanticValue(tokens, combo, name)), bg)
+            );
           } catch (error) {
             failures.push({
               where,
@@ -182,9 +228,24 @@ export function checkContrast(tokens, { strictApca = false } = {}) {
             });
             continue;
           }
+          /* Several candidates means "whichever of these separates it", not
+             "all of them must": a secondary button is told apart from the page
+             by its edge when its fill is flush with it, and the eye takes the
+             stronger of the two. Scoring the fill alone called a ghost button
+             with a heavy border invisible. */
+          const best = (score) => Math.max(...fgs.map(score));
+          const fg = fgs[0];
+          const ratio = floored
+            ? wcagRatio(fg, bg)
+            : best((c) => wcagRatio(c, bg));
+          const lc = floored ? apcaLc(fg, bg) : best((c) => apcaLc(c, bg));
+          scores.set(
+            `${theme}|${appearance}|${fgName} on ${bgName}|${contrast}`,
+            lc
+          );
+          /* Directional pairs have no floor to be below — see DIRECTIONAL. */
+          if (!floored) continue;
           checked += 1;
-          const ratio = wcagRatio(fg, bg);
-          const lc = apcaLc(fg, bg);
           const entry = {
             where,
             pair: `${fgName} on ${bgName}`,
@@ -198,7 +259,61 @@ export function checkContrast(tokens, { strictApca = false } = {}) {
       }
     }
   }
-  return { failures, warnings, checked };
+  /**
+   * Now read the axis across, rather than one world at a time.
+   *
+   * A pair that scores worse under `high` than under `normal` is the contrast
+   * axis working against itself. Whether that is a bug depends on where it
+   * lands: under the target it is one, above it the theme has merely spent
+   * headroom it had — see the note at the top of this file.
+   */
+  const regressions = [];
+  for (const theme of AXES.theme.values) {
+    for (const appearance of AXES.appearance.values) {
+      for (const contrast of AXES.contrast.values) {
+        if (contrast === DEFAULTS.contrast) continue;
+        for (const [fgName, bgName, kind, floored] of SWEEP) {
+          const pair = `${fgName} on ${bgName}`;
+          const key = (level) => `${theme}|${appearance}|${pair}|${level}`;
+          const base = scores.get(key(DEFAULTS.contrast));
+          const lifted = scores.get(key(contrast));
+          if (base === undefined || lifted === undefined) continue;
+          if (base - lifted <= DIRECTION_EPSILON) continue;
+          const limit = THRESHOLDS[kind];
+          regressions.push({
+            where: `${theme}/${appearance}`,
+            pair,
+            kind: limit.label,
+            /* Only a pair with a meaningful floor can be *below* one. A
+               directional pair has none — a secondary button that blends into
+               the page is doing as it is told — so the worst it can report is
+               that the axis moved it the wrong way. */
+            severity: floored && lifted < limit.apca ? "fail" : "warn",
+            /* Not printed — `where` is the comparison, not a world. Kept so
+               the overlap filter below can name the world that was scored. */
+            level: contrast,
+            detail:
+              `APCA Lc ${base.toFixed(0)} at ${DEFAULTS.contrast} ` +
+              `→ ${lifted.toFixed(0)} at ${contrast} (wants ${limit.apca})`,
+          });
+        }
+      }
+    }
+  }
+
+  /* A direction failure is below its target, so the per-world sweep already
+     filed it as an APCA advisory. State each problem once, in the louder
+     place. */
+  const backwards = new Set(
+    regressions
+      .filter((r) => r.severity === "fail")
+      .map((r) => `${r.where}/${r.level}|${r.pair}`)
+  );
+  /* Only the high-contrast line goes; the same pair's `normal` advisory, if it
+     has one, is a separate statement about a separate world and stays. */
+  const kept = warnings.filter((w) => !backwards.has(`${w.where}|${w.pair}`));
+
+  return { failures, warnings: kept, regressions, checked };
 }
 
 export const reportContrast = (items) =>

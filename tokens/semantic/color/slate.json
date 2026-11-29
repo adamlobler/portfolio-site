@@ -27,6 +27,10 @@
             "inverse": {
               "$value": "{prim.color.neutral.900}"
             },
+            "scrim": {
+              "$value": "{prim.color.neutral.950}",
+              "$type": "color"
+            },
             "showcase": {
               "$value": "{prim.color.steel.100}"
             },
@@ -94,6 +98,10 @@
             },
             "primary-content": {
               "$value": "{prim.color.white}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.steel.800}",
+              "$type": "color"
             },
             "secondary": {
               "$value": "{prim.color.neutral.50}"
@@ -169,11 +177,25 @@
             "primary-active": {
               "$value": "{prim.color.neutral.900}"
             },
+            "primary-border": {
+              "$value": "{prim.color.neutral.800}",
+              "$type": "color"
+            },
             "secondary": {
-              "$value": "{prim.color.neutral.200}"
+              "$value": "{prim.color.white}",
+              "$type": "color",
+              "$description": "High contrast shifts the secondary ladder one step *away* from its label, not toward it. Every theme's hover and active already walk the fill toward the label — the surface coming to meet you — and `high` used to shift the whole ladder that same way to pull the button off the page, which compounded the move and cost the label up to 24 points. The stronger `border.default` this block already states is what separates the button from the page; the fill is free to back its own text."
             },
             "secondary-content": {
               "$value": "{prim.color.neutral.900}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.neutral.50}",
+              "$type": "color"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.neutral.100}",
+              "$type": "color"
             }
           },
           "focus": {
@@ -208,6 +230,10 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "scrim": {
+              "$value": "{prim.color.neutral.950}",
+              "$type": "color"
             },
             "showcase": {
               "$value": "{prim.color.steel.900}"
@@ -277,6 +303,10 @@
             "primary-content": {
               "$value": "{prim.color.neutral.950}"
             },
+            "primary-border": {
+              "$value": "{prim.color.steel.300}",
+              "$type": "color"
+            },
             "secondary": {
               "$value": "{prim.color.neutral.800}"
             },
@@ -345,11 +375,24 @@
             "primary-active": {
               "$value": "{prim.color.steel.300}"
             },
+            "primary-border": {
+              "$value": "{prim.color.neutral.200}",
+              "$type": "color"
+            },
             "secondary": {
-              "$value": "{prim.color.neutral.600}"
+              "$value": "{prim.color.neutral.900}",
+              "$type": "color"
             },
             "secondary-content": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.neutral.800}",
+              "$type": "color"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.neutral.700}",
+              "$type": "color"
             }
           },
           "focus": {

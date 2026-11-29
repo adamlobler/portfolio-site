@@ -25,7 +25,7 @@
       "desc-size":          { "$value": "{sem.text.caption.size}", "$type": "dimension" },
       "desc-leading":       { "$value": "{sem.text.caption.leading}", "$type": "number" },
 
-      "scrim":              { "$value": "{sem.surface.inverse}", "$type": "color" },
+      "scrim":              { "$value": "{sem.surface.scrim}", "$type": "color" },
       "offset-top":         { "$value": "{sem.block.nav-height}", "$type": "dimension" },
 
       "swatch": {

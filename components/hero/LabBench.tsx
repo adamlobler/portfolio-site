@@ -6,7 +6,7 @@ import HeroCanvas from "./HeroCanvas";
 import { setTreatmentChoice, useTreatmentChoice } from "../../lib/hero/choice";
 import type { EngineStats } from "../../lib/hero/engine";
 import { TREATMENTS } from "../../lib/hero/treatments";
-import AxisControls from "../playground/AxisControls";
+import AxisPanel from "../playground/AxisPanel";
 
 /**
  * The bench: every candidate hero treatment, running at once, over the same
@@ -29,7 +29,11 @@ export default function LabBench({
 
   return (
     <div className="flex flex-col gap-section">
-      <AxisControls />
+      {/* The same axis control the playground has, for the same reason: a
+          treatment is judged against a palette, and the palette is a flip
+          away. It floats over the page rather than sitting above it, so all
+          nine canvases keep their room. */}
+      <AxisPanel />
 
       <div className="grid gap-stack-lg lg:grid-cols-2">
         {TREATMENTS.map((treatment) => {

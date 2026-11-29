@@ -1,5 +1,15 @@
 {
   "prim": {
+    "text-transform": {
+      "$type": "textTransform",
+      "$description": "Raw casing. A theme picks one, the way it picks a stroke style: `brutalist` and `terminal` set their controls in capitals because both languages are machine-set, and the other four leave words as they were written. It is a primitive rather than a decision inside a recipe for the same reason `stroke-style` is \u2014 a component should not know which themes shout.",
+      "none": {
+        "$value": "none"
+      },
+      "uppercase": {
+        "$value": "uppercase"
+      }
+    },
     "font": {
       "family": {
         "$type": "fontFamily",

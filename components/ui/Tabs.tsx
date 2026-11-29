@@ -31,6 +31,14 @@ type Props = {
   onValueChange: (id: string) => void;
   /** One panel per tab. Called for all of them, not just the active one. */
   children: (tab: Tab) => ReactNode;
+  /**
+   * Pin the bar to the top of the viewport while a panel scrolls under it.
+   *
+   * Opt-in, because it is only right where the strip switches between views of
+   * one thing you keep adjusting. A strip that selects a section to read is
+   * better off scrolling away with it.
+   */
+  sticky?: boolean;
   className?: string;
 };
 
@@ -39,10 +47,12 @@ export default function Tabs({
   value,
   onValueChange,
   children,
+  sticky = false,
   className,
 }: Props) {
   const uid = useId();
   const listRef = useRef<HTMLDivElement>(null);
+  const barRef = useRef<HTMLDivElement>(null);
   const ids = useMemo(() => tabs.map((tab) => tab.id), [tabs]);
   /**
    * The arrows, Home and End, and the roving `tabIndex` that goes with them —
@@ -87,6 +97,40 @@ export default function Tabs({
     return () => observer.disconnect();
   }, [value, tabs, tabRefs]);
 
+  /**
+   * A pinned bar covers the top of the page, so everything that scrolls has
+   * to stop below it: an anchor, `scrollIntoView` from the graph handing a
+   * token to the inspector, the browser pulling a focused control into view.
+   *
+   * `scroll-padding-top` on the document is the one declaration that covers
+   * all three, and it is set from here because the number is the bar's
+   * measured height — which changes with density, with the theme's control
+   * sizing, and with the width the axis row wraps at. A CSS constant would be
+   * wrong at two of the three densities. Cleaned up on unmount, and never
+   * touched at all unless the strip is actually pinned.
+   */
+  useEffect(() => {
+    const bar = barRef.current;
+    if (!sticky || !bar) return;
+    const root = document.documentElement;
+    const observer = new ResizeObserver(() => {
+      const height = `${bar.getBoundingClientRect().height}px`;
+      root.style.scrollPaddingTop = height;
+      /* The same number to the recipe, which floors a panel at the height
+         left under the bar. Without it a panel that gets shorter than the
+         viewport cannot be scrolled up to the bar at all: the document runs
+         out first and the scroll clamps, which is what the inspector does
+         the moment its search filters 615 rows down to one. */
+      bar.parentElement?.style.setProperty("--tabs-bar-height", height);
+    });
+    observer.observe(bar);
+    return () => {
+      observer.disconnect();
+      root.style.removeProperty("scroll-padding-top");
+      bar.parentElement?.style.removeProperty("--tabs-bar-height");
+    };
+  }, [sticky]);
+
   const tabId = (id: string) => `${uid}-tab-${id}`;
   const panelId = (id: string) => `${uid}-panel-${id}`;
 
@@ -97,7 +141,12 @@ export default function Tabs({
           by the room a selected tab's shadow needs and take that padding back
           off as margin, which leaves it wider than the content column. The
           rule stays on the bar, aligned with everything else on the page. */}
-      <div className="tabs__bar">
+      {/* Literal class names — Tailwind runs `source(none)`, so a composed
+          string would generate nothing. */}
+      <div
+        ref={barRef}
+        className={sticky ? "tabs__bar tabs__bar--sticky" : "tabs__bar"}
+      >
         <div
           ref={listRef}
           role="tablist"

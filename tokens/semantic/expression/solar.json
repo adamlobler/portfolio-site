@@ -109,6 +109,49 @@
           "$value": "{prim.shadow.glow-sm}",
           "$type": "shadow"
         }
+      },
+      "action": {
+        "$description": "How this theme makes an action loud, and how much quieter the next one down is. The colour half of that answer already lives under `action` in the colour layer; this is the form half — what each tier of button rests on, what it does when pressed, how far it travels doing it, and whether this theme sets its controls in capitals. Both tiers are stated here rather than only the loud one, because a secondary pinned flat in the component layer is the component layer deciding a question that belongs to the theme: beside a brutalist primary on a 5px offset, an outlined box resting on nothing reads as a second design system rather than a quieter button. So every variant now runs the same three states through the same idiom, and the gap between them is a rung on this theme's own ladder instead of the absence of one. Lit, and brighter the harder you press — the same bloom as terminal in a warmer colour. The secondary is the same light one rung down.",
+        "primary-shadow-rest": {
+          "$value": "{prim.shadow.glow-sm}",
+          "$type": "shadow"
+        },
+        "primary-shadow-hover": {
+          "$value": "{prim.shadow.glow-md}",
+          "$type": "shadow"
+        },
+        "primary-shadow-press": {
+          "$value": "{prim.shadow.glow-lg}",
+          "$type": "shadow"
+        },
+        "primary-press-offset": {
+          "$value": "{prim.press.none}",
+          "$type": "dimension"
+        },
+        "secondary-shadow-rest": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-hover": {
+          "$value": "{prim.shadow.glow-sm}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-press": {
+          "$value": "{prim.shadow.glow-md}",
+          "$type": "shadow"
+        },
+        "secondary-press-offset": {
+          "$value": "{prim.press.none}",
+          "$type": "dimension"
+        },
+        "case": {
+          "$value": "{prim.text-transform.none}",
+          "$type": "textTransform"
+        },
+        "tracking": {
+          "$value": "{prim.font.tracking.wider}",
+          "$type": "dimension"
+        }
       }
     }
   }

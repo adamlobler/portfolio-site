@@ -20,6 +20,13 @@
         "$type": "cubicBezier"
       },
 
+      "bar": {
+        "$description": "The strip's container, which is also what a `sticky` strip pins. It needs a background of its own for that — a panel scrolling under a transparent bar is unreadable — and `sem.surface.base` is the page's own, so pinning the bar adds no colour pair to the contrast sweep. `pad-block` and `gap` are only spent when the bar carries a toolbar above the strip.",
+        "bg": { "$value": "{sem.surface.base}", "$type": "color" },
+        "pad-block": { "$value": "{sem.space.stack-xs}", "$type": "dimension" },
+        "gap": { "$value": "{sem.space.stack-xs}", "$type": "dimension" }
+      },
+
       "tab": {
         "$description": "One tab. `pad-x`/`pad-y` rather than `theme-panel.option`'s single `pad`: a segment pill is sized by `flex` and a tab is sized by its label, so the horizontal padding is the thing that separates three labels from each other. `min-height` is the thumb target and stays the real floor.",
         "bg": { "$value": "{sem.surface.base}", "$type": "color" },

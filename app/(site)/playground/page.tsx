@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-import AxisControls from "../../../components/playground/AxisControls";
+import AxisPanel from "../../../components/playground/AxisPanel";
 import ComponentGallery from "../../../components/playground/ComponentGallery";
 import PlaygroundTabs from "../../../components/playground/PlaygroundTabs";
 import TokenGraph from "../../../components/playground/TokenGraph";
@@ -39,26 +39,19 @@ export default function PlaygroundPage() {
         <p className="text-body1 max-w-prose text-content-secondary">
           Four axes — theme, appearance, density, contrast — vary independently,
           so this site is {combinations} themes rather than a light and a dark
-          one. Flip any of them below and every component on the page follows,
-          including the controls themselves. Nothing re-renders on the server
-          and nothing is stored in React: the axes are <code>data-*</code>{" "}
-          attributes on <code>&lt;html&gt;</code>, CSS reads them directly, and
-          a cookie remembers the choice.
-        </p>
-        <p className="text-body2 max-w-prose text-content-muted">
-          {layerCounts.primitive} primitive, {layerCounts.semantic} semantic and{" "}
-          {layerCounts.component} component tokens, generated from JSON by{" "}
-          <code>yarn tokens</code>. A component token may only reference a
-          semantic one and a semantic token may only reference a primitive — the
-          build fails otherwise, and the inspector at the bottom shows the chain
-          for every token so you can check.
+          one. Flip any of them below and every component follows, including the
+          controls themselves: the axes are <code>data-*</code> attributes on{" "}
+          <code>&lt;html&gt;</code> that CSS reads directly, so nothing
+          re-renders on the server and nothing is stored in React.
         </p>
       </header>
 
-      {/* Pinned above the strip rather than made a fourth tab: the axes are a
-          global control, and the whole point of them is flipping one while
-          watching a panel respond. */}
-      <AxisControls />
+      {/* The axes belong to all three panels, so they are not a fourth tab;
+          and flipping one while watching a panel respond is the whole point
+          of them, so they cannot be a block that scrolls away either. A
+          floating trigger is neither: it is reachable from anywhere on the
+          page and costs the panels no height at all. */}
+      <AxisPanel />
 
       <PlaygroundTabs
         components={<ComponentGallery />}
@@ -79,10 +72,11 @@ export default function PlaygroundPage() {
           </section>
         }
         inspector={
-          /* `scroll-mt` here rather than on the inspector: this is what a
-             token handed down from the graph scrolls to, and it has to clear
-             the sticky navbar. */
-          <section className="flex scroll-mt-24 flex-col gap-stack-md">
+          /* The offset a token handed down from the graph needs is no longer
+             here: the strip is pinned, so `Tabs` sets `scroll-padding-top` on
+             the document from the bar's measured height and every scroll on
+             the page clears it, not just this one. */
+          <section className="flex flex-col gap-stack-md">
             <h2 className="text-h5 text-content-primary">Token inspector</h2>
             <p className="text-body2 max-w-prose text-content-muted">
               Every custom property the page has, with the value the browser

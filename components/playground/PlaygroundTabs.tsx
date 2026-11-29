@@ -86,7 +86,7 @@ export default function PlaygroundTabs({
   };
 
   return (
-    <Tabs tabs={TABS} value={value} onValueChange={select}>
+    <Tabs tabs={TABS} value={value} onValueChange={select} sticky>
       {(tab) => panels[tab.id as TabId]}
     </Tabs>
   );

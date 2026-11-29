@@ -27,6 +27,11 @@
             "inverse": {
               "$value": "{prim.color.neutral.900}"
             },
+            "scrim": {
+              "$value": "{prim.color.neutral.950}",
+              "$type": "color",
+              "$description": "What a dialog dims the page with. Dark in *both* appearances, which is why it cannot be `surface.inverse`: inverse means the opposite pole of this appearance, so in a dark theme it is white — and the modal used to open behind a bright veil over an already-dark page. A scrim does not invert anything, it takes light away, and that is the same direction whichever appearance you are in. The theme still chooses its own darkness, so terminal dims to carbon and solar to stone rather than all six going to the same black."
+            },
             "showcase": {
               "$value": "{prim.color.alpha.white-64}"
             },
@@ -94,6 +99,11 @@
             },
             "primary-content": {
               "$value": "{prim.color.white}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.azure.700}",
+              "$type": "color",
+              "$description": "The edge of a filled primary. It equals the fill at `normal`, where it is invisible by design, and becomes a real border at `high` — which is what lets the fill itself move. Before this leaf existed `action.primary` had to both separate the button from the page and back its own label, and in brutalist/light those are opposed: every step that helps the black label costs the same amount of separation from the white page. High contrast resolved that by darkening the fill, which made the label *less* legible — the axis doing the opposite of its job. With the edge carrying separation, the fill is free to move toward the label."
             },
             "secondary": {
               "$value": "{prim.color.alpha.white-48}"
@@ -181,14 +191,21 @@
             "primary-active": {
               "$value": "{prim.color.azure.900}"
             },
+            "primary-border": {
+              "$value": "{prim.color.neutral.800}",
+              "$type": "color"
+            },
             "secondary": {
-              "$value": "{prim.color.neutral.100}"
+              "$value": "{prim.color.white}",
+              "$type": "color"
             },
             "secondary-hover": {
-              "$value": "{prim.color.neutral.200}"
+              "$value": "{prim.color.neutral.50}",
+              "$type": "color"
             },
             "secondary-active": {
-              "$value": "{prim.color.neutral.300}"
+              "$value": "{prim.color.neutral.100}",
+              "$type": "color"
             },
             "secondary-content": {
               "$value": "{prim.color.neutral.900}"
@@ -226,6 +243,10 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "scrim": {
+              "$value": "{prim.color.neutral.950}",
+              "$type": "color"
             },
             "showcase": {
               "$value": "{prim.color.alpha.white-8}"
@@ -294,6 +315,10 @@
             },
             "primary-content": {
               "$value": "{prim.color.neutral.950}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.azure.400}",
+              "$type": "color"
             },
             "secondary": {
               "$value": "{prim.color.alpha.white-8}"
@@ -381,14 +406,21 @@
             "primary-active": {
               "$value": "{prim.color.azure.400}"
             },
+            "primary-border": {
+              "$value": "{prim.color.neutral.200}",
+              "$type": "color"
+            },
             "secondary": {
-              "$value": "{prim.color.neutral.800}"
+              "$value": "{prim.color.neutral.900}",
+              "$type": "color"
             },
             "secondary-hover": {
-              "$value": "{prim.color.neutral.700}"
+              "$value": "{prim.color.neutral.800}",
+              "$type": "color"
             },
             "secondary-active": {
-              "$value": "{prim.color.neutral.600}"
+              "$value": "{prim.color.neutral.700}",
+              "$type": "color"
             },
             "secondary-content": {
               "$value": "{prim.color.neutral.50}"

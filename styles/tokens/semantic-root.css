@@ -109,6 +109,7 @@
   --sem-surface-brand-accent: var(--prim-color-azure-800);
   --sem-surface-overlay: var(--prim-color-alpha-white-80);
   --sem-surface-inverse: var(--prim-color-neutral-900);
+  --sem-surface-scrim: var(--prim-color-neutral-950);
   --sem-surface-showcase: var(--prim-color-alpha-white-64);
   --sem-surface-showcase-accent: var(--prim-color-alpha-white-48);
 
@@ -135,10 +136,21 @@
   --sem-action-primary-hover: var(--prim-color-azure-800);
   --sem-action-primary-active: var(--prim-color-azure-900);
   --sem-action-primary-content: var(--prim-color-white);
+  --sem-action-primary-border: var(--prim-color-azure-700);
   --sem-action-secondary: var(--prim-color-alpha-white-48);
   --sem-action-secondary-hover: var(--prim-color-alpha-white-64);
   --sem-action-secondary-active: var(--prim-color-alpha-white-80);
   --sem-action-secondary-content: var(--prim-color-neutral-800);
+  --sem-action-primary-shadow-rest: var(--prim-shadow-glass-sm);
+  --sem-action-primary-shadow-hover: var(--prim-shadow-glass-md);
+  --sem-action-primary-shadow-press: var(--prim-shadow-glass-sm);
+  --sem-action-primary-press-offset: var(--prim-press-none);
+  --sem-action-secondary-shadow-rest: var(--prim-shadow-none);
+  --sem-action-secondary-shadow-hover: var(--prim-shadow-glass-sm);
+  --sem-action-secondary-shadow-press: var(--prim-shadow-none);
+  --sem-action-secondary-press-offset: var(--prim-press-none);
+  --sem-action-case: var(--prim-text-transform-none);
+  --sem-action-tracking: var(--prim-font-tracking-wide);
 
   /* focus */
   --sem-focus-ring: var(--prim-color-azure-600);

@@ -109,6 +109,49 @@
           "$value": "{prim.shadow.phosphor-sm}",
           "$type": "shadow"
         }
+      },
+      "action": {
+        "$description": "How this theme makes an action loud, and how much quieter the next one down is. The colour half of that answer already lives under `action` in the colour layer; this is the form half — what each tier of button rests on, what it does when pressed, how far it travels doing it, and whether this theme sets its controls in capitals. Both tiers are stated here rather than only the loud one, because a secondary pinned flat in the component layer is the component layer deciding a question that belongs to the theme: beside a brutalist primary on a 5px offset, an outlined box resting on nothing reads as a second design system rather than a quieter button. So every variant now runs the same three states through the same idiom, and the gap between them is a rung on this theme's own ladder instead of the absence of one. Phosphor. The glow grows when pressed rather than shrinking, because a lamp does not get dimmer when you touch it. The secondary runs one rung behind the primary through the same three states: dark at rest, humming on hover, bright under a finger.",
+        "primary-shadow-rest": {
+          "$value": "{prim.shadow.phosphor-sm}",
+          "$type": "shadow"
+        },
+        "primary-shadow-hover": {
+          "$value": "{prim.shadow.phosphor-md}",
+          "$type": "shadow"
+        },
+        "primary-shadow-press": {
+          "$value": "{prim.shadow.phosphor-lg}",
+          "$type": "shadow"
+        },
+        "primary-press-offset": {
+          "$value": "{prim.press.none}",
+          "$type": "dimension"
+        },
+        "secondary-shadow-rest": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-hover": {
+          "$value": "{prim.shadow.phosphor-sm}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-press": {
+          "$value": "{prim.shadow.phosphor-md}",
+          "$type": "shadow"
+        },
+        "secondary-press-offset": {
+          "$value": "{prim.press.none}",
+          "$type": "dimension"
+        },
+        "case": {
+          "$value": "{prim.text-transform.uppercase}",
+          "$type": "textTransform"
+        },
+        "tracking": {
+          "$value": "{prim.font.tracking.widest}",
+          "$type": "dimension"
+        }
       }
     }
   }

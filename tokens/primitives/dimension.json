@@ -2,7 +2,7 @@
   "prim": {
     "space": {
       "$type": "dimension",
-      "$description": "Raw 4px-based spacing scale. Never consumed by a component \u2014 density semantics pick from it.",
+      "$description": "Raw 4px-based spacing scale. Never consumed by a component — density semantics pick from it.",
       "0": {
         "$value": "0px"
       },
@@ -59,6 +59,19 @@
       },
       "64": {
         "$value": "256px"
+      }
+    },
+    "press": {
+      "$type": "dimension",
+      "$description": "How far a control travels into its own shadow when pressed. Not spacing: the 4px grid above measures gaps between things, and this measures one thing moving. Named by distance rather than by style, because which distance counts as hard is the theme's call \u2014 brutalist spends `md` on a primary resting at 5px and `sm` on a secondary resting at 2px, and in both cases the corner closes only if the travel is exactly the difference between the resting offset and the pressed one.",
+      "none": {
+        "$value": "0px"
+      },
+      "sm": {
+        "$value": "2px"
+      },
+      "md": {
+        "$value": "3px"
       }
     },
     "radius": {
@@ -167,7 +180,7 @@
     },
     "opacity": {
       "$type": "number",
-      "$description": "On and off, as a number. The expression layer needs a way to say a theme does not use a part at all \u2014 the tint under a selected control, say \u2014 and a reference to `0` or `1` keeps that a token decision rather than a rule the recipe hard-codes. A colour could not do the job: expression is partitioned on theme alone, so a value stated there has to be right in both light and dark.",
+      "$description": "On and off, as a number. The expression layer needs a way to say a theme does not use a part at all — the tint under a selected control, say — and a reference to `0` or `1` keeps that a token decision rather than a rule the recipe hard-codes. A colour could not do the job: expression is partitioned on theme alone, so a value stated there has to be right in both light and dark.",
       "0": {
         "$value": "0"
       },
@@ -177,7 +190,7 @@
     },
     "scale": {
       "$type": "number",
-      "$description": "Unitless multipliers, as percentages of full size. Used where a value is fluid rather than a step \u2014 the hero headline's `vw` term, which density scales instead of replacing, so the headline keeps filling the viewport at every density.",
+      "$description": "Unitless multipliers, as percentages of full size. Used where a value is fluid rather than a step — the hero headline's `vw` term, which density scales instead of replacing, so the headline keeps filling the viewport at every density.",
       "88": {
         "$value": "0.88"
       },

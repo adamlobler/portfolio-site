@@ -27,6 +27,10 @@
             "inverse": {
               "$value": "{prim.color.carbon.950}"
             },
+            "scrim": {
+              "$value": "{prim.color.carbon.950}",
+              "$type": "color"
+            },
             "showcase": {
               "$value": "{prim.color.phosphor.800}"
             },
@@ -94,6 +98,10 @@
             },
             "primary-content": {
               "$value": "{prim.color.white}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.phosphor.800}",
+              "$type": "color"
             },
             "secondary": {
               "$value": "{prim.color.carbon.100}"
@@ -178,11 +186,24 @@
             "primary-active": {
               "$value": "{prim.color.carbon.950}"
             },
+            "primary-border": {
+              "$value": "{prim.color.carbon.900}",
+              "$type": "color"
+            },
             "secondary": {
-              "$value": "{prim.color.carbon.200}"
+              "$value": "{prim.color.carbon.50}",
+              "$type": "color"
             },
             "secondary-content": {
               "$value": "{prim.color.carbon.950}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.carbon.100}",
+              "$type": "color"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.carbon.200}",
+              "$type": "color"
             }
           },
           "focus": {
@@ -217,6 +238,10 @@
             },
             "inverse": {
               "$value": "{prim.color.phosphor.100}"
+            },
+            "scrim": {
+              "$value": "{prim.color.carbon.950}",
+              "$type": "color"
             },
             "showcase": {
               "$value": "{prim.color.phosphor.400}"
@@ -285,6 +310,10 @@
             },
             "primary-content": {
               "$value": "{prim.color.carbon.950}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.phosphor.400}",
+              "$type": "color"
             },
             "secondary": {
               "$value": "{prim.color.carbon.900}"
@@ -369,11 +398,24 @@
             "primary-active": {
               "$value": "{prim.color.phosphor.400}"
             },
+            "primary-border": {
+              "$value": "{prim.color.white}",
+              "$type": "color"
+            },
             "secondary": {
-              "$value": "{prim.color.carbon.950}"
+              "$value": "{prim.color.carbon.950}",
+              "$type": "color"
             },
             "secondary-content": {
               "$value": "{prim.color.phosphor.200}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.carbon.900}",
+              "$type": "color"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.black}",
+              "$type": "color"
             }
           },
           "focus": {
