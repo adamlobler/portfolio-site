@@ -16,6 +16,12 @@ type Props = {
   size: "large" | "small";
 };
 
+/**
+ * The two images were `alt="desktop_image"` and `alt="mobile_image"` — the
+ * same two filename-shaped strings on all fourteen cards, on both `/` and
+ * `/works`, so the homepage shipped eight images whose descriptions were
+ * identical and described nothing. They are built from the title now.
+ */
 const Project: React.FC<Props> = (props) => {
   return (
     <div className="group space-y-8 mx-[-24px] lg:mx-auto">
@@ -27,7 +33,7 @@ const Project: React.FC<Props> = (props) => {
       >
         <Img
           src={props.desktopImage}
-          alt="desktop_image"
+          alt={`${props.title} — desktop view`}
           className={`${
             props.size == "large"
               ? "hidden xl:flex transition-all duration-500 group-hover:scale-[1.01]"
@@ -38,7 +44,7 @@ const Project: React.FC<Props> = (props) => {
       </Parallax>
       <Img
         src={props.mobileImage}
-        alt="mobile_image"
+        alt={`${props.title} — mobile view`}
         className={`${
           props.size == "large"
             ? "flex xl:hidden overflow-hidden ease-in-out duration-500 border border-border-subtle "

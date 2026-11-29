@@ -1,4 +1,17 @@
+import type { Metadata } from "next";
+
 import Button from "../components/ui/Button";
+
+/**
+ * `noindex, follow`: a 404 should not be in the index, but its one link back
+ * to the homepage should still be crawled. Next serves this with a 404 status
+ * anyway — the tag is for the crawlers that reach it from a stale link and
+ * index on content rather than status.
+ */
+export const metadata: Metadata = {
+  title: "Page not found",
+  robots: { index: false, follow: true },
+};
 
 /**
  * Root-level, so it also covers unknown case-study slugs — `[slug]` sets

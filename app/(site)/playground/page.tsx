@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 import AxisPanel from "../../../components/playground/AxisPanel";
 import ComponentGallery from "../../../components/playground/ComponentGallery";
@@ -7,12 +8,14 @@ import TokenGraph from "../../../components/playground/TokenGraph";
 import TokenInspector from "../../../components/playground/TokenInspector";
 import { AXES, AXIS_NAMES } from "../../../lib/theme/axes";
 import { NODES, TOKEN_NAMES } from "../../../lib/theme/graph";
+import { pageMetadata } from "../../../lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Theme playground",
   description:
-    "Four independent theme axes, every token, and the reference chain behind each one — the design system this site is built on, with the controls exposed.",
-};
+    "A design-token system with four independent theme axes — theme, appearance, density and contrast — every token, and the reference chain behind each one, with the controls exposed.",
+  path: "/playground",
+});
 
 /** Counted here rather than written down, so the prose cannot go stale. */
 const combinations = AXIS_NAMES.reduce(
@@ -43,6 +46,23 @@ export default function PlaygroundPage() {
           controls themselves: the axes are <code>data-*</code> attributes on{" "}
           <code>&lt;html&gt;</code> that CSS reads directly, so nothing
           re-renders on the server and nothing is stored in React.
+        </p>
+        {/**
+         * A second paragraph, for two reasons. It states the vocabulary in
+         * the words someone would actually search — "design tokens", "DTCG",
+         * "WCAG", "APCA" — none of which the page used to contain in prose,
+         * only in component labels. And it links `/lab`, which was in the
+         * sitemap and linked from nowhere on the site: the nav is three
+         * entries on purpose, so the link belongs here, next to the thing it
+         * is about.
+         */}
+        <p className="text-body1 max-w-prose text-content-secondary">
+          The design tokens underneath are authored as DTCG JSON in three layers
+          — primitive, semantic, component — and the build refuses a reference
+          that skips one. A second gate scores every text-on-surface pair for
+          WCAG and APCA contrast, so a theme cannot ship illegible. The
+          hero&apos;s own treatments are benched separately, in the{" "}
+          <Link href="/lab">hero lab</Link>.
         </p>
       </header>
 

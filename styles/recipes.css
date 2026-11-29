@@ -520,6 +520,24 @@
     }
   }
 
+  /**
+   * The subtitle under the headline.
+   *
+   * Colour is inherited from `.hero`, which is `--cmp-hero-fg` — deliberately
+   * not a dimmed variant of it. `scripts/check-hero-contrast.mjs` scores
+   * exactly that one foreground against both gradient stops to compute how
+   * much canvas the hero may paint; text at 70% of it would sit outside what
+   * the gate measures, and the gate is the only thing keeping the hero from
+   * going quietly illegible in a theme nobody screenshotted.
+   */
+  .hero__subtitle {
+    max-width: 48ch;
+    text-align: center;
+    text-wrap: pretty;
+    font-size: var(--sem-text-subtitle1-size);
+    line-height: var(--sem-text-body1-leading);
+  }
+
   .hero__actions {
     display: flex;
     flex-direction: column;
@@ -550,7 +568,8 @@
     .hero__actions {
       align-items: flex-start;
     }
-    .hero__title {
+    .hero__title,
+    .hero__subtitle {
       text-align: left;
     }
   }

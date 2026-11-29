@@ -1,18 +1,17 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+
+import { pageMetadata } from "../../../lib/site";
 
 import Socials from "../../../components/Socials";
 import Button from "../../../components/ui/Button";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Contact",
-  openGraph: {
-    title: "Adam Lobler | Contact",
-    description:
-      "I'm Adam, product designer. I’m passionate to make the best digital solution for businesses.",
-    images: ["/img/og_image.png"],
-  },
-};
-
+  description:
+    "Get in touch with Adam Lobler, a product designer building design systems for companies from startups to enterprises, alongside SaaS interfaces and landing pages.",
+  path: "/contact",
+});
 /**
  * The whole page is the band, which is why `.band` sits on `<main>` rather
  * than on an inner wrapper: the "designed and developed by" link lives outside
@@ -29,11 +28,17 @@ export default function ContactPage() {
       <div className="band__inner">
         <div className="flex w-full flex-col justify-between gap-stack-xl xl:flex-row xl:items-center">
           <div className="flex flex-col items-start gap-stack-lg">
-            <h1 className="text-h2 md:text-h1">
-              Looking for help with design?
-            </h1>
+            {/**
+             * The h1 was "Looking for help with design?" — word for word the
+             * footer's `<h2>`, which is on every page of the site. A page
+             * whose one h1 is a string shared with every other page is
+             * telling a crawler nothing about itself.
+             */}
+            <h1 className="text-h2 md:text-h1">Work with a product designer</h1>
             <p className="text-subtitle1 md:text-h5">
-              Send me an e-mail and discuss the details!
+              I design systems, SaaS interfaces and landing pages for startups
+              and agencies. Send me an e-mail and let&apos;s discuss the
+              details.
             </p>
             <Button
               variant="on-brand"
@@ -56,14 +61,18 @@ export default function ContactPage() {
           </div>
         </div>
 
-        <a
+        {/**
+         * Was an `<a href="https://adamlobler.com" target="_blank">` — a
+         * same-site link styled as an outbound one, on every page, pointing at
+         * the absolute host rather than at `/`. A `next/link` to the homepage
+         * is what it always meant.
+         */}
+        <Link
           className="flex items-center justify-center text-caption uppercase"
-          href="https://adamlobler.com"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/"
         >
           Designed and developed by Adam Lobler
-        </a>
+        </Link>
       </div>
     </main>
   );

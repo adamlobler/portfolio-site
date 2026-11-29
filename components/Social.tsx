@@ -17,7 +17,7 @@ export default function Social({ icon: Icon, label, url }: Props) {
   return (
     <a
       href={url}
-      rel="noreferrer"
+      rel="noopener noreferrer"
       target="_blank"
       aria-label={label}
       className="social"

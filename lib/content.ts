@@ -17,6 +17,15 @@ export type CaseStudyFrontmatter = {
   role?: string;
   client?: string;
   link?: string;
+  /**
+   * ISO date. Required, and not optional-with-a-fallback on purpose: the
+   * sitemap's `lastModified` and the `CreativeWork` schema's `datePublished`
+   * both read it, and a guessed date is worse than none — file mtimes are the
+   * clone time on Vercel's shallow checkout, so they would report every case
+   * study as modified on every deploy.
+   */
+  datePublished: string;
+  dateModified?: string;
   ogimage?: string;
   desktopImage: string;
   mobileImage: string;

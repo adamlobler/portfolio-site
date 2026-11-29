@@ -2,21 +2,37 @@ import type { Metadata } from "next";
 
 import ProjectCard from "../../../components/ProjectCard";
 import { Fade } from "../../../components/Reveal";
+import JsonLd from "../../../components/seo/JsonLd";
 import projects from "../../../data/projects";
+import { breadcrumbSchema, collectionSchema } from "../../../lib/schema";
+import { pageMetadata } from "../../../lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Projects",
-  openGraph: {
-    title: "Adam Lobler | Works",
-    description:
-      "I'm Adam, product designer. I’m passionate to make the best digital solution for businesses.",
-    images: ["/img/og_image.png"],
-  },
-};
+  description:
+    "Fourteen projects by product designer Adam Lobler: UX research tooling for Airtime, last-mile delivery for ViddL, an automotive UI concept, design systems and landing pages.",
+  path: "/works",
+});
+
+/** Only the projects with a case study page are items a crawler can follow. */
+const caseStudies = projects
+  .filter((project) => project.path)
+  .map((project) => ({
+    slug: project.path as string,
+    title: project.title,
+    description: project.description,
+  }));
 
 export default function WorksPage() {
   return (
     <>
+      <JsonLd schema={collectionSchema(caseStudies)} />
+      <JsonLd
+        schema={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Projects", path: "/works" },
+        ])}
+      />
       {/**
        * The band is deliberately *outside* `<Fade>`. `react-awesome-reveal`
        * serialises `style="opacity:0"` into the SSR HTML, so a band inside it

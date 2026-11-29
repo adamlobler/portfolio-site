@@ -88,7 +88,14 @@ const About = () => {
            */}
         </Fade>
       </div>
-      <div className="hidden xl:flex xl:w-7/12 flex-col space-y-stack-md justify-start">
+      {/**
+       * This column was `hidden xl:flex`: ~150 words describing how the work
+       * is actually done, `display: none` on every viewport under 1280px.
+       * Google indexes mobile-first, so that was the version of the homepage
+       * that counted, and it did not contain any of this. It stacks below the
+       * bio on narrow viewports now and keeps the side-by-side layout wide.
+       */}
+      <div className="mt-stack-xl flex w-full flex-col justify-start space-y-stack-md xl:mt-0 xl:w-7/12">
         {process.map((step) => (
           <Fade triggerOnce key={step.title}>
             <Card as="article">

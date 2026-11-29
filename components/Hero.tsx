@@ -26,9 +26,21 @@ const Hero = () => {
       <HeroBackdrop />
 
       <div className="hero__content">
+        {/**
+         * This was "Reshape digital products together!" — the site's single
+         * most weighted element, saying nothing a person would ever search
+         * for. The subtitle below it is new text above the fold, and it is
+         * where the name, the role and the specialty live: the hero was a
+         * heading and two buttons before it.
+         */}
         <h1 className="hero-reveal hero__title">
-          Reshape digital products together!
+          Design systems for products that need to scale
         </h1>
+
+        <p className="hero-reveal hero-reveal--mid hero__subtitle">
+          I&apos;m Adam Lobler, a product designer with 5+ years building design
+          systems for companies from startups to enterprises.
+        </p>
 
         <div className="hero-reveal hero-reveal--late hero__actions">
           <Button href="/contact">Get in touch!</Button>

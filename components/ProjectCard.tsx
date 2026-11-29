@@ -39,7 +39,7 @@ export default function ProjectCard({ project }: { project: ProjectData }) {
       <Fade triggerOnce>
         <a
           href={project.link}
-          rel="noreferrer"
+          rel="noopener noreferrer"
           target="_blank"
           className="block"
         >

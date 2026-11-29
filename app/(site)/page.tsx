@@ -1,9 +1,26 @@
+import type { Metadata } from "next";
+
 import Hero from "../../components/Hero";
 import About from "../../components/About";
 import Projects from "../../components/Projects";
+import { JOB_TITLE, pageMetadata } from "../../lib/site";
 
 /**
- * No `metadata` export: the root layout's defaults are this page's metadata.
+ * The homepage used to export no `metadata` at all and lean on the root
+ * layout's defaults. That cost it a canonical — the one URL on the site most
+ * likely to be linked with a `?ref=` or a trailing slash on it.
+ *
+ * `path: "/"` rather than `""`: the canonical has to be a URL, and
+ * `metadataBase` resolves a bare empty string to the base without a path.
+ */
+export const metadata: Metadata = pageMetadata({
+  title: `${JOB_TITLE} & design systems specialist`,
+  description:
+    "I'm Adam Lobler, a product designer with 5+ years building design systems. Case studies in UX research tooling, last-mile logistics and automotive UI, and a design-token system with four independent theme axes you can drive yourself.",
+  path: "/",
+});
+
+/**
  * A server component, and so is everything it renders: the only client
  * module left on this page is the hero canvas inside `Hero`.
  *

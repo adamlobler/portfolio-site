@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 
 import Socials from "./Socials";
 import Button from "./ui/Button";
@@ -41,14 +42,18 @@ const Footer = () => {
           </div>
         </div>
 
-        <a
+        {/**
+         * Was an `<a href="https://adamlobler.com" target="_blank">` — a
+         * same-site link styled as an outbound one, on every page, pointing at
+         * the absolute host rather than at `/`. A `next/link` to the homepage
+         * is what it always meant.
+         */}
+        <Link
           className="flex items-center justify-center text-caption uppercase"
-          href="https://adamlobler.com"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/"
         >
           Designed and developed by Adam Lobler
-        </a>
+        </Link>
       </div>
     </footer>
   );

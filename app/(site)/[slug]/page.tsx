@@ -6,7 +6,11 @@ import Gallery from "../../../components/Gallery";
 import MetaItem from "../../../components/MetaItem";
 import Tag from "../../../components/ui/Tag";
 import { Fade } from "../../../components/Reveal";
+import JsonLd from "../../../components/seo/JsonLd";
+import MdxLink from "../../../components/MdxLink";
 import { getCaseStudySlugs, readCaseStudy } from "../../../lib/content";
+import { breadcrumbSchema, caseStudySchema } from "../../../lib/schema";
+import { pageMetadata } from "../../../lib/site";
 
 /** Every slug is known at build time, so anything else is a 404, not a render. */
 export const dynamicParams = false;
@@ -24,15 +28,15 @@ export async function generateMetadata({
   const { slug } = await params;
   const { frontmatter } = await readCaseStudy(slug);
 
-  return {
+  return pageMetadata({
     title: frontmatter.title,
     description: frontmatter.description,
-    openGraph: {
-      title: `Adam Lobler | ${frontmatter.title}`,
-      description: frontmatter.description,
-      images: [frontmatter.ogimage ?? "/img/og_image.png"],
-    },
-  };
+    path: `/${slug}`,
+    image: frontmatter.ogimage,
+    /** A case study is a dated piece of work, not a standing page. */
+    type: "article",
+    imageAlt: frontmatter.title,
+  });
 }
 
 /**
@@ -42,7 +46,7 @@ export async function generateMetadata({
  * q90 without touching the markdown. The MDX itself is compiled per request at
  * build time and its output is static HTML.
  */
-const components = { Image: Img, Fade, Gallery };
+const components = { Image: Img, Fade, Gallery, a: MdxLink };
 
 export default async function CaseStudyPage({
   params,
@@ -69,18 +73,33 @@ export default async function CaseStudyPage({
 
   return (
     <div className="max-w-page flex flex-col items-center md:mx-6">
+      <JsonLd schema={caseStudySchema(slug, frontmatter)} />
+      <JsonLd
+        schema={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Projects", path: "/works" },
+          { name: frontmatter.title, path: `/${slug}` },
+        ])}
+      />
       <Fade>
+        {/**
+         * These were `alt=""`. They are the page's `priority` LCP images and
+         * they show the product's real interface, so they are content, not
+         * decoration — the only reason to leave them empty would be if the
+         * heading right below already named them, and it names the project,
+         * not the screenshot.
+         */}
         <Img
           src={frontmatter.desktopImage}
           width={800}
           height={500}
-          alt=""
+          alt={`${frontmatter.title} — desktop interface`}
           className="hidden md:flex w-screen max-w-page"
           priority
         />
         <Img
           src={frontmatter.mobileImage}
-          alt=""
+          alt={`${frontmatter.title} — mobile interface`}
           width={800}
           height={500}
           className="flex md:hidden"

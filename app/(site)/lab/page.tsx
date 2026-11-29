@@ -5,12 +5,14 @@ import type { Metadata } from "next";
 import LabBench from "../../../components/hero/LabBench";
 import ThemeMatrix from "../../../components/hero/ThemeMatrix";
 import { TREATMENTS } from "../../../lib/hero/treatments";
+import { pageMetadata } from "../../../lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
   title: "Hero lab",
   description:
-    "Seven hero treatments against six themes, plus a bench with frame cost and the theme axes wired up — where the homepage hero pairings were picked.",
-};
+    "Seven canvas hero treatments against six themes, with measured frame cost and the four theme axes wired up — where the homepage hero pairings were picked.",
+  path: "/lab",
+});
 
 /**
  * Measured here rather than written down, at build time, so the numbers in

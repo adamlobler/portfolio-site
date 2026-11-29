@@ -62,7 +62,15 @@ module.exports = {
     config.module.rules.push({
       test: /\.svg$/i,
       issuer: { not: /\.(css|scss|sass|less)$/ },
-      resourceQuery: { not: [/url/] },
+      /**
+       * `__next_metadata__` is the second thing that must not reach svgr.
+       * Next compiles `app/icon.svg` through its own metadata-image loader to
+       * emit the `<link rel="icon">`, and it marks that request with this
+       * query. Handed to svgr instead, the loader gets JSX back where it
+       * expects image bytes and the build fails with "not a valid image file"
+       * — on a file that is perfectly valid.
+       */
+      resourceQuery: { not: [/url/, /__next_metadata__/] },
       use: [
         {
           loader: "@svgr/webpack",
