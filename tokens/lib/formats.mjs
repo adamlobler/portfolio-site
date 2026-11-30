@@ -7,7 +7,8 @@
  * `data-theme` and a component token re-resolves through the cascade on its
  * own, with no duplicated blocks and no JavaScript.
  */
-import { ROOTS, AXES, DEFAULTS, selectorFor } from "./axes.mjs";
+import { ROOTS, AXES, DEFAULTS } from "./axes.mjs";
+import { axisBlocks } from "./resolve.mjs";
 import {
   cssVar,
   refsToVars,
@@ -77,21 +78,15 @@ export const cssBlock = ({ dictionary, options }) => {
  */
 export const cssAxisBlocks = ({ dictionary, options }) => {
   const root = options.root;
-  const { axisDepth, axes } = ROOTS[root];
-  const blocks = new Map();
-  for (const token of dictionary.allTokens) {
-    const coords = token.path.slice(1, 1 + axisDepth);
-    const key = coords.join("/");
-    if (!blocks.has(key)) blocks.set(key, { coords, tokens: [] });
-    blocks.get(key).tokens.push(token);
-  }
-  const chunks = [];
-  for (const { coords, tokens } of blocks.values()) {
-    const label = coords.map((value, i) => `${axes[i]}: ${value}`).join(", ");
-    chunks.push(
-      `/* ${label} */\n${selectorFor(root, coords)} {\n${body(tokens, axisDepth)}\n}`
-    );
-  }
+  const { axisDepth } = ROOTS[root];
+  /* The grouping lives in `resolve.mjs` because the native emitter needs the
+     same blocks for the same reason — one struct per axis slice, carrying only
+     what that slice states. Two copies of this loop would be two chances for
+     the stylesheet and the native output to disagree about what a slice is. */
+  const chunks = axisBlocks(dictionary.allTokens, root).map(
+    ({ label, selector, tokens }) =>
+      `/* ${label} */\n${selector} {\n${body(tokens, axisDepth)}\n}`
+  );
   return `${BANNER(options.note ?? "")}${chunks.join("\n\n")}\n`;
 };
 
