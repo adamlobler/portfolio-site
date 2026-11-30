@@ -16,6 +16,7 @@
  *   tokens/generated/graph.json         layer + axis + reference graph, for the inspector
  *   tokens/generated/values.json        resolved values per axis slice, structured
  *   tokens/generated/figma/*.json       Tokens Studio sets, themes and set order
+ *   tokens/generated/swift/DesignTokens.swift   the native projection
  *
  * The last three are the point of the whole arrangement: the same values, in
  * three platforms that share no value syntax. `scripts/check-platforms.mjs`
@@ -43,6 +44,7 @@ import {
 } from "./lib/formats.mjs";
 import { jsonValues } from "./lib/values.mjs";
 import { figmaSets, figmaThemes, figmaMetadata } from "./lib/figma.mjs";
+import { swiftTokens } from "./lib/swift.mjs";
 
 const argv = new Set(process.argv.slice(2));
 const CHECK_ONLY = argv.has("--check");
@@ -105,6 +107,7 @@ const sd = new StyleDictionary({
       "figma/tokens-studio": figmaSets,
       "figma/themes": figmaThemes,
       "figma/metadata": figmaMetadata,
+      "swift/tokens": swiftTokens,
     },
   },
   platforms: {
@@ -237,6 +240,17 @@ const sd = new StyleDictionary({
         {
           destination: "$metadata.json",
           format: "figma/metadata",
+          filter: () => true,
+        },
+      ],
+    },
+    swift: {
+      transforms: ["name/axis-stripped"],
+      buildPath: "tokens/generated/swift/",
+      files: [
+        {
+          destination: "DesignTokens.swift",
+          format: "swift/tokens",
           filter: () => true,
         },
       ],

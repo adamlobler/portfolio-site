@@ -257,3 +257,121 @@ export function toFigma(value, type) {
   }
   return String(value);
 }
+
+// --- Swift -----------------------------------------------------------------
+
+/**
+ * A colour as Display P3 components.
+ *
+ * The opposite decision from Figma's, for the opposite reason: Apple platforms
+ * *do* have a wide gamut, so the out-of-sRGB violet survives intact and nothing
+ * is clamped. `Color(.displayP3, …)` is the initializer this feeds. Components
+ * are rounded to six places, which is about four orders of magnitude finer than
+ * an 8-bit channel and keeps the generated file diffable.
+ */
+export function swiftColor(value) {
+  const p3 = toP3(culoriColor(value));
+  const parts = [p3.r, p3.g, p3.b].map((c) => fixed(c, 6));
+  const opacity = value.alpha === undefined ? 1 : value.alpha;
+  return `TokenColor(red: ${parts[0]}, green: ${parts[1]}, blue: ${parts[2]}, opacity: ${opacity})`;
+}
+
+/**
+ * A length in points, or an em ratio.
+ *
+ * `px` becomes a plain point value: the ratio is 1:1 by definition on Apple
+ * platforms, where a point is the device-independent unit and the scale factor
+ * is the screen's business. `em` stays a ratio in its own type, because Swift
+ * has no unit system to carry it and a bare `0.02` beside a `16.0` would be an
+ * invitation to add them.
+ */
+export function swiftDimension({ value, unit }) {
+  return unit === "em" ? `TokenEm(${value})` : `${value}`;
+}
+
+/** Foundation measures time in seconds. Milliseconds are the web's unit. */
+export const swiftDuration = ({ value, unit }) =>
+  `${unit === "ms" ? fixed(value / 1000, 6) : value}`;
+
+export function swiftShadow(layers) {
+  if (!layers.length) return "[]";
+  const parts = layers.map(
+    ({ inset, offsetX, offsetY, blur, spread, color }) =>
+      `TokenShadowLayer(x: ${offsetX.value}, y: ${offsetY.value}, ` +
+      `blur: ${blur.value}, spread: ${spread.value}, ` +
+      `color: ${swiftColor(color)}, isInset: ${inset ? "true" : "false"})`
+  );
+  /* Indented for `Primitives`, which is the only block a shadow literal can
+     land in: the validator forbids a literal in the semantic and component
+     layers, so every other shadow in the set is a reference. */
+  return `[\n${parts.map((p) => `    ${p},`).join("\n")}\n  ]`;
+}
+
+/**
+ * The whole stack survives — iOS resolves a font by name at runtime and an app
+ * can walk the list exactly as a browser does. `Inter` arrives as `Inter`; the
+ * web alias in `WEB_FONT_ALIAS` is the web's business and stops at the web.
+ */
+export const swiftFontFamily = (families) =>
+  `[${families.map((name) => JSON.stringify(name)).join(", ")}]`;
+
+export const swiftCubicBezier = (points) =>
+  `TokenCurve(${points.map(num).join(", ")})`;
+
+/** A closed string set becomes a case of the matching generated enum. */
+const swiftCase = (value) =>
+  `.${value.replace(/-([a-z])/g, (_, c) => c.toUpperCase())}`;
+
+const SWIFT_ENUM_TYPES = {
+  strokeStyle: "TokenStrokeStyle",
+  textTransform: "TokenTextCase",
+};
+
+/** Authored value → Swift expression. */
+export function toSwift(value, type) {
+  if (value === null || value === undefined) return "nil";
+  if (typeof value === "number")
+    return type === "fontWeight" ? `${value}` : `${value}`;
+  if (typeof value === "string") {
+    return SWIFT_ENUM_TYPES[type] ? swiftCase(value) : JSON.stringify(value);
+  }
+
+  if (Array.isArray(value)) {
+    if (type === "shadow" || value.every((v) => v && typeof v === "object")) {
+      return swiftShadow(value);
+    }
+    if (type === "fontFamily" || value.every((v) => typeof v === "string")) {
+      return swiftFontFamily(value);
+    }
+    if (value.every((v) => typeof v === "number"))
+      return swiftCubicBezier(value);
+  }
+
+  if ("colorSpace" in value) return swiftColor(value);
+  if (isDimension(value)) {
+    return type === "duration" ? swiftDuration(value) : swiftDimension(value);
+  }
+  return JSON.stringify(String(value));
+}
+
+/**
+ * The Swift type a value needs, for the struct field that holds it.
+ *
+ * Derived from the value rather than declared per token, because the authored
+ * `$type` does not distinguish the two dimension flavours — a tracking token
+ * and a spacing token are both `dimension`, and only one of them is a length.
+ */
+export function swiftType(value, type) {
+  if (SWIFT_ENUM_TYPES[type]) return SWIFT_ENUM_TYPES[type];
+  if (type === "duration") return "TimeInterval";
+  if (type === "fontWeight") return "Int";
+  if (type === "shadow") return "[TokenShadowLayer]";
+  if (type === "fontFamily") return "[String]";
+  if (type === "cubicBezier") return "TokenCurve";
+  if (typeof value === "number") return "Double";
+  if (value && typeof value === "object" && "colorSpace" in value)
+    return "TokenColor";
+  if (isDimension(value)) return value.unit === "em" ? "TokenEm" : "CGFloat";
+  if (Array.isArray(value)) return "[TokenShadowLayer]";
+  return "String";
+}
