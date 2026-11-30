@@ -324,7 +324,7 @@
   --prim-font-tracking-tighter: -0.02em;
   --prim-font-tracking-tight: -0.01em;
   --prim-font-tracking-none: 0em;
-  --prim-font-tracking-wide: 0.3px;
-  --prim-font-tracking-wider: 0.4px;
+  --prim-font-tracking-wide: 0.02em;
+  --prim-font-tracking-wider: 0.025em;
   --prim-font-tracking-widest: 0.12em;
 }

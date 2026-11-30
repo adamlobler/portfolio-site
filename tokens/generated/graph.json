@@ -5270,7 +5270,7 @@
       "tailwind": null,
       "varies": [],
       "values": {
-        "*": "0.3px"
+        "*": "0.02em"
       }
     },
     "prim-font-tracking-wider": {
@@ -5281,7 +5281,7 @@
       "tailwind": null,
       "varies": [],
       "values": {
-        "*": "0.4px"
+        "*": "0.025em"
       }
     },
     "prim-font-tracking-widest": {

@@ -3,6 +3,17 @@
     "text-transform": {
       "$type": "textTransform",
       "$description": "Raw casing. A theme picks one, the way it picks a stroke style: `brutalist` and `terminal` set their controls in capitals because both languages are machine-set, and the other four leave words as they were written. It is a primitive rather than a decision inside a recipe for the same reason `stroke-style` is \u2014 a component should not know which themes shout.",
+      "$extensions": {
+        "portfolio.nonStandardType": {
+          "type": "textTransform",
+          "reason": "DTCG has no casing type, and casing is not a dimension, a number or a string in any useful sense \u2014 it is a short closed set that every platform spells differently. Keeping it typed is worth more than being able to claim full spec conformance: a `string` here would tell an emitter nothing, and dropping it would push a real theme decision back down into the recipes, which is where it lived before tokens existed. Declaring it here is what makes it an exception rather than a precedent \u2014 the validator rejects any other non-standard `$type` that does not carry a block like this one, so the next custom type has to argue for itself and say how it crosses platforms.",
+          "platforms": {
+            "css": "text-transform: none | uppercase",
+            "figma": "textCase: ORIGINAL | UPPER",
+            "swift": "Text.textCase(_:): nil | .uppercase"
+          }
+        }
+      },
       "none": {
         "$value": "none"
       },
@@ -154,7 +165,7 @@
       },
       "tracking": {
         "$type": "dimension",
-        "$description": "Raw letter-spacing. Expression semantics decide how tight a theme sets.",
+        "$description": "Raw letter-spacing, in `em` throughout. The ramp was unit-mixed until `wide` and `wider` were converted \u2014 they were authored as `0.3px` and `0.4px`, which is tracking that does not scale with type size, so a heading set `wide` was tracked a third as far, proportionally, as the caption below it. `em` is the only honest unit for this: one value now means the same thing at 10px and at 88px. The two converted steps are their px values at the size they were tuned for, body copy at `comfortable` (16px) \u2014 `wider` lands exactly, `wide` to within 0.02px. Expression semantics decide how tight a theme sets.",
         "tighter": {
           "$value": { "value": -0.02, "unit": "em" }
         },
@@ -165,10 +176,10 @@
           "$value": { "value": 0, "unit": "em" }
         },
         "wide": {
-          "$value": { "value": 0.3, "unit": "px" }
+          "$value": { "value": 0.02, "unit": "em" }
         },
         "wider": {
-          "$value": { "value": 0.4, "unit": "px" }
+          "$value": { "value": 0.025, "unit": "em" }
         },
         "widest": {
           "$value": { "value": 0.12, "unit": "em" }
