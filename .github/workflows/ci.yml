@@ -5,6 +5,10 @@
 #            colour worlds. This is the one that matters — it is what makes
 #            "component tokens may not reference primitives" and "every theme
 #            passes WCAG AA" enforceable claims rather than README prose.
+#   platform one token resolved out of values.json, out of the Tokens Studio
+#            export and out of the Swift source, compared. The architecture
+#            claims to be platform-agnostic; this is the step that can disprove
+#            it, and it reads the committed artifacts rather than the emitters.
 #   format   Prettier, over everything except the generated token output.
 #   lint     next/core-web-vitals, through ESLint 9's flat config.
 #   types    tsc --noEmit, which is also what proves the generated
@@ -44,6 +48,9 @@ jobs:
 
       - name: Token architecture + contrast gates
         run: yarn tokens:check
+
+      - name: Cross-platform agreement
+        run: yarn check:platforms
 
       - name: Prettier
         run: yarn format:check

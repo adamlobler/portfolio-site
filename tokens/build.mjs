@@ -194,7 +194,7 @@ const sd = new StyleDictionary({
           format: "json/graph",
           filter: () => true,
           options: {
-            note: "Every token's layer, the axes it varies on, and its authored reference per axis slice. Read by the token inspector at /playground; resolved values are read from the live CSS, not from here.",
+            note: "Every token's layer, the axes it varies on, its authored reference per axis slice, and what it is called on each platform. Read by the token inspector at /playground; resolved values are read from the live CSS, not from here.",
           },
         },
       ],

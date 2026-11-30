@@ -26,7 +26,8 @@ tokens/**/*.json          authored, DTCG ($value / $type)
         │               ──  gate 2: WCAG + APCA      (tokens/lib/contrast.mjs)
         ▼
 styles/tokens/*.css       generated CSS custom properties
-tokens/generated/*        typed vocabulary + reference graph
+tokens/generated/*        typed vocabulary, reference graph, resolved values,
+                          Tokens Studio sets, Swift structs
         │
         ▼
 styles/recipes.css        .btn / .card / .tag / .site-nav — all var(--cmp-*)
@@ -103,6 +104,12 @@ Nothing above is a convention anyone has to remember:
 - **Contrast** — every text/background pair in all 24 colour worlds is scored
   for WCAG AA, and advisory-scored with APCA. A failing pair fails the build.
   `--strict-apca` promotes the advisories.
+- **Platform agreement** — `scripts/check-platforms.mjs` resolves the same
+  tokens out of `values.json`, out of the Tokens Studio export and out of the
+  generated Swift, each through that artifact's own reference mechanism, and
+  fails if the three disagree. It imports nothing from `tokens/lib/`: an
+  emitter agreeing with its own checker proves nothing. "Platform-agnostic" is
+  a gate here, not a sentence in a README.
 - **Sync** — CI regenerates the token output and fails if the committed CSS is
   not what the JSON emits, so the generated files can stay in the repo (they
   are committed on purpose: a theme change should be reviewable as a diff).
@@ -144,7 +151,7 @@ and animates only where the browser can do it without JavaScript.
 yarn dev            # Next dev server
 yarn tokens         # build the token CSS + TS from JSON (runs on prebuild)
 yarn tokens:check   # run both gates, write nothing
-yarn verify         # tokens:check + format:check + lint + typecheck + check:images
+yarn verify         # every gate: tokens, platforms, format, lint, types, images
 yarn build          # tokens, then next build, then the sitemap
 ```
 

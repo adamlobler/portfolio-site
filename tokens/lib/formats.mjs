@@ -9,6 +9,8 @@
  */
 import { ROOTS, AXES, DEFAULTS } from "./axes.mjs";
 import { axisBlocks } from "./resolve.mjs";
+import { figmaAnnotation } from "./figma.mjs";
+import { swiftAnnotation } from "./swift.mjs";
 import {
   cssVar,
   refsToVars,
@@ -221,6 +223,27 @@ export const jsonGraph = ({ dictionary, options }) => {
       family: token.path[1 + root.axisDepth] ?? null,
       tailwind:
         root.layer === "semantic" ? tailwindVarFor(semanticKey(name)) : null,
+      /**
+       * What this token is called on each target.
+       *
+       * `tailwind` above stays where it is — the inspector reads it and it is
+       * the one projection the page itself consumes — but it was never the
+       * *only* projection, and leaving it as the lone platform field made the
+       * graph quietly claim that it was. Each entry is the name a reader would
+       * have to type on that platform, which is the only thing the three have
+       * in common: nothing else about `#111013`, `oklch(0.116 0.0062 285.4)`
+       * and `TokenColor(red: 0.0194, …)` looks alike.
+       */
+      platforms: {
+        css: `var(${cssVar(token.path)})`,
+        tailwind:
+          root.layer === "semantic" ? tailwindVarFor(semanticKey(name)) : null,
+        figma: figmaAnnotation({ path: token.path, type: token.$type }),
+        swift: swiftAnnotation(
+          { name, value: token.$value, type: token.$type },
+          root.layer
+        ),
+      },
       varies: [],
       values: {},
     });
