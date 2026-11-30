@@ -15,6 +15,10 @@
  * It also enforces *completeness*, which is what stops a seventh theme from
  * half-existing: every axis value must define the full set its default defines,
  * and a high-contrast delta may only override names that exist in the baseline.
+ *
+ * One rule is deliberately not here. The typography composites are checked in
+ * `typography.mjs`, because they are expanded by a preprocessor and there are
+ * none left in the tree this file is handed.
  */
 import { AXES, DEFAULTS, ROOTS } from "./axes.mjs";
 

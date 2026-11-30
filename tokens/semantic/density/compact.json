@@ -63,71 +63,123 @@
         }
       },
       "text": {
-        "$type": "dimension",
-        "$description": "Dashboard type: body sets at 15px and the display ramp comes down hard, so more fits in a screen. Only `size` varies here; leading, weight and tracking are set once in the invariant ramp.",
+        "$type": "typography",
+        "$description": "Dashboard type: body sets at 15px and the display ramp comes down hard, so more fits in a screen. Each step is one `typography` composite, so a reader asking what `h2` is gets the whole answer in one place instead of half of it here and half in the invariant set. Only `size` differs between the three densities, so only `size` is emitted into `[data-density]` \u2014 the build hoists the other four facets into `:root`, where they are declared once and shared.",
         "overline": {
-          "size": {
-            "$value": "{prim.font.size.10}"
+          "$value": {
+            "fontSize":      "{prim.font.size.10}",
+            "lineHeight":    "{prim.font.leading.ratio-1-6}",
+            "fontWeight":    "{sem.weight.strong}",
+            "letterSpacing": "{sem.tracking.caps}",
+            "fontFamily":    "{sem.font.body}"
           }
         },
         "caption": {
-          "size": {
-            "$value": "{prim.font.size.11}"
+          "$value": {
+            "fontSize":      "{prim.font.size.11}",
+            "lineHeight":    "{prim.font.leading.ratio-1-65}",
+            "fontWeight":    "{sem.weight.emphasis}",
+            "letterSpacing": "{sem.tracking.body}",
+            "fontFamily":    "{sem.font.body}"
           }
         },
         "button": {
-          "size": {
-            "$value": "{prim.font.size.13}"
+          "$value": {
+            "fontSize":      "{prim.font.size.13}",
+            "lineHeight":    "{prim.font.leading.relaxed}",
+            "fontWeight":    "{sem.weight.emphasis}",
+            "letterSpacing": "{sem.tracking.body}",
+            "fontFamily":    "{sem.font.body}"
           }
         },
         "body2": {
-          "size": {
-            "$value": "{prim.font.size.13}"
+          "$value": {
+            "fontSize":      "{prim.font.size.13}",
+            "lineHeight":    "{prim.font.leading.ratio-2}",
+            "fontWeight":    "{sem.weight.strong}",
+            "letterSpacing": "{sem.tracking.body}",
+            "fontFamily":    "{sem.font.body}"
           }
         },
         "body1": {
-          "size": {
-            "$value": "{prim.font.size.15}"
+          "$value": {
+            "fontSize":      "{prim.font.size.15}",
+            "lineHeight":    "{prim.font.leading.ratio-1-6}",
+            "fontWeight":    "{sem.weight.body}",
+            "letterSpacing": "{sem.tracking.body}",
+            "fontFamily":    "{sem.font.body}"
           }
         },
         "subtitle2": {
-          "size": {
-            "$value": "{prim.font.size.15}"
+          "$value": {
+            "fontSize":      "{prim.font.size.15}",
+            "lineHeight":    "{prim.font.leading.normal}",
+            "fontWeight":    "{sem.weight.body}",
+            "letterSpacing": "{sem.tracking.body}",
+            "fontFamily":    "{sem.font.body}"
           }
         },
         "subtitle1": {
-          "size": {
-            "$value": "{prim.font.size.17}"
+          "$value": {
+            "fontSize":      "{prim.font.size.17}",
+            "lineHeight":    "{prim.font.leading.ratio-1-6}",
+            "fontWeight":    "{sem.weight.body}",
+            "letterSpacing": "{sem.tracking.body}",
+            "fontFamily":    "{sem.font.body}"
           }
         },
         "h6": {
-          "size": {
-            "$value": "{prim.font.size.20}"
+          "$value": {
+            "fontSize":      "{prim.font.size.20}",
+            "lineHeight":    "{prim.font.leading.tight}",
+            "fontWeight":    "{sem.weight.strong}",
+            "letterSpacing": "{sem.tracking.display}",
+            "fontFamily":    "{sem.font.display}"
           }
         },
         "h5": {
-          "size": {
-            "$value": "{prim.font.size.28}"
+          "$value": {
+            "fontSize":      "{prim.font.size.28}",
+            "lineHeight":    "{prim.font.leading.tight}",
+            "fontWeight":    "{sem.weight.display}",
+            "letterSpacing": "{sem.tracking.display}",
+            "fontFamily":    "{sem.font.display}"
           }
         },
         "h4": {
-          "size": {
-            "$value": "{prim.font.size.32}"
+          "$value": {
+            "fontSize":      "{prim.font.size.32}",
+            "lineHeight":    "{prim.font.leading.tight}",
+            "fontWeight":    "{sem.weight.display}",
+            "letterSpacing": "{sem.tracking.display}",
+            "fontFamily":    "{sem.font.display}"
           }
         },
         "h3": {
-          "size": {
-            "$value": "{prim.font.size.34}"
+          "$value": {
+            "fontSize":      "{prim.font.size.34}",
+            "lineHeight":    "{prim.font.leading.tight}",
+            "fontWeight":    "{sem.weight.display}",
+            "letterSpacing": "{sem.tracking.display}",
+            "fontFamily":    "{sem.font.display}"
           }
         },
         "h2": {
-          "size": {
-            "$value": "{prim.font.size.40}"
+          "$value": {
+            "fontSize":      "{prim.font.size.40}",
+            "lineHeight":    "{prim.font.leading.tight}",
+            "fontWeight":    "{sem.weight.display}",
+            "letterSpacing": "{sem.tracking.display}",
+            "fontFamily":    "{sem.font.display}"
           }
         },
         "h1": {
-          "size": {
-            "$value": "{prim.font.size.64}"
+          "$value": {
+            "fontSize":      "{prim.font.size.64}",
+            "lineHeight":    "{prim.font.leading.tight}",
+            "fontWeight":    "{sem.weight.display}",
+            "letterSpacing": "{sem.tracking.display}",
+            "fontFamily":    "{sem.font.display}"
           }
         }
       },

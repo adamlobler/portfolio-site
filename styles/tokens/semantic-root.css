@@ -8,42 +8,49 @@
   --sem-text-overline-leading: var(--prim-font-leading-ratio-1-6);
   --sem-text-overline-weight: var(--sem-weight-strong);
   --sem-text-overline-tracking: var(--sem-tracking-caps);
+  --sem-text-overline-family: var(--sem-font-body);
   --sem-text-overline-size: var(--prim-font-size-10);
 
   /* text.caption */
   --sem-text-caption-leading: var(--prim-font-leading-ratio-1-65);
   --sem-text-caption-weight: var(--sem-weight-emphasis);
   --sem-text-caption-tracking: var(--sem-tracking-body);
+  --sem-text-caption-family: var(--sem-font-body);
   --sem-text-caption-size: var(--prim-font-size-12);
 
   /* text.button */
   --sem-text-button-leading: var(--prim-font-leading-relaxed);
   --sem-text-button-weight: var(--sem-weight-emphasis);
   --sem-text-button-tracking: var(--sem-tracking-body);
+  --sem-text-button-family: var(--sem-font-body);
   --sem-text-button-size: var(--prim-font-size-14);
 
   /* text.body2 */
   --sem-text-body2-leading: var(--prim-font-leading-ratio-2);
   --sem-text-body2-weight: var(--sem-weight-strong);
   --sem-text-body2-tracking: var(--sem-tracking-body);
+  --sem-text-body2-family: var(--sem-font-body);
   --sem-text-body2-size: var(--prim-font-size-14);
 
   /* text.body1 */
   --sem-text-body1-leading: var(--prim-font-leading-ratio-1-6);
   --sem-text-body1-weight: var(--sem-weight-body);
   --sem-text-body1-tracking: var(--sem-tracking-body);
+  --sem-text-body1-family: var(--sem-font-body);
   --sem-text-body1-size: var(--prim-font-size-16);
 
   /* text.subtitle2 */
   --sem-text-subtitle2-leading: var(--prim-font-leading-normal);
   --sem-text-subtitle2-weight: var(--sem-weight-body);
   --sem-text-subtitle2-tracking: var(--sem-tracking-body);
+  --sem-text-subtitle2-family: var(--sem-font-body);
   --sem-text-subtitle2-size: var(--prim-font-size-16);
 
   /* text.subtitle1 */
   --sem-text-subtitle1-leading: var(--prim-font-leading-ratio-1-6);
   --sem-text-subtitle1-weight: var(--sem-weight-body);
   --sem-text-subtitle1-tracking: var(--sem-tracking-body);
+  --sem-text-subtitle1-family: var(--sem-font-body);
   --sem-text-subtitle1-size: var(--prim-font-size-18);
 
   /* text.h6 */

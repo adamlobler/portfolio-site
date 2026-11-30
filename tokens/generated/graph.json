@@ -8225,6 +8225,17 @@
         "*": "{prim.color.alpha.black-4}"
       }
     },
+    "sem-text-body1-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-body1",
+      "family": "text",
+      "tailwind": "--text-body1--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.body}"
+      }
+    },
     "sem-text-body1-leading": {
       "layer": "semantic",
       "type": "number",
@@ -8272,6 +8283,17 @@
       "varies": [],
       "values": {
         "*": "{sem.weight.body}"
+      }
+    },
+    "sem-text-body2-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-body2",
+      "family": "text",
+      "tailwind": "--text-body2--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.body}"
       }
     },
     "sem-text-body2-leading": {
@@ -8323,6 +8345,17 @@
         "*": "{sem.weight.strong}"
       }
     },
+    "sem-text-button-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-button",
+      "family": "text",
+      "tailwind": "--text-button--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.body}"
+      }
+    },
     "sem-text-button-leading": {
       "layer": "semantic",
       "type": "number",
@@ -8370,6 +8403,17 @@
       "varies": [],
       "values": {
         "*": "{sem.weight.emphasis}"
+      }
+    },
+    "sem-text-caption-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-caption",
+      "family": "text",
+      "tailwind": "--text-caption--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.body}"
       }
     },
     "sem-text-caption-leading": {
@@ -8781,6 +8825,17 @@
         "*": "{sem.weight.strong}"
       }
     },
+    "sem-text-overline-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-overline",
+      "family": "text",
+      "tailwind": "--text-overline--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.body}"
+      }
+    },
     "sem-text-overline-leading": {
       "layer": "semantic",
       "type": "number",
@@ -8830,6 +8885,17 @@
         "*": "{sem.weight.strong}"
       }
     },
+    "sem-text-subtitle1-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-subtitle1",
+      "family": "text",
+      "tailwind": "--text-subtitle1--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.body}"
+      }
+    },
     "sem-text-subtitle1-leading": {
       "layer": "semantic",
       "type": "number",
@@ -8877,6 +8943,17 @@
       "varies": [],
       "values": {
         "*": "{sem.weight.body}"
+      }
+    },
+    "sem-text-subtitle2-family": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "text-subtitle2",
+      "family": "text",
+      "tailwind": "--text-subtitle2--font-family",
+      "varies": [],
+      "values": {
+        "*": "{sem.font.body}"
       }
     },
     "sem-text-subtitle2-leading": {

@@ -25,6 +25,7 @@ import StyleDictionary from "style-dictionary";
 import { AXES } from "./lib/axes.mjs";
 import { tokenName } from "./lib/naming.mjs";
 import { canonicalSemantics } from "./lib/preprocess.mjs";
+import { expandTypography } from "./lib/typography.mjs";
 import { validate, reportProblems, walkTokens } from "./lib/validate.mjs";
 import { checkContrast, reportContrast } from "./lib/contrast.mjs";
 import {
@@ -69,9 +70,17 @@ const sd = new StyleDictionary({
     "tokens/semantic/**/*.json",
     "tokens/component/*.json",
   ],
-  preprocessors: ["canonical-semantics"],
+  /**
+   * Order matters. `typography-composites` splits the ramp's DTCG composites
+   * into facet tokens; `canonical-semantics` then lifts the default axis slice
+   * into `sem.*` and has to find facets there, not composites.
+   */
+  preprocessors: ["typography-composites", "canonical-semantics"],
   hooks: {
-    preprocessors: { "canonical-semantics": canonicalSemantics },
+    preprocessors: {
+      "typography-composites": expandTypography,
+      "canonical-semantics": canonicalSemantics,
+    },
     transforms: {
       "name/axis-stripped": {
         type: "name",
@@ -178,7 +187,17 @@ const sd = new StyleDictionary({
   },
 });
 
-await sd.hasInitialized;
+/**
+ * Gate 0 — the preprocessors. The typography expander refuses an incomplete
+ * composite, and it runs in here rather than beside the gates below because
+ * the tree it checks does not survive into them.
+ */
+try {
+  await sd.hasInitialized;
+} catch (error) {
+  console.error(`\n\u2717 ${error.message}\n`);
+  process.exit(1);
+}
 
 // ---------------------------------------------------------------------------
 // Gate 1 — the architecture. Runs on the preprocessed tree, before any CSS is
