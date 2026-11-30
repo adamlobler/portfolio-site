@@ -34,6 +34,7 @@
  * backdrop stack before either metric runs.
  */
 import { converter } from "culori";
+import { cssColor } from "./transforms.mjs";
 import { APCAcontrast, sRGBtoY } from "apca-w3";
 import { AXES, DEFAULTS } from "./axes.mjs";
 
@@ -149,9 +150,17 @@ function semanticValue(tokens, { theme, appearance, contrast }, name) {
 
 const ROOT_BACKDROP = { light: [255, 255, 255], dark: [0, 0, 0] };
 
-/** Parse to 8-bit RGB plus alpha. */
+/**
+ * Parse to 8-bit RGB plus alpha.
+ *
+ * Colours arrive as structured data now, so they are serialized to CSS first
+ * and handed to culori as a string. That is deliberate rather than lazy: the
+ * gate then scores the *exact* text the stylesheet will carry, so a bug in the
+ * serializer shows up as a contrast failure instead of hiding behind a second,
+ * independent reading of the same token.
+ */
 function parse(value) {
-  const c = toRgb(value);
+  const c = toRgb(typeof value === "string" ? value : cssColor(value));
   if (!c) throw new Error(`Cannot parse colour ${JSON.stringify(value)}`);
   const clamp = (n) => Math.max(0, Math.min(255, Math.round(n * 255)));
   return { rgb: [clamp(c.r), clamp(c.g), clamp(c.b)], alpha: c.alpha ?? 1 };

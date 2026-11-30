@@ -15,163 +15,163 @@
         "$type": "fontFamily",
         "$description": "Raw stacks. Expression semantics choose which stack a theme speaks in. `--font-inter` is the self-hosted subset `next/font` emits in app/layout.tsx; the rest of the stack is its fallback.",
         "sans": {
-          "$value": "var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif"
+          "$value": ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "Noto Sans", "sans-serif"]
         },
         "serif": {
-          "$value": "ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif"
+          "$value": ["ui-serif", "Georgia", "Cambria", "Times New Roman", "Times", "serif"]
         },
         "mono": {
-          "$value": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"
+          "$value": ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"]
         }
       },
       "size": {
-        "$type": "dimension",
-        "$description": "Raw type sizes, in px. The density axis picks a slice of this ramp, so sizes that only one density uses still live here as plain steps.",
         "10": {
-          "$value": "10px"
+          "$value": { "value": 10, "unit": "px" }
         },
         "11": {
-          "$value": "11px"
+          "$value": { "value": 11, "unit": "px" }
         },
         "12": {
-          "$value": "12px"
+          "$value": { "value": 12, "unit": "px" }
         },
         "13": {
-          "$value": "13px"
+          "$value": { "value": 13, "unit": "px" }
         },
         "14": {
-          "$value": "14px"
+          "$value": { "value": 14, "unit": "px" }
         },
         "15": {
-          "$value": "15px"
+          "$value": { "value": 15, "unit": "px" }
         },
         "16": {
-          "$value": "16px"
+          "$value": { "value": 16, "unit": "px" }
         },
         "17": {
-          "$value": "17px"
+          "$value": { "value": 17, "unit": "px" }
         },
         "18": {
-          "$value": "18px"
+          "$value": { "value": 18, "unit": "px" }
         },
         "20": {
-          "$value": "20px"
+          "$value": { "value": 20, "unit": "px" }
         },
         "22": {
-          "$value": "22px"
+          "$value": { "value": 22, "unit": "px" }
         },
         "24": {
-          "$value": "24px"
+          "$value": { "value": 24, "unit": "px" }
         },
         "28": {
-          "$value": "28px"
+          "$value": { "value": 28, "unit": "px" }
         },
         "30": {
-          "$value": "30px"
+          "$value": { "value": 30, "unit": "px" }
         },
         "32": {
-          "$value": "32px"
+          "$value": { "value": 32, "unit": "px" }
         },
         "34": {
-          "$value": "34px"
+          "$value": { "value": 34, "unit": "px" }
         },
         "36": {
-          "$value": "36px"
+          "$value": { "value": 36, "unit": "px" }
         },
         "38": {
-          "$value": "38px"
+          "$value": { "value": 38, "unit": "px" }
         },
         "40": {
-          "$value": "40px"
+          "$value": { "value": 40, "unit": "px" }
         },
         "44": {
-          "$value": "44px"
+          "$value": { "value": 44, "unit": "px" }
         },
         "48": {
-          "$value": "48px"
+          "$value": { "value": 48, "unit": "px" }
         },
         "64": {
-          "$value": "64px"
+          "$value": { "value": 64, "unit": "px" }
         },
         "72": {
-          "$value": "72px"
+          "$value": { "value": 72, "unit": "px" }
         },
         "80": {
-          "$value": "80px"
+          "$value": { "value": 80, "unit": "px" }
         },
         "84": {
-          "$value": "84px"
+          "$value": { "value": 84, "unit": "px" }
         },
         "88": {
-          "$value": "88px"
+          "$value": { "value": 88, "unit": "px" }
         },
         "100": {
-          "$value": "100px"
-        }
+          "$value": { "value": 100, "unit": "px" }
+        },
+        "$type": "dimension",
+        "$description": "Raw type sizes, in px. The density axis picks a slice of this ramp, so sizes that only one density uses still live here as plain steps."
       },
       "weight": {
         "$type": "fontWeight",
         "regular": {
-          "$value": "400"
+          "$value": 400
         },
         "medium": {
-          "$value": "500"
+          "$value": 500
         },
         "semibold": {
-          "$value": "600"
+          "$value": 600
         },
         "bold": {
-          "$value": "700"
+          "$value": 700
         },
         "black": {
-          "$value": "900"
+          "$value": 900
         }
       },
       "leading": {
         "$type": "number",
         "$description": "Raw line heights, unitless so one ratio holds across every density's size slice. The named steps are the ones the ramp actually sets.",
         "tight": {
-          "$value": "1.2"
+          "$value": 1.2
         },
         "snug": {
-          "$value": "1.35"
+          "$value": 1.35
         },
         "normal": {
-          "$value": "1.5"
+          "$value": 1.5
         },
         "relaxed": {
-          "$value": "1.7"
+          "$value": 1.7
         },
         "ratio-1-6": {
-          "$value": "1.6"
+          "$value": 1.6
         },
         "ratio-1-65": {
-          "$value": "1.65"
+          "$value": 1.65
         },
         "ratio-2": {
-          "$value": "2"
+          "$value": 2
         }
       },
       "tracking": {
         "$type": "dimension",
         "$description": "Raw letter-spacing. Expression semantics decide how tight a theme sets.",
         "tighter": {
-          "$value": "-0.02em"
+          "$value": { "value": -0.02, "unit": "em" }
         },
         "tight": {
-          "$value": "-0.01em"
+          "$value": { "value": -0.01, "unit": "em" }
         },
         "none": {
-          "$value": "0em"
+          "$value": { "value": 0, "unit": "em" }
         },
         "wide": {
-          "$value": "0.3px"
+          "$value": { "value": 0.3, "unit": "px" }
         },
         "wider": {
-          "$value": "0.4px"
+          "$value": { "value": 0.4, "unit": "px" }
         },
         "widest": {
-          "$value": "0.12em"
+          "$value": { "value": 0.12, "unit": "em" }
         }
       }
     }

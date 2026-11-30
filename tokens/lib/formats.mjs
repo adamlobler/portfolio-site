@@ -15,6 +15,7 @@ import {
   semanticKey,
   tokenName,
 } from "./naming.mjs";
+import { toCss } from "./transforms.mjs";
 
 /** Key for the axis-free slice in the inspector graph. Not a legal axis value. */
 export const DEFAULT_SLICE = "*";
@@ -28,10 +29,19 @@ const BANNER = (note) =>
     "",
   ].join("\n");
 
-/** `--name: value;` for one token, preserving references as `var()`. */
+/**
+ * `--name: value;` for one token, preserving references as `var()`.
+ *
+ * A literal arrives here as *data* — `{ colorSpace, components }`,
+ * `{ value, unit }`, an array of shadow layers — never as CSS text, because
+ * nothing under `tokens/` contains CSS. `toCss` is where it becomes CSS, and
+ * it is the only place in this file that knows what a colour looks like.
+ */
 function declaration(token) {
   const authored = token.original?.$value ?? token.$value;
-  const value = hasRef(authored) ? refsToVars(authored) : token.$value;
+  const value = hasRef(authored)
+    ? refsToVars(authored)
+    : toCss(token.$value, token.$type);
   return `  ${cssVar(token.path)}: ${value};`;
 }
 
@@ -186,7 +196,14 @@ export const jsonGraph = ({ dictionary, options }) => {
     if (!root) continue;
     const name = tokenName(token.path);
     const coords = token.path.slice(1, 1 + root.axisDepth);
-    const authored = String(token.original?.$value ?? token.$value);
+    /* A reference stays the authored `{a.b.c}`; a literal is serialized the
+       same way the stylesheet serializes it, so the inspector shows the value
+       the browser was actually given rather than a structured dump of it. */
+    const raw = token.original?.$value ?? token.$value;
+    const authored =
+      typeof raw === "string" && hasRef(raw)
+        ? raw
+        : toCss(token.$value, token.$type);
 
     const node = (nodes[name] ??= {
       layer: root.layer,

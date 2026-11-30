@@ -2,18 +2,36 @@
   "prim": {
     "duration": {
       "$type": "duration",
-      "instant": { "$value": "0ms" },
-      "fast": { "$value": "120ms" },
-      "medium": { "$value": "240ms" },
-      "slow": { "$value": "300ms" },
-      "slower": { "$value": "500ms" }
+      "instant": {
+        "$value": { "value": 0, "unit": "ms" }
+      },
+      "fast": {
+        "$value": { "value": 120, "unit": "ms" }
+      },
+      "medium": {
+        "$value": { "value": 240, "unit": "ms" }
+      },
+      "slow": {
+        "$value": { "value": 300, "unit": "ms" }
+      },
+      "slower": {
+        "$value": { "value": 500, "unit": "ms" }
+      }
     },
     "easing": {
       "$type": "cubicBezier",
-      "linear": { "$value": "linear" },
-      "standard": { "$value": "cubic-bezier(0.2, 0, 0, 1)" },
-      "entrance": { "$value": "cubic-bezier(0, 0, 0.2, 1)" },
-      "exit": { "$value": "cubic-bezier(0.4, 0, 1, 1)" }
+      "linear": {
+        "$value": [0, 0, 1, 1]
+      },
+      "standard": {
+        "$value": [0.2, 0, 0, 1]
+      },
+      "entrance": {
+        "$value": [0, 0, 0.2, 1]
+      },
+      "exit": {
+        "$value": [0.4, 0, 1, 1]
+      }
     }
   }
 }

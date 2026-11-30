@@ -1,127 +1,127 @@
 {
   "prim": {
     "space": {
-      "$type": "dimension",
-      "$description": "Raw 4px-based spacing scale. Never consumed by a component — density semantics pick from it.",
       "0": {
-        "$value": "0px"
+        "$value": { "value": 0, "unit": "px" }
       },
       "1": {
-        "$value": "4px"
+        "$value": { "value": 4, "unit": "px" }
       },
       "2": {
-        "$value": "8px"
+        "$value": { "value": 8, "unit": "px" }
       },
       "3": {
-        "$value": "12px"
+        "$value": { "value": 12, "unit": "px" }
       },
       "4": {
-        "$value": "16px"
+        "$value": { "value": 16, "unit": "px" }
       },
       "5": {
-        "$value": "20px"
+        "$value": { "value": 20, "unit": "px" }
       },
       "6": {
-        "$value": "24px"
+        "$value": { "value": 24, "unit": "px" }
       },
       "7": {
-        "$value": "28px"
+        "$value": { "value": 28, "unit": "px" }
       },
       "8": {
-        "$value": "32px"
+        "$value": { "value": 32, "unit": "px" }
       },
       "10": {
-        "$value": "40px"
+        "$value": { "value": 40, "unit": "px" }
       },
       "12": {
-        "$value": "48px"
+        "$value": { "value": 48, "unit": "px" }
       },
       "14": {
-        "$value": "56px"
+        "$value": { "value": 56, "unit": "px" }
       },
       "16": {
-        "$value": "64px"
+        "$value": { "value": 64, "unit": "px" }
       },
       "20": {
-        "$value": "80px"
+        "$value": { "value": 80, "unit": "px" }
       },
       "24": {
-        "$value": "96px"
+        "$value": { "value": 96, "unit": "px" }
       },
       "32": {
-        "$value": "128px"
+        "$value": { "value": 128, "unit": "px" }
       },
       "40": {
-        "$value": "160px"
+        "$value": { "value": 160, "unit": "px" }
       },
       "48": {
-        "$value": "192px"
+        "$value": { "value": 192, "unit": "px" }
       },
       "64": {
-        "$value": "256px"
-      }
+        "$value": { "value": 256, "unit": "px" }
+      },
+      "$type": "dimension",
+      "$description": "Raw 4px-based spacing scale. Never consumed by a component — density semantics pick from it."
     },
     "press": {
       "$type": "dimension",
-      "$description": "How far a control travels into its own shadow when pressed. Not spacing: the 4px grid above measures gaps between things, and this measures one thing moving. Named by distance rather than by style, because which distance counts as hard is the theme's call \u2014 brutalist spends `md` on a primary resting at 5px and `sm` on a secondary resting at 2px, and in both cases the corner closes only if the travel is exactly the difference between the resting offset and the pressed one.",
+      "$description": "How far a control travels into its own shadow when pressed. Not spacing: the 4px grid above measures gaps between things, and this measures one thing moving. Named by distance rather than by style, because which distance counts as hard is the theme's call — brutalist spends `md` on a primary resting at 5px and `sm` on a secondary resting at 2px, and in both cases the corner closes only if the travel is exactly the difference between the resting offset and the pressed one.",
       "none": {
-        "$value": "0px"
+        "$value": { "value": 0, "unit": "px" }
       },
       "sm": {
-        "$value": "2px"
+        "$value": { "value": 2, "unit": "px" }
       },
       "md": {
-        "$value": "3px"
+        "$value": { "value": 3, "unit": "px" }
       }
     },
     "radius": {
       "$type": "dimension",
       "$description": "Raw corner radii. Expression semantics pick from it, so a theme can be square or pillowy.",
       "none": {
-        "$value": "0px"
+        "$value": { "value": 0, "unit": "px" }
       },
       "xs": {
-        "$value": "2px"
+        "$value": { "value": 2, "unit": "px" }
       },
       "sm": {
-        "$value": "4px"
+        "$value": { "value": 4, "unit": "px" }
       },
       "md": {
-        "$value": "8px"
+        "$value": { "value": 8, "unit": "px" }
       },
       "lg": {
-        "$value": "12px"
+        "$value": { "value": 12, "unit": "px" }
       },
       "xl": {
-        "$value": "16px"
+        "$value": { "value": 16, "unit": "px" }
       },
       "2xl": {
-        "$value": "24px"
+        "$value": { "value": 24, "unit": "px" }
       },
       "3xl": {
-        "$value": "32px"
+        "$value": { "value": 32, "unit": "px" }
       },
       "full": {
-        "$value": "9999px"
+        "$value": { "value": 9999, "unit": "px" }
       }
     },
     "stroke": {
+      "0": {
+        "$value": { "value": 0, "unit": "px" }
+      },
       "$type": "dimension",
       "$description": "Raw border widths.",
-      "0": {
-        "$value": "0px"
-      },
       "hairline": {
-        "$value": "1px"
+        "$value": { "value": 1, "unit": "px" }
       },
       "thin": {
-        "$value": "2px"
+        "$value": { "value": 2, "unit": "px" }
       },
       "thick": {
-        "$value": "3px"
+        "$value": { "value": 3, "unit": "px" }
       },
       "heavy": {
-        "$value": "4px"
+        "$value": { "value": 4, "unit": "px" }
       }
     },
     "stroke-style": {
@@ -141,65 +141,65 @@
       "$type": "dimension",
       "$description": "Raw backdrop-filter radii. Only the `glass` theme leans on these.",
       "none": {
-        "$value": "0px"
+        "$value": { "value": 0, "unit": "px" }
       },
       "sm": {
-        "$value": "4px"
+        "$value": { "value": 4, "unit": "px" }
       },
       "md": {
-        "$value": "10px"
+        "$value": { "value": 10, "unit": "px" }
       },
       "lg": {
-        "$value": "20px"
+        "$value": { "value": 20, "unit": "px" }
       },
       "xl": {
-        "$value": "40px"
+        "$value": { "value": 40, "unit": "px" }
       }
     },
     "size": {
       "$type": "dimension",
       "$description": "Raw measure/track sizes.",
       "control-sm": {
-        "$value": "32px"
+        "$value": { "value": 32, "unit": "px" }
       },
       "control-md": {
-        "$value": "40px"
+        "$value": { "value": 40, "unit": "px" }
       },
       "control-lg": {
-        "$value": "56px"
+        "$value": { "value": 56, "unit": "px" }
       },
       "measure-prose": {
-        "$value": "750px"
+        "$value": { "value": 750, "unit": "px" }
       },
       "measure-wide": {
-        "$value": "1000px"
+        "$value": { "value": 1000, "unit": "px" }
       },
       "container-page": {
-        "$value": "1344px"
+        "$value": { "value": 1344, "unit": "px" }
       }
     },
     "opacity": {
-      "$type": "number",
-      "$description": "On and off, as a number. The expression layer needs a way to say a theme does not use a part at all — the tint under a selected control, say — and a reference to `0` or `1` keeps that a token decision rather than a rule the recipe hard-codes. A colour could not do the job: expression is partitioned on theme alone, so a value stated there has to be right in both light and dark.",
       "0": {
-        "$value": "0"
+        "$value": 0
       },
       "100": {
-        "$value": "1"
-      }
+        "$value": 1
+      },
+      "$type": "number",
+      "$description": "On and off, as a number. The expression layer needs a way to say a theme does not use a part at all — the tint under a selected control, say — and a reference to `0` or `1` keeps that a token decision rather than a rule the recipe hard-codes. A colour could not do the job: expression is partitioned on theme alone, so a value stated there has to be right in both light and dark."
     },
     "scale": {
-      "$type": "number",
-      "$description": "Unitless multipliers, as percentages of full size. Used where a value is fluid rather than a step — the hero headline's `vw` term, which density scales instead of replacing, so the headline keeps filling the viewport at every density.",
       "88": {
-        "$value": "0.88"
+        "$value": 0.88
       },
       "94": {
-        "$value": "0.94"
+        "$value": 0.94
       },
       "100": {
-        "$value": "1"
-      }
+        "$value": 1
+      },
+      "$type": "number",
+      "$description": "Unitless multipliers, as percentages of full size. Used where a value is fluid rather than a step — the hero headline's `vw` term, which density scales instead of replacing, so the headline keeps filling the viewport at every density."
     }
   }
 }
