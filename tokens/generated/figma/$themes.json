@@ -1,0 +1,377 @@
+[
+  {
+    "id": "color-brutalist-light-normal",
+    "name": "brutalist · light · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/brutalist/light/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-brutalist-light-high",
+    "name": "brutalist · light · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/brutalist/light/normal": "enabled",
+      "semantic/color/brutalist/light/high": "enabled"
+    }
+  },
+  {
+    "id": "color-brutalist-dark-normal",
+    "name": "brutalist · dark · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/brutalist/dark/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-brutalist-dark-high",
+    "name": "brutalist · dark · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/brutalist/dark/normal": "enabled",
+      "semantic/color/brutalist/dark/high": "enabled"
+    }
+  },
+  {
+    "id": "color-glass-light-normal",
+    "name": "glass · light · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/glass/light/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-glass-light-high",
+    "name": "glass · light · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/glass/light/normal": "enabled",
+      "semantic/color/glass/light/high": "enabled"
+    }
+  },
+  {
+    "id": "color-glass-dark-normal",
+    "name": "glass · dark · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/glass/dark/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-glass-dark-high",
+    "name": "glass · dark · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/glass/dark/normal": "enabled",
+      "semantic/color/glass/dark/high": "enabled"
+    }
+  },
+  {
+    "id": "color-slate-light-normal",
+    "name": "slate · light · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/slate/light/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-slate-light-high",
+    "name": "slate · light · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/slate/light/normal": "enabled",
+      "semantic/color/slate/light/high": "enabled"
+    }
+  },
+  {
+    "id": "color-slate-dark-normal",
+    "name": "slate · dark · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/slate/dark/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-slate-dark-high",
+    "name": "slate · dark · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/slate/dark/normal": "enabled",
+      "semantic/color/slate/dark/high": "enabled"
+    }
+  },
+  {
+    "id": "color-solar-light-normal",
+    "name": "solar · light · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/solar/light/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-solar-light-high",
+    "name": "solar · light · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/solar/light/normal": "enabled",
+      "semantic/color/solar/light/high": "enabled"
+    }
+  },
+  {
+    "id": "color-solar-dark-normal",
+    "name": "solar · dark · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/solar/dark/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-solar-dark-high",
+    "name": "solar · dark · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/solar/dark/normal": "enabled",
+      "semantic/color/solar/dark/high": "enabled"
+    }
+  },
+  {
+    "id": "color-terminal-light-normal",
+    "name": "terminal · light · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/terminal/light/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-terminal-light-high",
+    "name": "terminal · light · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/terminal/light/normal": "enabled",
+      "semantic/color/terminal/light/high": "enabled"
+    }
+  },
+  {
+    "id": "color-terminal-dark-normal",
+    "name": "terminal · dark · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/terminal/dark/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-terminal-dark-high",
+    "name": "terminal · dark · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/terminal/dark/normal": "enabled",
+      "semantic/color/terminal/dark/high": "enabled"
+    }
+  },
+  {
+    "id": "color-violet-light-normal",
+    "name": "violet · light · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/violet/light/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-violet-light-high",
+    "name": "violet · light · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/violet/light/normal": "enabled",
+      "semantic/color/violet/light/high": "enabled"
+    }
+  },
+  {
+    "id": "color-violet-dark-normal",
+    "name": "violet · dark · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/violet/dark/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-violet-dark-high",
+    "name": "violet · dark · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/violet/dark/normal": "enabled",
+      "semantic/color/violet/dark/high": "enabled"
+    }
+  },
+  {
+    "id": "density-compact",
+    "name": "compact",
+    "group": "density",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/density/compact": "enabled"
+    }
+  },
+  {
+    "id": "density-comfortable",
+    "name": "comfortable",
+    "group": "density",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/density/comfortable": "enabled"
+    }
+  },
+  {
+    "id": "density-spacious",
+    "name": "spacious",
+    "group": "density",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/density/spacious": "enabled"
+    }
+  },
+  {
+    "id": "expression-violet",
+    "name": "violet",
+    "group": "expression",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/expression/violet": "enabled"
+    }
+  },
+  {
+    "id": "expression-slate",
+    "name": "slate",
+    "group": "expression",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/expression/slate": "enabled"
+    }
+  },
+  {
+    "id": "expression-brutalist",
+    "name": "brutalist",
+    "group": "expression",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/expression/brutalist": "enabled"
+    }
+  },
+  {
+    "id": "expression-terminal",
+    "name": "terminal",
+    "group": "expression",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/expression/terminal": "enabled"
+    }
+  },
+  {
+    "id": "expression-solar",
+    "name": "solar",
+    "group": "expression",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/expression/solar": "enabled"
+    }
+  },
+  {
+    "id": "expression-glass",
+    "name": "glass",
+    "group": "expression",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/expression/glass": "enabled"
+    }
+  }
+]
