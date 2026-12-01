@@ -20,6 +20,18 @@ export type TokenNode = {
   family: string | null;
   /** The Tailwind theme variable this maps onto, for semantic tokens. */
   tailwind: string | null;
+  /**
+   * What the token is called on each emitted platform. `tailwind` above holds
+   * the same value and stays where it is, because it is the one projection
+   * this page itself consumes; the others arrived with the Figma and Swift
+   * emitters and are what a reader would have to type on those targets.
+   */
+  platforms: {
+    css: string;
+    tailwind: string | null;
+    figma: { path: string; type: string };
+    swift: { symbol: string; type: string };
+  };
   /** Axes the token's value depends on. Empty for an axis-free token. */
   varies: AxisName[];
   /** Authored value per axis slice, keyed by the coordinates joined with ".". */

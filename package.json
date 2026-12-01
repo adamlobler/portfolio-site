@@ -14,11 +14,12 @@
     "check:type": "node scripts/check-type-scale.mjs",
     "check:hero": "node scripts/check-hero-contrast.mjs",
     "check:seo": "node scripts/check-seo.mjs",
+    "check:platforms": "node scripts/check-platforms.mjs",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "tokens": "node tokens/build.mjs",
     "tokens:check": "node tokens/build.mjs --check",
-    "verify": "yarn tokens:check && yarn format:check && yarn lint && yarn typecheck && yarn check:images && yarn check:type && yarn check:hero && yarn check:seo",
+    "verify": "yarn tokens:check && yarn check:platforms && yarn format:check && yarn lint && yarn typecheck && yarn check:images && yarn check:type && yarn check:hero && yarn check:seo",
     "img:cutout": "node scripts/cutout-portrait.mjs"
   },
   "dependencies": {
