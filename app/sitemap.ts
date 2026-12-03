@@ -40,8 +40,28 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
    * Hand-written, and gated: `scripts/check-seo.mjs` fails the build if a
    * route exists in `app/` and is missing here, which is the one failure mode
    * a generated-from-the-filesystem list would not have had.
+   *
+   * Every route the app serves is named here even when it is not submitted —
+   * that is what keeps the gate meaningful. Leaving one out of this list and
+   * out of the sitemap would look identical to forgetting it.
    */
-  const pages = ["/", "/works", "/playground", "/lab", "/contact"].map(
+  const ROUTES = ["/", "/works", "/playground", "/lab", "/contact"];
+
+  /**
+   * Named above, deliberately not submitted.
+   *
+   * `/lab` is a bench, not a destination: it exists to pick the homepage
+   * hero's treatment-per-theme pairing, and the page that reads it is
+   * `/playground`. Submitting a page that nothing on the site links to asks a
+   * crawler to treat an orphan as a part of the site, and the crawl budget is
+   * better spent on the four pages that are.
+   *
+   * It stays indexable on purpose — the copy is good and a direct visit
+   * should still work. This only stops the sitemap from advertising it.
+   */
+  const UNLISTED = ["/lab"];
+
+  const pages = ROUTES.filter((path) => !UNLISTED.includes(path)).map(
     (path) => ({ url: path === "/" ? SITE_URL : absolute(path) })
   );
 
