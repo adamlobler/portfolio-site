@@ -3,11 +3,13 @@ import type { Metadata } from "next";
 import AxisPanel from "../../../components/playground/AxisPanel";
 import ComponentGallery from "../../../components/playground/ComponentGallery";
 import FoundationsGallery from "../../../components/playground/FoundationsGallery";
+import PlatformMatrix from "../../../components/playground/PlatformMatrix";
 import PlaygroundTabs from "../../../components/playground/PlaygroundTabs";
 import TokenGraph from "../../../components/playground/TokenGraph";
 import TokenInspector from "../../../components/playground/TokenInspector";
 import { AXES, AXIS_NAMES } from "../../../lib/theme/axes";
 import { NODES, TOKEN_NAMES } from "../../../lib/theme/graph";
+import { platformExemplars } from "../../../lib/theme/platforms";
 import { pageMetadata } from "../../../lib/site";
 
 export const metadata: Metadata = pageMetadata({
@@ -39,12 +41,34 @@ export default function PlaygroundPage() {
         <h1 className="text-h3 text-content-primary md:text-h2">
           Theme playground
         </h1>
+        {/**
+         * This used to claim brand-agnosticism, which was true and cheap to
+         * say: swapping a palette is what every token system can do, and the
+         * graph panel below already shows why it holds here.
+         *
+         * The stronger claim is now available and, more to the point, it is
+         * checked. No token holds a line of CSS any more — values are
+         * structured data — so the same source emits three dissimilar targets,
+         * and `scripts/check-platforms.mjs` resolves tokens out of all three
+         * artifacts independently and fails the build when they disagree. That
+         * is the difference worth stating: contrast and the type scale were
+         * already gated, and portability was the one claim on this page still
+         * resting on prose.
+         *
+         * No count of the probes here on purpose. The number lives in that
+         * script and would rot the first time a probe is added, which is
+         * exactly the kind of sentence the counts above this one exist to
+         * avoid.
+         */}
         <p className="text-body1 max-w-prose text-content-secondary">
-          The token structure is brand-agnostic by design: nothing in it is tied
-          to this palette, so taking the system to another brand is a change of
-          values rather than a change of architecture. Four axes — theme,
-          appearance, density, contrast — vary independently, and what is wired
-          up here today supports {combinations} themes.
+          The token structure is platform-agnostic, and that is gated rather
+          than claimed: no token holds a line of CSS, so one source emits this
+          stylesheet, a Tokens Studio library and a Swift package, and a build
+          gate resolves the same tokens out of all three artifacts independently
+          and fails CI if they disagree. Four axes — theme, appearance, density,
+          contrast — vary independently, and what is wired up here today
+          supports {combinations} themes. The Foundations tab shows one token
+          resolved on all four targets at once.
         </p>
       </header>
 
@@ -142,8 +166,43 @@ export default function PlaygroundPage() {
               type in. Every value here is a semantic token, so each one is a
               decision the themes are free to answer differently.
             </p>
-            <div className="pt-stack-lg">
+            <div className="flex flex-col gap-section pt-stack-lg">
               <FoundationsGallery />
+
+              {/**
+               * The same foundations, read back off the other three targets.
+               *
+               * This panel's other two sections are specimens — what a surface
+               * looks like, what a type step looks like — and this one is the
+               * same tokens seen from outside the browser, which is why it
+               * belongs here rather than in a tab of its own: the claim is
+               * about these foundations, not about a fourth kind of thing.
+               *
+               * `platformExemplars()` runs on the server and must keep doing
+               * so. It reads the Tokens Studio export and the Swift source off
+               * disk — ~330 KB between them — and hands down ~75 resolved
+               * rows; importing it from the client component instead would put
+               * both artifacts in the bundle and `node:fs` in the browser.
+               */}
+              <section
+                className="flex flex-col gap-stack-md"
+                aria-label="One token, four targets"
+              >
+                <h3 className="text-h6 text-content-primary">
+                  One token, four targets
+                </h3>
+                <p className="text-body2 max-w-prose text-content-muted">
+                  The same decision as the CSS custom property, the Tailwind
+                  theme variable, the Tokens Studio entry and the Swift constant
+                  — each read from the artifact that target is actually built
+                  from, with its own reference chain intact. The CSS column is
+                  read from the live cascade rather than from a build artifact,
+                  so it can disagree with the others; the two places the targets
+                  genuinely come apart are marked where they happen rather than
+                  smoothed over.
+                </p>
+                <PlatformMatrix exemplars={platformExemplars()} />
+              </section>
             </div>
           </section>
         }
