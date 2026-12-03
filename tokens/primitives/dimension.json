@@ -1,0 +1,205 @@
+{
+  "prim": {
+    "space": {
+      "0": {
+        "$value": { "value": 0, "unit": "px" }
+      },
+      "1": {
+        "$value": { "value": 4, "unit": "px" }
+      },
+      "2": {
+        "$value": { "value": 8, "unit": "px" }
+      },
+      "3": {
+        "$value": { "value": 12, "unit": "px" }
+      },
+      "4": {
+        "$value": { "value": 16, "unit": "px" }
+      },
+      "5": {
+        "$value": { "value": 20, "unit": "px" }
+      },
+      "6": {
+        "$value": { "value": 24, "unit": "px" }
+      },
+      "7": {
+        "$value": { "value": 28, "unit": "px" }
+      },
+      "8": {
+        "$value": { "value": 32, "unit": "px" }
+      },
+      "10": {
+        "$value": { "value": 40, "unit": "px" }
+      },
+      "12": {
+        "$value": { "value": 48, "unit": "px" }
+      },
+      "14": {
+        "$value": { "value": 56, "unit": "px" }
+      },
+      "16": {
+        "$value": { "value": 64, "unit": "px" }
+      },
+      "20": {
+        "$value": { "value": 80, "unit": "px" }
+      },
+      "24": {
+        "$value": { "value": 96, "unit": "px" }
+      },
+      "32": {
+        "$value": { "value": 128, "unit": "px" }
+      },
+      "40": {
+        "$value": { "value": 160, "unit": "px" }
+      },
+      "48": {
+        "$value": { "value": 192, "unit": "px" }
+      },
+      "64": {
+        "$value": { "value": 256, "unit": "px" }
+      },
+      "$type": "dimension",
+      "$description": "Raw 4px-based spacing scale. Never consumed by a component — density semantics pick from it."
+    },
+    "press": {
+      "$type": "dimension",
+      "$description": "How far a control travels into its own shadow when pressed. Not spacing: the 4px grid above measures gaps between things, and this measures one thing moving. Named by distance rather than by style, because which distance counts as hard is the theme's call — brutalist spends `md` on a primary resting at 5px and `sm` on a secondary resting at 2px, and in both cases the corner closes only if the travel is exactly the difference between the resting offset and the pressed one.",
+      "none": {
+        "$value": { "value": 0, "unit": "px" }
+      },
+      "sm": {
+        "$value": { "value": 2, "unit": "px" }
+      },
+      "md": {
+        "$value": { "value": 3, "unit": "px" }
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$description": "Raw corner radii. Expression semantics pick from it, so a theme can be square or pillowy.",
+      "none": {
+        "$value": { "value": 0, "unit": "px" }
+      },
+      "xs": {
+        "$value": { "value": 2, "unit": "px" }
+      },
+      "sm": {
+        "$value": { "value": 4, "unit": "px" }
+      },
+      "md": {
+        "$value": { "value": 8, "unit": "px" }
+      },
+      "lg": {
+        "$value": { "value": 12, "unit": "px" }
+      },
+      "xl": {
+        "$value": { "value": 16, "unit": "px" }
+      },
+      "2xl": {
+        "$value": { "value": 24, "unit": "px" }
+      },
+      "3xl": {
+        "$value": { "value": 32, "unit": "px" }
+      },
+      "full": {
+        "$value": { "value": 9999, "unit": "px" }
+      }
+    },
+    "stroke": {
+      "0": {
+        "$value": { "value": 0, "unit": "px" }
+      },
+      "$type": "dimension",
+      "$description": "Raw border widths.",
+      "hairline": {
+        "$value": { "value": 1, "unit": "px" }
+      },
+      "thin": {
+        "$value": { "value": 2, "unit": "px" }
+      },
+      "thick": {
+        "$value": { "value": 3, "unit": "px" }
+      },
+      "heavy": {
+        "$value": { "value": 4, "unit": "px" }
+      }
+    },
+    "stroke-style": {
+      "$type": "strokeStyle",
+      "$description": "Raw border styles. A theme picks one; `terminal` is the only dashed one.",
+      "solid": {
+        "$value": "solid"
+      },
+      "dashed": {
+        "$value": "dashed"
+      },
+      "dotted": {
+        "$value": "dotted"
+      }
+    },
+    "blur": {
+      "$type": "dimension",
+      "$description": "Raw backdrop-filter radii. Only the `glass` theme leans on these.",
+      "none": {
+        "$value": { "value": 0, "unit": "px" }
+      },
+      "sm": {
+        "$value": { "value": 4, "unit": "px" }
+      },
+      "md": {
+        "$value": { "value": 10, "unit": "px" }
+      },
+      "lg": {
+        "$value": { "value": 20, "unit": "px" }
+      },
+      "xl": {
+        "$value": { "value": 40, "unit": "px" }
+      }
+    },
+    "size": {
+      "$type": "dimension",
+      "$description": "Raw measure/track sizes.",
+      "control-sm": {
+        "$value": { "value": 32, "unit": "px" }
+      },
+      "control-md": {
+        "$value": { "value": 40, "unit": "px" }
+      },
+      "control-lg": {
+        "$value": { "value": 56, "unit": "px" }
+      },
+      "measure-prose": {
+        "$value": { "value": 750, "unit": "px" }
+      },
+      "measure-wide": {
+        "$value": { "value": 1000, "unit": "px" }
+      },
+      "container-page": {
+        "$value": { "value": 1344, "unit": "px" }
+      }
+    },
+    "opacity": {
+      "0": {
+        "$value": 0
+      },
+      "100": {
+        "$value": 1
+      },
+      "$type": "number",
+      "$description": "On and off, as a number. The expression layer needs a way to say a theme does not use a part at all — the tint under a selected control, say — and a reference to `0` or `1` keeps that a token decision rather than a rule the recipe hard-codes. A colour could not do the job: expression is partitioned on theme alone, so a value stated there has to be right in both light and dark."
+    },
+    "scale": {
+      "88": {
+        "$value": 0.88
+      },
+      "94": {
+        "$value": 0.94
+      },
+      "100": {
+        "$value": 1
+      },
+      "$type": "number",
+      "$description": "Unitless multipliers, as percentages of full size. Used where a value is fluid rather than a step — the hero headline's `vw` term, which density scales instead of replacing, so the headline keeps filling the viewport at every density."
+    }
+  }
+}

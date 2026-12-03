@@ -1,0 +1,408 @@
+{
+  "semColor": {
+    "slate": {
+      "$description": "Semantic colour for the `slate` theme. Values are *only* references into the primitive layer — the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Neutral editorial. Low chroma, ink-blue accent, nothing shouts.",
+      "light": {
+        "normal": {
+          "surface": {
+            "$type": "color",
+            "base": {
+              "$value": "{prim.color.white}"
+            },
+            "raised": {
+              "$value": "{prim.color.neutral.50}"
+            },
+            "sunken": {
+              "$value": "{prim.color.neutral.100}"
+            },
+            "brand": {
+              "$value": "{prim.color.steel.800}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.steel.700}"
+            },
+            "overlay": {
+              "$value": "{prim.color.white}"
+            },
+            "inverse": {
+              "$value": "{prim.color.neutral.900}"
+            },
+            "scrim": {
+              "$value": "{prim.color.neutral.950}",
+              "$type": "color"
+            },
+            "showcase": {
+              "$value": "{prim.color.steel.100}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.steel.200}"
+            }
+          },
+          "content": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.neutral.900}"
+            },
+            "secondary": {
+              "$value": "{prim.color.neutral.700}"
+            },
+            "muted": {
+              "$value": "{prim.color.neutral.600}"
+            },
+            "on-brand": {
+              "$value": "{prim.color.white}"
+            },
+            "inverse": {
+              "$value": "{prim.color.neutral.50}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.neutral.100}"
+            },
+            "default": {
+              "$value": "{prim.color.neutral.200}"
+            },
+            "strong": {
+              "$value": "{prim.color.neutral.400}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.steel.700}"
+            },
+            "strong": {
+              "$value": "{prim.color.steel.800}"
+            },
+            "subtle": {
+              "$value": "{prim.color.steel.50}"
+            },
+            "vivid": {
+              "$value": "{prim.color.steel.500}",
+              "$type": "color",
+              "$description": "A mark on the hero canvas, at display strength in both appearances. Not an accent: `accent.subtle` is a near-white tint in light and a near-black one in dark, which is right for a surface behind text and wrong for a glow painted on top of one — it made the light-mode hero white marks on a white page. This is the one role whose job is to be seen rather than to be sat on, so it holds its chroma either way."
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.steel.800}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.steel.700}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.steel.900}"
+            },
+            "primary-content": {
+              "$value": "{prim.color.white}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.steel.800}",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "{prim.color.neutral.50}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.neutral.100}"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.neutral.200}"
+            },
+            "secondary-content": {
+              "$value": "{prim.color.neutral.800}"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.steel.500}"
+            }
+          }
+        },
+        "high": {
+          "surface": {
+            "$type": "color",
+            "raised": {
+              "$value": "{prim.color.white}"
+            },
+            "brand": {
+              "$value": "{prim.color.steel.900}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.steel.800}"
+            }
+          },
+          "content": {
+            "$type": "color",
+            "secondary": {
+              "$value": "{prim.color.neutral.900}"
+            },
+            "muted": {
+              "$value": "{prim.color.neutral.700}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.neutral.300}"
+            },
+            "default": {
+              "$value": "{prim.color.neutral.500}"
+            },
+            "strong": {
+              "$value": "{prim.color.neutral.800}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.steel.800}"
+            },
+            "strong": {
+              "$value": "{prim.color.steel.900}"
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.steel.900}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.steel.800}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.neutral.900}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.neutral.800}",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "{prim.color.white}",
+              "$type": "color",
+              "$description": "High contrast shifts the secondary ladder one step *away* from its label, not toward it. Every theme's hover and active already walk the fill toward the label — the surface coming to meet you — and `high` used to shift the whole ladder that same way to pull the button off the page, which compounded the move and cost the label up to 24 points. The stronger `border.default` this block already states is what separates the button from the page; the fill is free to back its own text."
+            },
+            "secondary-content": {
+              "$value": "{prim.color.neutral.900}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.neutral.50}",
+              "$type": "color"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.neutral.100}",
+              "$type": "color"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.steel.800}"
+            }
+          }
+        }
+      },
+      "dark": {
+        "normal": {
+          "surface": {
+            "$type": "color",
+            "base": {
+              "$value": "{prim.color.neutral.950}"
+            },
+            "raised": {
+              "$value": "{prim.color.neutral.900}"
+            },
+            "sunken": {
+              "$value": "{prim.color.black}"
+            },
+            "brand": {
+              "$value": "{prim.color.steel.950}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.steel.900}"
+            },
+            "overlay": {
+              "$value": "{prim.color.neutral.800}"
+            },
+            "inverse": {
+              "$value": "{prim.color.neutral.50}"
+            },
+            "scrim": {
+              "$value": "{prim.color.neutral.950}",
+              "$type": "color"
+            },
+            "showcase": {
+              "$value": "{prim.color.steel.900}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.steel.800}"
+            }
+          },
+          "content": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.neutral.50}"
+            },
+            "secondary": {
+              "$value": "{prim.color.neutral.200}"
+            },
+            "muted": {
+              "$value": "{prim.color.neutral.400}"
+            },
+            "on-brand": {
+              "$value": "{prim.color.neutral.50}"
+            },
+            "inverse": {
+              "$value": "{prim.color.neutral.900}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.neutral.800}"
+            },
+            "default": {
+              "$value": "{prim.color.neutral.700}"
+            },
+            "strong": {
+              "$value": "{prim.color.neutral.500}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.steel.300}"
+            },
+            "strong": {
+              "$value": "{prim.color.steel.200}"
+            },
+            "subtle": {
+              "$value": "{prim.color.steel.900}"
+            },
+            "vivid": {
+              "$value": "{prim.color.steel.400}",
+              "$type": "color",
+              "$description": "See `slate.light.normal.accent.vivid`."
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.steel.300}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.steel.200}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.steel.400}"
+            },
+            "primary-content": {
+              "$value": "{prim.color.neutral.950}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.steel.300}",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "{prim.color.neutral.800}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.neutral.700}"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.neutral.600}"
+            },
+            "secondary-content": {
+              "$value": "{prim.color.neutral.50}"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.steel.300}"
+            }
+          }
+        },
+        "high": {
+          "surface": {
+            "$type": "color",
+            "raised": {
+              "$value": "{prim.color.neutral.900}"
+            }
+          },
+          "content": {
+            "$type": "color",
+            "secondary": {
+              "$value": "{prim.color.neutral.50}"
+            },
+            "muted": {
+              "$value": "{prim.color.neutral.100}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.neutral.600}"
+            },
+            "default": {
+              "$value": "{prim.color.neutral.400}"
+            },
+            "strong": {
+              "$value": "{prim.color.neutral.200}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.steel.200}"
+            },
+            "strong": {
+              "$value": "{prim.color.steel.100}"
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.steel.200}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.steel.100}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.steel.300}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.neutral.200}",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "{prim.color.neutral.900}",
+              "$type": "color"
+            },
+            "secondary-content": {
+              "$value": "{prim.color.neutral.50}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.neutral.800}",
+              "$type": "color"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.neutral.700}",
+              "$type": "color"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.steel.200}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

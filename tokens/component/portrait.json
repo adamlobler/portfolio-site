@@ -1,0 +1,17 @@
+{
+  "cmp": {
+    "portrait": {
+      "$description": "The plate behind the About cutout. The photo itself is now transparent, so what the portrait reads as is entirely this group's business — which is the point: it re-themes with everything else instead of carrying one studio backdrop into six themes. `bg` reads `sem.surface.showcase`, a role added for exactly this: a block that exists to be looked at rather than read, so a theme may shout on it where it would not shout on a card. Each theme answers that for itself — `brutalist` with solid electric, `solar` and `violet` with their own hue, `terminal` with a phosphor tint, while `slate` stays a restrained steel and `glass` stays translucent, because restraint and translucency are what those two themes *are*. Pointing this at `sem.surface.brand` instead would have been one line and wrong: brand is near-black in `terminal` and opaque azure in `glass`. `backdrop-blur` is here for the glass case — a translucent plate needs the material behind it blurred or the page shows through unsoftened.",
+      "bg":             { "$value": "{sem.surface.showcase}", "$type": "color" },
+      "bg-accent":      { "$value": "{sem.surface.showcase-accent}", "$type": "color" },
+      "border-color":   { "$value": "{sem.border.subtle}", "$type": "color" },
+      "border-width":   { "$value": "{sem.stroke.width-hairline}", "$type": "dimension" },
+      "border-style":   { "$value": "{sem.stroke.style}", "$type": "strokeStyle" },
+      "radius":         { "$value": "{sem.radius.card}", "$type": "dimension" },
+      "shadow":         { "$value": "{sem.shadow.flat}", "$type": "shadow" },
+      "backdrop-blur":  { "$value": "{sem.material.blur}", "$type": "dimension" },
+      "duration":       { "$value": "{sem.motion.duration-medium}", "$type": "duration" },
+      "easing":         { "$value": "{sem.motion.ease-standard}", "$type": "cubicBezier" }
+    }
+  }
+}

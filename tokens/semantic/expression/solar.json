@@ -1,0 +1,158 @@
+{
+  "semExpr": {
+    "solar": {
+      "$description": "Expression semantics for `solar`. Large radii and warm glow instead of drop shadow.",
+      "radius": {
+        "$type": "dimension",
+        "control": {
+          "$value": "{prim.radius.xl}"
+        },
+        "card": {
+          "$value": "{prim.radius.3xl}"
+        },
+        "pill": {
+          "$value": "{prim.radius.full}"
+        }
+      },
+      "stroke": {
+        "$type": "dimension",
+        "width-hairline": {
+          "$value": "{prim.stroke.hairline}"
+        },
+        "width-emphasis": {
+          "$value": "{prim.stroke.thin}"
+        },
+        "style": {
+          "$value": "{prim.stroke-style.solid}",
+          "$type": "strokeStyle"
+        }
+      },
+      "shadow": {
+        "$type": "shadow",
+        "flat": {
+          "$value": "{prim.shadow.none}"
+        },
+        "raised": {
+          "$value": "{prim.shadow.glow-md}"
+        },
+        "overlay": {
+          "$value": "{prim.shadow.glow-lg}"
+        },
+        "focus": {
+          "$value": "{prim.shadow.glow-sm}"
+        }
+      },
+      "font": {
+        "$type": "fontFamily",
+        "display": {
+          "$value": "{prim.font.family.sans}"
+        },
+        "body": {
+          "$value": "{prim.font.family.sans}"
+        },
+        "mono": {
+          "$value": "{prim.font.family.mono}"
+        }
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "display": {
+          "$value": "{prim.font.weight.bold}"
+        },
+        "body": {
+          "$value": "{prim.font.weight.regular}"
+        },
+        "emphasis": {
+          "$value": "{prim.font.weight.medium}"
+        },
+        "strong": {
+          "$value": "{prim.font.weight.semibold}"
+        }
+      },
+      "tracking": {
+        "$type": "dimension",
+        "display": {
+          "$value": "{prim.font.tracking.tighter}"
+        },
+        "body": {
+          "$value": "{prim.font.tracking.wider}"
+        },
+        "caps": {
+          "$value": "{prim.font.tracking.widest}"
+        }
+      },
+      "material": {
+        "$type": "dimension",
+        "blur": {
+          "$value": "{prim.blur.none}"
+        }
+      },
+      "selection": {
+        "$description": "Selection is a pill. The underline is switched off rather than rounded off: a straight rule under a fully rounded tab is the shape and the indicator disagreeing.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.100}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.full}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.glow-sm}",
+          "$type": "shadow"
+        }
+      },
+      "action": {
+        "$description": "How this theme makes an action loud, and how much quieter the next one down is. The colour half of that answer already lives under `action` in the colour layer; this is the form half — what each tier of button rests on, what it does when pressed, how far it travels doing it, and whether this theme sets its controls in capitals. Both tiers are stated here rather than only the loud one, because a secondary pinned flat in the component layer is the component layer deciding a question that belongs to the theme: beside a brutalist primary on a 5px offset, an outlined box resting on nothing reads as a second design system rather than a quieter button. So every variant now runs the same three states through the same idiom, and the gap between them is a rung on this theme's own ladder instead of the absence of one. Lit, and brighter the harder you press — the same bloom as terminal in a warmer colour. The secondary is the same light one rung down.",
+        "primary-shadow-rest": {
+          "$value": "{prim.shadow.glow-sm}",
+          "$type": "shadow"
+        },
+        "primary-shadow-hover": {
+          "$value": "{prim.shadow.glow-md}",
+          "$type": "shadow"
+        },
+        "primary-shadow-press": {
+          "$value": "{prim.shadow.glow-lg}",
+          "$type": "shadow"
+        },
+        "primary-press-offset": {
+          "$value": "{prim.press.none}",
+          "$type": "dimension"
+        },
+        "secondary-shadow-rest": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-hover": {
+          "$value": "{prim.shadow.glow-sm}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-press": {
+          "$value": "{prim.shadow.glow-md}",
+          "$type": "shadow"
+        },
+        "secondary-press-offset": {
+          "$value": "{prim.press.none}",
+          "$type": "dimension"
+        },
+        "case": {
+          "$value": "{prim.text-transform.none}",
+          "$type": "textTransform"
+        },
+        "tracking": {
+          "$value": "{prim.font.tracking.wider}",
+          "$type": "dimension"
+        }
+      }
+    }
+  }
+}

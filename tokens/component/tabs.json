@@ -1,0 +1,84 @@
+{
+  "cmp": {
+    "tabs": {
+      "$description": "The tab strip, used by the playground to put its three heavy panels behind one control. Flat keys describe the strip, the `tab` subtree the item inside it — the same shared-base-plus-skin split `button` and `theme-panel` use, and what `family` (`tabs`) vs `group` (`tabs`, `tabs-tab`) encodes in the graph. What selection *looks* like is not decided here: `tab.indicator-width`, `ring-width`, `fill-opacity`, `radius` and `shadow-selected` all read `sem.selection.*`, which the expression layer answers once per theme. So `solar` has no underline at all rather than a straight rule under a pill, `terminal` gets a dashed glowing box, and `brutalist` an offset block — from one group of tokens and no theme-aware CSS.",
+      "gap": { "$value": "{sem.space.inline-xs}", "$type": "dimension" },
+      "pad": { "$value": "{sem.space.stack-xs}", "$type": "dimension" },
+      "border-color": { "$value": "{sem.border.subtle}", "$type": "color" },
+      "border-width": {
+        "$value": "{sem.stroke.width-hairline}",
+        "$type": "dimension"
+      },
+      "border-style": { "$value": "{sem.stroke.style}", "$type": "strokeStyle" },
+      "font-family": { "$value": "{sem.font.body}", "$type": "fontFamily" },
+      "duration": {
+        "$value": "{sem.motion.duration-fast}",
+        "$type": "duration"
+      },
+      "easing": {
+        "$value": "{sem.motion.ease-standard}",
+        "$type": "cubicBezier"
+      },
+
+      "bar": {
+        "$description": "The strip's container, which is also what a `sticky` strip pins. It needs a background of its own for that — a panel scrolling under a transparent bar is unreadable — and `sem.surface.base` is the page's own, so pinning the bar adds no colour pair to the contrast sweep. `pad-block` and `gap` are only spent when the bar carries a toolbar above the strip.",
+        "bg": { "$value": "{sem.surface.base}", "$type": "color" },
+        "pad-block": { "$value": "{sem.space.stack-xs}", "$type": "dimension" },
+        "gap": { "$value": "{sem.space.stack-xs}", "$type": "dimension" }
+      },
+
+      "tab": {
+        "$description": "One tab. `pad-x`/`pad-y` rather than `theme-panel.option`'s single `pad`: a segment pill is sized by `flex` and a tab is sized by its label, so the horizontal padding is the thing that separates three labels from each other. `min-height` is the thumb target and stays the real floor.",
+        "bg": { "$value": "{sem.surface.base}", "$type": "color" },
+        "bg-hover": { "$value": "{sem.surface.raised}", "$type": "color" },
+        "bg-selected": { "$value": "{sem.accent.subtle}", "$type": "color" },
+        "fg": { "$value": "{sem.content.secondary}", "$type": "color" },
+        "fg-hover": { "$value": "{sem.content.primary}", "$type": "color" },
+        "fg-selected": { "$value": "{sem.content.primary}", "$type": "color" },
+        "border-color-selected": {
+          "$value": "{sem.accent.default}",
+          "$type": "color"
+        },
+        "indicator-width": {
+          "$value": "{sem.selection.indicator-width}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{sem.selection.ring-width}",
+          "$type": "dimension"
+        },
+        "fill-opacity": {
+          "$value": "{sem.selection.fill-opacity}",
+          "$type": "number"
+        },
+        "shadow-selected": {
+          "$value": "{sem.selection.shadow}",
+          "$type": "shadow"
+        },
+        "radius": { "$value": "{sem.selection.radius}", "$type": "dimension" },
+        "pad-x": { "$value": "{sem.control.pad-x}", "$type": "dimension" },
+        "pad-y": { "$value": "{sem.control.pad-y}", "$type": "dimension" },
+        "min-height": {
+          "$value": "{sem.control.height-md}",
+          "$type": "dimension"
+        },
+        "font-size": {
+          "$value": "{sem.text.button.size}",
+          "$type": "dimension"
+        },
+        "font-weight": {
+          "$value": "{sem.text.button.weight}",
+          "$type": "fontWeight"
+        },
+        "font-weight-selected": {
+          "$value": "{sem.weight.emphasis}",
+          "$type": "fontWeight"
+        },
+        "tracking": {
+          "$value": "{sem.text.button.tracking}",
+          "$type": "dimension"
+        }
+      }
+    }
+  }
+}

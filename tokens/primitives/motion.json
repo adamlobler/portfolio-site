@@ -1,0 +1,37 @@
+{
+  "prim": {
+    "duration": {
+      "$type": "duration",
+      "instant": {
+        "$value": { "value": 0, "unit": "ms" }
+      },
+      "fast": {
+        "$value": { "value": 120, "unit": "ms" }
+      },
+      "medium": {
+        "$value": { "value": 240, "unit": "ms" }
+      },
+      "slow": {
+        "$value": { "value": 300, "unit": "ms" }
+      },
+      "slower": {
+        "$value": { "value": 500, "unit": "ms" }
+      }
+    },
+    "easing": {
+      "$type": "cubicBezier",
+      "linear": {
+        "$value": [0, 0, 1, 1]
+      },
+      "standard": {
+        "$value": [0.2, 0, 0, 1]
+      },
+      "entrance": {
+        "$value": [0, 0, 0.2, 1]
+      },
+      "exit": {
+        "$value": [0.4, 0, 1, 1]
+      }
+    }
+  }
+}

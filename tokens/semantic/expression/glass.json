@@ -1,0 +1,158 @@
+{
+  "semExpr": {
+    "glass": {
+      "$description": "Expression semantics for `glass`. The only theme that sets a non-zero backdrop blur; shadows carry an inset highlight.",
+      "radius": {
+        "$type": "dimension",
+        "control": {
+          "$value": "{prim.radius.xl}"
+        },
+        "card": {
+          "$value": "{prim.radius.2xl}"
+        },
+        "pill": {
+          "$value": "{prim.radius.full}"
+        }
+      },
+      "stroke": {
+        "$type": "dimension",
+        "width-hairline": {
+          "$value": "{prim.stroke.hairline}"
+        },
+        "width-emphasis": {
+          "$value": "{prim.stroke.hairline}"
+        },
+        "style": {
+          "$value": "{prim.stroke-style.solid}",
+          "$type": "strokeStyle"
+        }
+      },
+      "shadow": {
+        "$type": "shadow",
+        "flat": {
+          "$value": "{prim.shadow.none}"
+        },
+        "raised": {
+          "$value": "{prim.shadow.glass-md}"
+        },
+        "overlay": {
+          "$value": "{prim.shadow.glass-lg}"
+        },
+        "focus": {
+          "$value": "{prim.shadow.soft-sm}"
+        }
+      },
+      "font": {
+        "$type": "fontFamily",
+        "display": {
+          "$value": "{prim.font.family.sans}"
+        },
+        "body": {
+          "$value": "{prim.font.family.sans}"
+        },
+        "mono": {
+          "$value": "{prim.font.family.mono}"
+        }
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "display": {
+          "$value": "{prim.font.weight.semibold}"
+        },
+        "body": {
+          "$value": "{prim.font.weight.regular}"
+        },
+        "emphasis": {
+          "$value": "{prim.font.weight.medium}"
+        },
+        "strong": {
+          "$value": "{prim.font.weight.medium}"
+        }
+      },
+      "tracking": {
+        "$type": "dimension",
+        "display": {
+          "$value": "{prim.font.tracking.tight}"
+        },
+        "body": {
+          "$value": "{prim.font.tracking.wide}"
+        },
+        "caps": {
+          "$value": "{prim.font.tracking.widest}"
+        }
+      },
+      "material": {
+        "$type": "dimension",
+        "blur": {
+          "$value": "{prim.blur.lg}"
+        }
+      },
+      "selection": {
+        "$description": "Selection is a floating translucent pill. The indicator is off and the shadow carries its inset highlight, so a chosen control reads as lifted rather than marked. `glass-sm`, not the `raised` shadow a card uses: a 32px drop under a 32px-tall tab is a card's weight on a control, and it needs more room than a strip has.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.100}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.xl}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.glass-sm}",
+          "$type": "shadow"
+        }
+      },
+      "action": {
+        "$description": "How this theme makes an action loud, and how much quieter the next one down is. The colour half of that answer already lives under `action` in the colour layer; this is the form half — what each tier of button rests on, what it does when pressed, how far it travels doing it, and whether this theme sets its controls in capitals. Both tiers are stated here rather than only the loud one, because a secondary pinned flat in the component layer is the component layer deciding a question that belongs to the theme: beside a brutalist primary on a 5px offset, an outlined box resting on nothing reads as a second design system rather than a quieter button. So every variant now runs the same three states through the same idiom, and the gap between them is a rung on this theme's own ladder instead of the absence of one. A pane floating just off the surface, which settles back to where it rests when pressed rather than going anywhere. The secondary is flush with the surface until you reach for it.",
+        "primary-shadow-rest": {
+          "$value": "{prim.shadow.glass-sm}",
+          "$type": "shadow"
+        },
+        "primary-shadow-hover": {
+          "$value": "{prim.shadow.glass-md}",
+          "$type": "shadow"
+        },
+        "primary-shadow-press": {
+          "$value": "{prim.shadow.glass-sm}",
+          "$type": "shadow"
+        },
+        "primary-press-offset": {
+          "$value": "{prim.press.none}",
+          "$type": "dimension"
+        },
+        "secondary-shadow-rest": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-hover": {
+          "$value": "{prim.shadow.glass-sm}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-press": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "secondary-press-offset": {
+          "$value": "{prim.press.none}",
+          "$type": "dimension"
+        },
+        "case": {
+          "$value": "{prim.text-transform.none}",
+          "$type": "textTransform"
+        },
+        "tracking": {
+          "$value": "{prim.font.tracking.wide}",
+          "$type": "dimension"
+        }
+      }
+    }
+  }
+}

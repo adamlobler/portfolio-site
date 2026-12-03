@@ -1,0 +1,158 @@
+{
+  "semExpr": {
+    "brutalist": {
+      "$description": "Expression semantics for `brutalist`. Zero radius, hard offset shadows, mono everywhere, heavy strokes.",
+      "radius": {
+        "$type": "dimension",
+        "control": {
+          "$value": "{prim.radius.none}"
+        },
+        "card": {
+          "$value": "{prim.radius.none}"
+        },
+        "pill": {
+          "$value": "{prim.radius.none}"
+        }
+      },
+      "stroke": {
+        "$type": "dimension",
+        "width-hairline": {
+          "$value": "{prim.stroke.thin}"
+        },
+        "width-emphasis": {
+          "$value": "{prim.stroke.heavy}"
+        },
+        "style": {
+          "$value": "{prim.stroke-style.solid}",
+          "$type": "strokeStyle"
+        }
+      },
+      "shadow": {
+        "$type": "shadow",
+        "flat": {
+          "$value": "{prim.shadow.none}"
+        },
+        "raised": {
+          "$value": "{prim.shadow.hard-md-ink}"
+        },
+        "overlay": {
+          "$value": "{prim.shadow.hard-lg-ink}"
+        },
+        "focus": {
+          "$value": "{prim.shadow.hard-sm-ink}"
+        }
+      },
+      "font": {
+        "$type": "fontFamily",
+        "display": {
+          "$value": "{prim.font.family.mono}"
+        },
+        "body": {
+          "$value": "{prim.font.family.mono}"
+        },
+        "mono": {
+          "$value": "{prim.font.family.mono}"
+        }
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "display": {
+          "$value": "{prim.font.weight.black}"
+        },
+        "body": {
+          "$value": "{prim.font.weight.medium}"
+        },
+        "emphasis": {
+          "$value": "{prim.font.weight.semibold}"
+        },
+        "strong": {
+          "$value": "{prim.font.weight.bold}"
+        }
+      },
+      "tracking": {
+        "$type": "dimension",
+        "display": {
+          "$value": "{prim.font.tracking.none}"
+        },
+        "body": {
+          "$value": "{prim.font.tracking.none}"
+        },
+        "caps": {
+          "$value": "{prim.font.tracking.widest}"
+        }
+      },
+      "material": {
+        "$type": "dimension",
+        "blur": {
+          "$value": "{prim.blur.none}"
+        }
+      },
+      "selection": {
+        "$description": "Selection is a filled block with a heavy rule and a hard offset shadow. Nothing here is subtle, because nothing in brutalist is.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.100}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.heavy}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.none}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.hard-sm-ink}",
+          "$type": "shadow"
+        }
+      },
+      "action": {
+        "$description": "How this theme makes an action loud, and how much quieter the next one down is. The colour half of that answer already lives under `action` in the colour layer; this is the form half — what each tier of button rests on, what it does when pressed, how far it travels doing it, and whether this theme sets its controls in capitals. Both tiers are stated here rather than only the loud one, because a secondary pinned flat in the component layer is the component layer deciding a question that belongs to the theme: beside a brutalist primary on a 5px offset, an outlined box resting on nothing reads as a second design system rather than a quieter button. So every variant now runs the same three states through the same idiom, and the gap between them is a rung on this theme's own ladder instead of the absence of one. A block sitting on a hard offset. Pressing it does not dim it or sink it — the button travels into its own shadow, which shrinks to meet it, so the corner closes. Both tiers do that; the secondary just does it from 2px instead of 5px, and closes all the way. The offset is a mid grey rather than the near-black the theme would reach for in light: this layer is appearance-blind, and a near-black offset sits at the same lightness as brutalist's own dark surface, where a black block on black casts nothing.",
+        "primary-shadow-rest": {
+          "$value": "{prim.shadow.hard-md-ink}",
+          "$type": "shadow"
+        },
+        "primary-shadow-hover": {
+          "$value": "{prim.shadow.hard-lg-ink}",
+          "$type": "shadow"
+        },
+        "primary-shadow-press": {
+          "$value": "{prim.shadow.hard-sm-ink}",
+          "$type": "shadow"
+        },
+        "primary-press-offset": {
+          "$value": "{prim.press.md}",
+          "$type": "dimension"
+        },
+        "secondary-shadow-rest": {
+          "$value": "{prim.shadow.hard-sm-ink}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-hover": {
+          "$value": "{prim.shadow.hard-md-ink}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-press": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "secondary-press-offset": {
+          "$value": "{prim.press.sm}",
+          "$type": "dimension"
+        },
+        "case": {
+          "$value": "{prim.text-transform.uppercase}",
+          "$type": "textTransform"
+        },
+        "tracking": {
+          "$value": "{prim.font.tracking.widest}",
+          "$type": "dimension"
+        }
+      }
+    }
+  }
+}
