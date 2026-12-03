@@ -5,7 +5,6 @@ import { useState } from "react";
 import RadioGroup from "../ui/RadioGroup";
 
 const SIZES = ["small", "medium", "large"] as const;
-const SHIPPING = ["standard", "express"] as const;
 
 /**
  * The radio group with nothing to do with themes — which is the claim worth
@@ -14,28 +13,13 @@ const SHIPPING = ["standard", "express"] as const;
  */
 export default function RadioGroupSample() {
   const [size, setSize] = useState<string>("medium");
-  const [shipping, setShipping] = useState<string>("standard");
 
   return (
-    <div className="flex flex-col gap-stack-md">
-      <RadioGroup
-        label="Size"
-        values={SIZES}
-        value={size}
-        onValueChange={setSize}
-      />
-      <div className="theme-row">
-        <span className="text-overline uppercase text-content-muted">
-          Shipping
-        </span>
-        <RadioGroup
-          label="Shipping"
-          values={SHIPPING}
-          value={shipping}
-          onValueChange={setShipping}
-          variant="segment"
-        />
-      </div>
-    </div>
+    <RadioGroup
+      label="Size"
+      values={SIZES}
+      value={size}
+      onValueChange={setSize}
+    />
   );
 }

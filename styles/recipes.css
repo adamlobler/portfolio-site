@@ -495,17 +495,27 @@
     text-align: center;
     line-height: 1.05;
     /**
-     * Two ranges rather than one `clamp()`, because the original hero was two
-     * ranges: 13vw while the headline wraps over three lines on a phone, then
-     * 6vw once it fits on two. A single curve through both ends up either
-     * tiny on mobile or enormous on a tablet. The `vw` coefficients stay
-     * literal because they are the *shape* of the curve; density scales them
-     * by `--cmp-hero-font-size-scale` and moves the two ends, so the headline
+     * Two ranges rather than one `clamp()`, because the hero is two ranges:
+     * one while the headline wraps over several lines on a phone, then 6vw
+     * once it fits on two. A single curve through both ends up either tiny on
+     * mobile or enormous on a tablet. The `vw` coefficients stay literal
+     * because they are the *shape* of the curve; density scales them by
+     * `--cmp-hero-font-size-scale` and moves the two ends, so the headline
      * still fills the viewport at every density instead of snapping to a step.
+     *
+     * The mobile coefficient was 13vw, set when the headline was 33
+     * characters and wrapped to three lines. It is 46 now — "Design systems
+     * for products that need to scale", which carries the queries the page is
+     * trying to win — and at 13vw that is five lines of black-weight
+     * uppercase, taller than a phone viewport before the subtitle and buttons
+     * are counted. 10vw is the coefficient that keeps it to four, and on a
+     * 375px screen it lands under the floor, so the clamp holds the headline
+     * at `--cmp-hero-font-size-min` on the narrowest phones rather than
+     * shrinking it further.
      */
     font-size: clamp(
       var(--cmp-hero-font-size-min),
-      calc(13vw * var(--cmp-hero-font-size-scale)),
+      calc(10vw * var(--cmp-hero-font-size-scale)),
       var(--cmp-hero-font-size-max)
     );
   }
