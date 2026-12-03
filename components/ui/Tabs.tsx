@@ -70,10 +70,22 @@ export default function Tabs({
    *
    * Three labels at `spacious` are wider than a phone, so the selection can
    * sit off the end — and a strip whose selected tab you cannot see is worse
-   * than no indicator at all. `nearest` on the block axis so this never moves the
-   * page vertically; `center` on the inline one, which is a no-op whenever
-   * the strip fits and pulls the selection clear of either end when it does
-   * not.
+   * than no indicator at all.
+   *
+   * This used to be `scrollIntoView({ block: "nearest", inline: "center" })`,
+   * on the theory that `nearest` cannot move the page vertically. It can:
+   * `nearest` is "do nothing if it is already visible, otherwise scroll the
+   * least amount that makes it so", and a strip below the fold is not
+   * visible. `/playground` renders two of these — the page's own, and the one
+   * inside the component gallery about 2,200px down — so the gallery's strip
+   * pulled itself into view on mount and the page opened 1,518px scrolled,
+   * every time.
+   *
+   * Setting `scrollLeft` on the strip is what the intent always was: it moves
+   * this element's own overflow and nothing else, so no ancestor and
+   * certainly not the document can be scrolled as a side effect. Centred
+   * where there is room to centre, clamped to the ends where there is not,
+   * and skipped entirely when the strip fits — which is the common case.
    *
    * On resize as well as on selection, because the strip's width is not the
    * only thing that changes under it: this is the playground, and flipping
@@ -82,10 +94,17 @@ export default function Tabs({
    * end by a control two sections above it.
    */
   useEffect(() => {
-    const show = () =>
-      tabRefs.current
-        .get(value)
-        ?.scrollIntoView({ block: "nearest", inline: "center" });
+    const show = () => {
+      const list = listRef.current;
+      const tab = tabRefs.current.get(value);
+      if (!list || !tab) return;
+
+      const slack = list.scrollWidth - list.clientWidth;
+      if (slack <= 0) return;
+
+      const centred = tab.offsetLeft - (list.clientWidth - tab.offsetWidth) / 2;
+      list.scrollLeft = Math.max(0, Math.min(centred, slack));
+    };
 
     show();
 

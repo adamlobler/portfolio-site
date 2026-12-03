@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 
 import AxisPanel from "../../../components/playground/AxisPanel";
 import ComponentGallery from "../../../components/playground/ComponentGallery";
+import FoundationsGallery from "../../../components/playground/FoundationsGallery";
 import PlaygroundTabs from "../../../components/playground/PlaygroundTabs";
 import TokenGraph from "../../../components/playground/TokenGraph";
 import TokenInspector from "../../../components/playground/TokenInspector";
@@ -40,29 +40,11 @@ export default function PlaygroundPage() {
           Theme playground
         </h1>
         <p className="text-body1 max-w-prose text-content-secondary">
-          Four axes — theme, appearance, density, contrast — vary independently,
-          so this site is {combinations} themes rather than a light and a dark
-          one. Flip any of them below and every component follows, including the
-          controls themselves: the axes are <code>data-*</code> attributes on{" "}
-          <code>&lt;html&gt;</code> that CSS reads directly, so nothing
-          re-renders on the server and nothing is stored in React.
-        </p>
-        {/**
-         * A second paragraph, for two reasons. It states the vocabulary in
-         * the words someone would actually search — "design tokens", "DTCG",
-         * "WCAG", "APCA" — none of which the page used to contain in prose,
-         * only in component labels. And it links `/lab`, which was in the
-         * sitemap and linked from nowhere on the site: the nav is three
-         * entries on purpose, so the link belongs here, next to the thing it
-         * is about.
-         */}
-        <p className="text-body1 max-w-prose text-content-secondary">
-          The design tokens underneath are authored as DTCG JSON in three layers
-          — primitive, semantic, component — and the build refuses a reference
-          that skips one. A second gate scores every text-on-surface pair for
-          WCAG and APCA contrast, so a theme cannot ship illegible. The
-          hero&apos;s own treatments are benched separately, in the{" "}
-          <Link href="/lab">hero lab</Link>.
+          The token structure is brand-agnostic by design: nothing in it is tied
+          to this palette, so taking the system to another brand is a change of
+          values rather than a change of architecture. Four axes — theme,
+          appearance, density, contrast — vary independently, and what is wired
+          up here today supports {combinations} themes.
         </p>
       </header>
 
@@ -73,20 +55,114 @@ export default function PlaygroundPage() {
           page and costs the panels no height at all. */}
       <AxisPanel />
 
+      {/**
+       * Each panel opens with its own paragraph rather than the header
+       * carrying all three.
+       *
+       * The vocabulary someone would search — "design tokens", "DTCG",
+       * "WCAG", "APCA" — has to be in prose somewhere, because the page
+       * otherwise only has it in component labels. Spread across the panels
+       * it lands beside the thing it describes: the layers next to the graph
+       * of them, the contrast gate next to the colours it scores, the chain
+       * rule next to the chains.
+       */}
       <PlaygroundTabs
-        components={<ComponentGallery />}
+        components={
+          <section className="flex flex-col gap-stack-lg pt-stack-lg">
+            <h2 className="text-h5 text-content-primary">Components</h2>
+            {/* One claim per paragraph, each under its own label: what the
+                gallery is, the evidence that the tokens are doing the work,
+                then what stops a theme shipping broken.
+
+                The labels are `h3`, the same level the gallery's own sections
+                use, because that is what they are — subsections of this
+                panel. `text-subtitle1` rather than the `text-h6` those
+                sections carry: one step down the ramp, so the outline stays
+                honest and the intro still reads as the intro rather than as
+                three sections competing with "Buttons" below it.
+
+                `gap-stack-xs` binds each label to its paragraph and
+                `gap-stack-md` separates the three, so they group by meaning
+                rather than by distance. */}
+            <div className="flex flex-col gap-stack-md">
+              <div className="flex flex-col gap-stack-xs">
+                <h3 className="text-subtitle1 text-content-primary">
+                  Styled entirely from tokens
+                </h3>
+                <p className="text-body2 max-w-prose text-content-muted">
+                  Every component the site has, under whatever the axes
+                  currently say. None of them hold a style value of their own:
+                  every colour, size, radius and shadow below is read from a
+                  token, which is the whole reason the same markup can look like
+                  a different product in each theme.
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-stack-xs">
+                <h3 className="text-subtitle1 text-content-primary">
+                  No runtime cost
+                </h3>
+                <p className="text-body2 max-w-prose text-content-muted">
+                  None of these components know which theme they are in.
+                  Flipping an axis does not re-render anything or pass anything
+                  down — it swaps the CSS variables on the page, and the
+                  components simply read whatever is there. That is where the
+                  efficiency comes from: the theme cannot be living in the
+                  components, so switching it costs no JavaScript and no
+                  re-render at all.
+                </p>
+              </div>
+
+              <div className="flex flex-col gap-stack-xs">
+                <h3 className="text-subtitle1 text-content-primary">
+                  Contrast gated at build
+                </h3>
+                <p className="text-body2 max-w-prose text-content-muted">
+                  A build gate scores every text-on-surface pair for WCAG and
+                  APCA contrast, so no combination of the axes can ship
+                  illegible.
+                </p>
+              </div>
+            </div>
+            {/* The gallery's own sections sit `gap-section` apart, so the
+                panel gap alone would glue "Buttons" to the intro above it.
+                This is the break between the introduction and the specimens
+                themselves. */}
+            <div className="pt-stack-lg">
+              <ComponentGallery />
+            </div>
+          </section>
+        }
+        foundations={
+          <section className="flex flex-col gap-stack-lg pt-stack-lg">
+            <h2 className="text-h5 text-content-primary">Foundations</h2>
+            <p className="text-body2 max-w-prose text-content-muted">
+              The layers the components are built out of, before any component
+              exists: the surfaces they paint on and the text styles they set
+              type in. Every value here is a semantic token, so each one is a
+              decision the themes are free to answer differently.
+            </p>
+            <div className="pt-stack-lg">
+              <FoundationsGallery />
+            </div>
+          </section>
+        }
         graph={
-          <section className="flex flex-col gap-stack-md">
+          <section className="flex flex-col gap-stack-lg pt-stack-lg">
             <h2 className="text-h5 text-content-primary">Token graph</h2>
             <p className="text-body2 max-w-prose text-content-muted">
-              Every reference in the system at once — {layerCounts.component}{" "}
-              component tokens resting on {layerCounts.semantic} semantic ones
-              resting on {layerCounts.primitive} primitives. Grouped until you
-              open a group, and drawn from the union of all {combinations}{" "}
-              slices rather than the current one, because a semantic token
-              points somewhere different per theme and all of those edges are
-              real. The shape is the argument: the outer columns are axis-free
-              and the middle one carries every axis.
+              Tokens are authored as DTCG JSON in three layers — primitives hold
+              the raw values, semantics name the decisions, components bind them
+              to parts — and this is every reference between them at once:{" "}
+              {layerCounts.component} component tokens resting on{" "}
+              {layerCounts.semantic} semantic ones resting on{" "}
+              {layerCounts.primitive} primitives. Grouped until you open a
+              group, and drawn from the union of all {combinations} slices
+              rather than the current one, because a semantic token points
+              somewhere different per theme and all of those edges are real. The
+              shape is the argument, and the reason a brand swap stays a change
+              of values: the outer columns are axis-free, and every axis is
+              carried by the middle one alone.
             </p>
             <TokenGraph />
           </section>
@@ -96,13 +172,14 @@ export default function PlaygroundPage() {
              here: the strip is pinned, so `Tabs` sets `scroll-padding-top` on
              the document from the bar's measured height and every scroll on
              the page clears it, not just this one. */
-          <section className="flex flex-col gap-stack-md">
+          <section className="flex flex-col gap-stack-lg pt-stack-lg">
             <h2 className="text-h5 text-content-primary">Token inspector</h2>
             <p className="text-body2 max-w-prose text-content-muted">
               Every custom property the page has, with the value the browser
               computed under the current selection. Expand a row for its
-              reference chain: component → semantic → primitive, with the axis
-              slice each value came from.
+              reference chain, with the axis slice each value came from. The
+              build rejects a reference that skips a layer, so every chain here
+              reads the same way: component → semantic → primitive.
             </p>
             <TokenInspector />
           </section>

@@ -7,6 +7,7 @@ import { INSPECT_EVENT } from "./TokenGraph";
 
 const TABS = [
   { id: "components", label: "Components" },
+  { id: "foundations", label: "Foundations" },
   { id: "graph", label: "Token graph" },
   { id: "inspector", label: "Token inspector" },
 ] as const satisfies readonly Tab[];
@@ -21,20 +22,22 @@ function fromHash(): TabId {
 }
 
 /**
- * The playground's three panels behind one strip.
+ * The playground's four panels behind one strip.
  *
  * The panels arrive as props rather than imports, which is the point of the
- * file: `ComponentGallery` is a server component and has to stay one, so it is
- * rendered on the server and passed *through* this boundary as an element.
- * Importing it here would pull the whole gallery, and `Socials` under it, into
- * the client bundle to achieve nothing.
+ * file: `ComponentGallery` and `FoundationsGallery` are server components and
+ * have to stay ones, so they are rendered on the server and passed *through*
+ * this boundary as elements. Importing them here would pull both galleries
+ * into the client bundle to achieve nothing.
  */
 export default function PlaygroundTabs({
   components,
+  foundations,
   graph,
   inspector,
 }: {
   components: ReactNode;
+  foundations: ReactNode;
   graph: ReactNode;
   inspector: ReactNode;
 }) {
@@ -81,6 +84,7 @@ export default function PlaygroundTabs({
 
   const panels: Record<TabId, ReactNode> = {
     components,
+    foundations,
     graph,
     inspector,
   };
