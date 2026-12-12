@@ -535,3 +535,56 @@ export function platformExemplars(): Exemplar[] {
 
   return cache;
 }
+
+/* --------------------------------------------------------------------------
+ * One more consumer: the social card.
+ * ----------------------------------------------------------------------- */
+
+let figmaDocCache: FigmaDoc | null = null;
+let figmaResolveCache: ReturnType<typeof figmaReader> | null = null;
+
+/**
+ * Resolve tokens to the literal values the Tokens Studio export carries.
+ *
+ * `app/og.png/route.tsx` renders the social card through satori, which is not
+ * a browser: there is no cascade for it to read, no custom properties, and no
+ * `oklch()` parser. So the card cannot consume the stylesheet — it has to be
+ * handed values.
+ *
+ * It is handed *these* values rather than `values.json`'s because this export
+ * is the one that already holds sRGB hex. `values.json` keeps colours as OKLCH
+ * components, which is right for a set that refuses to carry any platform's
+ * syntax, but turning them into something satori accepts would mean a colour
+ * conversion in TypeScript — and this file's own sRGB matrix above exists
+ * precisely because adding `culori` to the typed side was judged not worth one
+ * caveat. A PNG is sRGB regardless, so the clamp Tokens Studio applied is not
+ * a loss here: it is the gamut the output actually has.
+ *
+ * Reuses `figmaReader`, so the card walks the same set activation and the same
+ * reference chain the playground shows and `check-platforms.mjs` gates. There
+ * is no second resolver to disagree with it.
+ */
+export function figmaValues(
+  tokens: string[],
+  selection: Record<string, string>
+): Record<string, string> {
+  if (!figmaDocCache) {
+    figmaDocCache = JSON.parse(read(FIGMA)) as FigmaDoc;
+    figmaResolveCache = figmaReader(figmaDocCache);
+  }
+  const resolve = figmaResolveCache!;
+
+  return Object.fromEntries(
+    tokens.map((token) => {
+      const node = NODES[token];
+      if (!node)
+        throw new Error(`platforms: no token "${token}" in graph.json`);
+      const hops = resolve(node.platforms.figma.path, {
+        ...(AXIS_DEFAULTS as Record<string, string>),
+        ...selection,
+      });
+      /* The last hop is the one that stopped being a reference. */
+      return [token, hops[hops.length - 1].spelling];
+    })
+  );
+}

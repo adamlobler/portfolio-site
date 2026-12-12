@@ -36,7 +36,18 @@ export const PORTRAIT = "/img/adam_lobler_cutout.webp";
 
 /** Every OG image on the site is authored at this size. */
 export const OG_IMAGE_SIZE = { width: 1200, height: 630 } as const;
-export const DEFAULT_OG_IMAGE = "/img/og_image.png";
+
+/**
+ * The default card, which is generated rather than drawn: `app/og.png/route.tsx`
+ * renders it from the token set at build time, so the image a link preview
+ * shows cannot drift from the system the linked page is about. The card it
+ * replaced was a 3D render with a slogan, and it was what represented
+ * `/playground` and `/lab` — the two pages whose subject is the token set.
+ *
+ * Case studies still override this with their own shot; they are the only
+ * pages that do.
+ */
+export const DEFAULT_OG_IMAGE = "/og.png";
 
 /**
  * The public profiles, in the order the footer shows them.

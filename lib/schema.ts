@@ -1,5 +1,6 @@
 import {
   AUTHOR,
+  DEFAULT_OG_IMAGE,
   EMAIL,
   JOB_TITLE,
   PORTRAIT,
@@ -78,7 +79,7 @@ export function caseStudySchema(slug: string, front: CaseStudyFrontmatter) {
     name: front.title,
     headline: front.title,
     description: front.description,
-    image: absolute(front.ogimage ?? "/img/og_image.png"),
+    image: absolute(front.ogimage ?? DEFAULT_OG_IMAGE),
     author: { "@id": PERSON_ID },
     creator: { "@id": PERSON_ID },
     isPartOf: { "@id": WEBSITE_ID },
