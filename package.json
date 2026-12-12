@@ -33,7 +33,6 @@
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-scroll-parallax": "^3.4.5",
-    "sharp": "^0.31.3",
     "yet-another-react-lightbox": "^3.32.2"
   },
   "devDependencies": {
@@ -50,6 +49,7 @@
     "eslint-config-next": "15.5.28",
     "postcss": "^8.4.21",
     "prettier": "^3.9.10",
+    "sharp": "0.35.5",
     "style-dictionary": "^4.4.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.9.3"
