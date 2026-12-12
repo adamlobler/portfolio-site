@@ -28,7 +28,7 @@
     "@vercel/speed-insights": "^1.1.0",
     "class-variance-authority": "^0.7.1",
     "gray-matter": "^4.0.3",
-    "next": "15.5.28",
+    "next": "15.5.29",
     "next-mdx-remote": "^6.0.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -46,12 +46,18 @@
     "apca-w3": "^0.1.9",
     "culori": "^4.0.2",
     "eslint": "^9",
-    "eslint-config-next": "15.5.28",
+    "eslint-config-next": "15.5.29",
     "postcss": "^8.4.21",
     "prettier": "^3.9.10",
     "sharp": "0.35.5",
     "style-dictionary": "^4.4.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.9.3"
+  },
+  "resolutions": {
+    "postcss": "^8.5.35",
+    "postcss-selector-parser": "^6.1.5",
+    "css-what": "^8.1.0",
+    "glob": "^14.0.6"
   }
 }
