@@ -1,0 +1,190 @@
+{
+  "prim": {
+    "text-transform": {
+      "$type": "textTransform",
+      "$description": "Raw casing. A theme picks one, the way it picks a stroke style: `brutalist` and `terminal` set their controls in capitals because both languages are machine-set, and the other four leave words as they were written. It is a primitive rather than a decision inside a recipe for the same reason `stroke-style` is \u2014 a component should not know which themes shout.",
+      "$extensions": {
+        "portfolio.nonStandardType": {
+          "type": "textTransform",
+          "reason": "DTCG has no casing type, and casing is not a dimension, a number or a string in any useful sense \u2014 it is a short closed set that every platform spells differently. Keeping it typed is worth more than being able to claim full spec conformance: a `string` here would tell an emitter nothing, and dropping it would push a real theme decision back down into the recipes, which is where it lived before tokens existed. Declaring it here is what makes it an exception rather than a precedent \u2014 the validator rejects any other non-standard `$type` that does not carry a block like this one, so the next custom type has to argue for itself and say how it crosses platforms.",
+          "platforms": {
+            "css": "text-transform: none | uppercase",
+            "figma": "textCase: ORIGINAL | UPPER",
+            "swift": "Text.textCase(_:): nil | .uppercase"
+          }
+        }
+      },
+      "none": {
+        "$value": "none"
+      },
+      "uppercase": {
+        "$value": "uppercase"
+      }
+    },
+    "font": {
+      "family": {
+        "$type": "fontFamily",
+        "$description": "Raw stacks. Expression semantics choose which stack a theme speaks in. `--font-inter` is the self-hosted subset `next/font` emits in app/layout.tsx; the rest of the stack is its fallback.",
+        "sans": {
+          "$value": ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "Noto Sans", "sans-serif"]
+        },
+        "serif": {
+          "$value": ["ui-serif", "Georgia", "Cambria", "Times New Roman", "Times", "serif"]
+        },
+        "mono": {
+          "$value": ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"]
+        }
+      },
+      "size": {
+        "10": {
+          "$value": { "value": 10, "unit": "px" }
+        },
+        "11": {
+          "$value": { "value": 11, "unit": "px" }
+        },
+        "12": {
+          "$value": { "value": 12, "unit": "px" }
+        },
+        "13": {
+          "$value": { "value": 13, "unit": "px" }
+        },
+        "14": {
+          "$value": { "value": 14, "unit": "px" }
+        },
+        "15": {
+          "$value": { "value": 15, "unit": "px" }
+        },
+        "16": {
+          "$value": { "value": 16, "unit": "px" }
+        },
+        "17": {
+          "$value": { "value": 17, "unit": "px" }
+        },
+        "18": {
+          "$value": { "value": 18, "unit": "px" }
+        },
+        "20": {
+          "$value": { "value": 20, "unit": "px" }
+        },
+        "22": {
+          "$value": { "value": 22, "unit": "px" }
+        },
+        "24": {
+          "$value": { "value": 24, "unit": "px" }
+        },
+        "28": {
+          "$value": { "value": 28, "unit": "px" }
+        },
+        "30": {
+          "$value": { "value": 30, "unit": "px" }
+        },
+        "32": {
+          "$value": { "value": 32, "unit": "px" }
+        },
+        "34": {
+          "$value": { "value": 34, "unit": "px" }
+        },
+        "36": {
+          "$value": { "value": 36, "unit": "px" }
+        },
+        "38": {
+          "$value": { "value": 38, "unit": "px" }
+        },
+        "40": {
+          "$value": { "value": 40, "unit": "px" }
+        },
+        "44": {
+          "$value": { "value": 44, "unit": "px" }
+        },
+        "48": {
+          "$value": { "value": 48, "unit": "px" }
+        },
+        "64": {
+          "$value": { "value": 64, "unit": "px" }
+        },
+        "72": {
+          "$value": { "value": 72, "unit": "px" }
+        },
+        "80": {
+          "$value": { "value": 80, "unit": "px" }
+        },
+        "84": {
+          "$value": { "value": 84, "unit": "px" }
+        },
+        "88": {
+          "$value": { "value": 88, "unit": "px" }
+        },
+        "100": {
+          "$value": { "value": 100, "unit": "px" }
+        },
+        "$type": "dimension",
+        "$description": "Raw type sizes, in px. The density axis picks a slice of this ramp, so sizes that only one density uses still live here as plain steps."
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "regular": {
+          "$value": 400
+        },
+        "medium": {
+          "$value": 500
+        },
+        "semibold": {
+          "$value": 600
+        },
+        "bold": {
+          "$value": 700
+        },
+        "black": {
+          "$value": 900
+        }
+      },
+      "leading": {
+        "$type": "number",
+        "$description": "Raw line heights, unitless so one ratio holds across every density's size slice. The named steps are the ones the ramp actually sets.",
+        "tight": {
+          "$value": 1.2
+        },
+        "snug": {
+          "$value": 1.35
+        },
+        "normal": {
+          "$value": 1.5
+        },
+        "relaxed": {
+          "$value": 1.7
+        },
+        "ratio-1-6": {
+          "$value": 1.6
+        },
+        "ratio-1-65": {
+          "$value": 1.65
+        },
+        "ratio-2": {
+          "$value": 2
+        }
+      },
+      "tracking": {
+        "$type": "dimension",
+        "$description": "Raw letter-spacing, in `em` throughout. The ramp was unit-mixed until `wide` and `wider` were converted \u2014 they were authored as `0.3px` and `0.4px`, which is tracking that does not scale with type size, so a heading set `wide` was tracked a third as far, proportionally, as the caption below it. `em` is the only honest unit for this: one value now means the same thing at 10px and at 88px. The two converted steps are their px values at the size they were tuned for, body copy at `comfortable` (16px) \u2014 `wider` lands exactly, `wide` to within 0.02px. Expression semantics decide how tight a theme sets.",
+        "tighter": {
+          "$value": { "value": -0.02, "unit": "em" }
+        },
+        "tight": {
+          "$value": { "value": -0.01, "unit": "em" }
+        },
+        "none": {
+          "$value": { "value": 0, "unit": "em" }
+        },
+        "wide": {
+          "$value": { "value": 0.02, "unit": "em" }
+        },
+        "wider": {
+          "$value": { "value": 0.025, "unit": "em" }
+        },
+        "widest": {
+          "$value": { "value": 0.12, "unit": "em" }
+        }
+      }
+    }
+  }
+}

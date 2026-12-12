@@ -1,0 +1,1759 @@
+/* ---------------------------------------------------------------------------
+ * Component recipes.
+ *
+ * One class per component, every declaration a `var(--cmp-*)` — so a recipe
+ * states *structure* (what a button is) and the token layer states appearance
+ * (what this theme's button looks like). Nothing here names a colour, a size,
+ * a radius or a duration, which is why the same forty lines render a soft
+ * violet pill and a hard-edged brutalist slab.
+ *
+ * Variants are three-deep at most and never interact, so the typed API in
+ * `components/ui/` is a `cva()` lookup table rather than a style engine: it
+ * maps props to these class names and does no composing of its own. Size
+ * variants rebind the component's *local* custom properties (`--btn-pad-x`,
+ * …) instead of repeating declarations, so a size only ever says what differs.
+ *
+ * Imported from `globals.css` after `theme.css`, so `@layer components` sorts
+ * below Tailwind's utilities — `className="btn btn--primary w-full"` works,
+ * and a utility always wins over the recipe it is layered on.
+ * ------------------------------------------------------------------------- */
+
+@layer components {
+  /* -- Button ------------------------------------------------------------ */
+  .btn {
+    --btn-min-height: var(--cmp-button-min-height);
+    --btn-pad-x: var(--cmp-button-pad-x);
+    --btn-pad-y: var(--cmp-button-pad-y);
+    --btn-font-size: var(--cmp-button-font-size);
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--sem-space-inline-xs);
+    min-height: var(--btn-min-height);
+    padding: var(--btn-pad-y) var(--btn-pad-x);
+    border-radius: var(--cmp-button-radius);
+    border-width: var(--cmp-button-border-width);
+    border-style: var(--cmp-button-border-style);
+    font-family: var(--cmp-button-font-family);
+    font-size: var(--btn-font-size);
+    font-weight: var(--cmp-button-font-weight);
+    line-height: var(--cmp-button-leading);
+    letter-spacing: var(--cmp-button-tracking);
+    /* Capitals in `brutalist` and `terminal`, words as written in the other
+       four. A theme that sets its controls in capitals does it to every
+       button, not only the loud one — half a voice reads as a mistake. */
+    text-transform: var(--cmp-button-case);
+    text-align: center;
+    transition-property:
+      background-color, border-color, box-shadow, color, transform;
+    transition-duration: var(--cmp-button-duration);
+    transition-timing-function: var(--cmp-button-easing);
+  }
+
+  .btn--primary {
+    background-color: var(--cmp-button-primary-bg);
+    border-color: var(--cmp-button-primary-border-color);
+    color: var(--cmp-button-primary-fg);
+    box-shadow: var(--cmp-button-primary-shadow);
+  }
+  .btn--primary:hover {
+    background-color: var(--cmp-button-primary-bg-hover);
+    box-shadow: var(--cmp-button-primary-shadow-hover);
+  }
+  /**
+   * What pressing means, per theme — and there are three answers, which is
+   * the point of it being a token.
+   *
+   *   sink     violet and slate lose the shadow they were resting on
+   *   travel   brutalist moves into its own offset, which shrinks from 5px
+   *            to 2px to meet it, so the corner closes
+   *   bloom    terminal and solar get brighter, because a lamp does not dim
+   *            when you touch it; glass settles back to its resting pane
+   *
+   * Every variant runs these same three states; `secondary` runs them one
+   * rung quieter, which is the hierarchy. See the press rule below the
+   * variants for the travel.
+   */
+  .btn--primary:active {
+    background-color: var(--cmp-button-primary-bg-active);
+    box-shadow: var(--cmp-button-primary-shadow-press);
+  }
+
+  .btn--secondary {
+    background-color: var(--cmp-button-secondary-bg);
+    border-color: var(--cmp-button-secondary-border-color);
+    color: var(--cmp-button-secondary-fg);
+    box-shadow: var(--cmp-button-secondary-shadow);
+  }
+  .btn--secondary:hover {
+    background-color: var(--cmp-button-secondary-bg-hover);
+    box-shadow: var(--cmp-button-secondary-shadow-hover);
+  }
+  .btn--secondary:active {
+    background-color: var(--cmp-button-secondary-bg-active);
+    box-shadow: var(--cmp-button-secondary-shadow-press);
+  }
+
+  /**
+   * For buttons on `.band`. Hover changes elevation rather than fill, because
+   * the fill and the label are the band's own two colours — the one pair the
+   * contrast gate scores in both directions — and tinting either of them would
+   * walk off that guarantee.
+   */
+  .btn--on-brand {
+    background-color: var(--cmp-button-on-brand-bg);
+    border-color: var(--cmp-button-on-brand-border-color);
+    color: var(--cmp-button-on-brand-fg);
+    box-shadow: var(--cmp-button-on-brand-shadow);
+  }
+  .btn--on-brand:hover {
+    background-color: var(--cmp-button-on-brand-bg-hover);
+    box-shadow: var(--cmp-button-on-brand-shadow-hover);
+  }
+  .btn--on-brand:active {
+    background-color: var(--cmp-button-on-brand-bg-active);
+    box-shadow: var(--cmp-button-on-brand-shadow-press);
+  }
+
+  /**
+   * The press travel, once, for every variant — each one reading the distance
+   * its own tier states. It is a single rule rather than three because the
+   * three variants are not three behaviours: they are one behaviour at two
+   * emphases, and a theme that moves its primary moves its secondary the same
+   * way. Brutalist is the only theme that spends anything here, and it spends
+   * a different number per tier, because the corner only closes if the button
+   * travels exactly the difference between the offset it rests on and the one
+   * it presses to — 5px to 2px for a primary, 2px to nothing for a secondary.
+   *
+   * `transform` rather than `margin` or `top`, so it costs no layout, and
+   * under `no-preference` because it is decoration: the shadow change alone
+   * still reports the press to anyone who has asked the page to hold still.
+   */
+  @media (prefers-reduced-motion: no-preference) {
+    .btn--primary:active,
+    .btn--on-brand:active {
+      transform: translate(
+        var(--cmp-button-primary-press-offset),
+        var(--cmp-button-primary-press-offset)
+      );
+    }
+    .btn--secondary:active {
+      transform: translate(
+        var(--cmp-button-secondary-press-offset),
+        var(--cmp-button-secondary-press-offset)
+      );
+    }
+  }
+
+  /**
+   * Sizes rebind the locals only. `lg` is the site's historical button and is
+   * the default; all three heights come off the density axis, so `compact`
+   * shrinks every size without a second set of values.
+   */
+  .btn--sm {
+    --btn-min-height: var(--sem-control-height-sm);
+    --btn-pad-x: var(--sem-space-inline-sm);
+    --btn-pad-y: var(--sem-space-stack-xs);
+    --btn-font-size: var(--sem-text-caption-size);
+  }
+  .btn--md {
+    --btn-min-height: var(--sem-control-height-md);
+    --btn-pad-x: var(--sem-space-inline-md);
+    --btn-pad-y: var(--sem-space-stack-sm);
+  }
+  .btn--lg {
+    --btn-min-height: var(--sem-control-height-lg);
+  }
+
+  /* Flat, whatever the theme rests its actions on. Elevation is the promise
+     that pressing this does something, and brutalist's 5px offset makes that
+     promise loudly — a disabled button sitting on one reads as a button you
+     have not managed to hit yet. Opacity alone does not take it back. */
+  .btn[aria-disabled="true"],
+  .btn:disabled {
+    opacity: 0.55;
+    box-shadow: var(--sem-shadow-flat);
+    pointer-events: none;
+  }
+
+  /* -- Scroll reveal ----------------------------------------------------- */
+  /**
+   * What `react-awesome-reveal` used to do, in CSS and with no JavaScript.
+   *
+   * `animation-timeline: view()` drives the animation from the element's own
+   * position in the scrollport rather than from a clock, so there is no
+   * observer, no hydration, and nothing to serialise into the HTML — the
+   * content ships visible and animates only as a progressive enhancement.
+   * Both guards matter: `@supports` keeps Firefox (no scroll-driven
+   * animations yet) showing plain, visible content, and the motion query
+   * means a reduced-motion visitor never gets the movement at all.
+   *
+   * The range finishes inside `entry`, so an element is fully revealed well
+   * before it reaches the middle of the screen; scrolling it off the bottom
+   * and back re-plays the reveal, which a view() timeline does by nature.
+   */
+  .reveal {
+    /* No animation here: the element is simply itself until proven otherwise. */
+  }
+
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal {
+        animation: reveal-rise linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 60%;
+      }
+    }
+  }
+
+  @keyframes reveal-rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* -- Brand band -------------------------------------------------------- */
+  /**
+   * The footer, /contact and the /works header. All three used to paint
+   * themselves with a fixed gradient JPEG, which is why they were the only
+   * surfaces on the site that ignored the theme — and why they carried a pile
+   * of `text-white` and `drop-shadow-*` to keep text legible over a photo.
+   *
+   * One geometry for every theme: the only thing a theme states is the two
+   * stops. Point both at the same semantic and the gradient rasterises to a
+   * flat fill, which is how `brutalist` and `terminal` opt out and how every
+   * high-contrast block flattens — no `.band--flat`, no conditional.
+   *
+   * The angle is a literal because an angle is geometry, like `.icon-scroll`'s
+   * 40x70; no theme varies it, and there is no `sem.*` to name it with.
+   *
+   * `background-color` under `background-image` is not belt-and-braces: it is
+   * what paints under forced-colors and in print, and it is the first stop, so
+   * the fallback is never off-palette.
+   */
+  .band {
+    /* Never `w-screen`: that is 100vw, which overflows by the scrollbar width. */
+    width: 100%;
+    background-color: var(--cmp-band-bg);
+    background-image: linear-gradient(
+      135deg,
+      var(--cmp-band-bg) 0%,
+      var(--cmp-band-bg-accent) 100%
+    );
+    /* Set here, which is what lets the markup drop every `text-white`. */
+    color: var(--cmp-band-fg);
+    padding-block: var(--cmp-band-pad-y);
+  }
+
+  .band__inner {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-band-gap);
+    width: 100%;
+    max-width: var(--cmp-band-max-width);
+    margin-inline: auto;
+    padding-inline: var(--cmp-band-pad-x);
+  }
+
+  /* -- Social chip ------------------------------------------------------- */
+  /**
+   * The band's colour pair, inverted. The icons are `currentColor` SVGs, so
+   * `color` here is the whole of their styling — they used to be PNG-ish SVG
+   * assets with `#522CED` baked in, i.e. the default theme's brand frozen into
+   * a file.
+   */
+  .social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--cmp-social-size);
+    height: var(--cmp-social-size);
+    border-radius: var(--cmp-social-radius);
+    background-color: var(--cmp-social-bg);
+    color: var(--cmp-social-fg);
+    box-shadow: var(--cmp-social-shadow);
+    transition-property: background-color, box-shadow;
+    transition-duration: var(--cmp-social-duration);
+    transition-timing-function: var(--cmp-social-easing);
+  }
+  .social:hover {
+    box-shadow: var(--cmp-social-shadow-hover);
+  }
+
+  /* -- Card -------------------------------------------------------------- */
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-card-gap);
+    padding: var(--cmp-card-pad);
+    background-color: var(--cmp-card-bg);
+    color: var(--cmp-card-fg);
+    border-radius: var(--cmp-card-radius);
+    border-width: var(--cmp-card-border-width);
+    border-style: var(--cmp-card-border-style);
+    border-color: var(--cmp-card-border-color);
+    box-shadow: var(--cmp-card-shadow);
+    transition-property: background-color, border-color, box-shadow;
+    transition-duration: var(--cmp-card-duration);
+    transition-timing-function: var(--cmp-card-easing);
+  }
+
+  /**
+   * `glass` is the reason this is a token and not a media query: its
+   * `--sem-material-blur` is a real blur and every other theme's is `0px`, so
+   * the filter is declared once and costs nothing in the five opaque themes.
+   */
+  .card {
+    backdrop-filter: blur(var(--cmp-card-backdrop-blur));
+  }
+
+  .card--interactive:hover,
+  .card--interactive:focus-within {
+    background-color: var(--cmp-card-bg-hover);
+    box-shadow: var(--cmp-card-shadow-hover);
+  }
+
+  .card--quiet {
+    background-color: transparent;
+    border-color: transparent;
+    box-shadow: var(--sem-shadow-flat);
+  }
+
+  /* -- Portrait ---------------------------------------------------------- */
+  /**
+   * The plate the About cutout stands on. The image is transparent now, so this
+   * is what the portrait reads as — and `object-fit: contain`, not `cover`,
+   * because a cutout clipped at the crown is worse than one that sits short.
+   * The accent wash is a radial behind the subject rather than a flat fill, so
+   * the plate reads as a designed surface in the five opaque themes and still
+   * resolves to almost nothing in `brutalist`, where `accent.subtle` is close
+   * to the page.
+   */
+  .portrait {
+    position: relative;
+    display: grid;
+    overflow: hidden;
+    background-color: var(--cmp-portrait-bg);
+    background-image: radial-gradient(
+      120% 90% at 50% 100%,
+      var(--cmp-portrait-bg-accent) 0%,
+      transparent 70%
+    );
+    border-radius: var(--cmp-portrait-radius);
+    border-width: var(--cmp-portrait-border-width);
+    border-style: var(--cmp-portrait-border-style);
+    border-color: var(--cmp-portrait-border-color);
+    box-shadow: var(--cmp-portrait-shadow);
+    transition-property: background-color, border-color, box-shadow;
+    transition-duration: var(--cmp-portrait-duration);
+    transition-timing-function: var(--cmp-portrait-easing);
+  }
+
+  /* Same bargain as `.card`: a real blur only in `glass`, `0px` everywhere else. */
+  .portrait {
+    backdrop-filter: blur(var(--cmp-portrait-backdrop-blur));
+  }
+
+  .portrait > img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: bottom center;
+  }
+
+  /* -- Tag --------------------------------------------------------------- */
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--cmp-tag-gap);
+    padding: var(--cmp-tag-pad-y) var(--cmp-tag-pad-x);
+    border-radius: var(--cmp-tag-radius);
+    border-width: var(--cmp-tag-border-width);
+    border-style: var(--cmp-tag-border-style);
+    font-family: var(--cmp-tag-font-family);
+    font-size: var(--cmp-tag-font-size);
+    font-weight: var(--cmp-tag-font-weight);
+    line-height: var(--cmp-tag-leading);
+    letter-spacing: var(--cmp-tag-tracking);
+    white-space: nowrap;
+  }
+
+  .tag--outline {
+    background-color: var(--cmp-tag-outline-bg);
+    border-color: var(--cmp-tag-outline-border-color);
+    color: var(--cmp-tag-outline-fg);
+  }
+
+  .tag--solid {
+    background-color: var(--cmp-tag-solid-bg);
+    border-color: var(--cmp-tag-solid-border-color);
+    color: var(--cmp-tag-solid-fg);
+  }
+
+  /* A tag used as a button that is present but not currently available. Kept
+     readable rather than ghosted: it still has to say what it would do. */
+  .tag[disabled] {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+
+  /* -- Hero -------------------------------------------------------------- */
+  /**
+   * The homepage hero, where the Spline scene used to be.
+   *
+   * Three layers, and only the middle one needs JavaScript:
+   *
+   *   .hero__backdrop  a two-stop gradient, in the server HTML. This is the
+   *                    hero with JS off, under `prefers-reduced-motion`, and
+   *                    for the moment before the canvas chunk lands.
+   *   .hero__canvas    the animation, faded in once it has painted a frame.
+   *                    Transparent, so it composites onto the gradient.
+   *   .hero__content   the headline and the CTAs, never gated on either.
+   *
+   * The height used to be `calc(100vh - 76px)` with the nav's height written
+   * out as a number; it is now the nav's own token, so the density axis moves
+   * both together. `100svh` rather than `100vh` keeps the CTAs on screen while
+   * a mobile browser's toolbar is showing.
+   */
+  .hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 600px;
+    height: calc(100svh - var(--sem-block-nav-height));
+    overflow: hidden;
+    color: var(--cmp-hero-fg);
+    background-color: var(--cmp-hero-bg);
+  }
+
+  @media (min-width: 64rem) {
+    .hero {
+      min-height: 800px;
+    }
+  }
+
+  /**
+   * The same geometry the Spline hero had — a wide radial pool behind the
+   * headline — with both stops now coming off the token layer instead of two
+   * hard-coded `rgba()` values that only ever suited the one palette.
+   */
+  .hero__backdrop {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(
+      120% 100% at 50% 30%,
+      var(--cmp-hero-bg-accent) 0%,
+      var(--cmp-hero-bg) 70%
+    );
+  }
+
+  .hero__canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    /* Starts invisible and is revealed by the component once it has painted,
+       so a slow first frame cannot flash an empty rectangle. */
+    opacity: 0;
+    transition: opacity var(--cmp-hero-duration) var(--cmp-hero-easing);
+  }
+  .hero__canvas.is-painted {
+    opacity: 1;
+  }
+
+  .hero__content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--cmp-hero-gap);
+    width: 100%;
+    max-width: var(--cmp-hero-max-width);
+    padding-inline: var(--cmp-hero-pad-x);
+    /* The content is clickable; the canvas behind it is not in the way. */
+    pointer-events: none;
+  }
+  .hero__content :is(a, button) {
+    pointer-events: auto;
+  }
+
+  .hero__title {
+    font-family: var(--cmp-hero-font-family);
+    font-weight: var(--cmp-hero-font-weight);
+    letter-spacing: var(--cmp-hero-tracking);
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 1.05;
+    /**
+     * Two ranges rather than one `clamp()`, because the hero is two ranges:
+     * one while the headline wraps over several lines on a phone, then 6vw
+     * once it fits on two. A single curve through both ends up either tiny on
+     * mobile or enormous on a tablet. The `vw` coefficients stay literal
+     * because they are the *shape* of the curve; density scales them by
+     * `--cmp-hero-font-size-scale` and moves the two ends, so the headline
+     * still fills the viewport at every density instead of snapping to a step.
+     *
+     * The mobile coefficient was 13vw, set when the headline was 33
+     * characters and wrapped to three lines. It is 46 now — "Design systems
+     * for products that need to scale", which carries the queries the page is
+     * trying to win — and at 13vw that is five lines of black-weight
+     * uppercase, taller than a phone viewport before the subtitle and buttons
+     * are counted. 10vw is the coefficient that keeps it to four, and on a
+     * 375px screen it lands under the floor, so the clamp holds the headline
+     * at `--cmp-hero-font-size-min` on the narrowest phones rather than
+     * shrinking it further.
+     */
+    font-size: clamp(
+      var(--cmp-hero-font-size-min),
+      calc(10vw * var(--cmp-hero-font-size-scale)),
+      var(--cmp-hero-font-size-max)
+    );
+  }
+
+  @media (min-width: 48rem) {
+    .hero__title {
+      font-size: clamp(
+        var(--cmp-hero-font-size-min-wide),
+        calc(6vw * var(--cmp-hero-font-size-scale)),
+        var(--cmp-hero-font-size-max-wide)
+      );
+    }
+  }
+
+  /**
+   * The subtitle under the headline.
+   *
+   * Colour is inherited from `.hero`, which is `--cmp-hero-fg` — deliberately
+   * not a dimmed variant of it. `scripts/check-hero-contrast.mjs` scores
+   * exactly that one foreground against both gradient stops to compute how
+   * much canvas the hero may paint; text at 70% of it would sit outside what
+   * the gate measures, and the gate is the only thing keeping the hero from
+   * going quietly illegible in a theme nobody screenshotted.
+   */
+  .hero__subtitle {
+    max-width: 48ch;
+    text-align: center;
+    text-wrap: pretty;
+    font-size: var(--sem-text-subtitle1-size);
+    line-height: var(--sem-text-body1-leading);
+  }
+
+  .hero__actions {
+    display: flex;
+    flex-direction: column;
+    /**
+     * Stacked, the two buttons used to be their own widths — one as wide as
+     * "Get in touch!" and one as wide as "Discover projects" — which on a
+     * phone reads as two different kinds of control rather than two choices.
+     * Stretching makes them identical, and the column is given a width so
+     * they are identical at something comfortably wide instead of at
+     * whichever label happened to be longer.
+     */
+    align-items: stretch;
+    width: min(100%, 20rem);
+    gap: var(--sem-space-inline-sm);
+  }
+
+  @media (min-width: 40rem) {
+    .hero__actions {
+      flex-direction: row;
+      /* Side by side, each button is its own label again. */
+      align-items: center;
+      width: auto;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .hero__content,
+    .hero__actions {
+      align-items: flex-start;
+    }
+    .hero__title,
+    .hero__subtitle {
+      text-align: left;
+    }
+  }
+
+  /* -- Site navigation --------------------------------------------------- */
+  .site-nav {
+    position: relative;
+    z-index: 50;
+    width: 100%;
+    padding-inline: var(--cmp-nav-pad-x);
+    padding-block: var(--sem-space-stack-sm);
+    background-color: var(--cmp-nav-bg);
+    color: var(--cmp-nav-fg);
+    border-bottom-width: var(--cmp-nav-border-width);
+    border-bottom-style: var(--cmp-nav-border-style);
+    border-bottom-color: var(--cmp-nav-border-color);
+    backdrop-filter: blur(var(--cmp-nav-backdrop-blur));
+    font-family: var(--cmp-nav-font-family);
+  }
+
+  .nav-link {
+    color: var(--cmp-nav-fg);
+    font-size: var(--cmp-nav-font-size);
+    font-weight: var(--cmp-nav-font-weight);
+    letter-spacing: var(--cmp-nav-tracking);
+    transition: color var(--cmp-nav-duration) var(--cmp-nav-easing);
+  }
+  .nav-link:hover {
+    color: var(--cmp-nav-fg-hover);
+  }
+  .nav-link[aria-current="page"] {
+    color: var(--cmp-nav-fg-active);
+  }
+
+  /**
+   * The wordmark: two lines on a phone, one line with a rule between them
+   * once there is room.
+   *
+   * The descriptor used to be hidden outright below `sm`, which kept the bar
+   * to one row but threw away the half that says what the name does. Stacking
+   * keeps both and costs nothing, because the bar's height on a phone is set
+   * by the 44px touch targets beside it, not by this.
+   *
+   * The separator is drawn by `::before` rather than typed into the markup,
+   * so it exists only in the layout that has two things to separate.
+   */
+  .site-nav__wordmark {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    line-height: var(--prim-font-leading-tight);
+  }
+
+  .site-nav__name,
+  .site-nav__role {
+    white-space: nowrap;
+  }
+
+  @media (min-width: 40rem) {
+    .site-nav__wordmark {
+      flex-direction: row;
+      align-items: baseline;
+      gap: 0.5ch;
+    }
+    .site-nav__role::before {
+      content: "|";
+      margin-right: 0.5ch;
+    }
+  }
+
+  /**
+   * When the desktop row appears, which depends on density as well as width.
+   *
+   * The links and the call to action used to switch on at `md` regardless.
+   * But `spacious` sets larger type and more padding, so the same 768px that
+   * fits comfortably overlapped the wordmark onto the first link by 52px and
+   * wrapped the button onto two lines. The breakpoint is a guess about
+   * whether the content fits, and the content's width is on the density axis,
+   * so the guess has to be too.
+   *
+   * Written as display rules here rather than as stacked variants on three
+   * elements in the component, so the bar's two halves can never disagree
+   * about which layout is showing — a toggle without a sheet, or both at once.
+   */
+  /**
+   * Every rule here is anchored to `:root` on purpose. `.button` and
+   * Tailwind's `.flex` are single-class `display` rules too, so an unanchored
+   * `.site-nav__cta { display: none }` would tie with them and be settled by
+   * whichever file the bundler emitted last — which is not a thing to leave
+   * to chance when the failure mode is a button that will not hide.
+   */
+  :root .site-nav__links,
+  :root .site-nav__cta {
+    display: none;
+  }
+
+  :root .site-nav__toggle {
+    display: inline-flex;
+  }
+
+  @media (min-width: 48rem) {
+    :root:not([data-density="spacious"]) .site-nav__links {
+      display: flex;
+    }
+    :root:not([data-density="spacious"]) .site-nav__cta {
+      display: inline-flex;
+    }
+    :root:not([data-density="spacious"]) .site-nav__toggle,
+    :root:not([data-density="spacious"]) .site-nav__sheet {
+      display: none;
+    }
+  }
+
+  @media (min-width: 64rem) {
+    :root .site-nav__links {
+      display: flex;
+    }
+    :root .site-nav__cta {
+      display: inline-flex;
+    }
+    :root .site-nav__toggle,
+    :root .site-nav__sheet {
+      display: none;
+    }
+  }
+
+  /* The mobile sheet. Opaque where the bar is translucent, because it covers
+     the page rather than floating over it. */
+  .nav-overlay {
+    background-color: var(--cmp-nav-overlay-bg);
+  }
+
+  /* -- Theme selector ----------------------------------------------------- */
+
+  /**
+   * The scrim. Transparent on desktop, where the panel is a popover anchored
+   * under its trigger and the page behind it should stay readable; a dimmed
+   * backdrop below `md`, where the panel is a bottom sheet. It is a real
+   * element rather than an outside-click listener, so `useDialog`'s
+   * `onBackdropClick` is all the dismiss logic this needs.
+   */
+  .theme-scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background-color: color-mix(
+      in oklab,
+      var(--cmp-theme-panel-scrim) 55%,
+      transparent
+    );
+  }
+  @media (width >= 48rem) {
+    .theme-scrim {
+      align-items: flex-start;
+      justify-content: flex-end;
+      /* Hangs off the bar it was opened from — the nav sits at the document
+         top and is not sticky, so by the time the trigger is reachable the
+         page is at the top and a viewport-fixed offset is the bar's offset. */
+      padding: var(--cmp-theme-panel-offset-top) var(--sem-space-gutter);
+      background-color: transparent;
+    }
+  }
+
+  .theme-panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-theme-panel-gap);
+    width: 100%;
+    /* `dvh`, so a phone's collapsing address bar does not leave the sheet
+       taller than the screen it is pinned to. */
+    max-height: 85dvh;
+    overflow-y: auto;
+    padding: var(--cmp-theme-panel-pad);
+    background-color: var(--cmp-theme-panel-bg);
+    color: var(--cmp-theme-panel-fg);
+    border-width: var(--cmp-theme-panel-border-width);
+    border-style: var(--cmp-theme-panel-border-style);
+    border-color: var(--cmp-theme-panel-border-color);
+    border-start-start-radius: var(--cmp-theme-panel-radius);
+    border-start-end-radius: var(--cmp-theme-panel-radius);
+    box-shadow: var(--cmp-theme-panel-shadow);
+    backdrop-filter: blur(var(--cmp-theme-panel-backdrop-blur));
+    font-family: var(--cmp-theme-panel-font-family);
+  }
+  @media (width >= 48rem) {
+    .theme-panel {
+      width: min(24rem, 100%);
+      /* The popover hangs from the bar, so its room is what is left below it
+         — a flat `85dvh` would stop short of that and scroll for no reason. */
+      max-height: calc(
+        100dvh - var(--cmp-theme-panel-offset-top) - var(--sem-space-gutter)
+      );
+      border-radius: var(--cmp-theme-panel-radius);
+    }
+  }
+
+  /* Entrance only where motion is welcome; the panel is up either way. */
+  @media (prefers-reduced-motion: no-preference) {
+    .theme-panel {
+      animation: theme-panel-in var(--cmp-theme-panel-duration)
+        var(--cmp-theme-panel-easing) both;
+    }
+  }
+  @keyframes theme-panel-in {
+    from {
+      opacity: 0;
+      transform: translateY(var(--cmp-theme-panel-pad));
+    }
+  }
+
+  /**
+   * The modal: a titled dialog over a scrim, with a way out in its corner.
+   *
+   * Full screen below the breakpoint and a centred card above it. Not a
+   * bottom sheet like `.theme-panel`, and the difference is what each one is
+   * dismissed by: the panel hangs off the trigger that opened it and is
+   * dismissed by clicking back out of it, so covering half the screen is the
+   * point. A modal covers all of it, which means a tap on the page behind is
+   * not a way out anyone can see — hence the title bar, and the button in it.
+   */
+  .modal-scrim {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    display: flex;
+    align-items: stretch;
+    justify-content: stretch;
+    background-color: color-mix(
+      in oklab,
+      var(--cmp-modal-scrim) 55%,
+      transparent
+    );
+  }
+  @media (width >= 48rem) {
+    .modal-scrim {
+      align-items: center;
+      justify-content: center;
+      padding: var(--sem-space-gutter);
+    }
+  }
+
+  .modal {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /* The scrim is `inset: 0`, so a full-bleed card is exactly the viewport —
+       and a hair over it on a fractional device pixel, which is a horizontal
+       scrollbar on the page behind. */
+    max-width: 100%;
+    /* `dvh`, so a phone's collapsing address bar cannot leave the card taller
+       than the screen it is pinned to. */
+    max-height: 100dvh;
+    background-color: var(--cmp-modal-bg);
+    color: var(--cmp-modal-fg);
+    box-shadow: var(--cmp-modal-shadow);
+    backdrop-filter: blur(var(--cmp-modal-backdrop-blur));
+    font-family: var(--cmp-modal-font-family);
+  }
+  @media (width >= 48rem) {
+    .modal {
+      width: min(34rem, 100%);
+      max-height: calc(100dvh - 2 * var(--sem-space-gutter));
+      border-width: var(--cmp-modal-border-width);
+      border-style: var(--cmp-modal-border-style);
+      border-color: var(--cmp-modal-border-color);
+      border-radius: var(--cmp-modal-radius);
+    }
+  }
+
+  /* Entrance only where motion is welcome; the dialog is up either way. */
+  @media (prefers-reduced-motion: no-preference) {
+    .modal {
+      animation: modal-in var(--cmp-modal-duration) var(--cmp-modal-easing) both;
+    }
+  }
+  @keyframes modal-in {
+    from {
+      opacity: 0;
+      transform: translateY(var(--cmp-modal-pad));
+    }
+  }
+
+  .modal__header {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--cmp-modal-gap);
+    padding: var(--cmp-modal-pad);
+    border-bottom-width: var(--cmp-modal-divider-width);
+    border-bottom-style: var(--cmp-modal-border-style);
+    border-bottom-color: var(--cmp-modal-divider-color);
+  }
+
+  .modal__title {
+    color: var(--cmp-modal-title-color);
+    font-family: var(--cmp-modal-title-family);
+    font-size: var(--cmp-modal-title-size);
+    font-weight: var(--cmp-modal-title-weight);
+  }
+
+  .modal__close {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: var(--cmp-modal-close-size);
+    height: var(--cmp-modal-close-size);
+    border-radius: var(--cmp-modal-close-radius);
+    color: var(--cmp-modal-close-fg);
+    transition:
+      color var(--cmp-modal-duration) var(--cmp-modal-easing),
+      background-color var(--cmp-modal-duration) var(--cmp-modal-easing);
+  }
+  .modal__close:hover {
+    color: var(--cmp-modal-close-fg-hover);
+    background-color: var(--cmp-modal-close-bg-hover);
+  }
+
+  /* The only part that scrolls, so the title bar and the footer stay put
+     while a long body moves under them. */
+  .modal__body {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-modal-gap);
+    min-height: 0;
+    overflow-y: auto;
+    padding: var(--cmp-modal-pad);
+  }
+
+  .modal__footer {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--cmp-modal-gap);
+    padding: var(--cmp-modal-pad);
+    border-top-width: var(--cmp-modal-divider-width);
+    border-top-style: var(--cmp-modal-border-style);
+    border-top-color: var(--cmp-modal-divider-color);
+  }
+
+  .theme-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-theme-panel-row-gap);
+  }
+
+  .theme-group__label {
+    color: var(--cmp-theme-panel-label-color);
+    font-size: var(--cmp-theme-panel-label-size);
+    font-weight: var(--cmp-theme-panel-label-weight);
+    letter-spacing: var(--cmp-theme-panel-label-tracking);
+    text-transform: uppercase;
+  }
+
+  /**
+   * One option, shared by the theme tiles and the segmented axes. Selection is
+   * an accent tint plus a heavier border rather than a solid fill: a fill
+   * would have to pick a readable label colour per theme, and `brutalist`
+   * (hairline black on white) and `glass` (translucent) pull that in opposite
+   * directions.
+   */
+  /**
+   * The radio group, in three presentations.
+   *
+   * `chip` wraps inline, `tile` is a column of rows with space for a preview,
+   * `segment` is one connected row sized by `flex`. They share everything but
+   * how much room they have, which is why they share one set of tokens.
+   *
+   * Selection is the same three layers the tab strip has — a fill, a bottom
+   * indicator and a ring — off the same `sem.selection.*` group, so the
+   * control that picks the theme shows "chosen" the way the theme it picks
+   * says to.
+   */
+  .radio-group {
+    display: flex;
+    font-family: var(--cmp-radio-group-font-family);
+  }
+  .radio-group--chip {
+    flex-wrap: wrap;
+    gap: var(--cmp-radio-group-gap);
+  }
+  .radio-group--tile {
+    flex-direction: column;
+    gap: var(--cmp-radio-group-row-gap);
+  }
+  .radio-group--segment {
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    gap: var(--cmp-radio-group-row-gap);
+    max-width: 60%;
+  }
+
+  .radio-group__option {
+    position: relative;
+    /* The fill sits at `z-index: -1`; without a stacking context here it would
+       go behind the group instead of behind the label. */
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--cmp-radio-group-option-gap);
+    min-height: var(--cmp-radio-group-option-min-height);
+    background-color: var(--cmp-radio-group-option-bg);
+    color: var(--cmp-radio-group-option-fg);
+    border-width: var(--cmp-radio-group-option-border-width);
+    border-style: var(--cmp-radio-group-option-border-style);
+    border-color: var(--cmp-radio-group-option-border-color);
+    border-radius: var(--cmp-radio-group-option-radius);
+    font-size: var(--cmp-radio-group-option-font-size);
+    font-weight: var(--cmp-radio-group-option-font-weight);
+    cursor: pointer;
+    outline: var(--cmp-radio-group-option-ring-width)
+      var(--cmp-radio-group-option-border-style) transparent;
+    outline-offset: calc(-1 * var(--cmp-radio-group-option-ring-width));
+    box-shadow: var(--sem-shadow-flat);
+    transition:
+      background-color var(--cmp-radio-group-duration)
+        var(--cmp-radio-group-easing),
+      box-shadow var(--cmp-radio-group-duration) var(--cmp-radio-group-easing),
+      outline-color var(--cmp-radio-group-duration)
+        var(--cmp-radio-group-easing),
+      border-color var(--cmp-radio-group-duration) var(--cmp-radio-group-easing),
+      color var(--cmp-radio-group-duration) var(--cmp-radio-group-easing);
+  }
+  .radio-group__option::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background-color: var(--cmp-radio-group-option-bg-selected);
+    /* Not transitioned — see the note on `.tabs__tab::before`. */
+    opacity: 0;
+  }
+  /* The indicator is an `::after` bar rather than one thickened edge of the
+     border, which would reflow the label by its own width. */
+  .radio-group__option::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    height: var(--cmp-radio-group-option-indicator-width);
+    border-end-start-radius: inherit;
+    border-end-end-radius: inherit;
+    background-color: transparent;
+    transition: background-color var(--cmp-radio-group-duration)
+      var(--cmp-radio-group-easing);
+  }
+
+  .radio-group__option--chip,
+  .radio-group__option--segment {
+    padding-inline: var(--cmp-radio-group-option-pad);
+    justify-content: center;
+    text-align: center;
+  }
+  .radio-group__option--segment {
+    flex: 1 1 0;
+  }
+  .radio-group__option--tile {
+    /* Less block padding than a standalone control: a list row is bounded by
+       its neighbours, and six of them at `pad` push the panel past the
+       viewport at the default density. `min-height` is still the real floor. */
+    padding: var(--cmp-radio-group-row-gap) var(--cmp-radio-group-option-pad);
+    text-align: start;
+  }
+  .radio-group__label {
+    text-transform: capitalize;
+  }
+
+  .radio-group__option:hover {
+    background-color: var(--cmp-radio-group-option-bg-hover);
+    color: var(--cmp-radio-group-option-fg-hover);
+    border-color: var(--cmp-radio-group-option-border-color-hover);
+  }
+  .radio-group__option[aria-checked="true"] {
+    color: var(--cmp-radio-group-option-fg-selected);
+    border-color: var(--cmp-radio-group-option-border-color-selected);
+    outline-color: var(--cmp-radio-group-option-border-color-selected);
+    box-shadow: var(--cmp-radio-group-option-shadow-selected);
+  }
+  .radio-group__option[aria-checked="true"]::before {
+    opacity: var(--cmp-radio-group-option-fill-opacity);
+  }
+  .radio-group__option[aria-checked="true"]::after {
+    background-color: var(--cmp-radio-group-option-border-color-selected);
+  }
+
+  /**
+   * The theme list. One column, one theme per row: the swatch is the argument
+   * and the name only labels it, so a row needs nothing more. Three columns
+   * fit on paper and not in practice — at `spacious` the tiles squeeze the
+   * three chips against their own padding, which is the opposite of what a
+   * preview is for. The prose that used to sit beside each theme lives at
+   * `/playground`, next to the inspector that explains it properly.
+   *
+   * The tiles themselves are `.radio-group--tile` above; what is left here is
+   * the row the panel wraps each axis in.
+   */
+  /* One axis per row: its name on the left, its values on the right. */
+  .theme-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--cmp-radio-group-option-gap);
+  }
+
+  /**
+   * The swatch. Its wrapper carries `data-theme`, so every `--sem-*` read
+   * below resolves in *that* theme — colour, radius, shadow and display face
+   * all at once, with nothing duplicated from the theme's JSON.
+   *
+   * This is the one recipe on the site that reads the semantic layer directly
+   * instead of going through `--cmp-*`, and it has to. A component token is
+   * declared on `:root`, which means its reference was already substituted
+   * there: `--cmp-theme-panel-swatch-accent: var(--sem-accent-default)` is a
+   * violet *value* by the time it inherits down, and a nested `data-theme`
+   * has nothing left to re-resolve. Reading `--sem-accent-default` at the
+   * point of use is what defers the lookup to the swatch's own context.
+   * The chip is sized in `em` rather than from a token, so it stays in
+   * proportion to the label beside it at every density.
+   */
+  .theme-swatch {
+    display: flex;
+    flex: none;
+    align-items: center;
+    gap: var(--cmp-theme-panel-swatch-gap);
+  }
+  .theme-swatch__chip {
+    display: block;
+    width: 1.9em;
+    height: 1.9em;
+    border-radius: var(--sem-radius-control);
+    border-width: var(--sem-stroke-width-hairline);
+    border-style: var(--sem-stroke-style);
+    border-color: var(--sem-border-strong);
+  }
+  /* The swatch at chip scale: one accent, round, inside a name chip. Six of
+     those fit a row where six three-part swatches would be a column. */
+  .theme-swatch__chip--dot {
+    width: 0.9em;
+    height: 0.9em;
+    border-radius: var(--prim-radius-full);
+  }
+  .theme-swatch__chip--accent {
+    background-color: var(--sem-accent-default);
+    box-shadow: var(--sem-shadow-raised);
+  }
+  .theme-swatch__chip--surface {
+    background-color: var(--sem-surface-raised);
+  }
+  /* The specimen is the chip that shows the non-colour half of a theme. */
+  .theme-swatch__chip--specimen {
+    display: grid;
+    place-items: center;
+    background-color: var(--sem-surface-raised);
+    color: var(--sem-content-primary);
+    font-family: var(--sem-font-display);
+    font-size: var(--sem-text-body2-size);
+    font-weight: var(--sem-weight-display);
+    line-height: 1;
+  }
+
+  .theme-panel__footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--cmp-radio-group-option-gap);
+    padding-top: var(--cmp-theme-panel-row-gap);
+    border-top-width: var(--cmp-theme-panel-border-width);
+    border-top-style: var(--cmp-theme-panel-border-style);
+    border-top-color: var(--cmp-theme-panel-border-color);
+  }
+
+  /**
+   * The tab strip.
+   *
+   * Two things here are load-bearing and neither is obvious.
+   *
+   * `display` on the panel: a recipe sits in `@layer components`, so any
+   * Tailwind utility beats it — put `flex` on a panel and it beats
+   * `[hidden] { display: none }` too, and every panel renders at once. So the
+   * panel owns its own display here and carries no display utility in the
+   * markup; its internal layout stays on its children, where it already was.
+   *
+   * The list scrolls rather than wraps. Three labels at `spacious` are wider
+   * than a phone, and a strip that wraps to two rows shifts the panel under it
+   * every time the selection moves between rows.
+   */
+  .tabs {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-tabs-gap);
+    font-family: var(--cmp-tabs-font-family);
+  }
+
+  /* The rule lives here, not on the scroll container, so it keeps the content
+     column's width — the list is deliberately wider than it. */
+  .tabs__bar {
+    display: flex;
+    flex-direction: column;
+    gap: var(--cmp-tabs-bar-gap);
+    border-bottom-width: var(--cmp-tabs-border-width);
+    border-bottom-style: var(--cmp-tabs-border-style);
+    border-bottom-color: var(--cmp-tabs-border-color);
+  }
+
+  /**
+   * The bar, pinned while a panel scrolls under it.
+   *
+   * `top: 0` with no offset because `.site-nav` is `position: relative` — it
+   * scrolls away, so there is no chrome above this to clear. `z-index` stays
+   * under the nav's 50, so the nav passes over the bar on its way out rather
+   * than under it.
+   */
+  .tabs__bar--sticky {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    /* The `::before` is the background, so it needs a stacking context of its
+       own or it paints behind the page instead of behind the bar. */
+    isolation: isolate;
+    padding-block: var(--cmp-tabs-bar-pad-block);
+  }
+  /**
+   * The background, bled past the content column on both sides.
+   *
+   * Not `background-color` on the bar: the bar's box *is* the content column,
+   * but `.tabs__list` inside it takes `--cmp-tabs-pad` back off as negative
+   * inline margin to give a selected tab's shadow room. A background on the
+   * box alone leaves that overhang transparent, and panel content scrolls
+   * through the two strips either side of the strip.
+   */
+  .tabs__bar--sticky::before {
+    content: "";
+    position: absolute;
+    inset: 0 calc(-1 * var(--cmp-tabs-pad));
+    z-index: -1;
+    background-color: var(--cmp-tabs-bar-bg);
+  }
+  /**
+   * A pinned panel's floor: whatever the viewport has left under the bar.
+   *
+   * Not a design decision, so not a token — `--tabs-bar-height` is the bar's
+   * measured height, written by `Tabs` from the same ResizeObserver that sets
+   * `scroll-padding-top`, because it changes with density, with the theme's
+   * control sizing and with the width the toolbar wraps at. The fallback is
+   * `0px`, so a panel is simply full-height until the measurement lands.
+   */
+  .tabs__bar--sticky ~ .tabs__panel {
+    min-height: calc(100dvh - var(--tabs-bar-height, 0px));
+  }
+
+  .tabs__list {
+    display: flex;
+    gap: var(--cmp-tabs-gap);
+    /* `overflow-x` makes this a scroll container, and a scroll container
+       clips. A selected tab's shadow lives outside its own box — brutalist's
+       is offset down and to the right, glass's spreads on every side — so the
+       strip pads itself by the shadow's room and takes the padding straight
+       back off as margin. Without it the first tab's shadow is sliced down
+       its left edge and the last one's down its right, which is exactly how
+       it looked before this existed. The bottom padding was already here for
+       the rule and does the same job. */
+    padding: var(--cmp-tabs-pad);
+    margin-top: calc(-1 * var(--cmp-tabs-pad));
+    margin-inline: calc(-1 * var(--cmp-tabs-pad));
+    overflow-x: auto;
+    /* The strip is three items the user can see the ends of; a scrollbar under
+       it would be a second horizontal rule next to the real one. */
+    scrollbar-width: none;
+  }
+  .tabs__list::-webkit-scrollbar {
+    display: none;
+  }
+
+  /**
+   * A tab is three layers, and each theme uses the ones it believes in.
+   *
+   *   fill       a `::before` tint, `opacity: 0` until selected and then only
+   *              as far as `--cmp-tabs-tab-fill-opacity` — which is `0` in the
+   *              themes whose idiom is a rule rather than a chip
+   *   indicator  the bottom border, `0` wide in the rounded themes, so
+   *              `solar` and `glass` have no underline at all rather than a
+   *              straight rule under a pill
+   *   ring       an outline, `0` wide everywhere but `terminal`, where it
+   *              draws with `--cmp-tabs-border-style` and comes out dashed
+   *
+   * …plus the theme's own shadow language on selection: nothing in violet and
+   * slate, a hard offset in brutalist, a phosphor glow in terminal.
+   *
+   * No rule below names a theme, and none can: every one of those decisions is
+   * a `sem.selection.*` token the expression layer answers once per theme.
+   */
+  .tabs__tab {
+    position: relative;
+    /* The fill sits at `z-index: -1`, which without a stacking context here
+       would put it behind the strip itself. */
+    isolation: isolate;
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--cmp-tabs-tab-min-height);
+    padding-inline: var(--cmp-tabs-tab-pad-x);
+    padding-block: var(--cmp-tabs-tab-pad-y);
+    background-color: var(--cmp-tabs-tab-bg);
+    color: var(--cmp-tabs-tab-fg);
+    border-radius: var(--cmp-tabs-tab-radius);
+    font-size: var(--cmp-tabs-tab-font-size);
+    font-weight: var(--cmp-tabs-tab-font-weight);
+    letter-spacing: var(--cmp-tabs-tab-tracking);
+    white-space: nowrap;
+    cursor: pointer;
+    /* Declared at full width and transparent, not grown on selection: a
+       border that appears would move the label by its own width, and
+       brutalist's is 4px. */
+    border-bottom-width: var(--cmp-tabs-tab-indicator-width);
+    border-bottom-style: var(--cmp-tabs-border-style);
+    border-bottom-color: transparent;
+    /* `outline` rather than a second border, so the ring costs no layout; the
+       negative offset pulls it inside the tab instead of around it. */
+    outline: var(--cmp-tabs-tab-ring-width) var(--cmp-tabs-border-style)
+      transparent;
+    outline-offset: calc(-1 * var(--cmp-tabs-tab-ring-width));
+    box-shadow: var(--sem-shadow-flat);
+    transition:
+      background-color var(--cmp-tabs-duration) var(--cmp-tabs-easing),
+      border-color var(--cmp-tabs-duration) var(--cmp-tabs-easing),
+      outline-color var(--cmp-tabs-duration) var(--cmp-tabs-easing),
+      box-shadow var(--cmp-tabs-duration) var(--cmp-tabs-easing),
+      color var(--cmp-tabs-duration) var(--cmp-tabs-easing);
+  }
+  .tabs__tab::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background-color: var(--cmp-tabs-tab-bg-selected);
+    /* The tint is the theme's `accent.subtle`, which is right in light and
+       dark; whether this theme uses a tint at all is the opacity, which the
+       expression layer owns. A colour could not say that — expression is
+       partitioned on theme alone and would have to be wrong in one
+       appearance. */
+    /* No transition on this one, deliberately. `opacity` reading an
+       unregistered custom property does not re-resolve when the property
+       changes under it: flip the theme with a tab already selected and the
+       fill stays at the old theme's value until something else invalidates
+       it. The selection itself still animates — colour, border and shadow all
+       transition above. */
+    opacity: 0;
+  }
+  .tabs__tab:hover {
+    background-color: var(--cmp-tabs-tab-bg-hover);
+    color: var(--cmp-tabs-tab-fg-hover);
+  }
+  .tabs__tab[aria-selected="true"] {
+    color: var(--cmp-tabs-tab-fg-selected);
+    border-bottom-color: var(--cmp-tabs-tab-border-color-selected);
+    outline-color: var(--cmp-tabs-tab-border-color-selected);
+    box-shadow: var(--cmp-tabs-tab-shadow-selected);
+    font-weight: var(--cmp-tabs-tab-font-weight-selected);
+  }
+  .tabs__tab[aria-selected="true"]::before {
+    opacity: var(--cmp-tabs-tab-fill-opacity);
+  }
+
+  .tabs__panel {
+    display: flex;
+    flex-direction: column;
+  }
+  /* Last, so it wins inside the layer — see the note above about why `hidden`
+     cannot be left to a utility. */
+  .tabs__panel[hidden] {
+    display: none;
+  }
+}
+
+/**
+ * The case-study article.
+ *
+ * `@tailwindcss/typography` registers `.prose` in the *utilities* layer, so a
+ * rule in `@layer components` above loses to it however specific it is — the
+ * layer wins before specificity is ever considered. These rules therefore sit
+ * in `utilities` too, where `.prose h2` (0,1,1) beats the plugin's
+ * `.prose :where(h2)` (0,1,0) no matter which file the bundler emits first.
+ * `.prose.prose` is the same trick for the container itself, whose plugin rule
+ * is an exact specificity tie.
+ */
+@layer utilities {
+  /**
+   * `@tailwindcss/typography` is loaded unconfigured (globals.css), so a case
+   * study inherits the plugin's own sizes: a 1rem `.prose` root with `em`
+   * headings off it. Those hang outside every axis, which left `/airtime` as
+   * the one page whose words did not move with `data-density`. These rules
+   * hand each element back to the ramp via `cmp.prose.*`.
+   *
+   * Plain descendant selectors are enough to win: the plugin writes
+   * `.prose :where(h2):not(…)`, and `:where()` contributes no specificity, so
+   * its rules score 0,1,0 against our 0,1,1.
+   */
+  .prose.prose {
+    font-size: var(--cmp-prose-body-size);
+    line-height: var(--cmp-prose-body-leading);
+  }
+
+  .prose p,
+  .prose li {
+    font-size: var(--cmp-prose-body-size);
+  }
+
+  /* Every heading in a case study, on the display family — see
+     `cmp.prose.heading-family` for why this does not follow the sizes. */
+  .prose h1,
+  .prose h2,
+  .prose h3,
+  .prose h4 {
+    font-family: var(--cmp-prose-heading-family);
+  }
+
+  .prose h1 {
+    font-size: var(--cmp-prose-h1-size);
+  }
+
+  .prose h2 {
+    font-size: var(--cmp-prose-h2-size);
+  }
+
+  .prose h3 {
+    font-size: var(--cmp-prose-h3-size);
+  }
+
+  .prose h4 {
+    font-size: var(--cmp-prose-h4-size);
+  }
+
+  /* `em` is the case studies' figcaption — see the `prose-em:*` run on [slug]. */
+  .prose em,
+  .prose figcaption {
+    font-size: var(--cmp-prose-caption-size);
+  }
+
+  .prose code,
+  .prose pre,
+  .prose kbd,
+  .prose table {
+    font-size: var(--cmp-prose-code-size);
+  }
+
+  .prose blockquote,
+  .prose [class~="lead"] {
+    font-size: var(--cmp-prose-lead-size);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Theme matrix — the `/lab` grid of every theme against every treatment.
+
+   `data-cmp-scope` on each cell is what makes the grid possible at all: the
+   component layer is emitted for `:root` *and* that attribute, so a cell
+   re-resolves `--cmp-hero-*` against its own `data-theme` instead of
+   inheriting the page's already-substituted values.
+
+   The opaque floor is not cosmetic. `glass` builds its surfaces out of
+   translucent black and white, and `readPalette` flattens what it reads
+   against whatever is behind it — without a solid cell background the glass
+   row would measure the lab page's own appearance, decide `isDark` from it,
+   and pick the wrong blend mode. The one row that most needs the grid to be
+   honest is the one that would quietly break it.
+   --------------------------------------------------------------------------- */
+.hero-matrix {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sem-space-stack-sm);
+}
+
+.hero-matrix__head,
+.hero-matrix__row {
+  display: grid;
+  grid-template-columns: minmax(9rem, 1fr) repeat(7, minmax(0, 1fr));
+  gap: var(--sem-space-inline-sm);
+  align-items: center;
+}
+
+.hero-matrix__label {
+  font: var(--sem-type-caption);
+  color: var(--sem-content-muted);
+  text-align: center;
+}
+
+.hero-matrix__theme {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sem-space-stack-xs);
+  align-items: flex-start;
+}
+
+.hero-matrix__cell {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--sem-radius-sm);
+  background-color: var(--sem-surface-base);
+  /* The same gradient the hero's server markup paints, so a cell shows what
+     the treatment sits on rather than the treatment alone. */
+  background-image: linear-gradient(
+    to bottom,
+    var(--cmp-hero-bg),
+    var(--sem-surface-base)
+  );
+  outline: var(--sem-border-width-thin) solid transparent;
+  outline-offset: 2px;
+}
+
+.hero-matrix__cell.is-paired {
+  outline-color: var(--sem-accent-default);
+}
+
+/* No rules for the canvas itself: `HeroCanvas` always carries `hero__canvas`,
+   which already fills its positioned parent and already owns the fade. */
+
+@media (max-width: 60rem) {
+  .hero-matrix__head {
+    display: none;
+  }
+
+  .hero-matrix__row {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .hero-matrix__theme {
+    grid-column: 1 / -1;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Token graph (playground)
+
+   Node fills are always `--sem-surface-raised` with the layer carried by the
+   stroke, rather than a filled-by-layer scheme. That is a contrast decision:
+   surface-raised against content-primary is a pair the build's contrast gate
+   already checks in all 24 colour worlds, whereas text on an accent fill is
+   not, and this figure has to stay legible under every theme including the
+   high-contrast deltas.
+   -------------------------------------------------------------------------- */
+
+.token-graph__svg {
+  display: block;
+  /* The figure is fixed-geometry and wider than a phone; the wrapper scrolls
+     rather than squashing it, so strand thickness stays comparable. */
+  min-width: 42rem;
+  /* Fills the column it is given, up to a point: past ~60rem the whole figure
+     just scales up and the labels get silly, so it stops growing and the
+     section gutters take the rest. */
+  width: 100%;
+  max-width: 60rem;
+  height: auto;
+  overflow: visible;
+}
+
+.token-graph__column-label {
+  fill: var(--sem-content-muted);
+  font-family: var(--sem-font-body);
+  font-size: var(--sem-text-overline-size);
+  letter-spacing: var(--sem-text-overline-tracking);
+  text-transform: uppercase;
+}
+
+.token-graph__link {
+  fill: none;
+  stroke: var(--sem-border-strong);
+  stroke-linecap: round;
+  opacity: 0.4;
+  transition:
+    opacity var(--sem-motion-duration-fast) var(--sem-motion-ease-standard),
+    stroke var(--sem-motion-duration-fast) var(--sem-motion-ease-standard);
+}
+
+.token-graph__link[data-dim="true"] {
+  opacity: 0.08;
+}
+
+.token-graph__node {
+  cursor: pointer;
+  /* `transform` carries the row to its new place when something above it
+     opens; `opacity` is the hover dimming, which is quicker on purpose. */
+  transition:
+    transform var(--sem-motion-duration-medium) var(--sem-motion-ease-standard),
+    opacity var(--sem-motion-duration-fast) var(--sem-motion-ease-standard);
+}
+
+/* A row that did not exist a moment ago — the children of a group you just
+   opened. It runs once, when the element is created, and deliberately carries
+   no `fill-mode`: holding the end state would freeze `opacity` and the hover
+   dimming would stop working on everything that has ever animated. */
+.token-graph__node[data-leaf="true"],
+.token-graph__node[data-kind="group"] {
+  animation: token-graph-enter var(--sem-motion-duration-medium)
+    var(--sem-motion-ease-entrance);
+}
+
+@keyframes token-graph-enter {
+  from {
+    opacity: 0;
+    translate: -6px 0;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+/* Same for a strand with no previous position to slide from: the per-token
+   references that only exist once a group is open. */
+.token-graph__link {
+  animation: token-graph-fade var(--sem-motion-duration-medium)
+    var(--sem-motion-ease-entrance);
+}
+
+@keyframes token-graph-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.token-graph__node[data-dim="true"] {
+  opacity: 0.25;
+}
+
+.token-graph__rect {
+  fill: var(--sem-surface-raised);
+  stroke: var(--sem-border-default);
+  stroke-width: 1;
+}
+
+.token-graph__node[data-layer="component"] .token-graph__rect {
+  stroke: var(--sem-accent-strong);
+}
+
+.token-graph__node[data-layer="semantic"] .token-graph__rect {
+  stroke: var(--sem-accent-default);
+}
+
+.token-graph__node[data-layer="primitive"] .token-graph__rect {
+  stroke: var(--sem-accent-subtle);
+}
+
+/* An open group keeps its row as the thing you click to close, so it reads as
+   a header rather than as one more node: inverted fill, children inset under
+   it. */
+.token-graph__node[data-open="true"] .token-graph__rect {
+  fill: var(--sem-surface-inverse);
+  stroke: var(--sem-accent-vivid);
+}
+
+.token-graph__node[data-open="true"] .token-graph__label,
+.token-graph__node[data-open="true"] .token-graph__caret {
+  fill: var(--sem-content-inverse);
+}
+
+.token-graph__node[data-leaf="true"] .token-graph__rect {
+  fill: var(--sem-surface-sunken);
+}
+
+/* A family row is the component itself, so it carries a little more weight
+   than the variant rows nested inside it. */
+.token-graph__node[data-kind="family"] .token-graph__rect {
+  stroke-width: 1.5;
+}
+
+.token-graph__node[data-kind="family"] .token-graph__label {
+  font-weight: var(--sem-text-button-weight);
+}
+
+.token-graph__caret {
+  fill: var(--sem-content-muted);
+  font-size: var(--sem-text-overline-size);
+  dominant-baseline: middle;
+  text-anchor: start;
+  pointer-events: none;
+}
+
+.token-graph__node:hover .token-graph__rect,
+.token-graph__node:focus-visible .token-graph__rect {
+  stroke: var(--sem-accent-vivid);
+  stroke-width: 2;
+}
+
+/* The `<g>` is what takes focus, so the ring has to be drawn on the rect. */
+.token-graph__node:focus {
+  outline: none;
+}
+
+.token-graph__node:focus-visible .token-graph__rect {
+  outline: var(--sem-stroke-width-emphasis) solid var(--sem-focus-ring);
+  outline-offset: 2px;
+}
+
+.token-graph__label {
+  fill: var(--sem-content-primary);
+  font-family: var(--sem-font-mono);
+  font-size: var(--sem-text-caption-size);
+  dominant-baseline: middle;
+  text-anchor: middle;
+  pointer-events: none;
+}
+
+.token-graph__node[data-leaf="true"] .token-graph__label {
+  fill: var(--sem-content-secondary);
+  font-size: var(--sem-text-overline-size);
+  text-anchor: start;
+}
+
+.token-graph__key {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 2px;
+  background: var(--sem-surface-raised);
+  border: 2px solid var(--sem-border-default);
+}
+
+.token-graph__key[data-layer="component"] {
+  border-color: var(--sem-accent-strong);
+}
+
+.token-graph__key[data-layer="semantic"] {
+  border-color: var(--sem-accent-default);
+}
+
+.token-graph__key[data-layer="primitive"] {
+  border-color: var(--sem-accent-subtle);
+}
+
+.token-graph[data-reduced-motion="true"] .token-graph__link,
+.token-graph[data-reduced-motion="true"] .token-graph__node {
+  transition: none;
+  animation: none;
+}
+
+/* Dimming is a contrast decision, so it answers to the contrast axis: at
+   `high` the unrelated nodes stay comfortably readable and only recede. */
+[data-contrast="high"] .token-graph__node[data-dim="true"] {
+  opacity: 0.55;
+}
+
+[data-contrast="high"] .token-graph__link[data-dim="true"] {
+  opacity: 0.2;
+}
+
+/* A token arriving from the graph above. The row is already the only thing in
+   a filtered list, but "the list changed under you" is not the same as "this
+   is the row you clicked", so it says so for a moment. */
+.token-row[data-arrived="true"] {
+  animation: token-row-arrive 1.4s var(--sem-motion-ease-exit) both;
+}
+
+@keyframes token-row-arrive {
+  from {
+    background: var(--sem-accent-subtle);
+    box-shadow: inset 2px 0 0 0 var(--sem-accent-vivid);
+  }
+  to {
+    background: transparent;
+    box-shadow: inset 2px 0 0 0 transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .token-row[data-arrived="true"] {
+    animation: none;
+    box-shadow: inset 2px 0 0 0 var(--sem-accent-vivid);
+  }
+}

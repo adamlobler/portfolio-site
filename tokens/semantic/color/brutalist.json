@@ -1,0 +1,368 @@
+{
+  "semColor": {
+    "brutalist": {
+      "$description": "Semantic colour for the `brutalist` theme. Values are *only* references into the primitive layer — the build fails if one holds a literal. `normal` blocks are complete; `high` blocks are deltas that win on selector specificity, so high contrast only states what it actually changes. Zero radius, hard offset shadows, mono type, black hairlines. Electric yellow-green does the shouting.",
+      "light": {
+        "normal": {
+          "surface": {
+            "$type": "color",
+            "base": {
+              "$value": "{prim.color.white}"
+            },
+            "raised": {
+              "$value": "{prim.color.white}"
+            },
+            "sunken": {
+              "$value": "{prim.color.ink.50}"
+            },
+            "brand": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "overlay": {
+              "$value": "{prim.color.white}"
+            },
+            "inverse": {
+              "$value": "{prim.color.black}"
+            },
+            "scrim": {
+              "$value": "{prim.color.black}",
+              "$type": "color"
+            },
+            "showcase": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.electric.400}"
+            }
+          },
+          "content": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.black}"
+            },
+            "secondary": {
+              "$value": "{prim.color.black}"
+            },
+            "muted": {
+              "$value": "{prim.color.ink.900}"
+            },
+            "on-brand": {
+              "$value": "{prim.color.black}"
+            },
+            "inverse": {
+              "$value": "{prim.color.white}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.black}"
+            },
+            "default": {
+              "$value": "{prim.color.black}"
+            },
+            "strong": {
+              "$value": "{prim.color.black}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.electric.800}"
+            },
+            "strong": {
+              "$value": "{prim.color.electric.900}"
+            },
+            "subtle": {
+              "$value": "{prim.color.electric.100}"
+            },
+            "vivid": {
+              "$value": "{prim.color.electric.500}",
+              "$type": "color",
+              "$description": "A mark on the hero canvas, at display strength in both appearances. Not an accent: `accent.subtle` is a near-white tint in light and a near-black one in dark, which is right for a surface behind text and wrong for a glow painted on top of one — it made the light-mode hero white marks on a white page. This is the one role whose job is to be seen rather than to be sat on, so it holds its chroma either way."
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.electric.500}"
+            },
+            "primary-content": {
+              "$value": "{prim.color.black}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.electric.400}",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "{prim.color.white}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.ink.100}"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.ink.200}"
+            },
+            "secondary-content": {
+              "$value": "{prim.color.black}"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.electric.600}"
+            }
+          }
+        },
+        "high": {
+          "content": {
+            "$type": "color",
+            "secondary": {
+              "$value": "{prim.color.black}"
+            },
+            "muted": {
+              "$value": "{prim.color.black}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.black}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.electric.900}"
+            },
+            "strong": {
+              "$value": "{prim.color.black}"
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.electric.200}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.black}",
+              "$type": "color",
+              "$description": "The edge a filled primary gains at high contrast. `normal` paints it the fill's own colour, so it is invisible there; here it is the theme's strong border, which is what frees `action.primary` to move toward its label instead of away from the page."
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.electric.800}"
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "brand": {
+              "$value": "{prim.color.electric.200}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.electric.200}"
+            }
+          },
+          "$description": "High contrast here is deliberately identical to `dark/high` for the primary action: 300 / 200 / 400 in both. The label is black in all four of this theme's worlds, so the fill has to be light enough to carry it — and once that is true in light, the appearance stops mattering. It used to darken instead (400 → 500), which separated the button from the white page and took the label from Lc 61 down to 48: the axis making its own control harder to read. The black 2px edge does the separating now."
+        }
+      },
+      "dark": {
+        "normal": {
+          "surface": {
+            "$type": "color",
+            "base": {
+              "$value": "{prim.color.black}"
+            },
+            "raised": {
+              "$value": "{prim.color.ink.950}"
+            },
+            "sunken": {
+              "$value": "{prim.color.black}"
+            },
+            "brand": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "overlay": {
+              "$value": "{prim.color.black}",
+              "$description": "Flat with `surface.base`, not lifted above it. Every other theme tints an overlay a step lighter so it reads as floating; brutalist has no elevation to express — it already flattens `raised` onto `base` in light — and a navbar a shade off black over a black page read as a grey band rather than as a bar. What separates it from the page is `border.subtle`, which in this theme is a full-strength rule."
+            },
+            "inverse": {
+              "$value": "{prim.color.white}"
+            },
+            "scrim": {
+              "$value": "{prim.color.black}",
+              "$type": "color"
+            },
+            "showcase": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.electric.400}"
+            }
+          },
+          "content": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.white}"
+            },
+            "secondary": {
+              "$value": "{prim.color.white}"
+            },
+            "muted": {
+              "$value": "{prim.color.ink.100}"
+            },
+            "on-brand": {
+              "$value": "{prim.color.black}"
+            },
+            "inverse": {
+              "$value": "{prim.color.black}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.white}"
+            },
+            "default": {
+              "$value": "{prim.color.white}"
+            },
+            "strong": {
+              "$value": "{prim.color.white}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "strong": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "subtle": {
+              "$value": "{prim.color.electric.900}"
+            },
+            "vivid": {
+              "$value": "{prim.color.electric.300}",
+              "$type": "color",
+              "$description": "See `brutalist.light.normal.accent.vivid`."
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.electric.500}"
+            },
+            "primary-content": {
+              "$value": "{prim.color.black}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.electric.400}",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "{prim.color.black}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.ink.900}"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.ink.800}"
+            },
+            "secondary-content": {
+              "$value": "{prim.color.white}"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.electric.400}"
+            }
+          }
+        },
+        "high": {
+          "content": {
+            "$type": "color",
+            "secondary": {
+              "$value": "{prim.color.white}"
+            },
+            "muted": {
+              "$value": "{prim.color.white}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.white}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "strong": {
+              "$value": "{prim.color.electric.200}"
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.electric.200}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.white}",
+              "$type": "color"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.electric.200}"
+            }
+          },
+          "surface": {
+            "$type": "color",
+            "brand": {
+              "$value": "{prim.color.electric.200}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.electric.200}"
+            }
+          }
+        }
+      }
+    }
+  }
+}
