@@ -52,6 +52,9 @@ jobs:
       - name: Cross-platform agreement
         run: yarn check:platforms
 
+      - name: Type ramp roles
+        run: yarn check:ramp-roles
+
       - name: Prettier
         run: yarn format:check
 

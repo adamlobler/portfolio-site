@@ -81,6 +81,101 @@
           "$value": "{prim.font.tracking.widest}"
         }
       },
+      "text": {
+        "$type": "typography",
+        "$description": "The theme's half of the type ramp. A step is five facets, and they do not all vary on the same thing: how big it sets is part of how dense a page is and lives on `semDim`, while how heavy, how tracked and in what are part of what this theme looks like and live here. Every value points straight at a primitive \u2014 the ramp used to reach these three through the semantic `weight`, `tracking` and `font` names, which reads as live indirection on the web and is a snapshot on every other target, the inside of a nested `[data-theme]` scope included. The role each step takes (`h2` sets in display weight, `body2` in strong) is the same in all six themes and is checked by `scripts/check-ramp-roles.mjs`; what differs is what this theme calls display weight.",
+        "overline": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.medium}",
+            "letterSpacing": "{prim.font.tracking.widest}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "caption": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.medium}",
+            "letterSpacing": "{prim.font.tracking.wide}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "button": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.medium}",
+            "letterSpacing": "{prim.font.tracking.wide}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "body2": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.medium}",
+            "letterSpacing": "{prim.font.tracking.wide}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "body1": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.regular}",
+            "letterSpacing": "{prim.font.tracking.wide}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "subtitle2": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.regular}",
+            "letterSpacing": "{prim.font.tracking.wide}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "subtitle1": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.regular}",
+            "letterSpacing": "{prim.font.tracking.wide}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "h6": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.medium}",
+            "letterSpacing": "{prim.font.tracking.tight}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "h5": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.semibold}",
+            "letterSpacing": "{prim.font.tracking.tight}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "h4": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.semibold}",
+            "letterSpacing": "{prim.font.tracking.tight}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "h3": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.semibold}",
+            "letterSpacing": "{prim.font.tracking.tight}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "h2": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.semibold}",
+            "letterSpacing": "{prim.font.tracking.tight}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        },
+        "h1": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.semibold}",
+            "letterSpacing": "{prim.font.tracking.tight}",
+            "fontFamily":    "{prim.font.family.sans}"
+          }
+        }
+      },
       "material": {
         "$type": "dimension",
         "blur": {

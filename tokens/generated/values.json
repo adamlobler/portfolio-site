@@ -4276,7 +4276,7 @@
       },
       "sem-text-body1-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.body}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4306,7 +4306,7 @@
       },
       "sem-text-body1-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.body}",
+        "reference": "{prim.font.tracking.wide}",
         "value": {
           "value": 0.02,
           "unit": "em"
@@ -4314,12 +4314,12 @@
       },
       "sem-text-body1-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.body}",
+        "reference": "{prim.font.weight.regular}",
         "value": 400
       },
       "sem-text-body2-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.body}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4349,7 +4349,7 @@
       },
       "sem-text-body2-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.body}",
+        "reference": "{prim.font.tracking.wide}",
         "value": {
           "value": 0.02,
           "unit": "em"
@@ -4357,12 +4357,12 @@
       },
       "sem-text-body2-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.strong}",
+        "reference": "{prim.font.weight.medium}",
         "value": 500
       },
       "sem-text-button-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.body}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4392,7 +4392,7 @@
       },
       "sem-text-button-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.body}",
+        "reference": "{prim.font.tracking.wide}",
         "value": {
           "value": 0.02,
           "unit": "em"
@@ -4400,12 +4400,12 @@
       },
       "sem-text-button-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.emphasis}",
+        "reference": "{prim.font.weight.medium}",
         "value": 500
       },
       "sem-text-caption-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.body}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4435,7 +4435,7 @@
       },
       "sem-text-caption-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.body}",
+        "reference": "{prim.font.tracking.wide}",
         "value": {
           "value": 0.02,
           "unit": "em"
@@ -4443,12 +4443,12 @@
       },
       "sem-text-caption-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.emphasis}",
+        "reference": "{prim.font.weight.medium}",
         "value": 500
       },
       "sem-text-h1-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.display}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4478,7 +4478,7 @@
       },
       "sem-text-h1-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.display}",
+        "reference": "{prim.font.tracking.tight}",
         "value": {
           "value": -0.01,
           "unit": "em"
@@ -4486,12 +4486,12 @@
       },
       "sem-text-h1-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.display}",
+        "reference": "{prim.font.weight.semibold}",
         "value": 600
       },
       "sem-text-h2-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.display}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4521,7 +4521,7 @@
       },
       "sem-text-h2-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.display}",
+        "reference": "{prim.font.tracking.tight}",
         "value": {
           "value": -0.01,
           "unit": "em"
@@ -4529,12 +4529,12 @@
       },
       "sem-text-h2-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.display}",
+        "reference": "{prim.font.weight.semibold}",
         "value": 600
       },
       "sem-text-h3-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.display}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4564,7 +4564,7 @@
       },
       "sem-text-h3-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.display}",
+        "reference": "{prim.font.tracking.tight}",
         "value": {
           "value": -0.01,
           "unit": "em"
@@ -4572,12 +4572,12 @@
       },
       "sem-text-h3-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.display}",
+        "reference": "{prim.font.weight.semibold}",
         "value": 600
       },
       "sem-text-h4-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.display}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4607,7 +4607,7 @@
       },
       "sem-text-h4-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.display}",
+        "reference": "{prim.font.tracking.tight}",
         "value": {
           "value": -0.01,
           "unit": "em"
@@ -4615,12 +4615,12 @@
       },
       "sem-text-h4-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.display}",
+        "reference": "{prim.font.weight.semibold}",
         "value": 600
       },
       "sem-text-h5-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.display}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4650,7 +4650,7 @@
       },
       "sem-text-h5-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.display}",
+        "reference": "{prim.font.tracking.tight}",
         "value": {
           "value": -0.01,
           "unit": "em"
@@ -4658,12 +4658,12 @@
       },
       "sem-text-h5-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.display}",
+        "reference": "{prim.font.weight.semibold}",
         "value": 600
       },
       "sem-text-h6-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.display}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4693,7 +4693,7 @@
       },
       "sem-text-h6-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.display}",
+        "reference": "{prim.font.tracking.tight}",
         "value": {
           "value": -0.01,
           "unit": "em"
@@ -4701,12 +4701,12 @@
       },
       "sem-text-h6-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.strong}",
+        "reference": "{prim.font.weight.medium}",
         "value": 500
       },
       "sem-text-overline-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.body}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4736,7 +4736,7 @@
       },
       "sem-text-overline-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.caps}",
+        "reference": "{prim.font.tracking.widest}",
         "value": {
           "value": 0.12,
           "unit": "em"
@@ -4744,12 +4744,12 @@
       },
       "sem-text-overline-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.strong}",
+        "reference": "{prim.font.weight.medium}",
         "value": 500
       },
       "sem-text-subtitle1-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.body}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4779,7 +4779,7 @@
       },
       "sem-text-subtitle1-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.body}",
+        "reference": "{prim.font.tracking.wide}",
         "value": {
           "value": 0.02,
           "unit": "em"
@@ -4787,12 +4787,12 @@
       },
       "sem-text-subtitle1-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.body}",
+        "reference": "{prim.font.weight.regular}",
         "value": 400
       },
       "sem-text-subtitle2-family": {
         "type": "fontFamily",
-        "reference": "{sem.font.body}",
+        "reference": "{prim.font.family.sans}",
         "value": [
           "Inter",
           "ui-sans-serif",
@@ -4822,7 +4822,7 @@
       },
       "sem-text-subtitle2-tracking": {
         "type": "dimension",
-        "reference": "{sem.tracking.body}",
+        "reference": "{prim.font.tracking.wide}",
         "value": {
           "value": 0.02,
           "unit": "em"
@@ -4830,7 +4830,7 @@
       },
       "sem-text-subtitle2-weight": {
         "type": "fontWeight",
-        "reference": "{sem.weight.body}",
+        "reference": "{prim.font.weight.regular}",
         "value": 400
       },
       "sem-tracking-body": {
@@ -5192,44 +5192,161 @@
         "appearance",
         "contrast"
       ],
+      "sem-text-body1-family": [
+        "theme"
+      ],
       "sem-text-body1-size": [
         "density"
+      ],
+      "sem-text-body1-tracking": [
+        "theme"
+      ],
+      "sem-text-body1-weight": [
+        "theme"
+      ],
+      "sem-text-body2-family": [
+        "theme"
       ],
       "sem-text-body2-size": [
         "density"
       ],
+      "sem-text-body2-tracking": [
+        "theme"
+      ],
+      "sem-text-body2-weight": [
+        "theme"
+      ],
+      "sem-text-button-family": [
+        "theme"
+      ],
       "sem-text-button-size": [
         "density"
+      ],
+      "sem-text-button-tracking": [
+        "theme"
+      ],
+      "sem-text-button-weight": [
+        "theme"
+      ],
+      "sem-text-caption-family": [
+        "theme"
       ],
       "sem-text-caption-size": [
         "density"
       ],
+      "sem-text-caption-tracking": [
+        "theme"
+      ],
+      "sem-text-caption-weight": [
+        "theme"
+      ],
+      "sem-text-h1-family": [
+        "theme"
+      ],
       "sem-text-h1-size": [
         "density"
+      ],
+      "sem-text-h1-tracking": [
+        "theme"
+      ],
+      "sem-text-h1-weight": [
+        "theme"
+      ],
+      "sem-text-h2-family": [
+        "theme"
       ],
       "sem-text-h2-size": [
         "density"
       ],
+      "sem-text-h2-tracking": [
+        "theme"
+      ],
+      "sem-text-h2-weight": [
+        "theme"
+      ],
+      "sem-text-h3-family": [
+        "theme"
+      ],
       "sem-text-h3-size": [
         "density"
+      ],
+      "sem-text-h3-tracking": [
+        "theme"
+      ],
+      "sem-text-h3-weight": [
+        "theme"
+      ],
+      "sem-text-h4-family": [
+        "theme"
       ],
       "sem-text-h4-size": [
         "density"
       ],
+      "sem-text-h4-tracking": [
+        "theme"
+      ],
+      "sem-text-h4-weight": [
+        "theme"
+      ],
+      "sem-text-h5-family": [
+        "theme"
+      ],
       "sem-text-h5-size": [
         "density"
+      ],
+      "sem-text-h5-tracking": [
+        "theme"
+      ],
+      "sem-text-h5-weight": [
+        "theme"
+      ],
+      "sem-text-h6-family": [
+        "theme"
       ],
       "sem-text-h6-size": [
         "density"
       ],
+      "sem-text-h6-tracking": [
+        "theme"
+      ],
+      "sem-text-h6-weight": [
+        "theme"
+      ],
+      "sem-text-overline-family": [
+        "theme"
+      ],
       "sem-text-overline-size": [
         "density"
+      ],
+      "sem-text-overline-tracking": [
+        "theme"
+      ],
+      "sem-text-overline-weight": [
+        "theme"
+      ],
+      "sem-text-subtitle1-family": [
+        "theme"
       ],
       "sem-text-subtitle1-size": [
         "density"
       ],
+      "sem-text-subtitle1-tracking": [
+        "theme"
+      ],
+      "sem-text-subtitle1-weight": [
+        "theme"
+      ],
+      "sem-text-subtitle2-family": [
+        "theme"
+      ],
       "sem-text-subtitle2-size": [
         "density"
+      ],
+      "sem-text-subtitle2-tracking": [
+        "theme"
+      ],
+      "sem-text-subtitle2-weight": [
+        "theme"
       ],
       "sem-tracking-body": [
         "theme"
@@ -14320,6 +14437,357 @@
               "unit": "px"
             }
           },
+          "sem-text-body1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-body1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-body1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-body2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-body2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-body2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-button-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-button-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-button-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-caption-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-caption-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-caption-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-h1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.black}",
+            "value": 900
+          },
+          "sem-text-h2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-h2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.black}",
+            "value": 900
+          },
+          "sem-text-h3-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h3-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-h3-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.black}",
+            "value": 900
+          },
+          "sem-text-h4-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h4-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-h4-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.black}",
+            "value": 900
+          },
+          "sem-text-h5-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h5-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-h5-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.black}",
+            "value": 900
+          },
+          "sem-text-h6-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h6-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-h6-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-overline-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-overline-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.widest}",
+            "value": {
+              "value": 0.12,
+              "unit": "em"
+            }
+          },
+          "sem-text-overline-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-subtitle1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-subtitle1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-subtitle2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-subtitle2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
           "sem-tracking-body": {
             "type": "dimension",
             "reference": "{prim.font.tracking.none}",
@@ -15008,6 +15476,396 @@
               "unit": "px"
             }
           },
+          "sem-text-body1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-body1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-body1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
+          "sem-text-body2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-body2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-body2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-button-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-button-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-button-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-caption-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-caption-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-caption-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-h1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h3-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h3-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h3-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h4-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h4-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h4-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h5-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h5-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h5-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h6-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h6-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h6-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-overline-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-overline-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.widest}",
+            "value": {
+              "value": 0.12,
+              "unit": "em"
+            }
+          },
+          "sem-text-overline-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-subtitle1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-subtitle1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
+          "sem-text-subtitle2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-subtitle2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
           "sem-tracking-body": {
             "type": "dimension",
             "reference": "{prim.font.tracking.wide}",
@@ -15491,6 +16349,366 @@
               "value": 1,
               "unit": "px"
             }
+          },
+          "sem-text-body1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-body1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-body1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
+          "sem-text-body2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-body2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-body2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-button-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-button-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-button-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-caption-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-caption-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-caption-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-h1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.serif}",
+            "value": [
+              "ui-serif",
+              "Georgia",
+              "Cambria",
+              "Times New Roman",
+              "Times",
+              "serif"
+            ]
+          },
+          "sem-text-h1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.serif}",
+            "value": [
+              "ui-serif",
+              "Georgia",
+              "Cambria",
+              "Times New Roman",
+              "Times",
+              "serif"
+            ]
+          },
+          "sem-text-h2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h3-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.serif}",
+            "value": [
+              "ui-serif",
+              "Georgia",
+              "Cambria",
+              "Times New Roman",
+              "Times",
+              "serif"
+            ]
+          },
+          "sem-text-h3-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h3-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h4-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.serif}",
+            "value": [
+              "ui-serif",
+              "Georgia",
+              "Cambria",
+              "Times New Roman",
+              "Times",
+              "serif"
+            ]
+          },
+          "sem-text-h4-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h4-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h5-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.serif}",
+            "value": [
+              "ui-serif",
+              "Georgia",
+              "Cambria",
+              "Times New Roman",
+              "Times",
+              "serif"
+            ]
+          },
+          "sem-text-h5-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h5-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-h6-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.serif}",
+            "value": [
+              "ui-serif",
+              "Georgia",
+              "Cambria",
+              "Times New Roman",
+              "Times",
+              "serif"
+            ]
+          },
+          "sem-text-h6-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h6-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-overline-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-overline-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.widest}",
+            "value": {
+              "value": 0.12,
+              "unit": "em"
+            }
+          },
+          "sem-text-overline-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-subtitle1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-subtitle1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
+          "sem-text-subtitle2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-subtitle2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.none}",
+            "value": {
+              "value": 0,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
           },
           "sem-tracking-body": {
             "type": "dimension",
@@ -16012,6 +17230,396 @@
               "unit": "px"
             }
           },
+          "sem-text-body1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-body1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wider}",
+            "value": {
+              "value": 0.025,
+              "unit": "em"
+            }
+          },
+          "sem-text-body1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
+          "sem-text-body2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-body2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wider}",
+            "value": {
+              "value": 0.025,
+              "unit": "em"
+            }
+          },
+          "sem-text-body2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-button-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-button-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wider}",
+            "value": {
+              "value": 0.025,
+              "unit": "em"
+            }
+          },
+          "sem-text-button-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-caption-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-caption-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wider}",
+            "value": {
+              "value": 0.025,
+              "unit": "em"
+            }
+          },
+          "sem-text-caption-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-h1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h3-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h3-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h3-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h4-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h4-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h4-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h5-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h5-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h5-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h6-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h6-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tighter}",
+            "value": {
+              "value": -0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h6-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-overline-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-overline-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.widest}",
+            "value": {
+              "value": 0.12,
+              "unit": "em"
+            }
+          },
+          "sem-text-overline-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-subtitle1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-subtitle1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wider}",
+            "value": {
+              "value": 0.025,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
+          "sem-text-subtitle2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-subtitle2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wider}",
+            "value": {
+              "value": 0.025,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
           "sem-tracking-body": {
             "type": "dimension",
             "reference": "{prim.font.tracking.wider}",
@@ -16525,6 +18133,357 @@
               "value": 1,
               "unit": "px"
             }
+          },
+          "sem-text-body1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-body1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-body1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
+          "sem-text-body2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-body2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-body2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-button-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-button-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-button-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-caption-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-caption-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-caption-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-h1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h3-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h3-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h3-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h4-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h4-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h4-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h5-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h5-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h5-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h6-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-h6-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-h6-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-overline-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-overline-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.widest}",
+            "value": {
+              "value": 0.12,
+              "unit": "em"
+            }
+          },
+          "sem-text-overline-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-subtitle1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-subtitle1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
+          "sem-text-subtitle2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.mono}",
+            "value": [
+              "ui-monospace",
+              "SFMono-Regular",
+              "Menlo",
+              "Monaco",
+              "Consolas",
+              "Liberation Mono",
+              "Courier New",
+              "monospace"
+            ]
+          },
+          "sem-text-subtitle2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
           },
           "sem-tracking-body": {
             "type": "dimension",
@@ -17042,6 +19001,396 @@
               "value": 1,
               "unit": "px"
             }
+          },
+          "sem-text-body1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-body1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-body1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
+          "sem-text-body2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-body2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-body2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-button-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-button-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-button-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-caption-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-caption-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-caption-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.medium}",
+            "value": 500
+          },
+          "sem-text-h1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h3-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h3-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h3-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h4-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h4-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h4-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h5-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h5-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h5-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.bold}",
+            "value": 700
+          },
+          "sem-text-h6-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-h6-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.tight}",
+            "value": {
+              "value": -0.01,
+              "unit": "em"
+            }
+          },
+          "sem-text-h6-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-overline-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-overline-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.widest}",
+            "value": {
+              "value": 0.12,
+              "unit": "em"
+            }
+          },
+          "sem-text-overline-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.semibold}",
+            "value": 600
+          },
+          "sem-text-subtitle1-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-subtitle1-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle1-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
+          },
+          "sem-text-subtitle2-family": {
+            "type": "fontFamily",
+            "reference": "{prim.font.family.sans}",
+            "value": [
+              "Inter",
+              "ui-sans-serif",
+              "system-ui",
+              "-apple-system",
+              "BlinkMacSystemFont",
+              "Segoe UI",
+              "Roboto",
+              "Helvetica Neue",
+              "Arial",
+              "Noto Sans",
+              "sans-serif"
+            ]
+          },
+          "sem-text-subtitle2-tracking": {
+            "type": "dimension",
+            "reference": "{prim.font.tracking.wide}",
+            "value": {
+              "value": 0.02,
+              "unit": "em"
+            }
+          },
+          "sem-text-subtitle2-weight": {
+            "type": "fontWeight",
+            "reference": "{prim.font.weight.regular}",
+            "value": 400
           },
           "sem-tracking-body": {
             "type": "dimension",

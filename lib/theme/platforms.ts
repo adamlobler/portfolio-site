@@ -74,12 +74,14 @@ export type Exemplar = {
    * The axes this token's *answer* depends on — the union of `varies` over the
    * token and everything below it in the graph, not the token's own `varies`.
    *
-   * The difference is Phase D's first finding, and two of the rows below exist
-   * to show it: `cmp.band.bg` and `sem.text.h1.tracking` are both axis-free
-   * tokens whose resolved value still changes with the theme, because they are
-   * live references to something that varies. A platform that resolved them
-   * eagerly would freeze them at the default theme, which is why Swift emits
-   * both as computed properties rather than stored fields.
+   * The difference is Phase D's first finding, and `cmp.band.bg` is the row
+   * below that shows it: an axis-free token whose resolved value still changes
+   * with the theme, because it is a live reference to something that varies. A
+   * platform that resolved it eagerly would freeze it at the default theme,
+   * which is why Swift emits the component layer as computed properties rather
+   * than stored fields. The type ramp used to be the second such row; its
+   * weight, tracking and family are now stated on the theme axis, so they vary
+   * outright and `varies` and `depends` agree about them.
    */
   depends: AxisName[];
   /**
@@ -125,7 +127,7 @@ const EXEMPLARS: { token: string; why: string }[] = [
   },
   {
     token: "sem-text-h1-tracking",
-    why: "Axis-free, yet its answer still follows the theme. Phase B hoisted the typography facets out of the axis blocks because they do not vary; every target therefore has to keep them as a live reference, and Swift makes it a computed property for exactly that reason.",
+    why: "The same answer as the row above, reached a second way: the ramp states tracking per theme, so this and `sem.tracking.display` are two independent statements of terminal's display tracking. It is also the row that used to alias another semantic — one `var()` on the web and a snapshot everywhere else, the inside of a nested `[data-theme]` scope included.",
   },
   {
     token: "sem-text-h1-family",
@@ -284,11 +286,11 @@ function swiftReader(source: string) {
     appliers.set(fn, assignments);
   }
 
-  /* Every computed property in the file, which is two things at once: the
-     component layer, which stores nothing, and the semantic facets that are a
-     live reference to another semantic token rather than a value. Both are read
-     the same way — a property whose body is another name — so one map holds
-     them, and the `origin` string below is what tells them apart on the page. */
+  /* Every computed property in the file: the component layer, which stores
+     nothing and is a view over a resolved `Semantics`. The semantic layer used
+     to land here too, back when a facet of the type ramp could alias another
+     semantic; it cannot now, so a semantic name in this map would mean the
+     alias is back rather than that the page has another kind of row to draw. */
   const computed = new Map<string, string>();
   for (const [, name, body] of source.matchAll(
     /^ {2}public var (\w+): [^{]+\{ (.+) \}$/gm
@@ -320,9 +322,6 @@ function swiftReader(source: string) {
     }
     const base = canonical.get(name);
     if (base) return { expression: base, origin: "Semantics.canonical" };
-    const derived = computed.get(name);
-    if (derived)
-      return { expression: derived, origin: "Semantics, computed property" };
     return null;
   };
 

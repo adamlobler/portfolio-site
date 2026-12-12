@@ -582,6 +582,45 @@ public struct Semantics: Sendable {
   public var strokeStyle: TokenStrokeStyle
   public var strokeWidthEmphasis: CGFloat
   public var strokeWidthHairline: CGFloat
+  public var textBody1Family: [String]
+  public var textBody1Tracking: TokenEm
+  public var textBody1Weight: Int
+  public var textBody2Family: [String]
+  public var textBody2Tracking: TokenEm
+  public var textBody2Weight: Int
+  public var textButtonFamily: [String]
+  public var textButtonTracking: TokenEm
+  public var textButtonWeight: Int
+  public var textCaptionFamily: [String]
+  public var textCaptionTracking: TokenEm
+  public var textCaptionWeight: Int
+  public var textH1Family: [String]
+  public var textH1Tracking: TokenEm
+  public var textH1Weight: Int
+  public var textH2Family: [String]
+  public var textH2Tracking: TokenEm
+  public var textH2Weight: Int
+  public var textH3Family: [String]
+  public var textH3Tracking: TokenEm
+  public var textH3Weight: Int
+  public var textH4Family: [String]
+  public var textH4Tracking: TokenEm
+  public var textH4Weight: Int
+  public var textH5Family: [String]
+  public var textH5Tracking: TokenEm
+  public var textH5Weight: Int
+  public var textH6Family: [String]
+  public var textH6Tracking: TokenEm
+  public var textH6Weight: Int
+  public var textOverlineFamily: [String]
+  public var textOverlineTracking: TokenEm
+  public var textOverlineWeight: Int
+  public var textSubtitle1Family: [String]
+  public var textSubtitle1Tracking: TokenEm
+  public var textSubtitle1Weight: Int
+  public var textSubtitle2Family: [String]
+  public var textSubtitle2Tracking: TokenEm
+  public var textSubtitle2Weight: Int
   public var trackingBody: TokenEm
   public var trackingCaps: TokenEm
   public var trackingDisplay: TokenEm
@@ -589,87 +628,6 @@ public struct Semantics: Sendable {
   public var weightDisplay: Int
   public var weightEmphasis: Int
   public var weightStrong: Int
-
-  // MARK: Derived — a reference to another semantic token, not a value of its
-  // own. Computed, because storing it would freeze it at the default slice.
-  /// `{sem.font.body}` — live, so a theme swap reaches it.
-  public var textBody1Family: [String] { fontBody }
-  /// `{sem.tracking.body}` — live, so a theme swap reaches it.
-  public var textBody1Tracking: TokenEm { trackingBody }
-  /// `{sem.weight.body}` — live, so a theme swap reaches it.
-  public var textBody1Weight: Int { weightBody }
-  /// `{sem.font.body}` — live, so a theme swap reaches it.
-  public var textBody2Family: [String] { fontBody }
-  /// `{sem.tracking.body}` — live, so a theme swap reaches it.
-  public var textBody2Tracking: TokenEm { trackingBody }
-  /// `{sem.weight.strong}` — live, so a theme swap reaches it.
-  public var textBody2Weight: Int { weightStrong }
-  /// `{sem.font.body}` — live, so a theme swap reaches it.
-  public var textButtonFamily: [String] { fontBody }
-  /// `{sem.tracking.body}` — live, so a theme swap reaches it.
-  public var textButtonTracking: TokenEm { trackingBody }
-  /// `{sem.weight.emphasis}` — live, so a theme swap reaches it.
-  public var textButtonWeight: Int { weightEmphasis }
-  /// `{sem.font.body}` — live, so a theme swap reaches it.
-  public var textCaptionFamily: [String] { fontBody }
-  /// `{sem.tracking.body}` — live, so a theme swap reaches it.
-  public var textCaptionTracking: TokenEm { trackingBody }
-  /// `{sem.weight.emphasis}` — live, so a theme swap reaches it.
-  public var textCaptionWeight: Int { weightEmphasis }
-  /// `{sem.font.display}` — live, so a theme swap reaches it.
-  public var textH1Family: [String] { fontDisplay }
-  /// `{sem.tracking.display}` — live, so a theme swap reaches it.
-  public var textH1Tracking: TokenEm { trackingDisplay }
-  /// `{sem.weight.display}` — live, so a theme swap reaches it.
-  public var textH1Weight: Int { weightDisplay }
-  /// `{sem.font.display}` — live, so a theme swap reaches it.
-  public var textH2Family: [String] { fontDisplay }
-  /// `{sem.tracking.display}` — live, so a theme swap reaches it.
-  public var textH2Tracking: TokenEm { trackingDisplay }
-  /// `{sem.weight.display}` — live, so a theme swap reaches it.
-  public var textH2Weight: Int { weightDisplay }
-  /// `{sem.font.display}` — live, so a theme swap reaches it.
-  public var textH3Family: [String] { fontDisplay }
-  /// `{sem.tracking.display}` — live, so a theme swap reaches it.
-  public var textH3Tracking: TokenEm { trackingDisplay }
-  /// `{sem.weight.display}` — live, so a theme swap reaches it.
-  public var textH3Weight: Int { weightDisplay }
-  /// `{sem.font.display}` — live, so a theme swap reaches it.
-  public var textH4Family: [String] { fontDisplay }
-  /// `{sem.tracking.display}` — live, so a theme swap reaches it.
-  public var textH4Tracking: TokenEm { trackingDisplay }
-  /// `{sem.weight.display}` — live, so a theme swap reaches it.
-  public var textH4Weight: Int { weightDisplay }
-  /// `{sem.font.display}` — live, so a theme swap reaches it.
-  public var textH5Family: [String] { fontDisplay }
-  /// `{sem.tracking.display}` — live, so a theme swap reaches it.
-  public var textH5Tracking: TokenEm { trackingDisplay }
-  /// `{sem.weight.display}` — live, so a theme swap reaches it.
-  public var textH5Weight: Int { weightDisplay }
-  /// `{sem.font.display}` — live, so a theme swap reaches it.
-  public var textH6Family: [String] { fontDisplay }
-  /// `{sem.tracking.display}` — live, so a theme swap reaches it.
-  public var textH6Tracking: TokenEm { trackingDisplay }
-  /// `{sem.weight.strong}` — live, so a theme swap reaches it.
-  public var textH6Weight: Int { weightStrong }
-  /// `{sem.font.body}` — live, so a theme swap reaches it.
-  public var textOverlineFamily: [String] { fontBody }
-  /// `{sem.tracking.caps}` — live, so a theme swap reaches it.
-  public var textOverlineTracking: TokenEm { trackingCaps }
-  /// `{sem.weight.strong}` — live, so a theme swap reaches it.
-  public var textOverlineWeight: Int { weightStrong }
-  /// `{sem.font.body}` — live, so a theme swap reaches it.
-  public var textSubtitle1Family: [String] { fontBody }
-  /// `{sem.tracking.body}` — live, so a theme swap reaches it.
-  public var textSubtitle1Tracking: TokenEm { trackingBody }
-  /// `{sem.weight.body}` — live, so a theme swap reaches it.
-  public var textSubtitle1Weight: Int { weightBody }
-  /// `{sem.font.body}` — live, so a theme swap reaches it.
-  public var textSubtitle2Family: [String] { fontBody }
-  /// `{sem.tracking.body}` — live, so a theme swap reaches it.
-  public var textSubtitle2Tracking: TokenEm { trackingBody }
-  /// `{sem.weight.body}` — live, so a theme swap reaches it.
-  public var textSubtitle2Weight: Int { weightBody }
 
   public init(
     measurePage: CGFloat,
@@ -790,6 +748,45 @@ public struct Semantics: Sendable {
     strokeStyle: TokenStrokeStyle,
     strokeWidthEmphasis: CGFloat,
     strokeWidthHairline: CGFloat,
+    textBody1Family: [String],
+    textBody1Tracking: TokenEm,
+    textBody1Weight: Int,
+    textBody2Family: [String],
+    textBody2Tracking: TokenEm,
+    textBody2Weight: Int,
+    textButtonFamily: [String],
+    textButtonTracking: TokenEm,
+    textButtonWeight: Int,
+    textCaptionFamily: [String],
+    textCaptionTracking: TokenEm,
+    textCaptionWeight: Int,
+    textH1Family: [String],
+    textH1Tracking: TokenEm,
+    textH1Weight: Int,
+    textH2Family: [String],
+    textH2Tracking: TokenEm,
+    textH2Weight: Int,
+    textH3Family: [String],
+    textH3Tracking: TokenEm,
+    textH3Weight: Int,
+    textH4Family: [String],
+    textH4Tracking: TokenEm,
+    textH4Weight: Int,
+    textH5Family: [String],
+    textH5Tracking: TokenEm,
+    textH5Weight: Int,
+    textH6Family: [String],
+    textH6Tracking: TokenEm,
+    textH6Weight: Int,
+    textOverlineFamily: [String],
+    textOverlineTracking: TokenEm,
+    textOverlineWeight: Int,
+    textSubtitle1Family: [String],
+    textSubtitle1Tracking: TokenEm,
+    textSubtitle1Weight: Int,
+    textSubtitle2Family: [String],
+    textSubtitle2Tracking: TokenEm,
+    textSubtitle2Weight: Int,
     trackingBody: TokenEm,
     trackingCaps: TokenEm,
     trackingDisplay: TokenEm,
@@ -916,6 +913,45 @@ public struct Semantics: Sendable {
     self.strokeStyle = strokeStyle
     self.strokeWidthEmphasis = strokeWidthEmphasis
     self.strokeWidthHairline = strokeWidthHairline
+    self.textBody1Family = textBody1Family
+    self.textBody1Tracking = textBody1Tracking
+    self.textBody1Weight = textBody1Weight
+    self.textBody2Family = textBody2Family
+    self.textBody2Tracking = textBody2Tracking
+    self.textBody2Weight = textBody2Weight
+    self.textButtonFamily = textButtonFamily
+    self.textButtonTracking = textButtonTracking
+    self.textButtonWeight = textButtonWeight
+    self.textCaptionFamily = textCaptionFamily
+    self.textCaptionTracking = textCaptionTracking
+    self.textCaptionWeight = textCaptionWeight
+    self.textH1Family = textH1Family
+    self.textH1Tracking = textH1Tracking
+    self.textH1Weight = textH1Weight
+    self.textH2Family = textH2Family
+    self.textH2Tracking = textH2Tracking
+    self.textH2Weight = textH2Weight
+    self.textH3Family = textH3Family
+    self.textH3Tracking = textH3Tracking
+    self.textH3Weight = textH3Weight
+    self.textH4Family = textH4Family
+    self.textH4Tracking = textH4Tracking
+    self.textH4Weight = textH4Weight
+    self.textH5Family = textH5Family
+    self.textH5Tracking = textH5Tracking
+    self.textH5Weight = textH5Weight
+    self.textH6Family = textH6Family
+    self.textH6Tracking = textH6Tracking
+    self.textH6Weight = textH6Weight
+    self.textOverlineFamily = textOverlineFamily
+    self.textOverlineTracking = textOverlineTracking
+    self.textOverlineWeight = textOverlineWeight
+    self.textSubtitle1Family = textSubtitle1Family
+    self.textSubtitle1Tracking = textSubtitle1Tracking
+    self.textSubtitle1Weight = textSubtitle1Weight
+    self.textSubtitle2Family = textSubtitle2Family
+    self.textSubtitle2Tracking = textSubtitle2Tracking
+    self.textSubtitle2Weight = textSubtitle2Weight
     self.trackingBody = trackingBody
     self.trackingCaps = trackingCaps
     self.trackingDisplay = trackingDisplay
@@ -1048,6 +1084,45 @@ public extension Semantics {
     strokeStyle: Primitives.strokeStyleSolid,
     strokeWidthEmphasis: Primitives.strokeHairline,
     strokeWidthHairline: Primitives.strokeHairline,
+    textBody1Family: Primitives.fontFamilySans,
+    textBody1Tracking: Primitives.fontTrackingWide,
+    textBody1Weight: Primitives.fontWeightRegular,
+    textBody2Family: Primitives.fontFamilySans,
+    textBody2Tracking: Primitives.fontTrackingWide,
+    textBody2Weight: Primitives.fontWeightMedium,
+    textButtonFamily: Primitives.fontFamilySans,
+    textButtonTracking: Primitives.fontTrackingWide,
+    textButtonWeight: Primitives.fontWeightMedium,
+    textCaptionFamily: Primitives.fontFamilySans,
+    textCaptionTracking: Primitives.fontTrackingWide,
+    textCaptionWeight: Primitives.fontWeightMedium,
+    textH1Family: Primitives.fontFamilySans,
+    textH1Tracking: Primitives.fontTrackingTight,
+    textH1Weight: Primitives.fontWeightSemibold,
+    textH2Family: Primitives.fontFamilySans,
+    textH2Tracking: Primitives.fontTrackingTight,
+    textH2Weight: Primitives.fontWeightSemibold,
+    textH3Family: Primitives.fontFamilySans,
+    textH3Tracking: Primitives.fontTrackingTight,
+    textH3Weight: Primitives.fontWeightSemibold,
+    textH4Family: Primitives.fontFamilySans,
+    textH4Tracking: Primitives.fontTrackingTight,
+    textH4Weight: Primitives.fontWeightSemibold,
+    textH5Family: Primitives.fontFamilySans,
+    textH5Tracking: Primitives.fontTrackingTight,
+    textH5Weight: Primitives.fontWeightSemibold,
+    textH6Family: Primitives.fontFamilySans,
+    textH6Tracking: Primitives.fontTrackingTight,
+    textH6Weight: Primitives.fontWeightMedium,
+    textOverlineFamily: Primitives.fontFamilySans,
+    textOverlineTracking: Primitives.fontTrackingWidest,
+    textOverlineWeight: Primitives.fontWeightMedium,
+    textSubtitle1Family: Primitives.fontFamilySans,
+    textSubtitle1Tracking: Primitives.fontTrackingWide,
+    textSubtitle1Weight: Primitives.fontWeightRegular,
+    textSubtitle2Family: Primitives.fontFamilySans,
+    textSubtitle2Tracking: Primitives.fontTrackingWide,
+    textSubtitle2Weight: Primitives.fontWeightRegular,
     trackingBody: Primitives.fontTrackingWide,
     trackingCaps: Primitives.fontTrackingWidest,
     trackingDisplay: Primitives.fontTrackingTight,
@@ -1937,6 +2012,45 @@ private extension Semantics {
     semantics.trackingDisplay = Primitives.fontTrackingNone
     semantics.trackingBody = Primitives.fontTrackingNone
     semantics.trackingCaps = Primitives.fontTrackingWidest
+    semantics.textOverlineWeight = Primitives.fontWeightBold
+    semantics.textOverlineTracking = Primitives.fontTrackingWidest
+    semantics.textOverlineFamily = Primitives.fontFamilyMono
+    semantics.textCaptionWeight = Primitives.fontWeightSemibold
+    semantics.textCaptionTracking = Primitives.fontTrackingNone
+    semantics.textCaptionFamily = Primitives.fontFamilyMono
+    semantics.textButtonWeight = Primitives.fontWeightSemibold
+    semantics.textButtonTracking = Primitives.fontTrackingNone
+    semantics.textButtonFamily = Primitives.fontFamilyMono
+    semantics.textBody2Weight = Primitives.fontWeightBold
+    semantics.textBody2Tracking = Primitives.fontTrackingNone
+    semantics.textBody2Family = Primitives.fontFamilyMono
+    semantics.textBody1Weight = Primitives.fontWeightMedium
+    semantics.textBody1Tracking = Primitives.fontTrackingNone
+    semantics.textBody1Family = Primitives.fontFamilyMono
+    semantics.textSubtitle2Weight = Primitives.fontWeightMedium
+    semantics.textSubtitle2Tracking = Primitives.fontTrackingNone
+    semantics.textSubtitle2Family = Primitives.fontFamilyMono
+    semantics.textSubtitle1Weight = Primitives.fontWeightMedium
+    semantics.textSubtitle1Tracking = Primitives.fontTrackingNone
+    semantics.textSubtitle1Family = Primitives.fontFamilyMono
+    semantics.textH6Weight = Primitives.fontWeightBold
+    semantics.textH6Tracking = Primitives.fontTrackingNone
+    semantics.textH6Family = Primitives.fontFamilyMono
+    semantics.textH5Weight = Primitives.fontWeightBlack
+    semantics.textH5Tracking = Primitives.fontTrackingNone
+    semantics.textH5Family = Primitives.fontFamilyMono
+    semantics.textH4Weight = Primitives.fontWeightBlack
+    semantics.textH4Tracking = Primitives.fontTrackingNone
+    semantics.textH4Family = Primitives.fontFamilyMono
+    semantics.textH3Weight = Primitives.fontWeightBlack
+    semantics.textH3Tracking = Primitives.fontTrackingNone
+    semantics.textH3Family = Primitives.fontFamilyMono
+    semantics.textH2Weight = Primitives.fontWeightBlack
+    semantics.textH2Tracking = Primitives.fontTrackingNone
+    semantics.textH2Family = Primitives.fontFamilyMono
+    semantics.textH1Weight = Primitives.fontWeightBlack
+    semantics.textH1Tracking = Primitives.fontTrackingNone
+    semantics.textH1Family = Primitives.fontFamilyMono
     semantics.materialBlur = Primitives.blurNone
     semantics.selectionFillOpacity = Primitives.opacity100
     semantics.selectionIndicatorWidth = Primitives.strokeHeavy
@@ -1978,6 +2092,45 @@ private extension Semantics {
     semantics.trackingDisplay = Primitives.fontTrackingTight
     semantics.trackingBody = Primitives.fontTrackingWide
     semantics.trackingCaps = Primitives.fontTrackingWidest
+    semantics.textOverlineWeight = Primitives.fontWeightMedium
+    semantics.textOverlineTracking = Primitives.fontTrackingWidest
+    semantics.textOverlineFamily = Primitives.fontFamilySans
+    semantics.textCaptionWeight = Primitives.fontWeightMedium
+    semantics.textCaptionTracking = Primitives.fontTrackingWide
+    semantics.textCaptionFamily = Primitives.fontFamilySans
+    semantics.textButtonWeight = Primitives.fontWeightMedium
+    semantics.textButtonTracking = Primitives.fontTrackingWide
+    semantics.textButtonFamily = Primitives.fontFamilySans
+    semantics.textBody2Weight = Primitives.fontWeightMedium
+    semantics.textBody2Tracking = Primitives.fontTrackingWide
+    semantics.textBody2Family = Primitives.fontFamilySans
+    semantics.textBody1Weight = Primitives.fontWeightRegular
+    semantics.textBody1Tracking = Primitives.fontTrackingWide
+    semantics.textBody1Family = Primitives.fontFamilySans
+    semantics.textSubtitle2Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle2Tracking = Primitives.fontTrackingWide
+    semantics.textSubtitle2Family = Primitives.fontFamilySans
+    semantics.textSubtitle1Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle1Tracking = Primitives.fontTrackingWide
+    semantics.textSubtitle1Family = Primitives.fontFamilySans
+    semantics.textH6Weight = Primitives.fontWeightMedium
+    semantics.textH6Tracking = Primitives.fontTrackingTight
+    semantics.textH6Family = Primitives.fontFamilySans
+    semantics.textH5Weight = Primitives.fontWeightSemibold
+    semantics.textH5Tracking = Primitives.fontTrackingTight
+    semantics.textH5Family = Primitives.fontFamilySans
+    semantics.textH4Weight = Primitives.fontWeightSemibold
+    semantics.textH4Tracking = Primitives.fontTrackingTight
+    semantics.textH4Family = Primitives.fontFamilySans
+    semantics.textH3Weight = Primitives.fontWeightSemibold
+    semantics.textH3Tracking = Primitives.fontTrackingTight
+    semantics.textH3Family = Primitives.fontFamilySans
+    semantics.textH2Weight = Primitives.fontWeightSemibold
+    semantics.textH2Tracking = Primitives.fontTrackingTight
+    semantics.textH2Family = Primitives.fontFamilySans
+    semantics.textH1Weight = Primitives.fontWeightSemibold
+    semantics.textH1Tracking = Primitives.fontTrackingTight
+    semantics.textH1Family = Primitives.fontFamilySans
     semantics.materialBlur = Primitives.blurLg
     semantics.selectionFillOpacity = Primitives.opacity100
     semantics.selectionIndicatorWidth = Primitives.stroke0
@@ -2019,6 +2172,45 @@ private extension Semantics {
     semantics.trackingDisplay = Primitives.fontTrackingTighter
     semantics.trackingBody = Primitives.fontTrackingNone
     semantics.trackingCaps = Primitives.fontTrackingWidest
+    semantics.textOverlineWeight = Primitives.fontWeightSemibold
+    semantics.textOverlineTracking = Primitives.fontTrackingWidest
+    semantics.textOverlineFamily = Primitives.fontFamilySans
+    semantics.textCaptionWeight = Primitives.fontWeightMedium
+    semantics.textCaptionTracking = Primitives.fontTrackingNone
+    semantics.textCaptionFamily = Primitives.fontFamilySans
+    semantics.textButtonWeight = Primitives.fontWeightMedium
+    semantics.textButtonTracking = Primitives.fontTrackingNone
+    semantics.textButtonFamily = Primitives.fontFamilySans
+    semantics.textBody2Weight = Primitives.fontWeightSemibold
+    semantics.textBody2Tracking = Primitives.fontTrackingNone
+    semantics.textBody2Family = Primitives.fontFamilySans
+    semantics.textBody1Weight = Primitives.fontWeightRegular
+    semantics.textBody1Tracking = Primitives.fontTrackingNone
+    semantics.textBody1Family = Primitives.fontFamilySans
+    semantics.textSubtitle2Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle2Tracking = Primitives.fontTrackingNone
+    semantics.textSubtitle2Family = Primitives.fontFamilySans
+    semantics.textSubtitle1Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle1Tracking = Primitives.fontTrackingNone
+    semantics.textSubtitle1Family = Primitives.fontFamilySans
+    semantics.textH6Weight = Primitives.fontWeightSemibold
+    semantics.textH6Tracking = Primitives.fontTrackingTighter
+    semantics.textH6Family = Primitives.fontFamilySerif
+    semantics.textH5Weight = Primitives.fontWeightSemibold
+    semantics.textH5Tracking = Primitives.fontTrackingTighter
+    semantics.textH5Family = Primitives.fontFamilySerif
+    semantics.textH4Weight = Primitives.fontWeightSemibold
+    semantics.textH4Tracking = Primitives.fontTrackingTighter
+    semantics.textH4Family = Primitives.fontFamilySerif
+    semantics.textH3Weight = Primitives.fontWeightSemibold
+    semantics.textH3Tracking = Primitives.fontTrackingTighter
+    semantics.textH3Family = Primitives.fontFamilySerif
+    semantics.textH2Weight = Primitives.fontWeightSemibold
+    semantics.textH2Tracking = Primitives.fontTrackingTighter
+    semantics.textH2Family = Primitives.fontFamilySerif
+    semantics.textH1Weight = Primitives.fontWeightSemibold
+    semantics.textH1Tracking = Primitives.fontTrackingTighter
+    semantics.textH1Family = Primitives.fontFamilySerif
     semantics.materialBlur = Primitives.blurNone
     semantics.selectionFillOpacity = Primitives.opacity0
     semantics.selectionIndicatorWidth = Primitives.strokeHairline
@@ -2060,6 +2252,45 @@ private extension Semantics {
     semantics.trackingDisplay = Primitives.fontTrackingTighter
     semantics.trackingBody = Primitives.fontTrackingWider
     semantics.trackingCaps = Primitives.fontTrackingWidest
+    semantics.textOverlineWeight = Primitives.fontWeightSemibold
+    semantics.textOverlineTracking = Primitives.fontTrackingWidest
+    semantics.textOverlineFamily = Primitives.fontFamilySans
+    semantics.textCaptionWeight = Primitives.fontWeightMedium
+    semantics.textCaptionTracking = Primitives.fontTrackingWider
+    semantics.textCaptionFamily = Primitives.fontFamilySans
+    semantics.textButtonWeight = Primitives.fontWeightMedium
+    semantics.textButtonTracking = Primitives.fontTrackingWider
+    semantics.textButtonFamily = Primitives.fontFamilySans
+    semantics.textBody2Weight = Primitives.fontWeightSemibold
+    semantics.textBody2Tracking = Primitives.fontTrackingWider
+    semantics.textBody2Family = Primitives.fontFamilySans
+    semantics.textBody1Weight = Primitives.fontWeightRegular
+    semantics.textBody1Tracking = Primitives.fontTrackingWider
+    semantics.textBody1Family = Primitives.fontFamilySans
+    semantics.textSubtitle2Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle2Tracking = Primitives.fontTrackingWider
+    semantics.textSubtitle2Family = Primitives.fontFamilySans
+    semantics.textSubtitle1Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle1Tracking = Primitives.fontTrackingWider
+    semantics.textSubtitle1Family = Primitives.fontFamilySans
+    semantics.textH6Weight = Primitives.fontWeightSemibold
+    semantics.textH6Tracking = Primitives.fontTrackingTighter
+    semantics.textH6Family = Primitives.fontFamilySans
+    semantics.textH5Weight = Primitives.fontWeightBold
+    semantics.textH5Tracking = Primitives.fontTrackingTighter
+    semantics.textH5Family = Primitives.fontFamilySans
+    semantics.textH4Weight = Primitives.fontWeightBold
+    semantics.textH4Tracking = Primitives.fontTrackingTighter
+    semantics.textH4Family = Primitives.fontFamilySans
+    semantics.textH3Weight = Primitives.fontWeightBold
+    semantics.textH3Tracking = Primitives.fontTrackingTighter
+    semantics.textH3Family = Primitives.fontFamilySans
+    semantics.textH2Weight = Primitives.fontWeightBold
+    semantics.textH2Tracking = Primitives.fontTrackingTighter
+    semantics.textH2Family = Primitives.fontFamilySans
+    semantics.textH1Weight = Primitives.fontWeightBold
+    semantics.textH1Tracking = Primitives.fontTrackingTighter
+    semantics.textH1Family = Primitives.fontFamilySans
     semantics.materialBlur = Primitives.blurNone
     semantics.selectionFillOpacity = Primitives.opacity100
     semantics.selectionIndicatorWidth = Primitives.stroke0
@@ -2101,6 +2332,45 @@ private extension Semantics {
     semantics.trackingDisplay = Primitives.fontTrackingWide
     semantics.trackingBody = Primitives.fontTrackingWide
     semantics.trackingCaps = Primitives.fontTrackingWidest
+    semantics.textOverlineWeight = Primitives.fontWeightBold
+    semantics.textOverlineTracking = Primitives.fontTrackingWidest
+    semantics.textOverlineFamily = Primitives.fontFamilyMono
+    semantics.textCaptionWeight = Primitives.fontWeightMedium
+    semantics.textCaptionTracking = Primitives.fontTrackingWide
+    semantics.textCaptionFamily = Primitives.fontFamilyMono
+    semantics.textButtonWeight = Primitives.fontWeightMedium
+    semantics.textButtonTracking = Primitives.fontTrackingWide
+    semantics.textButtonFamily = Primitives.fontFamilyMono
+    semantics.textBody2Weight = Primitives.fontWeightBold
+    semantics.textBody2Tracking = Primitives.fontTrackingWide
+    semantics.textBody2Family = Primitives.fontFamilyMono
+    semantics.textBody1Weight = Primitives.fontWeightRegular
+    semantics.textBody1Tracking = Primitives.fontTrackingWide
+    semantics.textBody1Family = Primitives.fontFamilyMono
+    semantics.textSubtitle2Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle2Tracking = Primitives.fontTrackingWide
+    semantics.textSubtitle2Family = Primitives.fontFamilyMono
+    semantics.textSubtitle1Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle1Tracking = Primitives.fontTrackingWide
+    semantics.textSubtitle1Family = Primitives.fontFamilyMono
+    semantics.textH6Weight = Primitives.fontWeightBold
+    semantics.textH6Tracking = Primitives.fontTrackingWide
+    semantics.textH6Family = Primitives.fontFamilyMono
+    semantics.textH5Weight = Primitives.fontWeightBold
+    semantics.textH5Tracking = Primitives.fontTrackingWide
+    semantics.textH5Family = Primitives.fontFamilyMono
+    semantics.textH4Weight = Primitives.fontWeightBold
+    semantics.textH4Tracking = Primitives.fontTrackingWide
+    semantics.textH4Family = Primitives.fontFamilyMono
+    semantics.textH3Weight = Primitives.fontWeightBold
+    semantics.textH3Tracking = Primitives.fontTrackingWide
+    semantics.textH3Family = Primitives.fontFamilyMono
+    semantics.textH2Weight = Primitives.fontWeightBold
+    semantics.textH2Tracking = Primitives.fontTrackingWide
+    semantics.textH2Family = Primitives.fontFamilyMono
+    semantics.textH1Weight = Primitives.fontWeightBold
+    semantics.textH1Tracking = Primitives.fontTrackingWide
+    semantics.textH1Family = Primitives.fontFamilyMono
     semantics.materialBlur = Primitives.blurNone
     semantics.selectionFillOpacity = Primitives.opacity0
     semantics.selectionIndicatorWidth = Primitives.stroke0
@@ -2142,6 +2412,45 @@ private extension Semantics {
     semantics.trackingDisplay = Primitives.fontTrackingTight
     semantics.trackingBody = Primitives.fontTrackingWide
     semantics.trackingCaps = Primitives.fontTrackingWidest
+    semantics.textOverlineWeight = Primitives.fontWeightSemibold
+    semantics.textOverlineTracking = Primitives.fontTrackingWidest
+    semantics.textOverlineFamily = Primitives.fontFamilySans
+    semantics.textCaptionWeight = Primitives.fontWeightMedium
+    semantics.textCaptionTracking = Primitives.fontTrackingWide
+    semantics.textCaptionFamily = Primitives.fontFamilySans
+    semantics.textButtonWeight = Primitives.fontWeightMedium
+    semantics.textButtonTracking = Primitives.fontTrackingWide
+    semantics.textButtonFamily = Primitives.fontFamilySans
+    semantics.textBody2Weight = Primitives.fontWeightSemibold
+    semantics.textBody2Tracking = Primitives.fontTrackingWide
+    semantics.textBody2Family = Primitives.fontFamilySans
+    semantics.textBody1Weight = Primitives.fontWeightRegular
+    semantics.textBody1Tracking = Primitives.fontTrackingWide
+    semantics.textBody1Family = Primitives.fontFamilySans
+    semantics.textSubtitle2Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle2Tracking = Primitives.fontTrackingWide
+    semantics.textSubtitle2Family = Primitives.fontFamilySans
+    semantics.textSubtitle1Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle1Tracking = Primitives.fontTrackingWide
+    semantics.textSubtitle1Family = Primitives.fontFamilySans
+    semantics.textH6Weight = Primitives.fontWeightSemibold
+    semantics.textH6Tracking = Primitives.fontTrackingTight
+    semantics.textH6Family = Primitives.fontFamilySans
+    semantics.textH5Weight = Primitives.fontWeightBold
+    semantics.textH5Tracking = Primitives.fontTrackingTight
+    semantics.textH5Family = Primitives.fontFamilySans
+    semantics.textH4Weight = Primitives.fontWeightBold
+    semantics.textH4Tracking = Primitives.fontTrackingTight
+    semantics.textH4Family = Primitives.fontFamilySans
+    semantics.textH3Weight = Primitives.fontWeightBold
+    semantics.textH3Tracking = Primitives.fontTrackingTight
+    semantics.textH3Family = Primitives.fontFamilySans
+    semantics.textH2Weight = Primitives.fontWeightBold
+    semantics.textH2Tracking = Primitives.fontTrackingTight
+    semantics.textH2Family = Primitives.fontFamilySans
+    semantics.textH1Weight = Primitives.fontWeightBold
+    semantics.textH1Tracking = Primitives.fontTrackingTight
+    semantics.textH1Family = Primitives.fontFamilySans
     semantics.materialBlur = Primitives.blurNone
     semantics.selectionFillOpacity = Primitives.opacity0
     semantics.selectionIndicatorWidth = Primitives.strokeThin

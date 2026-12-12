@@ -64,122 +64,83 @@
       },
       "text": {
         "$type": "typography",
-        "$description": "Editorial type: body at 18px and the full display ramp. This is the slice the site shipped with. Each step is one `typography` composite, so a reader asking what `h2` is gets the whole answer in one place instead of half of it here and half in the invariant set. Only `size` differs between the three densities, so only `size` is emitted into `[data-density]` \u2014 the build hoists the other four facets into `:root`, where they are declared once and shared.",
+        "$description": "Editorial type: body at 18px and the full display ramp. This is the slice the site shipped with. A step's five facets do not all vary on the same thing, so a step is two composites: size and leading are part of how dense a page is and are stated here, while weight, tracking and family are part of what a theme looks like and are stated on `semExpr`, each pointing straight at a primitive. Of the two stated here only `size` actually differs between the three densities, so only `size` is emitted into `[data-density]` \u2014 the build hoists `leading` into `:root`, where it is declared once and shared.",
         "overline": {
           "$value": {
             "fontSize":      "{prim.font.size.10}",
-            "lineHeight":    "{prim.font.leading.ratio-1-6}",
-            "fontWeight":    "{sem.weight.strong}",
-            "letterSpacing": "{sem.tracking.caps}",
-            "fontFamily":    "{sem.font.body}"
+            "lineHeight":    "{prim.font.leading.ratio-1-6}"
           }
         },
         "caption": {
           "$value": {
             "fontSize":      "{prim.font.size.12}",
-            "lineHeight":    "{prim.font.leading.ratio-1-65}",
-            "fontWeight":    "{sem.weight.emphasis}",
-            "letterSpacing": "{sem.tracking.body}",
-            "fontFamily":    "{sem.font.body}"
+            "lineHeight":    "{prim.font.leading.ratio-1-65}"
           }
         },
         "button": {
           "$value": {
             "fontSize":      "{prim.font.size.15}",
-            "lineHeight":    "{prim.font.leading.relaxed}",
-            "fontWeight":    "{sem.weight.emphasis}",
-            "letterSpacing": "{sem.tracking.body}",
-            "fontFamily":    "{sem.font.body}"
+            "lineHeight":    "{prim.font.leading.relaxed}"
           }
         },
         "body2": {
           "$value": {
             "fontSize":      "{prim.font.size.15}",
-            "lineHeight":    "{prim.font.leading.ratio-2}",
-            "fontWeight":    "{sem.weight.strong}",
-            "letterSpacing": "{sem.tracking.body}",
-            "fontFamily":    "{sem.font.body}"
+            "lineHeight":    "{prim.font.leading.ratio-2}"
           }
         },
         "body1": {
           "$value": {
             "fontSize":      "{prim.font.size.18}",
-            "lineHeight":    "{prim.font.leading.ratio-1-6}",
-            "fontWeight":    "{sem.weight.body}",
-            "letterSpacing": "{sem.tracking.body}",
-            "fontFamily":    "{sem.font.body}"
+            "lineHeight":    "{prim.font.leading.ratio-1-6}"
           }
         },
         "subtitle2": {
           "$value": {
             "fontSize":      "{prim.font.size.18}",
-            "lineHeight":    "{prim.font.leading.normal}",
-            "fontWeight":    "{sem.weight.body}",
-            "letterSpacing": "{sem.tracking.body}",
-            "fontFamily":    "{sem.font.body}"
+            "lineHeight":    "{prim.font.leading.normal}"
           }
         },
         "subtitle1": {
           "$value": {
             "fontSize":      "{prim.font.size.20}",
-            "lineHeight":    "{prim.font.leading.ratio-1-6}",
-            "fontWeight":    "{sem.weight.body}",
-            "letterSpacing": "{sem.tracking.body}",
-            "fontFamily":    "{sem.font.body}"
+            "lineHeight":    "{prim.font.leading.ratio-1-6}"
           }
         },
         "h6": {
           "$value": {
             "fontSize":      "{prim.font.size.24}",
-            "lineHeight":    "{prim.font.leading.tight}",
-            "fontWeight":    "{sem.weight.strong}",
-            "letterSpacing": "{sem.tracking.display}",
-            "fontFamily":    "{sem.font.display}"
+            "lineHeight":    "{prim.font.leading.tight}"
           }
         },
         "h5": {
           "$value": {
             "fontSize":      "{prim.font.size.34}",
-            "lineHeight":    "{prim.font.leading.tight}",
-            "fontWeight":    "{sem.weight.display}",
-            "letterSpacing": "{sem.tracking.display}",
-            "fontFamily":    "{sem.font.display}"
+            "lineHeight":    "{prim.font.leading.tight}"
           }
         },
         "h4": {
           "$value": {
             "fontSize":      "{prim.font.size.38}",
-            "lineHeight":    "{prim.font.leading.tight}",
-            "fontWeight":    "{sem.weight.display}",
-            "letterSpacing": "{sem.tracking.display}",
-            "fontFamily":    "{sem.font.display}"
+            "lineHeight":    "{prim.font.leading.tight}"
           }
         },
         "h3": {
           "$value": {
             "fontSize":      "{prim.font.size.40}",
-            "lineHeight":    "{prim.font.leading.tight}",
-            "fontWeight":    "{sem.weight.display}",
-            "letterSpacing": "{sem.tracking.display}",
-            "fontFamily":    "{sem.font.display}"
+            "lineHeight":    "{prim.font.leading.tight}"
           }
         },
         "h2": {
           "$value": {
             "fontSize":      "{prim.font.size.48}",
-            "lineHeight":    "{prim.font.leading.tight}",
-            "fontWeight":    "{sem.weight.display}",
-            "letterSpacing": "{sem.tracking.display}",
-            "fontFamily":    "{sem.font.display}"
+            "lineHeight":    "{prim.font.leading.tight}"
           }
         },
         "h1": {
           "$value": {
             "fontSize":      "{prim.font.size.84}",
-            "lineHeight":    "{prim.font.leading.tight}",
-            "fontWeight":    "{sem.weight.display}",
-            "letterSpacing": "{sem.tracking.display}",
-            "fontFamily":    "{sem.font.display}"
+            "lineHeight":    "{prim.font.leading.tight}"
           }
         }
       },

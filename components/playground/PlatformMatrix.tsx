@@ -187,7 +187,7 @@ export default function PlatformMatrix({
    * The slice key is rebuilt from `depends`, which arrived in the same object
    * the keys did, so the two sides cannot drift apart without the lookup simply
    * missing — and `depends` is the axes the *answer* turns on, which is not the
-   * token's own `varies`. Two of these rows are axis-free tokens whose value
+   * token's own `varies`. One of these rows is an axis-free token whose value
    * still follows the theme.
    */
   const slice = exemplar.depends.map((axis) => axes[axis]).join(".");

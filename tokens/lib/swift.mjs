@@ -83,31 +83,9 @@ function identifier(name) {
   return RESERVED.has(camel) ? `\`${camel}\`` : camel;
 }
 
-/** Which layer a reference points into. */
-const refRoot = (reference) => refName(reference).split("-")[0];
-
 /** `{prim.color.neutral.950}` → `Primitives.colorNeutral950`. */
 const primitiveSymbol = (reference) =>
   `Primitives.${identifier(refName(reference))}`;
-
-/**
- * A semantic token that references *another semantic token* is not a value.
- *
- * All 39 of them are the hoisted typography facets: `text.h1.family` is
- * `{sem.font.display}`, which a theme swaps underneath it. In CSS that is one
- * `var()` and it stays live for free. Stored in a Swift struct it would be a
- * snapshot — `textH1Family` would hold whatever the *default* theme's display
- * font was and no applier would ever correct it, because no axis slice states
- * these names (Phase B hoisted them precisely because they do not vary).
- *
- * So they are computed properties reading the stored field they point at, which
- * is the same arrangement with the same behaviour: swap the theme, the stored
- * `fontDisplay` changes, and every step that reads through it follows.
- */
-const isDerived = (entry) =>
-  entry.reference !== null && refRoot(entry.reference) === "sem";
-
-const derivedBody = (entry) => identifier(refName(entry.reference));
 
 /**
  * Collisions are a build failure, not a rename.
@@ -270,7 +248,6 @@ function semanticGroups(model) {
     { label: "theme", names: [] },
   ];
   for (const entry of model.canonical) {
-    if (isDerived(entry)) continue; // a dependency, not a stored value
     const axes = owner.get(entry.name) ?? [];
     const index =
       axes.length === 0
@@ -288,32 +265,8 @@ function semanticGroups(model) {
   return groups;
 }
 
-/**
- * The derived facets, and the guard that keeps them derivable.
- *
- * If an axis slice ever stated one of these names it would have to be a stored
- * field, and a computed property of the same name would shadow it — the
- * stylesheet and the native output would then disagree about a token while both
- * looked right. The build stops instead.
- */
-function derivedFields(model) {
-  const derived = model.canonical.filter(isDerived);
-  const names = new Set(derived.map((entry) => entry.name));
-  for (const slice of model.slices) {
-    for (const entry of slice.tokens) {
-      if (names.has(entry.name)) {
-        throw new Error(
-          `"${entry.name}" references another semantic token and is also set by ${slice.root} (${slice.label}). ` +
-            `A name can be a live reference or an axis-varying value, not both.`
-        );
-      }
-    }
-  }
-  return [...derived].sort((a, b) => a.name.localeCompare(b.name));
-}
-
 /** The struct, its fields grouped by axis, plus the canonical initializer. */
-function semanticsStruct(groups, derived) {
+function semanticsStruct(groups) {
   const fields = groups
     .filter((group) => group.names.length)
     .map(
@@ -345,14 +298,6 @@ function semanticsStruct(groups, derived) {
     )
     .join("\n");
 
-  const computed = derived
-    .map(
-      (entry) =>
-        `  /// \`${entry.reference}\` — live, so a theme swap reaches it.\n` +
-        `  public var ${identifier(entry.name)}: ${swiftType(entry.value, entry.type)} { ${derivedBody(entry)} }`
-    )
-    .join("\n");
-
   const args = ordered
     .map(
       (entry) =>
@@ -368,10 +313,6 @@ function semanticsStruct(groups, derived) {
 /// another theme needs.
 public struct Semantics: Sendable {
 ${fields}
-
-  // MARK: Derived — a reference to another semantic token, not a value of its
-  // own. Computed, because storing it would freeze it at the default slice.
-${computed}
 
   public init(
 ${parameters}
@@ -529,7 +470,6 @@ export const swiftTokens = ({ dictionary }) => {
   assertUnique(model.components, "Components");
 
   const groups = semanticGroups(model);
-  const derived = derivedFields(model);
   const { functions, names } = sliceAppliers(model);
 
   return [
@@ -544,7 +484,7 @@ export const swiftTokens = ({ dictionary }) => {
     "",
     primitiveBlock(model.primitives),
     "",
-    semanticsStruct(groups, derived),
+    semanticsStruct(groups),
     "",
     "/// One applier per axis slice — 24 colour, 3 density, 6 expression. Each one\n/// writes only the names its own slice states, which is why there are 33 of\n/// them and not 144 copies of the semantic layer.\nprivate extension Semantics {",
     functions.join("\n\n"),

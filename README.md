@@ -36,13 +36,18 @@ components/ui/*.tsx       cva() variant tables: props → class names
 
 Three layers, and a rule between each pair:
 
-| Layer         | Prefix  | May hold            | May reference        |
-| ------------- | ------- | ------------------- | -------------------- |
-| **Primitive** | `prim-` | literal values only | nothing              |
-| **Semantic**  | `sem-`  | references only     | primitives, semantic |
-| **Component** | `cmp-`  | references only     | semantic only        |
+| Layer         | Prefix  | May hold            | May reference   |
+| ------------- | ------- | ------------------- | --------------- |
+| **Primitive** | `prim-` | literal values only | nothing         |
+| **Semantic**  | `sem-`  | references only     | primitives only |
+| **Component** | `cmp-`  | references only     | semantic only   |
 
 So `--cmp-button-primary-bg` → `--sem-action-primary` → `--prim-color-violet-500`.
+Exactly three hops, always: a semantic name that aliased another semantic would
+look live on the web and be a snapshot on every other target — and a snapshot
+on the web too, inside any nested `[data-theme]` scope, where a custom property
+arrives with its `var()`s already substituted against the outer theme. A facet
+that has to follow an axis is stated _on_ that axis instead.
 A component token that reached straight for a primitive would bake in one
 theme's answer; the build fails rather than letting that happen.
 
@@ -81,7 +86,9 @@ page still renders fully themed, from the `:root` defaults the build emits.
 
 1. `tokens/semantic/color/<name>.json` — the colour contract, light and dark,
    plus any high-contrast deltas.
-2. `tokens/semantic/expression/<name>.json` — radius, stroke, shadow, type.
+2. `tokens/semantic/expression/<name>.json` — radius, stroke, shadow, the
+   `font` / `weight` / `tracking` vocabulary, and the 13 ramp steps that read
+   through it (weight, tracking and family per step, each a primitive).
 3. Add `"<name>"` to `AXES.theme.values` in `tokens/lib/axes.mjs`.
 4. `yarn tokens`.
 
@@ -96,8 +103,8 @@ the build names it and fails — a theme cannot half-exist.
 Nothing above is a convention anyone has to remember:
 
 - **Layer rules** — `yarn tokens` fails on a primitive holding a reference, a
-  semantic holding a literal, a component reaching past the semantic layer, or
-  any token referencing an axis-scoped name.
+  semantic holding a literal or aliasing another semantic, a component reaching
+  past the semantic layer, or any token referencing an axis-scoped name.
 - **Completeness** — every theme must define the full semantic colour contract
   in both appearances; every density must define the full dimension set; a
   high-contrast block may only override names that exist in the baseline.
@@ -110,6 +117,14 @@ Nothing above is a convention anyone has to remember:
   fails if the three disagree. It imports nothing from `tokens/lib/`: an
   emitter agreeing with its own checker proves nothing. "Platform-agnostic" is
   a gate here, not a sentence in a README.
+- **Type ramp roles** — `scripts/check-ramp-roles.mjs` re-reads `values.json`
+  and checks the two things the ramp's shape depends on: that no semantic
+  resolves through another semantic, and that each theme's `text.<step>.weight`
+  is that theme's own `weight.<role>`. Weight, tracking and family are stated
+  per theme, so the role a step takes (`h2` sets in display weight) is no longer
+  written down anywhere in the JSON — it is enforced here instead. It also fails
+  if a facet becomes the same in all six themes, which is what a ramp quietly
+  hoisted back out of the theme axis looks like.
 - **Sync** — CI regenerates the token output and fails if the committed CSS is
   not what the JSON emits, so the generated files can stay in the repo (they
   are committed on purpose: a theme change should be reviewable as a diff).

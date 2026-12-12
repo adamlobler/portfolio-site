@@ -157,7 +157,7 @@ const sd = new StyleDictionary({
           filter: byRoot("semExpr"),
           options: {
             root: "semExpr",
-            note: "Expression semantics: radius, stroke, shadow language, type family, weight, tracking, blur. These vary on theme alone, and they are the reason brutalist / terminal / solar / glass are themes rather than palettes.",
+            note: "Expression semantics: radius, stroke, shadow language, type family, weight, tracking, blur \u2014 and the type ramp's own weight, tracking and family, one set per step. These vary on theme alone, and they are the reason brutalist / terminal / solar / glass are themes rather than palettes. The ramp is here rather than aliasing the names above it because a semantic pointing at a semantic is live only on the web, and only outside a nested `[data-theme]` scope: see the note on component.css below, which is the same trap from the other end.",
           },
         },
         {
@@ -260,8 +260,10 @@ const sd = new StyleDictionary({
 
 /**
  * Gate 0 — the preprocessors. The typography expander refuses an incomplete
- * composite, and it runs in here rather than beside the gates below because
- * the tree it checks does not survive into them.
+ * *step* — the roots stating a step's five facets may differ, but their union
+ * has to be exactly the five, each stated once — and it runs in here rather
+ * than beside the gates below because the tree it checks does not survive
+ * into them.
  */
 try {
   await sd.hasInitialized;

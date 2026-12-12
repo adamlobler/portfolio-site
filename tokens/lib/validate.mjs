@@ -7,10 +7,23 @@
  * fails — which means the architecture cannot quietly erode over time.
  *
  *   primitive  →  literal values only. Never a reference.
- *   semantic   →  references only. May point at a primitive, or alias another
- *                 semantic. Never a literal, never an axis-scoped token.
+ *   semantic   →  exactly one reference, into a primitive. Never a literal,
+ *                 never an axis-scoped token, and never another semantic: a
+ *                 semantic name resolves in one hop or it is not a value.
  *   component  →  references only, and only into the semantic layer. Never a
  *                 primitive, never another component token.
+ *
+ * The semantic layer used to be allowed to alias within itself, and the type
+ * ramp used it: `sem.text.h1.family` was `{sem.font.display}`, so that it
+ * followed the theme. An alias only works where indirection stays live *and*
+ * nothing re-declares the target in a narrower scope, and this set makes
+ * neither assumption. On native it is a snapshot — a stored field at the
+ * default slice that no applier corrects. On the web it is a snapshot too,
+ * just a less obvious one: a custom property's `var()`s are substituted in the
+ * declaring element's context, so one declared in `:root` arrives inside a
+ * nested `[data-theme]` scope already resolved against the outer theme. A
+ * facet that needs to follow an axis is now stated *on* that axis with a
+ * primitive value, which is the same rule the rest of the set already followed.
  *
  * It also enforces *completeness*, which is what stops a seventh theme from
  * half-existing: every axis value must define the full set its default defines,
@@ -187,7 +200,13 @@ export function validate(tokens) {
             fail(
               "semantic-references-axis-scoped",
               id,
-              `{${ref}} is scoped to the ${target.axes.join("/")} axis; reference the axis-free \`sem.*\` name instead, or a primitive`
+              `{${ref}} is scoped to the ${target.axes.join("/")} axis; a semantic token must resolve to a primitive, so reference a \`prim.*\` value directly`
+            );
+          } else if (target.layer === "semantic") {
+            fail(
+              "semantic-references-semantic",
+              id,
+              `{${ref}} is another semantic token; a semantic name resolves to a primitive in one hop or it is not a value. If this name has to follow an axis, state it on that axis's root with a \`{prim.*}\` value \u2014 see the header for why an alias is a snapshot on every target, the web included`
             );
           } else if (target.layer === "component") {
             fail(

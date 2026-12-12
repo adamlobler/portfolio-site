@@ -36,15 +36,16 @@
  *                                               own), and terminal is the only
  *                                               theme that tracks display type
  *                                               positively
- *   sem.text.h1.tracking terminal               the same value one hop later,
- *                                               through the facet that *points*
- *                                               at it. Phase B hoisted these
- *                                               out of the axis blocks because
- *                                               they do not vary, and a platform
- *                                               that resolved them eagerly would
- *                                               freeze the type ramp at the
- *                                               default theme with nothing else
- *                                               here noticing
+ *   sem.text.h1.tracking terminal               the same answer reached a
+ *                                               second way. The ramp states
+ *                                               weight, tracking and family per
+ *                                               theme, so this and the row above
+ *                                               are two independent statements
+ *                                               of terminal's display tracking —
+ *                                               and the one place the three
+ *                                               targets can disagree while every
+ *                                               individual token still looks
+ *                                               right
  *
  * Colours are compared in sRGB, to within one 8-bit step, because that is all
  * the precision Figma has: the web carries OKLCH through to the browser, Swift
@@ -194,10 +195,10 @@ function agrees(a, b) {
  *
  * The stored value is the default axis slice's, which is the right thing for a
  * consumer that wants the defaults and the wrong thing for this check: a
- * reference chain that leaves the slice it started in — `text.h1.tracking` →
- * `tracking.display` → a theme-varying primitive — would silently answer with
- * glass's value under any other theme. Following the chain is what the cascade
- * does, so it is what a reader has to do.
+ * reference chain that leaves the slice it started in — a component token
+ * reaching `sem.surface.brand` → a theme-varying primitive — would silently
+ * answer with glass's value under any other theme. Following the chain is what
+ * the cascade does, so it is what a reader has to do.
  */
 function valuesReader(doc) {
   const { primitive, semanticCanonical, semanticSlices, component } =
@@ -405,10 +406,11 @@ function swiftReader(source) {
     appliers.set(fn, assignments);
   }
 
-  /* Every computed property in the file, which is two kinds of thing at once:
-     the component layer, and the semantic facets that are a live reference to
-     another semantic token rather than a value of their own. Both are read the
-     same way — a property whose body is another name — so one map holds them. */
+  /* Every computed property in the file: the component layer, which stores
+     nothing and is a view over a resolved `Semantics`. The semantic layer used
+     to land here too, where a facet aliased another semantic; it does not any
+     more, and a semantic name appearing in this map would mean the alias is
+     back. */
   const computed = new Map();
   for (const [, name, body] of source.matchAll(
     /^ {2}public var (\w+): [^{]+\{ (.+) \}$/gm

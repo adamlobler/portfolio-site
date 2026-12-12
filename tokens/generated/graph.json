@@ -16031,9 +16031,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.body}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.sans}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-body1-leading": {
@@ -16105,9 +16113,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.body}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.wide}",
+        "slate": "{prim.font.tracking.none}",
+        "solar": "{prim.font.tracking.wider}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.wide}",
+        "*": "{prim.font.tracking.wide}"
       }
     },
     "sem-text-body1-weight": {
@@ -16128,9 +16144,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.body}"
+        "brutalist": "{prim.font.weight.medium}",
+        "glass": "{prim.font.weight.regular}",
+        "slate": "{prim.font.weight.regular}",
+        "solar": "{prim.font.weight.regular}",
+        "terminal": "{prim.font.weight.regular}",
+        "violet": "{prim.font.weight.regular}",
+        "*": "{prim.font.weight.regular}"
       }
     },
     "sem-text-body2-family": {
@@ -16151,9 +16175,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.body}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.sans}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-body2-leading": {
@@ -16225,9 +16257,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.body}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.wide}",
+        "slate": "{prim.font.tracking.none}",
+        "solar": "{prim.font.tracking.wider}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.wide}",
+        "*": "{prim.font.tracking.wide}"
       }
     },
     "sem-text-body2-weight": {
@@ -16248,9 +16288,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.strong}"
+        "brutalist": "{prim.font.weight.bold}",
+        "glass": "{prim.font.weight.medium}",
+        "slate": "{prim.font.weight.semibold}",
+        "solar": "{prim.font.weight.semibold}",
+        "terminal": "{prim.font.weight.bold}",
+        "violet": "{prim.font.weight.semibold}",
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-text-button-family": {
@@ -16271,9 +16319,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.body}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.sans}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-button-leading": {
@@ -16345,9 +16401,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.body}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.wide}",
+        "slate": "{prim.font.tracking.none}",
+        "solar": "{prim.font.tracking.wider}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.wide}",
+        "*": "{prim.font.tracking.wide}"
       }
     },
     "sem-text-button-weight": {
@@ -16368,9 +16432,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.emphasis}"
+        "brutalist": "{prim.font.weight.semibold}",
+        "glass": "{prim.font.weight.medium}",
+        "slate": "{prim.font.weight.medium}",
+        "solar": "{prim.font.weight.medium}",
+        "terminal": "{prim.font.weight.medium}",
+        "violet": "{prim.font.weight.medium}",
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-text-caption-family": {
@@ -16391,9 +16463,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.body}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.sans}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-caption-leading": {
@@ -16465,9 +16545,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.body}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.wide}",
+        "slate": "{prim.font.tracking.none}",
+        "solar": "{prim.font.tracking.wider}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.wide}",
+        "*": "{prim.font.tracking.wide}"
       }
     },
     "sem-text-caption-weight": {
@@ -16488,9 +16576,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.emphasis}"
+        "brutalist": "{prim.font.weight.semibold}",
+        "glass": "{prim.font.weight.medium}",
+        "slate": "{prim.font.weight.medium}",
+        "solar": "{prim.font.weight.medium}",
+        "terminal": "{prim.font.weight.medium}",
+        "violet": "{prim.font.weight.medium}",
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-text-h1-family": {
@@ -16511,9 +16607,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.display}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.serif}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-h1-leading": {
@@ -16585,9 +16689,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.display}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.tight}",
+        "slate": "{prim.font.tracking.tighter}",
+        "solar": "{prim.font.tracking.tighter}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.tight}",
+        "*": "{prim.font.tracking.tight}"
       }
     },
     "sem-text-h1-weight": {
@@ -16608,9 +16720,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.display}"
+        "brutalist": "{prim.font.weight.black}",
+        "glass": "{prim.font.weight.semibold}",
+        "slate": "{prim.font.weight.semibold}",
+        "solar": "{prim.font.weight.bold}",
+        "terminal": "{prim.font.weight.bold}",
+        "violet": "{prim.font.weight.bold}",
+        "*": "{prim.font.weight.semibold}"
       }
     },
     "sem-text-h2-family": {
@@ -16631,9 +16751,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.display}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.serif}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-h2-leading": {
@@ -16705,9 +16833,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.display}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.tight}",
+        "slate": "{prim.font.tracking.tighter}",
+        "solar": "{prim.font.tracking.tighter}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.tight}",
+        "*": "{prim.font.tracking.tight}"
       }
     },
     "sem-text-h2-weight": {
@@ -16728,9 +16864,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.display}"
+        "brutalist": "{prim.font.weight.black}",
+        "glass": "{prim.font.weight.semibold}",
+        "slate": "{prim.font.weight.semibold}",
+        "solar": "{prim.font.weight.bold}",
+        "terminal": "{prim.font.weight.bold}",
+        "violet": "{prim.font.weight.bold}",
+        "*": "{prim.font.weight.semibold}"
       }
     },
     "sem-text-h3-family": {
@@ -16751,9 +16895,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.display}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.serif}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-h3-leading": {
@@ -16825,9 +16977,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.display}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.tight}",
+        "slate": "{prim.font.tracking.tighter}",
+        "solar": "{prim.font.tracking.tighter}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.tight}",
+        "*": "{prim.font.tracking.tight}"
       }
     },
     "sem-text-h3-weight": {
@@ -16848,9 +17008,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.display}"
+        "brutalist": "{prim.font.weight.black}",
+        "glass": "{prim.font.weight.semibold}",
+        "slate": "{prim.font.weight.semibold}",
+        "solar": "{prim.font.weight.bold}",
+        "terminal": "{prim.font.weight.bold}",
+        "violet": "{prim.font.weight.bold}",
+        "*": "{prim.font.weight.semibold}"
       }
     },
     "sem-text-h4-family": {
@@ -16871,9 +17039,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.display}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.serif}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-h4-leading": {
@@ -16945,9 +17121,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.display}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.tight}",
+        "slate": "{prim.font.tracking.tighter}",
+        "solar": "{prim.font.tracking.tighter}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.tight}",
+        "*": "{prim.font.tracking.tight}"
       }
     },
     "sem-text-h4-weight": {
@@ -16968,9 +17152,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.display}"
+        "brutalist": "{prim.font.weight.black}",
+        "glass": "{prim.font.weight.semibold}",
+        "slate": "{prim.font.weight.semibold}",
+        "solar": "{prim.font.weight.bold}",
+        "terminal": "{prim.font.weight.bold}",
+        "violet": "{prim.font.weight.bold}",
+        "*": "{prim.font.weight.semibold}"
       }
     },
     "sem-text-h5-family": {
@@ -16991,9 +17183,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.display}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.serif}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-h5-leading": {
@@ -17065,9 +17265,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.display}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.tight}",
+        "slate": "{prim.font.tracking.tighter}",
+        "solar": "{prim.font.tracking.tighter}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.tight}",
+        "*": "{prim.font.tracking.tight}"
       }
     },
     "sem-text-h5-weight": {
@@ -17088,9 +17296,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.display}"
+        "brutalist": "{prim.font.weight.black}",
+        "glass": "{prim.font.weight.semibold}",
+        "slate": "{prim.font.weight.semibold}",
+        "solar": "{prim.font.weight.bold}",
+        "terminal": "{prim.font.weight.bold}",
+        "violet": "{prim.font.weight.bold}",
+        "*": "{prim.font.weight.semibold}"
       }
     },
     "sem-text-h6-family": {
@@ -17111,9 +17327,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.display}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.serif}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-h6-leading": {
@@ -17185,9 +17409,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.display}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.tight}",
+        "slate": "{prim.font.tracking.tighter}",
+        "solar": "{prim.font.tracking.tighter}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.tight}",
+        "*": "{prim.font.tracking.tight}"
       }
     },
     "sem-text-h6-weight": {
@@ -17208,9 +17440,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.strong}"
+        "brutalist": "{prim.font.weight.bold}",
+        "glass": "{prim.font.weight.medium}",
+        "slate": "{prim.font.weight.semibold}",
+        "solar": "{prim.font.weight.semibold}",
+        "terminal": "{prim.font.weight.bold}",
+        "violet": "{prim.font.weight.semibold}",
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-text-overline-family": {
@@ -17231,9 +17471,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.body}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.sans}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-overline-leading": {
@@ -17305,9 +17553,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.caps}"
+        "brutalist": "{prim.font.tracking.widest}",
+        "glass": "{prim.font.tracking.widest}",
+        "slate": "{prim.font.tracking.widest}",
+        "solar": "{prim.font.tracking.widest}",
+        "terminal": "{prim.font.tracking.widest}",
+        "violet": "{prim.font.tracking.widest}",
+        "*": "{prim.font.tracking.widest}"
       }
     },
     "sem-text-overline-weight": {
@@ -17328,9 +17584,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.strong}"
+        "brutalist": "{prim.font.weight.bold}",
+        "glass": "{prim.font.weight.medium}",
+        "slate": "{prim.font.weight.semibold}",
+        "solar": "{prim.font.weight.semibold}",
+        "terminal": "{prim.font.weight.bold}",
+        "violet": "{prim.font.weight.semibold}",
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-text-subtitle1-family": {
@@ -17351,9 +17615,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.body}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.sans}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-subtitle1-leading": {
@@ -17425,9 +17697,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.body}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.wide}",
+        "slate": "{prim.font.tracking.none}",
+        "solar": "{prim.font.tracking.wider}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.wide}",
+        "*": "{prim.font.tracking.wide}"
       }
     },
     "sem-text-subtitle1-weight": {
@@ -17448,9 +17728,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.body}"
+        "brutalist": "{prim.font.weight.medium}",
+        "glass": "{prim.font.weight.regular}",
+        "slate": "{prim.font.weight.regular}",
+        "solar": "{prim.font.weight.regular}",
+        "terminal": "{prim.font.weight.regular}",
+        "violet": "{prim.font.weight.regular}",
+        "*": "{prim.font.weight.regular}"
       }
     },
     "sem-text-subtitle2-family": {
@@ -17471,9 +17759,17 @@
           "type": "[String]"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.font.body}"
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "slate": "{prim.font.family.sans}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.sans}"
       }
     },
     "sem-text-subtitle2-leading": {
@@ -17545,9 +17841,17 @@
           "type": "TokenEm"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.tracking.body}"
+        "brutalist": "{prim.font.tracking.none}",
+        "glass": "{prim.font.tracking.wide}",
+        "slate": "{prim.font.tracking.none}",
+        "solar": "{prim.font.tracking.wider}",
+        "terminal": "{prim.font.tracking.wide}",
+        "violet": "{prim.font.tracking.wide}",
+        "*": "{prim.font.tracking.wide}"
       }
     },
     "sem-text-subtitle2-weight": {
@@ -17568,9 +17872,17 @@
           "type": "Int"
         }
       },
-      "varies": [],
+      "varies": [
+        "theme"
+      ],
       "values": {
-        "*": "{sem.weight.body}"
+        "brutalist": "{prim.font.weight.medium}",
+        "glass": "{prim.font.weight.regular}",
+        "slate": "{prim.font.weight.regular}",
+        "solar": "{prim.font.weight.regular}",
+        "terminal": "{prim.font.weight.regular}",
+        "violet": "{prim.font.weight.regular}",
+        "*": "{prim.font.weight.regular}"
       }
     },
     "sem-tracking-body": {
