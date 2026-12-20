@@ -6,7 +6,7 @@ import type { Metadata } from "next";
  * Before this file, each page hand-wrote its own `openGraph` object. That is
  * how `/works` came to send `title: "Projects"` and
  * `openGraph.title: "Adam Lobler | Works"` in the same response, and how
- * `/lab` and `/playground` — the two pages with the best technical copy on the
+ * `/lab` and `/theming` — the two pages with the best technical copy on the
  * site — ended up sharing the generic site card, because they set a
  * `description` and no OG at all. Next does not template OG titles the way it
  * templates `<title>`, so an omitted OG object is not inherited-and-adjusted,
@@ -42,7 +42,7 @@ export const OG_IMAGE_SIZE = { width: 1200, height: 630 } as const;
  * renders it from the token set at build time, so the image a link preview
  * shows cannot drift from the system the linked page is about. The card it
  * replaced was a 3D render with a slogan, and it was what represented
- * `/playground` and `/lab` — the two pages whose subject is the token set.
+ * `/theming` and `/lab` — the two pages whose subject is the token set.
  *
  * Case studies still override this with their own shot; they are the only
  * pages that do.

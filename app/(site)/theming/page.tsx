@@ -13,10 +13,10 @@ import { platformExemplars } from "../../../lib/theme/platforms";
 import { pageMetadata } from "../../../lib/site";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Theme playground",
+  title: "Theming",
   description:
-    "A design-token system with four independent theme axes — theme, appearance, density and contrast — every token, and the reference chain behind each one, with the controls exposed.",
-  path: "/playground",
+    "One site, any brand: a multi-dimensional design token system with four independent theme axes, every token and its reference chain, with the controls exposed.",
+  path: "/theming",
 });
 
 /** Counted here rather than written down, so the prose cannot go stale. */
@@ -31,44 +31,24 @@ const layerCounts = TOKEN_NAMES.reduce<Record<string, number>>((out, name) => {
   return out;
 }, {});
 
-export default function PlaygroundPage() {
+export default function ThemingPage() {
   return (
     <div className="flex w-full max-w-page flex-col gap-section px-gutter py-16 md:px-16">
       <header className="flex flex-col gap-stack-md">
-        <p className="text-overline uppercase text-content-muted">
-          Design system
-        </p>
+        <p className="text-overline uppercase text-content-muted">Theming</p>
         <h1 className="text-h3 text-content-primary md:text-h2">
-          Theme playground
+          One site, any brand
         </h1>
-        {/**
-         * This used to claim brand-agnosticism, which was true and cheap to
-         * say: swapping a palette is what every token system can do, and the
-         * graph panel below already shows why it holds here.
-         *
-         * The stronger claim is now available and, more to the point, it is
-         * checked. No token holds a line of CSS any more — values are
-         * structured data — so the same source emits three dissimilar targets,
-         * and `scripts/check-platforms.mjs` resolves tokens out of all three
-         * artifacts independently and fails the build when they disagree. That
-         * is the difference worth stating: contrast and the type scale were
-         * already gated, and portability was the one claim on this page still
-         * resting on prose.
-         *
-         * No count of the probes here on purpose. The number lives in that
-         * script and would rot the first time a probe is added, which is
-         * exactly the kind of sentence the counts above this one exist to
-         * avoid.
-         */}
+        {/* For a visitor who has never heard of a token: what this is, why it
+            matters, what to try. The technical proof sits in Foundations, next
+            to the table that shows it. */}
         <p className="text-body1 max-w-prose text-content-secondary">
-          The token structure is platform-agnostic, and that is gated rather
-          than claimed: no token holds a line of CSS, so one source emits this
-          stylesheet, a Tokens Studio library and a Swift package, and a build
-          gate resolves the same tokens out of all three artifacts independently
-          and fails CI if they disagree. Four axes — theme, appearance, density,
-          contrast — vary independently, and what is wired up here today
-          supports {combinations} themes. The Foundations tab shows one token
-          resolved on all four targets at once.
+          This site is built on a multi-dimensional design token system. Colour,
+          type, shape and spacing are not written into the components, so the
+          same site can take on a different brand without rebuilding it.
+        </p>
+        <p className="text-body1 max-w-prose text-content-secondary">
+          Try it: open Axes in the bottom corner and switch the theme.
         </p>
       </header>
 
@@ -191,15 +171,25 @@ export default function PlaygroundPage() {
                 <h3 className="text-h6 text-content-primary">
                   One token, four targets
                 </h3>
+                {/* The portability claim, stated where it is shown. It is
+                    checked rather than asserted: `scripts/check-platforms.mjs`
+                    resolves tokens out of the built artifacts independently. */}
                 <p className="text-body2 max-w-prose text-content-muted">
-                  The same decision as the CSS custom property, the Tailwind
-                  theme variable, the Tokens Studio entry and the Swift constant
-                  — each read from the artifact that target is actually built
-                  from, with its own reference chain intact. The CSS column is
-                  read from the live cascade rather than from a build artifact,
-                  so it can disagree with the others; the two places the targets
-                  genuinely come apart are marked where they happen rather than
-                  smoothed over.
+                  The token structure is platform-agnostic: no token holds a
+                  line of CSS, so one source emits this stylesheet, a Tokens
+                  Studio library and a Swift package. A build gate resolves the
+                  same tokens out of all three independently and fails CI if
+                  they disagree.
+                </p>
+                <p className="text-body2 max-w-prose text-content-muted">
+                  Below is the same decision as the CSS custom property, the
+                  Tailwind theme variable, the Tokens Studio entry and the Swift
+                  constant — each read from the artifact that target is actually
+                  built from, with its own reference chain intact. The CSS
+                  column is read from the live cascade rather than from a build
+                  artifact, so it can disagree with the others; the two places
+                  the targets genuinely come apart are marked where they happen
+                  rather than smoothed over.
                 </p>
                 <PlatformMatrix exemplars={platformExemplars()} />
               </section>

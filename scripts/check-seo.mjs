@@ -6,7 +6,7 @@
  * gone wrong and nothing could see it:
  *
  *   1. `/works` shipped `title: "Projects"` next to
- *      `openGraph.title: "Adam Lobler | Works"`, and `/lab` and `/playground`
+ *      `openGraph.title: "Adam Lobler | Works"`, and `/lab` and `/theming`
  *      set a description with no OG object at all — so the two pages with the
  *      best copy on the site shared the generic card. Next templates
  *      `<title>` and does not template OG, which is exactly the kind of rule

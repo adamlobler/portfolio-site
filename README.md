@@ -11,7 +11,7 @@ Six themes × two appearances × three densities × two contrast levels = **72
 combinations**, served as ~35 blocks of static CSS, with no runtime style
 engine and no per-request rendering. Every route is statically generated.
 
-See it at [`/playground`](https://adamlobler.com/playground): the four axes as
+See it at [`/theming`](https://adamlobler.com/theming): the four axes as
 live controls, every component underneath them, and an inspector that shows
 each token's computed value next to its reference chain.
 

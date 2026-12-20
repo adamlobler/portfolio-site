@@ -3,7 +3,7 @@
  *
  * The card this replaced was a 3D render with a slogan on it: a fixed violet
  * palette that appears nowhere in the token set, representing — among other
- * pages — `/playground` and `/lab`, the two pages that exist to show the token
+ * pages — `/theming` and `/lab`, the two pages that exist to show the token
  * set. A card that cannot be told apart from stock art is a poor advertisement
  * for a site whose argument is that nothing on it is hand-picked.
  *

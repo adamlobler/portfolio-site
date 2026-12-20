@@ -76,7 +76,7 @@ export default function Tabs({
    * on the theory that `nearest` cannot move the page vertically. It can:
    * `nearest` is "do nothing if it is already visible, otherwise scroll the
    * least amount that makes it so", and a strip below the fold is not
-   * visible. `/playground` renders two of these — the page's own, and the one
+   * visible. `/theming` renders two of these — the page's own, and the one
    * inside the component gallery about 2,200px down — so the gallery's strip
    * pulled itself into view on mount and the page opened 1,518px scrolled,
    * every time.

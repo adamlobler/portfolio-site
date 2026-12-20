@@ -1,6 +1,12 @@
 /** @type {import('next').NextConfig} */
 module.exports = {
   reactStrictMode: true,
+  // The theming page was published as `/playground`; old links keep working.
+  async redirects() {
+    return [
+      { source: "/playground", destination: "/theming", permanent: true },
+    ];
+  },
   // `i18n` is a Pages Router option and is rejected by the App Router; the site
   // only ever declared a single `en` locale, so nothing is lost by dropping it.
   images: {

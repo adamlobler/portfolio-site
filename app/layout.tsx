@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     template: `${SITE_NAME} | %s`,
   },
   description:
-    "Adam Lobler is a product designer specialising in design systems. Case studies in UX research tooling, last-mile logistics and automotive UI, plus a live design-token playground.",
+    "Adam Lobler is a product designer specialising in design systems. Case studies in UX research tooling, last-mile logistics and automotive UI, plus a live design-token theming demo.",
   applicationName: SITE_NAME,
   authors: [{ name: AUTHOR, url: SITE_URL }],
   creator: AUTHOR,

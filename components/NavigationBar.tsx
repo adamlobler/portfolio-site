@@ -13,7 +13,7 @@ import { useDialog } from "../lib/a11y/dialog";
 const navigationItems = [
   { name: "Home", link: "/" },
   { name: "Projects", link: "/works" },
-  { name: "Playground", link: "/playground" },
+  { name: "Theming", link: "/theming" },
 ];
 
 const NavigationBar = () => {

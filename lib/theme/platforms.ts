@@ -473,7 +473,7 @@ let cache: Exemplar[] | null = null;
  * can change their answer.
  *
  * Memoised at module scope: the inputs are two files read once, so in a
- * long-lived server this is computed on the first render of `/playground` and
+ * long-lived server this is computed on the first render of `/theming` and
  * free afterwards.
  */
 export function platformExemplars(): Exemplar[] {

@@ -45,14 +45,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
    * that is what keeps the gate meaningful. Leaving one out of this list and
    * out of the sitemap would look identical to forgetting it.
    */
-  const ROUTES = ["/", "/works", "/playground", "/lab", "/contact"];
+  const ROUTES = ["/", "/works", "/theming", "/lab", "/contact"];
 
   /**
    * Named above, deliberately not submitted.
    *
    * `/lab` is a bench, not a destination: it exists to pick the homepage
    * hero's treatment-per-theme pairing, and the page that reads it is
-   * `/playground`. Submitting a page that nothing on the site links to asks a
+   * `/theming`. Submitting a page that nothing on the site links to asks a
    * crawler to treat an orphan as a part of the site, and the crawl budget is
    * better spent on the four pages that are.
    *

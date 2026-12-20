@@ -50,7 +50,7 @@ type Props = {
  * was designed at — and then gets out of the way: appearance, density and
  * contrast remain three independent controls layered over whatever theme is
  * active. That is the architecture made operable rather than described, which
- * is why this sits in the nav on every page instead of only at `/playground`.
+ * is why this sits in the nav on every page instead of only at `/theming`.
  *
  * There is no local copy of the state. `useAxes` reads `<html>`'s attributes
  * through the same `MutationObserver` store the playground uses, so the two
@@ -132,9 +132,21 @@ export default function ThemePanel({ open, onOpenChange }: Props) {
                 id="theme-panel"
                 role="dialog"
                 aria-modal="true"
-                aria-label="Theme settings"
+                aria-label="Theming"
+                aria-describedby="theme-panel-intro"
                 className="theme-panel"
               >
+                <div className="flex flex-col gap-stack-xs">
+                  <h2 className="text-h6 text-content-primary">Theming</h2>
+                  <p
+                    id="theme-panel-intro"
+                    className="text-body2 text-content-secondary"
+                  >
+                    A multi-dimensional token system lets this site take on
+                    different brands without rebuilding.
+                  </p>
+                </div>
+
                 <div className="theme-group">
                   <span className="theme-group__label">Theme</span>
                   <AxisRadioGroup
