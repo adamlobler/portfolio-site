@@ -17,14 +17,14 @@ import SwiftUI
 
 /// Palette *and* expression: radius, shadow language, type family, tracking.
 public enum Theme: String, CaseIterable, Sendable {
-  case violet
-  case slate
-  case brutalist
-  case terminal
-  case solar
-  case glass
   case meridian
   case linen
+  case brutalist
+  case terminal
+  case violet
+  case slate
+  case solar
+  case glass
 
   /// The value a first run lands on, from `tokens/lib/axes.mjs`.
   public static let standard: Theme = .meridian
@@ -3453,14 +3453,14 @@ public extension Semantics {
   ) -> Semantics {
     var semantics = canonical
     switch theme {
-    case .violet: applyExprViolet(&semantics)
-    case .slate: applyExprSlate(&semantics)
-    case .brutalist: applyExprBrutalist(&semantics)
-    case .terminal: applyExprTerminal(&semantics)
-    case .solar: applyExprSolar(&semantics)
-    case .glass: applyExprGlass(&semantics)
     case .meridian: applyExprMeridian(&semantics)
     case .linen: applyExprLinen(&semantics)
+    case .brutalist: applyExprBrutalist(&semantics)
+    case .terminal: applyExprTerminal(&semantics)
+    case .violet: applyExprViolet(&semantics)
+    case .slate: applyExprSlate(&semantics)
+    case .solar: applyExprSolar(&semantics)
+    case .glass: applyExprGlass(&semantics)
     }
     switch density {
     case .compact: applyDimCompact(&semantics)
@@ -3468,42 +3468,6 @@ public extension Semantics {
     case .spacious: applyDimSpacious(&semantics)
     }
     switch (theme, appearance) {
-    case (.violet, .light):
-      applyColorVioletLightNormal(&semantics)
-      if contrast == .high { applyColorVioletLightHigh(&semantics) }
-    case (.violet, .dark):
-      applyColorVioletDarkNormal(&semantics)
-      if contrast == .high { applyColorVioletDarkHigh(&semantics) }
-    case (.slate, .light):
-      applyColorSlateLightNormal(&semantics)
-      if contrast == .high { applyColorSlateLightHigh(&semantics) }
-    case (.slate, .dark):
-      applyColorSlateDarkNormal(&semantics)
-      if contrast == .high { applyColorSlateDarkHigh(&semantics) }
-    case (.brutalist, .light):
-      applyColorBrutalistLightNormal(&semantics)
-      if contrast == .high { applyColorBrutalistLightHigh(&semantics) }
-    case (.brutalist, .dark):
-      applyColorBrutalistDarkNormal(&semantics)
-      if contrast == .high { applyColorBrutalistDarkHigh(&semantics) }
-    case (.terminal, .light):
-      applyColorTerminalLightNormal(&semantics)
-      if contrast == .high { applyColorTerminalLightHigh(&semantics) }
-    case (.terminal, .dark):
-      applyColorTerminalDarkNormal(&semantics)
-      if contrast == .high { applyColorTerminalDarkHigh(&semantics) }
-    case (.solar, .light):
-      applyColorSolarLightNormal(&semantics)
-      if contrast == .high { applyColorSolarLightHigh(&semantics) }
-    case (.solar, .dark):
-      applyColorSolarDarkNormal(&semantics)
-      if contrast == .high { applyColorSolarDarkHigh(&semantics) }
-    case (.glass, .light):
-      applyColorGlassLightNormal(&semantics)
-      if contrast == .high { applyColorGlassLightHigh(&semantics) }
-    case (.glass, .dark):
-      applyColorGlassDarkNormal(&semantics)
-      if contrast == .high { applyColorGlassDarkHigh(&semantics) }
     case (.meridian, .light):
       applyColorMeridianLightNormal(&semantics)
       if contrast == .high { applyColorMeridianLightHigh(&semantics) }
@@ -3516,6 +3480,42 @@ public extension Semantics {
     case (.linen, .dark):
       applyColorLinenDarkNormal(&semantics)
       if contrast == .high { applyColorLinenDarkHigh(&semantics) }
+    case (.brutalist, .light):
+      applyColorBrutalistLightNormal(&semantics)
+      if contrast == .high { applyColorBrutalistLightHigh(&semantics) }
+    case (.brutalist, .dark):
+      applyColorBrutalistDarkNormal(&semantics)
+      if contrast == .high { applyColorBrutalistDarkHigh(&semantics) }
+    case (.terminal, .light):
+      applyColorTerminalLightNormal(&semantics)
+      if contrast == .high { applyColorTerminalLightHigh(&semantics) }
+    case (.terminal, .dark):
+      applyColorTerminalDarkNormal(&semantics)
+      if contrast == .high { applyColorTerminalDarkHigh(&semantics) }
+    case (.violet, .light):
+      applyColorVioletLightNormal(&semantics)
+      if contrast == .high { applyColorVioletLightHigh(&semantics) }
+    case (.violet, .dark):
+      applyColorVioletDarkNormal(&semantics)
+      if contrast == .high { applyColorVioletDarkHigh(&semantics) }
+    case (.slate, .light):
+      applyColorSlateLightNormal(&semantics)
+      if contrast == .high { applyColorSlateLightHigh(&semantics) }
+    case (.slate, .dark):
+      applyColorSlateDarkNormal(&semantics)
+      if contrast == .high { applyColorSlateDarkHigh(&semantics) }
+    case (.solar, .light):
+      applyColorSolarLightNormal(&semantics)
+      if contrast == .high { applyColorSolarLightHigh(&semantics) }
+    case (.solar, .dark):
+      applyColorSolarDarkNormal(&semantics)
+      if contrast == .high { applyColorSolarDarkHigh(&semantics) }
+    case (.glass, .light):
+      applyColorGlassLightNormal(&semantics)
+      if contrast == .high { applyColorGlassLightHigh(&semantics) }
+    case (.glass, .dark):
+      applyColorGlassDarkNormal(&semantics)
+      if contrast == .high { applyColorGlassDarkHigh(&semantics) }
     }
     return semantics
   }

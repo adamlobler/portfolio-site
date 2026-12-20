@@ -15,14 +15,14 @@ export const AXES = {
       "semExpr"
     ],
     "values": [
-      "violet",
-      "slate",
+      "meridian",
+      "linen",
       "brutalist",
       "terminal",
+      "violet",
+      "slate",
       "solar",
-      "glass",
-      "meridian",
-      "linen"
+      "glass"
     ],
     "default": "meridian",
     "description": "Palette *and* expression: radius, shadow language, type family, tracking."
@@ -88,12 +88,12 @@ export type AxisSelection = {
 /** The six themes, in display order. */
 export const THEMES = [
   {
-    "id": "violet",
-    "description": "Refined brand violet on cool grey. Soft radii, soft shadows."
+    "id": "meridian",
+    "description": "Warm near-black and off-white, light serif, mono capitals, flat pills."
   },
   {
-    "id": "slate",
-    "description": "Neutral editorial. Serif display, ink-blue accent, almost no shadow."
+    "id": "linen",
+    "description": "Cream and deep navy, taupe accent, geometric sans, quiet pills."
   },
   {
     "id": "brutalist",
@@ -104,20 +104,20 @@ export const THEMES = [
     "description": "CRT phosphor. Mono throughout, dashed rules, glow instead of shadow."
   },
   {
+    "id": "violet",
+    "description": "Refined brand violet on cool grey. Soft radii, soft shadows."
+  },
+  {
+    "id": "slate",
+    "description": "Neutral editorial. Serif display, ink-blue accent, almost no shadow."
+  },
+  {
     "id": "solar",
     "description": "Warm stone and low-sun amber. Large radii, glow shadows."
   },
   {
     "id": "glass",
     "description": "Translucent surfaces and backdrop blur. High contrast turns it opaque."
-  },
-  {
-    "id": "meridian",
-    "description": "Warm near-black and off-white, light serif, mono capitals, flat pills."
-  },
-  {
-    "id": "linen",
-    "description": "Cream and deep navy, taupe accent, geometric sans, quiet pills."
   }
 ] as const;
 

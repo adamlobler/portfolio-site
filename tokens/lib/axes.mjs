@@ -17,14 +17,14 @@ export const AXES = {
     /** Source root these values partition. */
     root: ["semColor", "semExpr"],
     values: [
-      "violet",
-      "slate",
-      "brutalist",
-      "terminal",
-      "solar",
-      "glass",
       "meridian",
       "linen",
+      "brutalist",
+      "terminal",
+      "violet",
+      "slate",
+      "solar",
+      "glass",
     ],
     default: "meridian",
     description:

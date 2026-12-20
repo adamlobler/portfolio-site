@@ -3,14 +3,14 @@
   "axes": {
     "theme": {
       "values": [
-        "violet",
-        "slate",
+        "meridian",
+        "linen",
         "brutalist",
         "terminal",
+        "violet",
+        "slate",
         "solar",
-        "glass",
-        "meridian",
-        "linen"
+        "glass"
       ],
       "default": "meridian",
       "attribute": "data-theme",
