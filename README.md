@@ -1,23 +1,31 @@
 # adamlobler.com
 
-My portfolio, and the thing it is a portfolio of: a design-token system with
-four independent theme axes, built from JSON, enforced by the build, and
-documented by a page you can click.
+Adam Lobler's portfolio: product design case studies, with a focus on design
+systems. The site is also a working example of that work. It runs on a
+multi-dimensional design token system, so it can take on a different brand
+without rebuilding.
+
+See it at [adamlobler.com](https://adamlobler.com).
+
+## What's on the site
+
+- **Home** — an introduction and selected projects.
+- **[Projects](https://adamlobler.com/works)** — the case studies.
+- **[Theming](https://adamlobler.com/theming)** — the system behind the site:
+  every component, the foundations, the token graph, and an inspector that
+  shows each token's computed value next to its reference chain.
+- **[Hero lab](https://adamlobler.com/lab)** — the canvas hero animations,
+  side by side in every theme.
+- **[Contact](https://adamlobler.com/contact)**
+
+The theme button in the navbar restyles whichever page you are on.
+
+## How it was built
 
 **Next.js 15 (App Router) · React 19 · Tailwind CSS v4 (CSS-first) ·
 Style Dictionary 4 · TypeScript**
 
-Six themes × two appearances × three densities × two contrast levels = **72
-combinations**, served as ~35 blocks of static CSS, with no runtime style
-engine and no per-request rendering. Every route is statically generated.
-
-See it at [`/theming`](https://adamlobler.com/theming): the four axes as
-live controls, every component underneath them, and an inspector that shows
-each token's computed value next to its reference chain.
-
----
-
-## The architecture
+### Tokens in three layers
 
 ```
 tokens/**/*.json          authored, DTCG ($value / $type)
@@ -51,7 +59,11 @@ that has to follow an axis is stated _on_ that axis instead.
 A component token that reached straight for a primitive would bake in one
 theme's answer; the build fails rather than letting that happen.
 
-### The four axes
+#### The four axes
+
+Six themes × two appearances × three densities × two contrast levels = **72
+combinations**, served as ~35 blocks of static CSS, with no runtime style
+engine and no per-request rendering. Every route is statically generated.
 
 | Axis         | Attribute         | Values                                      | Varies                                                                     |
 | ------------ | ----------------- | ------------------------------------------- | -------------------------------------------------------------------------- |
@@ -68,7 +80,7 @@ combinations cost 24 short blocks plus three small ones, not a cartesian
 product, and a component token points at one name and follows all four axes
 forever.
 
-### How a theme reaches the page
+#### How a theme reaches the page
 
 `<html>` carries the four `data-*` attributes and **is** the store. A blocking
 inline script in `<head>` (`components/theme/ThemeScript.tsx`, a few hundred
@@ -80,25 +92,30 @@ No provider, no context, no `mounted` gate, no flash — and no `cookies()` call
 on the server, which is what keeps every route static. With JavaScript off the
 page still renders fully themed, from the `:root` defaults the build emits.
 
----
+### Components
 
-## Adding a seventh theme
+Tailwind utilities are token-named (`bg-surface-raised`, `text-content-muted`,
+`px-gutter`, `max-w-page`), because the `@theme inline` block is generated from
+the semantic layer — the token name _is_ the class name, and there is no
+mapping to keep in sync.
 
-1. `tokens/semantic/color/<name>.json` — the colour contract, light and dark,
-   plus any high-contrast deltas.
-2. `tokens/semantic/expression/<name>.json` — radius, stroke, shadow, the
-   `font` / `weight` / `tracking` vocabulary, and the 13 ramp steps that read
-   through it (weight, tracking and family per step, each a primitive).
-3. Add `"<name>"` to `AXES.theme.values` in `tokens/lib/axes.mjs`.
-4. `yarn tokens`.
+Only three components have a real variant matrix, so only three use
+`class-variance-authority`: `Button`, `Card`, `Tag` in `components/ui/`. Their
+`cva()` tables hold **class names, never declarations** — appearance lives in
+`styles/recipes.css` and resolves through `--cmp-*`. A new theme restyles every
+component without a line of TypeScript changing.
 
-That is the complete list. No component, stylesheet, switcher or type
-definition is touched: the CSS selectors, the Tailwind `@theme` block, the
-TypeScript union, the bootstrap script and the playground control are all
-emitted from that manifest. If step 1 misses a token the default theme defines,
-the build names it and fails — a theme cannot half-exist.
+Headless behaviour is one file, `lib/a11y/dialog.ts`: focus containment,
+reference-counted scroll locking, Escape, and focus restoration, used by the
+mobile nav sheet. (The gallery lightbox gets the same four from
+`yet-another-react-lightbox` and is left alone.) That is the whole case for not
+adding a headless component library.
 
-## Enforcement
+Scroll reveals are CSS, not a library: `.reveal` uses `animation-timeline:
+view()` behind an `@supports` guard, so the content ships visible in the HTML
+and animates only where the browser can do it without JavaScript.
+
+### Enforcement
 
 Nothing above is a convention anyone has to remember:
 
@@ -137,42 +154,37 @@ Nothing above is a convention anyone has to remember:
 `.github/workflows/ci.yml` runs the gates, Prettier, ESLint, `tsc --noEmit` and
 the production build on every push and pull request.
 
-## Components
+## Working on it
 
-Tailwind utilities are token-named (`bg-surface-raised`, `text-content-muted`,
-`px-gutter`, `max-w-page`), because the `@theme inline` block is generated from
-the semantic layer — the token name _is_ the class name, and there is no
-mapping to keep in sync.
-
-Only three components have a real variant matrix, so only three use
-`class-variance-authority`: `Button`, `Card`, `Tag` in `components/ui/`. Their
-`cva()` tables hold **class names, never declarations** — appearance lives in
-`styles/recipes.css` and resolves through `--cmp-*`. A new theme restyles every
-component without a line of TypeScript changing.
-
-Headless behaviour is one file, `lib/a11y/dialog.ts`: focus containment,
-reference-counted scroll locking, Escape, and focus restoration, used by the
-mobile nav sheet. (The gallery lightbox gets the same four from
-`yet-another-react-lightbox` and is left alone.) That is the whole case for not
-adding a headless component library.
-
-Scroll reveals are CSS, not a library: `.reveal` uses `animation-timeline:
-view()` behind an `@supports` guard, so the content ships visible in the HTML
-and animates only where the browser can do it without JavaScript.
-
-## Commands
+### Commands
 
 ```bash
 yarn dev            # Next dev server
 yarn tokens         # build the token CSS + TS from JSON (runs on prebuild)
 yarn tokens:check   # run both gates, write nothing
-yarn verify         # every gate: tokens, platforms, format, lint, types, images
-yarn build          # tokens, then next build, then the sitemap
+yarn verify         # every gate, plus format, lint and types
+yarn build          # tokens, then next build
 ```
 
 Node 22 (`.nvmrc`) — Tailwind v4's oxide binary needs ≥ 20.
 
-## Layout
+### Adding a seventh theme
+
+1. `tokens/semantic/color/<name>.json` — the colour contract, light and dark,
+   plus any high-contrast deltas.
+2. `tokens/semantic/expression/<name>.json` — radius, stroke, shadow, the
+   `font` / `weight` / `tracking` vocabulary, and the 13 ramp steps that read
+   through it (weight, tracking and family per step, each a primitive).
+3. Add `"<name>"` to `AXES.theme.values` in `tokens/lib/axes.mjs`.
+4. `yarn tokens`.
+
+That is the complete list. No component, stylesheet, switcher or type
+definition is touched: the CSS selectors, the Tailwind `@theme` block, the
+TypeScript union, the bootstrap script and the theming page controls are all
+emitted from that manifest. If step 1 misses a token the default theme defines,
+the build names it and fails — a theme cannot half-exist.
+
+### Layout
 
 ```
 app/                 App Router. (site) has the full chrome, (bare) is /contact
