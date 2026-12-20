@@ -300,7 +300,7 @@
       },
       "varies": [],
       "values": {
-        "*": "{sem.font.body}"
+        "*": "{sem.action.font}"
       }
     },
     "cmp-button-font-size": {
@@ -1657,7 +1657,7 @@
       },
       "varies": [],
       "values": {
-        "*": "{sem.surface.sunken}"
+        "*": "{sem.surface.hero}"
       }
     },
     "cmp-hero-bg-accent": {
@@ -1680,7 +1680,30 @@
       },
       "varies": [],
       "values": {
-        "*": "{sem.surface.base}"
+        "*": "{sem.surface.hero-accent}"
+      }
+    },
+    "cmp-hero-case": {
+      "layer": "component",
+      "type": "textTransform",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-case)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.case",
+          "type": "textCase"
+        },
+        "swift": {
+          "symbol": "Components.heroCase",
+          "type": "TokenTextCase"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.heading.case}"
       }
     },
     "cmp-hero-duration": {
@@ -1749,7 +1772,7 @@
       },
       "varies": [],
       "values": {
-        "*": "{sem.content.primary}"
+        "*": "{sem.content.on-hero}"
       }
     },
     "cmp-hero-fg-muted": {
@@ -1773,6 +1796,29 @@
       "varies": [],
       "values": {
         "*": "{sem.content.secondary}"
+      }
+    },
+    "cmp-hero-focus": {
+      "layer": "component",
+      "type": "color",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-focus)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.focus",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.heroFocus",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.focus.hero}"
       }
     },
     "cmp-hero-font-family": {
@@ -2120,6 +2166,167 @@
         "*": "{sem.space.gutter}"
       }
     },
+    "cmp-hero-primary-bg": {
+      "layer": "component",
+      "type": "color",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-primary-bg)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.primary-bg",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.heroPrimaryBg",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.action.hero-primary}"
+      }
+    },
+    "cmp-hero-primary-bg-active": {
+      "layer": "component",
+      "type": "color",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-primary-bg-active)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.primary-bg-active",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.heroPrimaryBgActive",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.action.hero-primary-active}"
+      }
+    },
+    "cmp-hero-primary-bg-hover": {
+      "layer": "component",
+      "type": "color",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-primary-bg-hover)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.primary-bg-hover",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.heroPrimaryBgHover",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.action.hero-primary-hover}"
+      }
+    },
+    "cmp-hero-primary-border": {
+      "layer": "component",
+      "type": "color",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-primary-border)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.primary-border",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.heroPrimaryBorder",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.action.hero-primary-border}"
+      }
+    },
+    "cmp-hero-primary-fg": {
+      "layer": "component",
+      "type": "color",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-primary-fg)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.primary-fg",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.heroPrimaryFg",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.action.hero-primary-content}"
+      }
+    },
+    "cmp-hero-secondary-border": {
+      "layer": "component",
+      "type": "color",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-secondary-border)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.secondary-border",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.heroSecondaryBorder",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.border.hero}"
+      }
+    },
+    "cmp-hero-secondary-fg": {
+      "layer": "component",
+      "type": "color",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-secondary-fg)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.secondary-fg",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.heroSecondaryFg",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.action.hero-content}"
+      }
+    },
     "cmp-hero-stroke-width": {
       "layer": "component",
       "type": "dimension",
@@ -2164,6 +2371,52 @@
       "varies": [],
       "values": {
         "*": "{sem.tracking.display}"
+      }
+    },
+    "cmp-hero-wash": {
+      "layer": "component",
+      "type": "color",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-wash)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.wash",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.heroWash",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.accent.wash}"
+      }
+    },
+    "cmp-hero-wash-accent": {
+      "layer": "component",
+      "type": "color",
+      "group": "hero",
+      "family": "hero",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-hero-wash-accent)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.hero.wash-accent",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.heroWashAccent",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.accent.wash-alt}"
       }
     },
     "cmp-input-bg": {
@@ -4832,6 +5085,98 @@
       "varies": [],
       "values": {
         "*": "{sem.space.stack-xs}"
+      }
+    },
+    "cmp-rule-color": {
+      "layer": "component",
+      "type": "color",
+      "group": "rule",
+      "family": "rule",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-rule-color)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.rule.color",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Components.ruleColor",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.border.default}"
+      }
+    },
+    "cmp-rule-inset": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "rule",
+      "family": "rule",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-rule-inset)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.rule.inset",
+          "type": "dimension"
+        },
+        "swift": {
+          "symbol": "Components.ruleInset",
+          "type": "CGFloat"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.rule-inset}"
+      }
+    },
+    "cmp-rule-style": {
+      "layer": "component",
+      "type": "strokeStyle",
+      "group": "rule",
+      "family": "rule",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-rule-style)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.rule.style",
+          "type": "other"
+        },
+        "swift": {
+          "symbol": "Components.ruleStyle",
+          "type": "TokenStrokeStyle"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.style}"
+      }
+    },
+    "cmp-rule-width": {
+      "layer": "component",
+      "type": "dimension",
+      "group": "rule",
+      "family": "rule",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--cmp-rule-width)",
+        "tailwind": null,
+        "figma": {
+          "path": "cmp.rule.width",
+          "type": "dimension"
+        },
+        "swift": {
+          "symbol": "Components.ruleWidth",
+          "type": "CGFloat"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "{sem.stroke.width-rule}"
       }
     },
     "cmp-section-gap": {
@@ -7778,6 +8123,259 @@
         "*": "oklch(0.22 0.0493 232)"
       }
     },
+    "prim-color-basalt-100": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-100)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.100",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt100",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.955 0.0013 106.42)"
+      }
+    },
+    "prim-color-basalt-200": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-200)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.200",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt200",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.894 0.0027 106.45)"
+      }
+    },
+    "prim-color-basalt-300": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-300)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.300",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt300",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.804 0.0028 106.46)"
+      }
+    },
+    "prim-color-basalt-400": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-400)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.400",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt400",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.696 0.0014 106.44)"
+      }
+    },
+    "prim-color-basalt-50": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-50)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.50",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt50",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.985 0.0013 106.42)"
+      }
+    },
+    "prim-color-basalt-500": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-500)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.500",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt500",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.586 0.0015 106.45)"
+      }
+    },
+    "prim-color-basalt-600": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-600)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.600",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt600",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.489 0.0016 106.46)"
+      }
+    },
+    "prim-color-basalt-700": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-700)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.700",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt700",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.39 0.0017 106.48)"
+      }
+    },
+    "prim-color-basalt-800": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-800)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.800",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt800",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.301 0.0018 106.51)"
+      }
+    },
+    "prim-color-basalt-900": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-900)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.900",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt900",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.226 0.0019 106.55)"
+      }
+    },
+    "prim-color-basalt-950": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-basalt",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-basalt-950)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.basalt.950",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorBasalt950",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.168 0.002 106.62)"
+      }
+    },
     "prim-color-black": {
       "layer": "primitive",
       "type": "color",
@@ -8558,6 +9156,1018 @@
       "varies": [],
       "values": {
         "*": "oklch(0.22 0.0027 270)"
+      }
+    },
+    "prim-color-lagoon-100": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-100)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.100",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon100",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.906 0.0418 166.28)"
+      }
+    },
+    "prim-color-lagoon-200": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-200)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.200",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon200",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.837 0.0738 166.28)"
+      }
+    },
+    "prim-color-lagoon-300": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-300)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.300",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon300",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.768 0.1009 166.28)"
+      }
+    },
+    "prim-color-lagoon-400": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-400)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.400",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon400",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.698 0.1181 166.28)"
+      }
+    },
+    "prim-color-lagoon-50": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-50)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.50",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon50",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.975 0.0221 166.28)"
+      }
+    },
+    "prim-color-lagoon-500": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-500)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.500",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon500",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.6293 0.123 166.28)"
+      }
+    },
+    "prim-color-lagoon-600": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-600)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.600",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon600",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.547 0.1156 166.28)"
+      }
+    },
+    "prim-color-lagoon-700": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-700)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.700",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon700",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.466 0.1009 166.28)"
+      }
+    },
+    "prim-color-lagoon-800": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-800)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.800",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon800",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.384 0.0812 166.28)"
+      }
+    },
+    "prim-color-lagoon-900": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-900)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.900",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon900",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.302 0.0615 166.28)"
+      }
+    },
+    "prim-color-lagoon-950": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-lagoon",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-lagoon-950)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.lagoon.950",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLagoon950",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.22 0.0418 166.28)"
+      }
+    },
+    "prim-color-linen-100": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-100)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.100",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen100",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.942 0.0137 78.26)"
+      }
+    },
+    "prim-color-linen-200": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-200)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.200",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen200",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.904 0.0189 75.31)"
+      }
+    },
+    "prim-color-linen-300": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-300)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.300",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen300",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.851 0.0256 75.24)"
+      }
+    },
+    "prim-color-linen-400": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-400)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.400",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen400",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.754 0.024 71.7)"
+      }
+    },
+    "prim-color-linen-50": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-50)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.50",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen50",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.977 0.0074 80.72)"
+      }
+    },
+    "prim-color-linen-500": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-500)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.500",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen500",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.639 0.0201 70.1)"
+      }
+    },
+    "prim-color-linen-600": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-600)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.600",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen600",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.519 0.016 67.46)"
+      }
+    },
+    "prim-color-linen-700": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-700)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.700",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen700",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.424 0.0126 67.48)"
+      }
+    },
+    "prim-color-linen-800": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-800)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.800",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen800",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.327 0.0103 73.55)"
+      }
+    },
+    "prim-color-linen-900": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-900)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.900",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen900",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.25 0.0072 67.49)"
+      }
+    },
+    "prim-color-linen-950": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-linen",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-linen-950)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.linen.950",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorLinen950",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.193 0.0051 67.52)"
+      }
+    },
+    "prim-color-marine-100": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-100)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.100",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine100",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.892 0.0456 258.06)"
+      }
+    },
+    "prim-color-marine-200": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-200)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.200",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine200",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.808 0.0805 258.06)"
+      }
+    },
+    "prim-color-marine-300": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-300)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.300",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine300",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.725 0.11 258.06)"
+      }
+    },
+    "prim-color-marine-400": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-400)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.400",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine400",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.641 0.1288 258.06)"
+      }
+    },
+    "prim-color-marine-50": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-50)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.50",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine50",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.975 0.0242 258.06)"
+      }
+    },
+    "prim-color-marine-500": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-500)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.500",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine500",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.5576 0.1342 258.06)"
+      }
+    },
+    "prim-color-marine-600": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-600)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.600",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine600",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.49 0.1261 258.06)"
+      }
+    },
+    "prim-color-marine-700": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-700)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.700",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine700",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.423 0.11 258.06)"
+      }
+    },
+    "prim-color-marine-800": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-800)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.800",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine800",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.355 0.0886 258.06)"
+      }
+    },
+    "prim-color-marine-900": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-900)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.900",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine900",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.288 0.0671 258.06)"
+      }
+    },
+    "prim-color-marine-950": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-marine",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-marine-950)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.marine.950",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorMarine950",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.22 0.0456 258.06)"
+      }
+    },
+    "prim-color-navy-100": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-100)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.100",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy100",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.903 0.0147 264.49)"
+      }
+    },
+    "prim-color-navy-200": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-200)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.200",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy200",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.803 0.0273 264.41)"
+      }
+    },
+    "prim-color-navy-300": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-300)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.300",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy300",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.686 0.0408 265.71)"
+      }
+    },
+    "prim-color-navy-400": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-400)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.400",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy400",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.557 0.049 267.78)"
+      }
+    },
+    "prim-color-navy-50": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-50)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.50",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy50",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.955 0.007 268.55)"
+      }
+    },
+    "prim-color-navy-500": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-500)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.500",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy500",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.456 0.0531 267.93)"
+      }
+    },
+    "prim-color-navy-600": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-600)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.600",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy600",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.386 0.0501 267.54)"
+      }
+    },
+    "prim-color-navy-700": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-700)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.700",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy700",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.319 0.0457 265.03)"
+      }
+    },
+    "prim-color-navy-800": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-800)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.800",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy800",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.273 0.036 263.7)"
+      }
+    },
+    "prim-color-navy-900": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-900)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.900",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy900",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.236 0.0309 264.87)"
+      }
+    },
+    "prim-color-navy-950": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-navy",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-navy-950)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.navy.950",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorNavy950",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.197 0.0255 266.67)"
       }
     },
     "prim-color-neutral-100": {
@@ -9572,6 +11182,259 @@
         "*": "oklch(0.22 0.0075 68)"
       }
     },
+    "prim-color-taupe-100": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-100)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.100",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe100",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.935 0.0111 63.35)"
+      }
+    },
+    "prim-color-taupe-200": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-200)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.200",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe200",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.874 0.0181 59.45)"
+      }
+    },
+    "prim-color-taupe-300": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-300)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.300",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe300",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.802 0.0247 59.31)"
+      }
+    },
+    "prim-color-taupe-400": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-400)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.400",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe400",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.728 0.0272 55.92)"
+      }
+    },
+    "prim-color-taupe-50": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-50)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.50",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe50",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.969 0.0059 59.65)"
+      }
+    },
+    "prim-color-taupe-500": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-500)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.500",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe500",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.633 0.0309 58.55)"
+      }
+    },
+    "prim-color-taupe-600": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-600)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.600",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe600",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.538 0.0322 58.38)"
+      }
+    },
+    "prim-color-taupe-700": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-700)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.700",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe700",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.462 0.0284 58.85)"
+      }
+    },
+    "prim-color-taupe-800": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-800)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.800",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe800",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.374 0.0225 58.87)"
+      }
+    },
+    "prim-color-taupe-900": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-900)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.900",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe900",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.284 0.016 58.93)"
+      }
+    },
+    "prim-color-taupe-950": {
+      "layer": "primitive",
+      "type": "color",
+      "group": "color-taupe",
+      "family": "color",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-color-taupe-950)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.color.taupe.950",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Primitives.colorTaupe950",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "oklch(0.209 0.0099 52.92)"
+      }
+    },
     "prim-color-transparent": {
       "layer": "primitive",
       "type": "color",
@@ -10076,6 +11939,98 @@
       "varies": [],
       "values": {
         "*": "cubic-bezier(0.2, 0, 0, 1)"
+      }
+    },
+    "prim-font-family-editorial": {
+      "layer": "primitive",
+      "type": "fontFamily",
+      "group": "font-family",
+      "family": "font",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-font-family-editorial)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.font.family.editorial",
+          "type": "fontFamilies"
+        },
+        "swift": {
+          "symbol": "Primitives.fontFamilyEditorial",
+          "type": "[String]"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "var(--font-newsreader), ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif"
+      }
+    },
+    "prim-font-family-geometric": {
+      "layer": "primitive",
+      "type": "fontFamily",
+      "group": "font-family",
+      "family": "font",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-font-family-geometric)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.font.family.geometric",
+          "type": "fontFamilies"
+        },
+        "swift": {
+          "symbol": "Primitives.fontFamilyGeometric",
+          "type": "[String]"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+      }
+    },
+    "prim-font-family-grotesk": {
+      "layer": "primitive",
+      "type": "fontFamily",
+      "group": "font-family",
+      "family": "font",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-font-family-grotesk)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.font.family.grotesk",
+          "type": "fontFamilies"
+        },
+        "swift": {
+          "symbol": "Primitives.fontFamilyGrotesk",
+          "type": "[String]"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "var(--font-geist), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+      }
+    },
+    "prim-font-family-grotesk-mono": {
+      "layer": "primitive",
+      "type": "fontFamily",
+      "group": "font-family",
+      "family": "font",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--prim-font-family-grotesk-mono)",
+        "tailwind": null,
+        "figma": {
+          "path": "prim.font.family.grotesk-mono",
+          "type": "fontFamilies"
+        },
+        "swift": {
+          "symbol": "Primitives.fontFamilyGroteskMono",
+          "type": "[String]"
+        }
+      },
+      "varies": [],
+      "values": {
+        "*": "var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace"
       }
     },
     "prim-font-family-mono": {
@@ -12847,6 +14802,14 @@
         "glass.light.high": "{prim.color.azure.800}",
         "glass.dark.normal": "{prim.color.azure.300}",
         "glass.dark.high": "{prim.color.azure.200}",
+        "linen.light.normal": "{prim.color.taupe.700}",
+        "linen.light.high": "{prim.color.taupe.800}",
+        "linen.dark.normal": "{prim.color.taupe.300}",
+        "linen.dark.high": "{prim.color.taupe.200}",
+        "meridian.light.normal": "{prim.color.lagoon.700}",
+        "meridian.light.high": "{prim.color.lagoon.800}",
+        "meridian.dark.normal": "{prim.color.lagoon.300}",
+        "meridian.dark.high": "{prim.color.lagoon.200}",
         "slate.light.normal": "{prim.color.steel.700}",
         "slate.light.high": "{prim.color.steel.800}",
         "slate.dark.normal": "{prim.color.steel.300}",
@@ -12863,7 +14826,7 @@
         "violet.light.high": "{prim.color.violet.600}",
         "violet.dark.normal": "{prim.color.violet.300}",
         "violet.dark.high": "{prim.color.violet.200}",
-        "*": "{prim.color.azure.700}"
+        "*": "{prim.color.lagoon.700}"
       }
     },
     "sem-accent-strong": {
@@ -12898,6 +14861,14 @@
         "glass.light.high": "{prim.color.azure.900}",
         "glass.dark.normal": "{prim.color.azure.200}",
         "glass.dark.high": "{prim.color.azure.100}",
+        "linen.light.normal": "{prim.color.taupe.800}",
+        "linen.light.high": "{prim.color.taupe.900}",
+        "linen.dark.normal": "{prim.color.taupe.200}",
+        "linen.dark.high": "{prim.color.taupe.100}",
+        "meridian.light.normal": "{prim.color.lagoon.800}",
+        "meridian.light.high": "{prim.color.lagoon.900}",
+        "meridian.dark.normal": "{prim.color.lagoon.200}",
+        "meridian.dark.high": "{prim.color.lagoon.100}",
         "slate.light.normal": "{prim.color.steel.800}",
         "slate.light.high": "{prim.color.steel.900}",
         "slate.dark.normal": "{prim.color.steel.200}",
@@ -12914,7 +14885,7 @@
         "violet.light.high": "{prim.color.violet.700}",
         "violet.dark.normal": "{prim.color.violet.200}",
         "violet.dark.high": "{prim.color.violet.100}",
-        "*": "{prim.color.azure.800}"
+        "*": "{prim.color.lagoon.800}"
       }
     },
     "sem-accent-subtle": {
@@ -12947,6 +14918,14 @@
         "glass.light.high": "{prim.color.neutral.100}",
         "glass.dark.normal": "{prim.color.alpha.white-8}",
         "glass.dark.high": "{prim.color.neutral.800}",
+        "linen.light.normal": "{prim.color.taupe.100}",
+        "linen.light.high": "{prim.color.linen.100}",
+        "linen.dark.normal": "{prim.color.navy.800}",
+        "linen.dark.high": "{prim.color.navy.800}",
+        "meridian.light.normal": "{prim.color.marine.100}",
+        "meridian.light.high": "{prim.color.basalt.100}",
+        "meridian.dark.normal": "{prim.color.marine.900}",
+        "meridian.dark.high": "{prim.color.basalt.800}",
         "slate.light.normal": "{prim.color.steel.50}",
         "slate.dark.normal": "{prim.color.steel.900}",
         "solar.light.normal": "{prim.color.amber.100}",
@@ -12955,7 +14934,7 @@
         "terminal.dark.normal": "{prim.color.carbon.800}",
         "violet.light.normal": "{prim.color.violet.50}",
         "violet.dark.normal": "{prim.color.violet.800}",
-        "*": "{prim.color.alpha.white-48}"
+        "*": "{prim.color.marine.100}"
       }
     },
     "sem-accent-vivid": {
@@ -12986,6 +14965,10 @@
         "brutalist.dark.normal": "{prim.color.electric.300}",
         "glass.light.normal": "{prim.color.azure.500}",
         "glass.dark.normal": "{prim.color.azure.300}",
+        "linen.light.normal": "{prim.color.taupe.400}",
+        "linen.dark.normal": "{prim.color.taupe.400}",
+        "meridian.light.normal": "{prim.color.marine.500}",
+        "meridian.dark.normal": "{prim.color.marine.500}",
         "slate.light.normal": "{prim.color.steel.500}",
         "slate.dark.normal": "{prim.color.steel.400}",
         "solar.light.normal": "{prim.color.amber.500}",
@@ -12994,7 +14977,113 @@
         "terminal.dark.normal": "{prim.color.phosphor.300}",
         "violet.light.normal": "{prim.color.violet.400}",
         "violet.dark.normal": "{prim.color.violet.400}",
-        "*": "{prim.color.azure.500}"
+        "*": "{prim.color.marine.500}"
+      }
+    },
+    "sem-accent-wash": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "accent",
+      "family": "accent",
+      "tailwind": "--color-accent-wash",
+      "platforms": {
+        "css": "var(--sem-accent-wash)",
+        "tailwind": "--color-accent-wash",
+        "figma": {
+          "path": "sem.accent.wash",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.accentWash",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.electric.500}",
+        "brutalist.dark.normal": "{prim.color.electric.300}",
+        "glass.light.normal": "{prim.color.azure.500}",
+        "glass.dark.normal": "{prim.color.azure.300}",
+        "linen.light.normal": "{prim.color.linen.300}",
+        "linen.light.high": "{prim.color.linen.300}",
+        "linen.dark.normal": "{prim.color.navy.800}",
+        "linen.dark.high": "{prim.color.navy.800}",
+        "meridian.light.normal": "{prim.color.lagoon.500}",
+        "meridian.light.high": "{prim.color.lagoon.500}",
+        "meridian.dark.normal": "{prim.color.lagoon.500}",
+        "meridian.dark.high": "{prim.color.lagoon.500}",
+        "slate.light.normal": "{prim.color.steel.500}",
+        "slate.dark.normal": "{prim.color.steel.400}",
+        "solar.light.normal": "{prim.color.amber.500}",
+        "solar.dark.normal": "{prim.color.amber.300}",
+        "terminal.light.normal": "{prim.color.phosphor.500}",
+        "terminal.dark.normal": "{prim.color.phosphor.300}",
+        "violet.light.normal": "{prim.color.violet.400}",
+        "violet.dark.normal": "{prim.color.violet.400}",
+        "*": "{prim.color.lagoon.500}"
+      }
+    },
+    "sem-accent-wash-alt": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "accent",
+      "family": "accent",
+      "tailwind": "--color-accent-wash-alt",
+      "platforms": {
+        "css": "var(--sem-accent-wash-alt)",
+        "tailwind": "--color-accent-wash-alt",
+        "figma": {
+          "path": "sem.accent.wash-alt",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.accentWashAlt",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.electric.800}",
+        "brutalist.light.high": "{prim.color.electric.900}",
+        "brutalist.dark.normal": "{prim.color.electric.400}",
+        "brutalist.dark.high": "{prim.color.electric.300}",
+        "glass.light.normal": "{prim.color.azure.700}",
+        "glass.light.high": "{prim.color.azure.800}",
+        "glass.dark.normal": "{prim.color.azure.300}",
+        "glass.dark.high": "{prim.color.azure.200}",
+        "linen.light.normal": "{prim.color.white}",
+        "linen.light.high": "{prim.color.white}",
+        "linen.dark.normal": "{prim.color.taupe.600}",
+        "linen.dark.high": "{prim.color.taupe.700}",
+        "meridian.light.normal": "{prim.color.marine.500}",
+        "meridian.light.high": "{prim.color.marine.500}",
+        "meridian.dark.normal": "{prim.color.marine.500}",
+        "meridian.dark.high": "{prim.color.marine.500}",
+        "slate.light.normal": "{prim.color.steel.700}",
+        "slate.light.high": "{prim.color.steel.800}",
+        "slate.dark.normal": "{prim.color.steel.300}",
+        "slate.dark.high": "{prim.color.steel.200}",
+        "solar.light.normal": "{prim.color.amber.800}",
+        "solar.light.high": "{prim.color.amber.900}",
+        "solar.dark.normal": "{prim.color.amber.400}",
+        "solar.dark.high": "{prim.color.amber.300}",
+        "terminal.light.normal": "{prim.color.phosphor.800}",
+        "terminal.light.high": "{prim.color.phosphor.900}",
+        "terminal.dark.normal": "{prim.color.phosphor.400}",
+        "terminal.dark.high": "{prim.color.phosphor.200}",
+        "violet.light.normal": "{prim.color.violet.500}",
+        "violet.light.high": "{prim.color.violet.600}",
+        "violet.dark.normal": "{prim.color.violet.300}",
+        "violet.dark.high": "{prim.color.violet.200}",
+        "*": "{prim.color.marine.500}"
       }
     },
     "sem-action-case": {
@@ -13021,11 +15110,387 @@
       "values": {
         "brutalist": "{prim.text-transform.uppercase}",
         "glass": "{prim.text-transform.none}",
+        "linen": "{prim.text-transform.none}",
+        "meridian": "{prim.text-transform.uppercase}",
         "slate": "{prim.text-transform.none}",
         "solar": "{prim.text-transform.none}",
         "terminal": "{prim.text-transform.uppercase}",
         "violet": "{prim.text-transform.none}",
-        "*": "{prim.text-transform.none}"
+        "*": "{prim.text-transform.uppercase}"
+      }
+    },
+    "sem-action-font": {
+      "layer": "semantic",
+      "type": "fontFamily",
+      "group": "action",
+      "family": "action",
+      "tailwind": "--color-action-font",
+      "platforms": {
+        "css": "var(--sem-action-font)",
+        "tailwind": "--color-action-font",
+        "figma": {
+          "path": "sem.action.font",
+          "type": "fontFamilies"
+        },
+        "swift": {
+          "symbol": "Semantics.actionFont",
+          "type": "[String]"
+        }
+      },
+      "varies": [
+        "theme"
+      ],
+      "values": {
+        "brutalist": "{prim.font.family.mono}",
+        "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.grotesk-mono}",
+        "slate": "{prim.font.family.sans}",
+        "solar": "{prim.font.family.sans}",
+        "terminal": "{prim.font.family.mono}",
+        "violet": "{prim.font.family.sans}",
+        "*": "{prim.font.family.grotesk-mono}"
+      }
+    },
+    "sem-action-hero-content": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "action",
+      "family": "action",
+      "tailwind": "--color-action-hero-content",
+      "platforms": {
+        "css": "var(--sem-action-hero-content)",
+        "tailwind": "--color-action-hero-content",
+        "figma": {
+          "path": "sem.action.hero-content",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.actionHeroContent",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.black}",
+        "brutalist.dark.normal": "{prim.color.white}",
+        "glass.light.normal": "{prim.color.neutral.800}",
+        "glass.light.high": "{prim.color.neutral.900}",
+        "glass.dark.normal": "{prim.color.neutral.50}",
+        "glass.dark.high": "{prim.color.neutral.50}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.light.high": "{prim.color.navy.950}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "linen.dark.high": "{prim.color.white}",
+        "meridian.light.normal": "{prim.color.white}",
+        "meridian.light.high": "{prim.color.white}",
+        "meridian.dark.normal": "{prim.color.white}",
+        "meridian.dark.high": "{prim.color.white}",
+        "slate.light.normal": "{prim.color.neutral.800}",
+        "slate.light.high": "{prim.color.neutral.900}",
+        "slate.dark.normal": "{prim.color.neutral.50}",
+        "slate.dark.high": "{prim.color.neutral.50}",
+        "solar.light.normal": "{prim.color.stone.900}",
+        "solar.light.high": "{prim.color.stone.950}",
+        "solar.dark.normal": "{prim.color.stone.50}",
+        "solar.dark.high": "{prim.color.stone.50}",
+        "terminal.light.normal": "{prim.color.carbon.900}",
+        "terminal.light.high": "{prim.color.carbon.950}",
+        "terminal.dark.normal": "{prim.color.phosphor.300}",
+        "terminal.dark.high": "{prim.color.phosphor.200}",
+        "violet.light.normal": "{prim.color.neutral.800}",
+        "violet.light.high": "{prim.color.neutral.900}",
+        "violet.dark.normal": "{prim.color.neutral.50}",
+        "violet.dark.high": "{prim.color.neutral.50}",
+        "*": "{prim.color.white}"
+      }
+    },
+    "sem-action-hero-primary": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "action",
+      "family": "action",
+      "tailwind": "--color-action-hero-primary",
+      "platforms": {
+        "css": "var(--sem-action-hero-primary)",
+        "tailwind": "--color-action-hero-primary",
+        "figma": {
+          "path": "sem.action.hero-primary",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.actionHeroPrimary",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.electric.400}",
+        "brutalist.light.high": "{prim.color.electric.300}",
+        "brutalist.dark.normal": "{prim.color.electric.400}",
+        "brutalist.dark.high": "{prim.color.electric.300}",
+        "glass.light.normal": "{prim.color.azure.700}",
+        "glass.light.high": "{prim.color.azure.800}",
+        "glass.dark.normal": "{prim.color.azure.400}",
+        "glass.dark.high": "{prim.color.azure.300}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.light.high": "{prim.color.navy.950}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "linen.dark.high": "{prim.color.white}",
+        "meridian.light.normal": "{prim.color.white}",
+        "meridian.light.high": "{prim.color.white}",
+        "meridian.dark.normal": "{prim.color.white}",
+        "meridian.dark.high": "{prim.color.white}",
+        "slate.light.normal": "{prim.color.steel.800}",
+        "slate.light.high": "{prim.color.steel.900}",
+        "slate.dark.normal": "{prim.color.steel.300}",
+        "slate.dark.high": "{prim.color.steel.200}",
+        "solar.light.normal": "{prim.color.amber.400}",
+        "solar.light.high": "{prim.color.amber.300}",
+        "solar.dark.normal": "{prim.color.amber.400}",
+        "solar.dark.high": "{prim.color.amber.300}",
+        "terminal.light.normal": "{prim.color.phosphor.800}",
+        "terminal.light.high": "{prim.color.phosphor.900}",
+        "terminal.dark.normal": "{prim.color.phosphor.400}",
+        "terminal.dark.high": "{prim.color.phosphor.300}",
+        "violet.light.normal": "{prim.color.violet.500}",
+        "violet.light.high": "{prim.color.violet.600}",
+        "violet.dark.normal": "{prim.color.violet.400}",
+        "violet.dark.high": "{prim.color.violet.200}",
+        "*": "{prim.color.white}"
+      }
+    },
+    "sem-action-hero-primary-active": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "action",
+      "family": "action",
+      "tailwind": "--color-action-hero-primary-active",
+      "platforms": {
+        "css": "var(--sem-action-hero-primary-active)",
+        "tailwind": "--color-action-hero-primary-active",
+        "figma": {
+          "path": "sem.action.hero-primary-active",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.actionHeroPrimaryActive",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.electric.500}",
+        "brutalist.light.high": "{prim.color.electric.400}",
+        "brutalist.dark.normal": "{prim.color.electric.500}",
+        "brutalist.dark.high": "{prim.color.electric.400}",
+        "glass.light.normal": "{prim.color.azure.900}",
+        "glass.light.high": "{prim.color.azure.900}",
+        "glass.dark.normal": "{prim.color.azure.500}",
+        "glass.dark.high": "{prim.color.azure.400}",
+        "linen.light.normal": "{prim.color.navy.900}",
+        "linen.light.high": "{prim.color.navy.800}",
+        "linen.dark.normal": "{prim.color.linen.200}",
+        "linen.dark.high": "{prim.color.linen.200}",
+        "meridian.light.normal": "{prim.color.basalt.200}",
+        "meridian.light.high": "{prim.color.basalt.200}",
+        "meridian.dark.normal": "{prim.color.basalt.200}",
+        "meridian.dark.high": "{prim.color.basalt.200}",
+        "slate.light.normal": "{prim.color.steel.900}",
+        "slate.light.high": "{prim.color.neutral.900}",
+        "slate.dark.normal": "{prim.color.steel.400}",
+        "slate.dark.high": "{prim.color.steel.300}",
+        "solar.light.normal": "{prim.color.amber.500}",
+        "solar.light.high": "{prim.color.amber.400}",
+        "solar.dark.normal": "{prim.color.amber.500}",
+        "solar.dark.high": "{prim.color.amber.400}",
+        "terminal.light.normal": "{prim.color.phosphor.900}",
+        "terminal.light.high": "{prim.color.carbon.950}",
+        "terminal.dark.normal": "{prim.color.phosphor.500}",
+        "terminal.dark.high": "{prim.color.phosphor.400}",
+        "violet.light.normal": "{prim.color.violet.600}",
+        "violet.light.high": "{prim.color.violet.700}",
+        "violet.dark.normal": "{prim.color.violet.600}",
+        "violet.dark.high": "{prim.color.violet.50}",
+        "*": "{prim.color.basalt.200}"
+      }
+    },
+    "sem-action-hero-primary-border": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "action",
+      "family": "action",
+      "tailwind": "--color-action-hero-primary-border",
+      "platforms": {
+        "css": "var(--sem-action-hero-primary-border)",
+        "tailwind": "--color-action-hero-primary-border",
+        "figma": {
+          "path": "sem.action.hero-primary-border",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.actionHeroPrimaryBorder",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.electric.400}",
+        "brutalist.light.high": "{prim.color.black}",
+        "brutalist.dark.normal": "{prim.color.electric.400}",
+        "brutalist.dark.high": "{prim.color.white}",
+        "glass.light.normal": "{prim.color.azure.700}",
+        "glass.light.high": "{prim.color.neutral.800}",
+        "glass.dark.normal": "{prim.color.azure.400}",
+        "glass.dark.high": "{prim.color.neutral.200}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.light.high": "{prim.color.navy.950}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "linen.dark.high": "{prim.color.white}",
+        "meridian.light.normal": "{prim.color.white}",
+        "meridian.light.high": "{prim.color.white}",
+        "meridian.dark.normal": "{prim.color.white}",
+        "meridian.dark.high": "{prim.color.white}",
+        "slate.light.normal": "{prim.color.steel.800}",
+        "slate.light.high": "{prim.color.neutral.800}",
+        "slate.dark.normal": "{prim.color.steel.300}",
+        "slate.dark.high": "{prim.color.neutral.200}",
+        "solar.light.normal": "{prim.color.amber.400}",
+        "solar.light.high": "{prim.color.stone.900}",
+        "solar.dark.normal": "{prim.color.amber.400}",
+        "solar.dark.high": "{prim.color.stone.200}",
+        "terminal.light.normal": "{prim.color.phosphor.800}",
+        "terminal.light.high": "{prim.color.carbon.900}",
+        "terminal.dark.normal": "{prim.color.phosphor.400}",
+        "terminal.dark.high": "{prim.color.white}",
+        "violet.light.normal": "{prim.color.violet.500}",
+        "violet.light.high": "{prim.color.neutral.800}",
+        "violet.dark.normal": "{prim.color.violet.400}",
+        "violet.dark.high": "{prim.color.neutral.200}",
+        "*": "{prim.color.white}"
+      }
+    },
+    "sem-action-hero-primary-content": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "action",
+      "family": "action",
+      "tailwind": "--color-action-hero-primary-content",
+      "platforms": {
+        "css": "var(--sem-action-hero-primary-content)",
+        "tailwind": "--color-action-hero-primary-content",
+        "figma": {
+          "path": "sem.action.hero-primary-content",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.actionHeroPrimaryContent",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.black}",
+        "brutalist.dark.normal": "{prim.color.black}",
+        "glass.light.normal": "{prim.color.white}",
+        "glass.dark.normal": "{prim.color.neutral.950}",
+        "linen.light.normal": "{prim.color.linen.50}",
+        "linen.light.high": "{prim.color.white}",
+        "linen.dark.normal": "{prim.color.navy.900}",
+        "linen.dark.high": "{prim.color.black}",
+        "meridian.light.normal": "{prim.color.basalt.950}",
+        "meridian.light.high": "{prim.color.black}",
+        "meridian.dark.normal": "{prim.color.basalt.950}",
+        "meridian.dark.high": "{prim.color.black}",
+        "slate.light.normal": "{prim.color.white}",
+        "slate.dark.normal": "{prim.color.neutral.950}",
+        "solar.light.normal": "{prim.color.stone.950}",
+        "solar.dark.normal": "{prim.color.stone.950}",
+        "terminal.light.normal": "{prim.color.white}",
+        "terminal.dark.normal": "{prim.color.carbon.950}",
+        "violet.light.normal": "{prim.color.white}",
+        "violet.dark.normal": "{prim.color.white}",
+        "violet.dark.high": "{prim.color.neutral.900}",
+        "*": "{prim.color.basalt.950}"
+      }
+    },
+    "sem-action-hero-primary-hover": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "action",
+      "family": "action",
+      "tailwind": "--color-action-hero-primary-hover",
+      "platforms": {
+        "css": "var(--sem-action-hero-primary-hover)",
+        "tailwind": "--color-action-hero-primary-hover",
+        "figma": {
+          "path": "sem.action.hero-primary-hover",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.actionHeroPrimaryHover",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.electric.300}",
+        "brutalist.light.high": "{prim.color.electric.200}",
+        "brutalist.dark.normal": "{prim.color.electric.300}",
+        "brutalist.dark.high": "{prim.color.electric.200}",
+        "glass.light.normal": "{prim.color.azure.800}",
+        "glass.light.high": "{prim.color.azure.700}",
+        "glass.dark.normal": "{prim.color.azure.300}",
+        "glass.dark.high": "{prim.color.azure.200}",
+        "linen.light.normal": "{prim.color.navy.800}",
+        "linen.light.high": "{prim.color.navy.900}",
+        "linen.dark.normal": "{prim.color.linen.100}",
+        "linen.dark.high": "{prim.color.linen.100}",
+        "meridian.light.normal": "{prim.color.basalt.100}",
+        "meridian.light.high": "{prim.color.basalt.100}",
+        "meridian.dark.normal": "{prim.color.basalt.100}",
+        "meridian.dark.high": "{prim.color.basalt.100}",
+        "slate.light.normal": "{prim.color.steel.700}",
+        "slate.light.high": "{prim.color.steel.800}",
+        "slate.dark.normal": "{prim.color.steel.200}",
+        "slate.dark.high": "{prim.color.steel.100}",
+        "solar.light.normal": "{prim.color.amber.300}",
+        "solar.light.high": "{prim.color.amber.200}",
+        "solar.dark.normal": "{prim.color.amber.300}",
+        "solar.dark.high": "{prim.color.amber.200}",
+        "terminal.light.normal": "{prim.color.phosphor.700}",
+        "terminal.light.high": "{prim.color.phosphor.800}",
+        "terminal.dark.normal": "{prim.color.phosphor.300}",
+        "terminal.dark.high": "{prim.color.phosphor.200}",
+        "violet.light.normal": "{prim.color.violet.400}",
+        "violet.light.high": "{prim.color.violet.500}",
+        "violet.dark.normal": "{prim.color.violet.500}",
+        "violet.dark.high": "{prim.color.violet.100}",
+        "*": "{prim.color.basalt.100}"
       }
     },
     "sem-action-primary": {
@@ -13060,6 +15525,14 @@
         "glass.light.high": "{prim.color.azure.800}",
         "glass.dark.normal": "{prim.color.azure.400}",
         "glass.dark.high": "{prim.color.azure.300}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.light.high": "{prim.color.navy.950}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "linen.dark.high": "{prim.color.white}",
+        "meridian.light.normal": "{prim.color.basalt.950}",
+        "meridian.light.high": "{prim.color.black}",
+        "meridian.dark.normal": "{prim.color.basalt.50}",
+        "meridian.dark.high": "{prim.color.white}",
         "slate.light.normal": "{prim.color.steel.800}",
         "slate.light.high": "{prim.color.steel.900}",
         "slate.dark.normal": "{prim.color.steel.300}",
@@ -13076,7 +15549,7 @@
         "violet.light.high": "{prim.color.violet.600}",
         "violet.dark.normal": "{prim.color.violet.400}",
         "violet.dark.high": "{prim.color.violet.200}",
-        "*": "{prim.color.azure.700}"
+        "*": "{prim.color.basalt.950}"
       }
     },
     "sem-action-primary-active": {
@@ -13111,6 +15584,14 @@
         "glass.light.high": "{prim.color.azure.900}",
         "glass.dark.normal": "{prim.color.azure.500}",
         "glass.dark.high": "{prim.color.azure.400}",
+        "linen.light.normal": "{prim.color.navy.900}",
+        "linen.light.high": "{prim.color.navy.800}",
+        "linen.dark.normal": "{prim.color.linen.200}",
+        "linen.dark.high": "{prim.color.linen.200}",
+        "meridian.light.normal": "{prim.color.basalt.700}",
+        "meridian.light.high": "{prim.color.basalt.800}",
+        "meridian.dark.normal": "{prim.color.basalt.300}",
+        "meridian.dark.high": "{prim.color.basalt.200}",
         "slate.light.normal": "{prim.color.steel.900}",
         "slate.light.high": "{prim.color.neutral.900}",
         "slate.dark.normal": "{prim.color.steel.400}",
@@ -13127,7 +15608,7 @@
         "violet.light.high": "{prim.color.violet.700}",
         "violet.dark.normal": "{prim.color.violet.600}",
         "violet.dark.high": "{prim.color.violet.50}",
-        "*": "{prim.color.azure.900}"
+        "*": "{prim.color.basalt.700}"
       }
     },
     "sem-action-primary-border": {
@@ -13162,6 +15643,14 @@
         "glass.light.high": "{prim.color.neutral.800}",
         "glass.dark.normal": "{prim.color.azure.400}",
         "glass.dark.high": "{prim.color.neutral.200}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.light.high": "{prim.color.navy.950}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "linen.dark.high": "{prim.color.white}",
+        "meridian.light.normal": "{prim.color.basalt.950}",
+        "meridian.light.high": "{prim.color.basalt.950}",
+        "meridian.dark.normal": "{prim.color.basalt.50}",
+        "meridian.dark.high": "{prim.color.basalt.200}",
         "slate.light.normal": "{prim.color.steel.800}",
         "slate.light.high": "{prim.color.neutral.800}",
         "slate.dark.normal": "{prim.color.steel.300}",
@@ -13178,7 +15667,7 @@
         "violet.light.high": "{prim.color.neutral.800}",
         "violet.dark.normal": "{prim.color.violet.400}",
         "violet.dark.high": "{prim.color.neutral.200}",
-        "*": "{prim.color.azure.700}"
+        "*": "{prim.color.basalt.950}"
       }
     },
     "sem-action-primary-content": {
@@ -13209,6 +15698,10 @@
         "brutalist.dark.normal": "{prim.color.black}",
         "glass.light.normal": "{prim.color.white}",
         "glass.dark.normal": "{prim.color.neutral.950}",
+        "linen.light.normal": "{prim.color.linen.50}",
+        "linen.dark.normal": "{prim.color.navy.900}",
+        "meridian.light.normal": "{prim.color.basalt.50}",
+        "meridian.dark.normal": "{prim.color.basalt.950}",
         "slate.light.normal": "{prim.color.white}",
         "slate.dark.normal": "{prim.color.neutral.950}",
         "solar.light.normal": "{prim.color.stone.950}",
@@ -13218,7 +15711,7 @@
         "violet.light.normal": "{prim.color.white}",
         "violet.dark.normal": "{prim.color.white}",
         "violet.dark.high": "{prim.color.neutral.900}",
-        "*": "{prim.color.white}"
+        "*": "{prim.color.basalt.50}"
       }
     },
     "sem-action-primary-hover": {
@@ -13253,6 +15746,14 @@
         "glass.light.high": "{prim.color.azure.700}",
         "glass.dark.normal": "{prim.color.azure.300}",
         "glass.dark.high": "{prim.color.azure.200}",
+        "linen.light.normal": "{prim.color.navy.800}",
+        "linen.light.high": "{prim.color.navy.900}",
+        "linen.dark.normal": "{prim.color.linen.100}",
+        "linen.dark.high": "{prim.color.linen.100}",
+        "meridian.light.normal": "{prim.color.basalt.800}",
+        "meridian.light.high": "{prim.color.basalt.900}",
+        "meridian.dark.normal": "{prim.color.basalt.200}",
+        "meridian.dark.high": "{prim.color.basalt.100}",
         "slate.light.normal": "{prim.color.steel.700}",
         "slate.light.high": "{prim.color.steel.800}",
         "slate.dark.normal": "{prim.color.steel.200}",
@@ -13269,7 +15770,7 @@
         "violet.light.high": "{prim.color.violet.500}",
         "violet.dark.normal": "{prim.color.violet.500}",
         "violet.dark.high": "{prim.color.violet.100}",
-        "*": "{prim.color.azure.800}"
+        "*": "{prim.color.basalt.800}"
       }
     },
     "sem-action-primary-press-offset": {
@@ -13296,6 +15797,8 @@
       "values": {
         "brutalist": "{prim.press.md}",
         "glass": "{prim.press.none}",
+        "linen": "{prim.press.none}",
+        "meridian": "{prim.press.none}",
         "slate": "{prim.press.none}",
         "solar": "{prim.press.none}",
         "terminal": "{prim.press.none}",
@@ -13327,11 +15830,13 @@
       "values": {
         "brutalist": "{prim.shadow.hard-lg-ink}",
         "glass": "{prim.shadow.glass-md}",
+        "linen": "{prim.shadow.none}",
+        "meridian": "{prim.shadow.none}",
         "slate": "{prim.shadow.soft-md}",
         "solar": "{prim.shadow.glow-md}",
         "terminal": "{prim.shadow.phosphor-md}",
         "violet": "{prim.shadow.soft-md}",
-        "*": "{prim.shadow.glass-md}"
+        "*": "{prim.shadow.none}"
       }
     },
     "sem-action-primary-shadow-press": {
@@ -13358,11 +15863,13 @@
       "values": {
         "brutalist": "{prim.shadow.hard-sm-ink}",
         "glass": "{prim.shadow.glass-sm}",
+        "linen": "{prim.shadow.none}",
+        "meridian": "{prim.shadow.none}",
         "slate": "{prim.shadow.none}",
         "solar": "{prim.shadow.glow-lg}",
         "terminal": "{prim.shadow.phosphor-lg}",
         "violet": "{prim.shadow.none}",
-        "*": "{prim.shadow.glass-sm}"
+        "*": "{prim.shadow.none}"
       }
     },
     "sem-action-primary-shadow-rest": {
@@ -13389,11 +15896,13 @@
       "values": {
         "brutalist": "{prim.shadow.hard-md-ink}",
         "glass": "{prim.shadow.glass-sm}",
+        "linen": "{prim.shadow.none}",
+        "meridian": "{prim.shadow.none}",
         "slate": "{prim.shadow.none}",
         "solar": "{prim.shadow.glow-sm}",
         "terminal": "{prim.shadow.phosphor-sm}",
         "violet": "{prim.shadow.soft-sm}",
-        "*": "{prim.shadow.glass-sm}"
+        "*": "{prim.shadow.none}"
       }
     },
     "sem-action-secondary": {
@@ -13426,6 +15935,14 @@
         "glass.light.high": "{prim.color.white}",
         "glass.dark.normal": "{prim.color.alpha.white-8}",
         "glass.dark.high": "{prim.color.neutral.900}",
+        "linen.light.normal": "{prim.color.transparent}",
+        "linen.light.high": "{prim.color.transparent}",
+        "linen.dark.normal": "{prim.color.transparent}",
+        "linen.dark.high": "{prim.color.transparent}",
+        "meridian.light.normal": "{prim.color.transparent}",
+        "meridian.light.high": "{prim.color.transparent}",
+        "meridian.dark.normal": "{prim.color.transparent}",
+        "meridian.dark.high": "{prim.color.transparent}",
         "slate.light.normal": "{prim.color.neutral.50}",
         "slate.light.high": "{prim.color.white}",
         "slate.dark.normal": "{prim.color.neutral.800}",
@@ -13442,7 +15959,7 @@
         "violet.light.high": "{prim.color.neutral.50}",
         "violet.dark.normal": "{prim.color.neutral.700}",
         "violet.dark.high": "{prim.color.neutral.800}",
-        "*": "{prim.color.alpha.white-48}"
+        "*": "{prim.color.transparent}"
       }
     },
     "sem-action-secondary-active": {
@@ -13475,6 +15992,14 @@
         "glass.light.high": "{prim.color.neutral.100}",
         "glass.dark.normal": "{prim.color.alpha.white-24}",
         "glass.dark.high": "{prim.color.neutral.700}",
+        "linen.light.normal": "{prim.color.alpha.black-8}",
+        "linen.light.high": "{prim.color.alpha.black-12}",
+        "linen.dark.normal": "{prim.color.alpha.white-16}",
+        "linen.dark.high": "{prim.color.alpha.white-24}",
+        "meridian.light.normal": "{prim.color.alpha.black-8}",
+        "meridian.light.high": "{prim.color.alpha.black-12}",
+        "meridian.dark.normal": "{prim.color.alpha.white-16}",
+        "meridian.dark.high": "{prim.color.alpha.white-24}",
         "slate.light.normal": "{prim.color.neutral.200}",
         "slate.light.high": "{prim.color.neutral.100}",
         "slate.dark.normal": "{prim.color.neutral.600}",
@@ -13491,7 +16016,7 @@
         "violet.light.high": "{prim.color.neutral.200}",
         "violet.dark.normal": "{prim.color.neutral.500}",
         "violet.dark.high": "{prim.color.neutral.600}",
-        "*": "{prim.color.alpha.white-80}"
+        "*": "{prim.color.alpha.black-8}"
       }
     },
     "sem-action-secondary-content": {
@@ -13524,6 +16049,14 @@
         "glass.light.high": "{prim.color.neutral.900}",
         "glass.dark.normal": "{prim.color.neutral.50}",
         "glass.dark.high": "{prim.color.neutral.50}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.light.high": "{prim.color.navy.950}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "linen.dark.high": "{prim.color.linen.50}",
+        "meridian.light.normal": "{prim.color.basalt.950}",
+        "meridian.light.high": "{prim.color.basalt.950}",
+        "meridian.dark.normal": "{prim.color.basalt.50}",
+        "meridian.dark.high": "{prim.color.basalt.50}",
         "slate.light.normal": "{prim.color.neutral.800}",
         "slate.light.high": "{prim.color.neutral.900}",
         "slate.dark.normal": "{prim.color.neutral.50}",
@@ -13540,7 +16073,7 @@
         "violet.light.high": "{prim.color.neutral.900}",
         "violet.dark.normal": "{prim.color.neutral.50}",
         "violet.dark.high": "{prim.color.neutral.50}",
-        "*": "{prim.color.neutral.800}"
+        "*": "{prim.color.basalt.950}"
       }
     },
     "sem-action-secondary-hover": {
@@ -13573,6 +16106,14 @@
         "glass.light.high": "{prim.color.neutral.50}",
         "glass.dark.normal": "{prim.color.alpha.white-16}",
         "glass.dark.high": "{prim.color.neutral.800}",
+        "linen.light.normal": "{prim.color.alpha.black-4}",
+        "linen.light.high": "{prim.color.alpha.black-8}",
+        "linen.dark.normal": "{prim.color.alpha.white-8}",
+        "linen.dark.high": "{prim.color.alpha.white-16}",
+        "meridian.light.normal": "{prim.color.alpha.black-4}",
+        "meridian.light.high": "{prim.color.alpha.black-8}",
+        "meridian.dark.normal": "{prim.color.alpha.white-8}",
+        "meridian.dark.high": "{prim.color.alpha.white-16}",
         "slate.light.normal": "{prim.color.neutral.100}",
         "slate.light.high": "{prim.color.neutral.50}",
         "slate.dark.normal": "{prim.color.neutral.700}",
@@ -13589,7 +16130,7 @@
         "violet.light.high": "{prim.color.neutral.100}",
         "violet.dark.normal": "{prim.color.neutral.600}",
         "violet.dark.high": "{prim.color.neutral.700}",
-        "*": "{prim.color.alpha.white-64}"
+        "*": "{prim.color.alpha.black-4}"
       }
     },
     "sem-action-secondary-press-offset": {
@@ -13616,6 +16157,8 @@
       "values": {
         "brutalist": "{prim.press.sm}",
         "glass": "{prim.press.none}",
+        "linen": "{prim.press.none}",
+        "meridian": "{prim.press.none}",
         "slate": "{prim.press.none}",
         "solar": "{prim.press.none}",
         "terminal": "{prim.press.none}",
@@ -13647,11 +16190,13 @@
       "values": {
         "brutalist": "{prim.shadow.hard-md-ink}",
         "glass": "{prim.shadow.glass-sm}",
+        "linen": "{prim.shadow.none}",
+        "meridian": "{prim.shadow.none}",
         "slate": "{prim.shadow.soft-sm}",
         "solar": "{prim.shadow.glow-sm}",
         "terminal": "{prim.shadow.phosphor-sm}",
         "violet": "{prim.shadow.soft-sm}",
-        "*": "{prim.shadow.glass-sm}"
+        "*": "{prim.shadow.none}"
       }
     },
     "sem-action-secondary-shadow-press": {
@@ -13678,6 +16223,8 @@
       "values": {
         "brutalist": "{prim.shadow.none}",
         "glass": "{prim.shadow.none}",
+        "linen": "{prim.shadow.none}",
+        "meridian": "{prim.shadow.none}",
         "slate": "{prim.shadow.none}",
         "solar": "{prim.shadow.glow-md}",
         "terminal": "{prim.shadow.phosphor-md}",
@@ -13709,6 +16256,8 @@
       "values": {
         "brutalist": "{prim.shadow.hard-sm-ink}",
         "glass": "{prim.shadow.none}",
+        "linen": "{prim.shadow.none}",
+        "meridian": "{prim.shadow.none}",
         "slate": "{prim.shadow.none}",
         "solar": "{prim.shadow.none}",
         "terminal": "{prim.shadow.none}",
@@ -13740,6 +16289,8 @@
       "values": {
         "brutalist": "{prim.font.tracking.widest}",
         "glass": "{prim.font.tracking.wide}",
+        "linen": "{prim.font.tracking.none}",
+        "meridian": "{prim.font.tracking.wide}",
         "slate": "{prim.font.tracking.none}",
         "solar": "{prim.font.tracking.wider}",
         "terminal": "{prim.font.tracking.widest}",
@@ -13833,6 +16384,14 @@
         "glass.light.high": "{prim.color.neutral.500}",
         "glass.dark.normal": "{prim.color.alpha.white-16}",
         "glass.dark.high": "{prim.color.neutral.400}",
+        "linen.light.normal": "{prim.color.linen.300}",
+        "linen.light.high": "{prim.color.linen.700}",
+        "linen.dark.normal": "{prim.color.navy.700}",
+        "linen.dark.high": "{prim.color.linen.400}",
+        "meridian.light.normal": "{prim.color.basalt.950}",
+        "meridian.light.high": "{prim.color.black}",
+        "meridian.dark.normal": "{prim.color.basalt.50}",
+        "meridian.dark.high": "{prim.color.white}",
         "slate.light.normal": "{prim.color.neutral.200}",
         "slate.light.high": "{prim.color.neutral.500}",
         "slate.dark.normal": "{prim.color.neutral.700}",
@@ -13849,7 +16408,64 @@
         "violet.light.high": "{prim.color.neutral.500}",
         "violet.dark.normal": "{prim.color.neutral.700}",
         "violet.dark.high": "{prim.color.neutral.400}",
-        "*": "{prim.color.alpha.black-8}"
+        "*": "{prim.color.basalt.950}"
+      }
+    },
+    "sem-border-hero": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "border",
+      "family": "border",
+      "tailwind": "--color-border-hero",
+      "platforms": {
+        "css": "var(--sem-border-hero)",
+        "tailwind": "--color-border-hero",
+        "figma": {
+          "path": "sem.border.hero",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.borderHero",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.black}",
+        "brutalist.dark.normal": "{prim.color.white}",
+        "glass.light.normal": "{prim.color.alpha.black-8}",
+        "glass.light.high": "{prim.color.neutral.500}",
+        "glass.dark.normal": "{prim.color.alpha.white-16}",
+        "glass.dark.high": "{prim.color.neutral.400}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.light.high": "{prim.color.navy.950}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "linen.dark.high": "{prim.color.white}",
+        "meridian.light.normal": "{prim.color.white}",
+        "meridian.light.high": "{prim.color.white}",
+        "meridian.dark.normal": "{prim.color.white}",
+        "meridian.dark.high": "{prim.color.white}",
+        "slate.light.normal": "{prim.color.neutral.200}",
+        "slate.light.high": "{prim.color.neutral.500}",
+        "slate.dark.normal": "{prim.color.neutral.700}",
+        "slate.dark.high": "{prim.color.neutral.400}",
+        "solar.light.normal": "{prim.color.stone.300}",
+        "solar.light.high": "{prim.color.stone.600}",
+        "solar.dark.normal": "{prim.color.stone.700}",
+        "solar.dark.high": "{prim.color.stone.400}",
+        "terminal.light.normal": "{prim.color.carbon.300}",
+        "terminal.light.high": "{prim.color.carbon.600}",
+        "terminal.dark.normal": "{prim.color.carbon.700}",
+        "terminal.dark.high": "{prim.color.carbon.400}",
+        "violet.light.normal": "{prim.color.neutral.200}",
+        "violet.light.high": "{prim.color.neutral.500}",
+        "violet.dark.normal": "{prim.color.neutral.700}",
+        "violet.dark.high": "{prim.color.neutral.400}",
+        "*": "{prim.color.white}"
       }
     },
     "sem-border-strong": {
@@ -13882,6 +16498,14 @@
         "glass.light.high": "{prim.color.neutral.800}",
         "glass.dark.normal": "{prim.color.alpha.white-48}",
         "glass.dark.high": "{prim.color.neutral.200}",
+        "linen.light.normal": "{prim.color.taupe.600}",
+        "linen.light.high": "{prim.color.navy.950}",
+        "linen.dark.normal": "{prim.color.taupe.400}",
+        "linen.dark.high": "{prim.color.white}",
+        "meridian.light.normal": "{prim.color.black}",
+        "meridian.light.high": "{prim.color.black}",
+        "meridian.dark.normal": "{prim.color.white}",
+        "meridian.dark.high": "{prim.color.white}",
         "slate.light.normal": "{prim.color.neutral.400}",
         "slate.light.high": "{prim.color.neutral.800}",
         "slate.dark.normal": "{prim.color.neutral.500}",
@@ -13898,7 +16522,7 @@
         "violet.light.high": "{prim.color.neutral.800}",
         "violet.dark.normal": "{prim.color.neutral.500}",
         "violet.dark.high": "{prim.color.neutral.200}",
-        "*": "{prim.color.neutral.500}"
+        "*": "{prim.color.black}"
       }
     },
     "sem-border-subtle": {
@@ -13933,6 +16557,14 @@
         "glass.light.high": "{prim.color.neutral.300}",
         "glass.dark.normal": "{prim.color.alpha.white-8}",
         "glass.dark.high": "{prim.color.neutral.600}",
+        "linen.light.normal": "{prim.color.linen.200}",
+        "linen.light.high": "{prim.color.linen.600}",
+        "linen.dark.normal": "{prim.color.navy.800}",
+        "linen.dark.high": "{prim.color.linen.500}",
+        "meridian.light.normal": "{prim.color.basalt.900}",
+        "meridian.light.high": "{prim.color.black}",
+        "meridian.dark.normal": "{prim.color.basalt.200}",
+        "meridian.dark.high": "{prim.color.white}",
         "slate.light.normal": "{prim.color.neutral.100}",
         "slate.light.high": "{prim.color.neutral.300}",
         "slate.dark.normal": "{prim.color.neutral.800}",
@@ -13949,7 +16581,7 @@
         "violet.light.high": "{prim.color.neutral.300}",
         "violet.dark.normal": "{prim.color.neutral.800}",
         "violet.dark.high": "{prim.color.neutral.600}",
-        "*": "{prim.color.alpha.white-48}"
+        "*": "{prim.color.basalt.900}"
       }
     },
     "sem-content-inverse": {
@@ -13980,6 +16612,10 @@
         "brutalist.dark.normal": "{prim.color.black}",
         "glass.light.normal": "{prim.color.neutral.50}",
         "glass.dark.normal": "{prim.color.neutral.900}",
+        "linen.light.normal": "{prim.color.linen.50}",
+        "linen.dark.normal": "{prim.color.navy.900}",
+        "meridian.light.normal": "{prim.color.basalt.50}",
+        "meridian.dark.normal": "{prim.color.basalt.950}",
         "slate.light.normal": "{prim.color.neutral.50}",
         "slate.dark.normal": "{prim.color.neutral.900}",
         "solar.light.normal": "{prim.color.stone.50}",
@@ -13988,7 +16624,7 @@
         "terminal.dark.normal": "{prim.color.carbon.950}",
         "violet.light.normal": "{prim.color.neutral.50}",
         "violet.dark.normal": "{prim.color.neutral.900}",
-        "*": "{prim.color.neutral.50}"
+        "*": "{prim.color.basalt.50}"
       }
     },
     "sem-content-muted": {
@@ -14023,6 +16659,14 @@
         "glass.light.high": "{prim.color.neutral.700}",
         "glass.dark.normal": "{prim.color.neutral.400}",
         "glass.dark.high": "{prim.color.neutral.100}",
+        "linen.light.normal": "{prim.color.linen.600}",
+        "linen.light.high": "{prim.color.linen.800}",
+        "linen.dark.normal": "{prim.color.linen.300}",
+        "linen.dark.high": "{prim.color.linen.200}",
+        "meridian.light.normal": "{prim.color.basalt.600}",
+        "meridian.light.high": "{prim.color.basalt.700}",
+        "meridian.dark.normal": "{prim.color.basalt.400}",
+        "meridian.dark.high": "{prim.color.basalt.100}",
         "slate.light.normal": "{prim.color.neutral.600}",
         "slate.light.high": "{prim.color.neutral.700}",
         "slate.dark.normal": "{prim.color.neutral.400}",
@@ -14039,7 +16683,7 @@
         "violet.light.high": "{prim.color.neutral.700}",
         "violet.dark.normal": "{prim.color.neutral.400}",
         "violet.dark.high": "{prim.color.neutral.100}",
-        "*": "{prim.color.neutral.600}"
+        "*": "{prim.color.basalt.600}"
       }
     },
     "sem-content-on-brand": {
@@ -14070,6 +16714,10 @@
         "brutalist.dark.normal": "{prim.color.black}",
         "glass.light.normal": "{prim.color.white}",
         "glass.dark.normal": "{prim.color.neutral.50}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "meridian.light.normal": "{prim.color.white}",
+        "meridian.dark.normal": "{prim.color.white}",
         "slate.light.normal": "{prim.color.white}",
         "slate.dark.normal": "{prim.color.neutral.50}",
         "solar.light.normal": "{prim.color.stone.950}",
@@ -14080,6 +16728,57 @@
         "terminal.dark.high": "{prim.color.phosphor.200}",
         "violet.light.normal": "{prim.color.white}",
         "violet.dark.normal": "{prim.color.white}",
+        "*": "{prim.color.white}"
+      }
+    },
+    "sem-content-on-hero": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "content",
+      "family": "content",
+      "tailwind": "--color-content-on-hero",
+      "platforms": {
+        "css": "var(--sem-content-on-hero)",
+        "tailwind": "--color-content-on-hero",
+        "figma": {
+          "path": "sem.content.on-hero",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.contentOnHero",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.black}",
+        "brutalist.dark.normal": "{prim.color.white}",
+        "glass.light.normal": "{prim.color.neutral.900}",
+        "glass.dark.normal": "{prim.color.neutral.50}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.light.high": "{prim.color.navy.950}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "linen.dark.high": "{prim.color.white}",
+        "meridian.light.normal": "{prim.color.white}",
+        "meridian.light.high": "{prim.color.white}",
+        "meridian.dark.normal": "{prim.color.white}",
+        "meridian.dark.high": "{prim.color.white}",
+        "slate.light.normal": "{prim.color.neutral.900}",
+        "slate.dark.normal": "{prim.color.neutral.50}",
+        "solar.light.normal": "{prim.color.stone.900}",
+        "solar.light.high": "{prim.color.stone.950}",
+        "solar.dark.normal": "{prim.color.stone.50}",
+        "terminal.light.normal": "{prim.color.carbon.900}",
+        "terminal.light.high": "{prim.color.carbon.950}",
+        "terminal.dark.normal": "{prim.color.phosphor.300}",
+        "terminal.dark.high": "{prim.color.phosphor.200}",
+        "violet.light.normal": "{prim.color.neutral.800}",
+        "violet.light.high": "{prim.color.neutral.900}",
+        "violet.dark.normal": "{prim.color.neutral.50}",
         "*": "{prim.color.white}"
       }
     },
@@ -14111,6 +16810,10 @@
         "brutalist.dark.normal": "{prim.color.white}",
         "glass.light.normal": "{prim.color.neutral.900}",
         "glass.dark.normal": "{prim.color.neutral.50}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "meridian.light.normal": "{prim.color.basalt.950}",
+        "meridian.dark.normal": "{prim.color.basalt.50}",
         "slate.light.normal": "{prim.color.neutral.900}",
         "slate.dark.normal": "{prim.color.neutral.50}",
         "solar.light.normal": "{prim.color.stone.900}",
@@ -14123,7 +16826,7 @@
         "violet.light.normal": "{prim.color.neutral.800}",
         "violet.light.high": "{prim.color.neutral.900}",
         "violet.dark.normal": "{prim.color.neutral.50}",
-        "*": "{prim.color.neutral.900}"
+        "*": "{prim.color.basalt.950}"
       }
     },
     "sem-content-secondary": {
@@ -14158,6 +16861,14 @@
         "glass.light.high": "{prim.color.neutral.900}",
         "glass.dark.normal": "{prim.color.neutral.200}",
         "glass.dark.high": "{prim.color.neutral.50}",
+        "linen.light.normal": "{prim.color.linen.700}",
+        "linen.light.high": "{prim.color.navy.900}",
+        "linen.dark.normal": "{prim.color.linen.200}",
+        "linen.dark.high": "{prim.color.linen.50}",
+        "meridian.light.normal": "{prim.color.basalt.700}",
+        "meridian.light.high": "{prim.color.basalt.900}",
+        "meridian.dark.normal": "{prim.color.basalt.200}",
+        "meridian.dark.high": "{prim.color.basalt.50}",
         "slate.light.normal": "{prim.color.neutral.700}",
         "slate.light.high": "{prim.color.neutral.900}",
         "slate.dark.normal": "{prim.color.neutral.200}",
@@ -14174,7 +16885,7 @@
         "violet.light.high": "{prim.color.neutral.800}",
         "violet.dark.normal": "{prim.color.neutral.200}",
         "violet.dark.high": "{prim.color.neutral.50}",
-        "*": "{prim.color.neutral.700}"
+        "*": "{prim.color.basalt.700}"
       }
     },
     "sem-control-height-lg": {
@@ -14457,6 +17168,65 @@
         "*": "{prim.scale.94}"
       }
     },
+    "sem-focus-hero": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "focus",
+      "family": "focus",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--sem-focus-hero)",
+        "tailwind": null,
+        "figma": {
+          "path": "sem.focus.hero",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.focusHero",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.electric.600}",
+        "brutalist.light.high": "{prim.color.electric.800}",
+        "brutalist.dark.normal": "{prim.color.electric.400}",
+        "brutalist.dark.high": "{prim.color.electric.200}",
+        "glass.light.normal": "{prim.color.azure.600}",
+        "glass.light.high": "{prim.color.azure.700}",
+        "glass.dark.normal": "{prim.color.azure.300}",
+        "glass.dark.high": "{prim.color.azure.200}",
+        "linen.light.normal": "{prim.color.navy.500}",
+        "linen.light.high": "{prim.color.navy.800}",
+        "linen.dark.normal": "{prim.color.taupe.300}",
+        "linen.dark.high": "{prim.color.taupe.200}",
+        "meridian.light.normal": "{prim.color.white}",
+        "meridian.light.high": "{prim.color.white}",
+        "meridian.dark.normal": "{prim.color.white}",
+        "meridian.dark.high": "{prim.color.white}",
+        "slate.light.normal": "{prim.color.steel.500}",
+        "slate.light.high": "{prim.color.steel.800}",
+        "slate.dark.normal": "{prim.color.steel.300}",
+        "slate.dark.high": "{prim.color.steel.200}",
+        "solar.light.normal": "{prim.color.amber.600}",
+        "solar.light.high": "{prim.color.amber.800}",
+        "solar.dark.normal": "{prim.color.amber.400}",
+        "solar.dark.high": "{prim.color.amber.200}",
+        "terminal.light.normal": "{prim.color.phosphor.700}",
+        "terminal.light.high": "{prim.color.phosphor.900}",
+        "terminal.dark.normal": "{prim.color.phosphor.400}",
+        "terminal.dark.high": "{prim.color.phosphor.200}",
+        "violet.light.normal": "{prim.color.violet.400}",
+        "violet.light.high": "{prim.color.violet.600}",
+        "violet.dark.normal": "{prim.color.violet.300}",
+        "violet.dark.high": "{prim.color.violet.200}",
+        "*": "{prim.color.white}"
+      }
+    },
     "sem-focus-ring": {
       "layer": "semantic",
       "type": "color",
@@ -14489,6 +17259,14 @@
         "glass.light.high": "{prim.color.azure.700}",
         "glass.dark.normal": "{prim.color.azure.300}",
         "glass.dark.high": "{prim.color.azure.200}",
+        "linen.light.normal": "{prim.color.navy.500}",
+        "linen.light.high": "{prim.color.navy.800}",
+        "linen.dark.normal": "{prim.color.taupe.300}",
+        "linen.dark.high": "{prim.color.taupe.200}",
+        "meridian.light.normal": "{prim.color.marine.500}",
+        "meridian.light.high": "{prim.color.marine.700}",
+        "meridian.dark.normal": "{prim.color.marine.300}",
+        "meridian.dark.high": "{prim.color.marine.200}",
         "slate.light.normal": "{prim.color.steel.500}",
         "slate.light.high": "{prim.color.steel.800}",
         "slate.dark.normal": "{prim.color.steel.300}",
@@ -14505,7 +17283,7 @@
         "violet.light.high": "{prim.color.violet.600}",
         "violet.dark.normal": "{prim.color.violet.300}",
         "violet.dark.high": "{prim.color.violet.200}",
-        "*": "{prim.color.azure.600}"
+        "*": "{prim.color.marine.500}"
       }
     },
     "sem-font-body": {
@@ -14532,11 +17310,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.grotesk}",
         "slate": "{prim.font.family.sans}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.grotesk}"
       }
     },
     "sem-font-display": {
@@ -14563,11 +17343,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.editorial}",
         "slate": "{prim.font.family.serif}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.editorial}"
       }
     },
     "sem-font-mono": {
@@ -14594,11 +17376,46 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.mono}",
+        "linen": "{prim.font.family.mono}",
+        "meridian": "{prim.font.family.grotesk-mono}",
         "slate": "{prim.font.family.mono}",
         "solar": "{prim.font.family.mono}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.mono}",
-        "*": "{prim.font.family.mono}"
+        "*": "{prim.font.family.grotesk-mono}"
+      }
+    },
+    "sem-heading-case": {
+      "layer": "semantic",
+      "type": "textTransform",
+      "group": "heading",
+      "family": "heading",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--sem-heading-case)",
+        "tailwind": null,
+        "figma": {
+          "path": "sem.heading.case",
+          "type": "textCase"
+        },
+        "swift": {
+          "symbol": "Semantics.headingCase",
+          "type": "TokenTextCase"
+        }
+      },
+      "varies": [
+        "theme"
+      ],
+      "values": {
+        "brutalist": "{prim.text-transform.uppercase}",
+        "glass": "{prim.text-transform.uppercase}",
+        "linen": "{prim.text-transform.none}",
+        "meridian": "{prim.text-transform.none}",
+        "slate": "{prim.text-transform.uppercase}",
+        "solar": "{prim.text-transform.uppercase}",
+        "terminal": "{prim.text-transform.uppercase}",
+        "violet": "{prim.text-transform.uppercase}",
+        "*": "{prim.text-transform.none}"
       }
     },
     "sem-material-blur": {
@@ -14625,11 +17442,13 @@
       "values": {
         "brutalist": "{prim.blur.none}",
         "glass": "{prim.blur.lg}",
+        "linen": "{prim.blur.md}",
+        "meridian": "{prim.blur.md}",
         "slate": "{prim.blur.none}",
         "solar": "{prim.blur.none}",
         "terminal": "{prim.blur.none}",
         "violet": "{prim.blur.none}",
-        "*": "{prim.blur.lg}"
+        "*": "{prim.blur.md}"
       }
     },
     "sem-measure-page": {
@@ -14863,11 +17682,13 @@
       "values": {
         "brutalist": "{prim.radius.none}",
         "glass": "{prim.radius.2xl}",
+        "linen": "{prim.radius.none}",
+        "meridian": "{prim.radius.none}",
         "slate": "{prim.radius.sm}",
         "solar": "{prim.radius.3xl}",
         "terminal": "{prim.radius.xs}",
         "violet": "{prim.radius.md}",
-        "*": "{prim.radius.2xl}"
+        "*": "{prim.radius.none}"
       }
     },
     "sem-radius-control": {
@@ -14894,11 +17715,13 @@
       "values": {
         "brutalist": "{prim.radius.none}",
         "glass": "{prim.radius.xl}",
+        "linen": "{prim.radius.full}",
+        "meridian": "{prim.radius.full}",
         "slate": "{prim.radius.xs}",
         "solar": "{prim.radius.xl}",
         "terminal": "{prim.radius.none}",
         "violet": "{prim.radius.md}",
-        "*": "{prim.radius.xl}"
+        "*": "{prim.radius.full}"
       }
     },
     "sem-radius-pill": {
@@ -14925,6 +17748,8 @@
       "values": {
         "brutalist": "{prim.radius.none}",
         "glass": "{prim.radius.full}",
+        "linen": "{prim.radius.full}",
+        "meridian": "{prim.radius.full}",
         "slate": "{prim.radius.full}",
         "solar": "{prim.radius.full}",
         "terminal": "{prim.radius.none}",
@@ -14956,6 +17781,8 @@
       "values": {
         "brutalist": "{prim.opacity.100}",
         "glass": "{prim.opacity.100}",
+        "linen": "{prim.opacity.100}",
+        "meridian": "{prim.opacity.100}",
         "slate": "{prim.opacity.0}",
         "solar": "{prim.opacity.100}",
         "terminal": "{prim.opacity.0}",
@@ -14987,6 +17814,8 @@
       "values": {
         "brutalist": "{prim.stroke.heavy}",
         "glass": "{prim.stroke.0}",
+        "linen": "{prim.stroke.0}",
+        "meridian": "{prim.stroke.0}",
         "slate": "{prim.stroke.hairline}",
         "solar": "{prim.stroke.0}",
         "terminal": "{prim.stroke.0}",
@@ -15018,11 +17847,13 @@
       "values": {
         "brutalist": "{prim.radius.none}",
         "glass": "{prim.radius.xl}",
+        "linen": "{prim.radius.full}",
+        "meridian": "{prim.radius.full}",
         "slate": "{prim.radius.xs}",
         "solar": "{prim.radius.full}",
         "terminal": "{prim.radius.none}",
         "violet": "{prim.radius.xs}",
-        "*": "{prim.radius.xl}"
+        "*": "{prim.radius.full}"
       }
     },
     "sem-selection-ring-width": {
@@ -15049,6 +17880,8 @@
       "values": {
         "brutalist": "{prim.stroke.0}",
         "glass": "{prim.stroke.0}",
+        "linen": "{prim.stroke.0}",
+        "meridian": "{prim.stroke.0}",
         "slate": "{prim.stroke.0}",
         "solar": "{prim.stroke.0}",
         "terminal": "{prim.stroke.hairline}",
@@ -15080,11 +17913,13 @@
       "values": {
         "brutalist": "{prim.shadow.hard-sm-ink}",
         "glass": "{prim.shadow.glass-sm}",
+        "linen": "{prim.shadow.none}",
+        "meridian": "{prim.shadow.none}",
         "slate": "{prim.shadow.none}",
         "solar": "{prim.shadow.glow-sm}",
         "terminal": "{prim.shadow.phosphor-sm}",
         "violet": "{prim.shadow.none}",
-        "*": "{prim.shadow.glass-sm}"
+        "*": "{prim.shadow.none}"
       }
     },
     "sem-shadow-flat": {
@@ -15111,6 +17946,8 @@
       "values": {
         "brutalist": "{prim.shadow.none}",
         "glass": "{prim.shadow.none}",
+        "linen": "{prim.shadow.none}",
+        "meridian": "{prim.shadow.none}",
         "slate": "{prim.shadow.none}",
         "solar": "{prim.shadow.none}",
         "terminal": "{prim.shadow.none}",
@@ -15142,11 +17979,13 @@
       "values": {
         "brutalist": "{prim.shadow.hard-sm-ink}",
         "glass": "{prim.shadow.soft-sm}",
+        "linen": "{prim.shadow.none}",
+        "meridian": "{prim.shadow.none}",
         "slate": "{prim.shadow.soft-sm}",
         "solar": "{prim.shadow.glow-sm}",
         "terminal": "{prim.shadow.phosphor-lg}",
         "violet": "{prim.shadow.soft-sm}",
-        "*": "{prim.shadow.soft-sm}"
+        "*": "{prim.shadow.none}"
       }
     },
     "sem-shadow-overlay": {
@@ -15173,11 +18012,13 @@
       "values": {
         "brutalist": "{prim.shadow.hard-lg-ink}",
         "glass": "{prim.shadow.glass-lg}",
+        "linen": "{prim.shadow.soft-lg}",
+        "meridian": "{prim.shadow.soft-lg}",
         "slate": "{prim.shadow.soft-md}",
         "solar": "{prim.shadow.glow-lg}",
         "terminal": "{prim.shadow.phosphor-md}",
         "violet": "{prim.shadow.soft-lg}",
-        "*": "{prim.shadow.glass-lg}"
+        "*": "{prim.shadow.soft-lg}"
       }
     },
     "sem-shadow-raised": {
@@ -15204,11 +18045,13 @@
       "values": {
         "brutalist": "{prim.shadow.hard-md-ink}",
         "glass": "{prim.shadow.glass-md}",
+        "linen": "{prim.shadow.none}",
+        "meridian": "{prim.shadow.none}",
         "slate": "{prim.shadow.soft-md}",
         "solar": "{prim.shadow.glow-md}",
         "terminal": "{prim.shadow.phosphor-sm}",
         "violet": "{prim.shadow.soft-md}",
-        "*": "{prim.shadow.glass-md}"
+        "*": "{prim.shadow.none}"
       }
     },
     "sem-space-gutter": {
@@ -15491,6 +18334,39 @@
         "*": "{prim.space.2}"
       }
     },
+    "sem-stroke-rule-inset": {
+      "layer": "semantic",
+      "type": "dimension",
+      "group": "stroke",
+      "family": "stroke",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--sem-stroke-rule-inset)",
+        "tailwind": null,
+        "figma": {
+          "path": "sem.stroke.rule-inset",
+          "type": "dimension"
+        },
+        "swift": {
+          "symbol": "Semantics.strokeRuleInset",
+          "type": "CGFloat"
+        }
+      },
+      "varies": [
+        "theme"
+      ],
+      "values": {
+        "brutalist": "{prim.space.0}",
+        "glass": "{prim.space.0}",
+        "linen": "{prim.space.0}",
+        "meridian": "{prim.space.6}",
+        "slate": "{prim.space.0}",
+        "solar": "{prim.space.0}",
+        "terminal": "{prim.space.0}",
+        "violet": "{prim.space.0}",
+        "*": "{prim.space.6}"
+      }
+    },
     "sem-stroke-style": {
       "layer": "semantic",
       "type": "strokeStyle",
@@ -15515,6 +18391,8 @@
       "values": {
         "brutalist": "{prim.stroke-style.solid}",
         "glass": "{prim.stroke-style.solid}",
+        "linen": "{prim.stroke-style.solid}",
+        "meridian": "{prim.stroke-style.solid}",
         "slate": "{prim.stroke-style.solid}",
         "solar": "{prim.stroke-style.solid}",
         "terminal": "{prim.stroke-style.dashed}",
@@ -15546,6 +18424,8 @@
       "values": {
         "brutalist": "{prim.stroke.heavy}",
         "glass": "{prim.stroke.hairline}",
+        "linen": "{prim.stroke.hairline}",
+        "meridian": "{prim.stroke.hairline}",
         "slate": "{prim.stroke.hairline}",
         "solar": "{prim.stroke.thin}",
         "terminal": "{prim.stroke.hairline}",
@@ -15577,10 +18457,45 @@
       "values": {
         "brutalist": "{prim.stroke.thin}",
         "glass": "{prim.stroke.hairline}",
+        "linen": "{prim.stroke.hairline}",
+        "meridian": "{prim.stroke.hairline}",
         "slate": "{prim.stroke.hairline}",
         "solar": "{prim.stroke.hairline}",
         "terminal": "{prim.stroke.hairline}",
         "violet": "{prim.stroke.hairline}",
+        "*": "{prim.stroke.hairline}"
+      }
+    },
+    "sem-stroke-width-rule": {
+      "layer": "semantic",
+      "type": "dimension",
+      "group": "stroke",
+      "family": "stroke",
+      "tailwind": null,
+      "platforms": {
+        "css": "var(--sem-stroke-width-rule)",
+        "tailwind": null,
+        "figma": {
+          "path": "sem.stroke.width-rule",
+          "type": "dimension"
+        },
+        "swift": {
+          "symbol": "Semantics.strokeWidthRule",
+          "type": "CGFloat"
+        }
+      },
+      "varies": [
+        "theme"
+      ],
+      "values": {
+        "brutalist": "{prim.stroke.0}",
+        "glass": "{prim.stroke.0}",
+        "linen": "{prim.stroke.0}",
+        "meridian": "{prim.stroke.hairline}",
+        "slate": "{prim.stroke.0}",
+        "solar": "{prim.stroke.0}",
+        "terminal": "{prim.stroke.0}",
+        "violet": "{prim.stroke.0}",
         "*": "{prim.stroke.hairline}"
       }
     },
@@ -15614,6 +18529,14 @@
         "glass.light.high": "{prim.color.white}",
         "glass.dark.normal": "{prim.color.neutral.950}",
         "glass.dark.high": "{prim.color.black}",
+        "linen.light.normal": "{prim.color.linen.50}",
+        "linen.light.high": "{prim.color.white}",
+        "linen.dark.normal": "{prim.color.navy.950}",
+        "linen.dark.high": "{prim.color.black}",
+        "meridian.light.normal": "{prim.color.white}",
+        "meridian.light.high": "{prim.color.white}",
+        "meridian.dark.normal": "{prim.color.basalt.950}",
+        "meridian.dark.high": "{prim.color.black}",
         "slate.light.normal": "{prim.color.white}",
         "slate.dark.normal": "{prim.color.neutral.950}",
         "solar.light.normal": "{prim.color.stone.50}",
@@ -15627,7 +18550,7 @@
         "violet.light.normal": "{prim.color.white}",
         "violet.dark.normal": "{prim.color.neutral.900}",
         "violet.dark.high": "{prim.color.neutral.950}",
-        "*": "{prim.color.neutral.50}"
+        "*": "{prim.color.white}"
       }
     },
     "sem-surface-brand": {
@@ -15662,6 +18585,14 @@
         "glass.light.high": "{prim.color.azure.950}",
         "glass.dark.normal": "{prim.color.azure.950}",
         "glass.dark.high": "{prim.color.black}",
+        "linen.light.normal": "{prim.color.linen.200}",
+        "linen.light.high": "{prim.color.linen.200}",
+        "linen.dark.normal": "{prim.color.navy.800}",
+        "linen.dark.high": "{prim.color.navy.800}",
+        "meridian.light.normal": "{prim.color.marine.500}",
+        "meridian.light.high": "{prim.color.marine.500}",
+        "meridian.dark.normal": "{prim.color.marine.500}",
+        "meridian.dark.high": "{prim.color.marine.500}",
         "slate.light.normal": "{prim.color.steel.800}",
         "slate.light.high": "{prim.color.steel.900}",
         "slate.dark.normal": "{prim.color.steel.950}",
@@ -15675,7 +18606,7 @@
         "terminal.dark.high": "{prim.color.black}",
         "violet.light.normal": "{prim.color.violet.700}",
         "violet.dark.normal": "{prim.color.violet.800}",
-        "*": "{prim.color.azure.900}"
+        "*": "{prim.color.marine.500}"
       }
     },
     "sem-surface-brand-accent": {
@@ -15710,6 +18641,14 @@
         "glass.light.high": "{prim.color.azure.900}",
         "glass.dark.normal": "{prim.color.azure.900}",
         "glass.dark.high": "{prim.color.black}",
+        "linen.light.normal": "{prim.color.linen.100}",
+        "linen.light.high": "{prim.color.linen.200}",
+        "linen.dark.normal": "{prim.color.navy.900}",
+        "linen.dark.high": "{prim.color.navy.800}",
+        "meridian.light.normal": "{prim.color.lagoon.500}",
+        "meridian.light.high": "{prim.color.lagoon.500}",
+        "meridian.dark.normal": "{prim.color.lagoon.500}",
+        "meridian.dark.high": "{prim.color.lagoon.500}",
         "slate.light.normal": "{prim.color.steel.700}",
         "slate.light.high": "{prim.color.steel.800}",
         "slate.dark.normal": "{prim.color.steel.900}",
@@ -15723,7 +18662,110 @@
         "terminal.dark.high": "{prim.color.black}",
         "violet.light.normal": "{prim.color.violet.500}",
         "violet.dark.normal": "{prim.color.violet.600}",
-        "*": "{prim.color.azure.800}"
+        "*": "{prim.color.lagoon.500}"
+      }
+    },
+    "sem-surface-hero": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "surface",
+      "family": "surface",
+      "tailwind": "--color-surface-hero",
+      "platforms": {
+        "css": "var(--sem-surface-hero)",
+        "tailwind": "--color-surface-hero",
+        "figma": {
+          "path": "sem.surface.hero",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.surfaceHero",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.ink.50}",
+        "brutalist.dark.normal": "{prim.color.black}",
+        "glass.light.normal": "{prim.color.alpha.black-4}",
+        "glass.light.high": "{prim.color.neutral.50}",
+        "glass.dark.normal": "{prim.color.alpha.black-32}",
+        "glass.dark.high": "{prim.color.neutral.950}",
+        "linen.light.normal": "{prim.color.linen.50}",
+        "linen.light.high": "{prim.color.white}",
+        "linen.dark.normal": "{prim.color.navy.950}",
+        "linen.dark.high": "{prim.color.black}",
+        "meridian.light.normal": "{prim.color.marine.500}",
+        "meridian.light.high": "{prim.color.marine.500}",
+        "meridian.dark.normal": "{prim.color.marine.500}",
+        "meridian.dark.high": "{prim.color.marine.500}",
+        "slate.light.normal": "{prim.color.neutral.100}",
+        "slate.dark.normal": "{prim.color.black}",
+        "solar.light.normal": "{prim.color.stone.100}",
+        "solar.dark.normal": "{prim.color.black}",
+        "terminal.light.normal": "{prim.color.carbon.100}",
+        "terminal.dark.normal": "{prim.color.black}",
+        "violet.light.normal": "{prim.color.neutral.100}",
+        "violet.dark.normal": "{prim.color.black}",
+        "*": "{prim.color.marine.500}"
+      }
+    },
+    "sem-surface-hero-accent": {
+      "layer": "semantic",
+      "type": "color",
+      "group": "surface",
+      "family": "surface",
+      "tailwind": "--color-surface-hero-accent",
+      "platforms": {
+        "css": "var(--sem-surface-hero-accent)",
+        "tailwind": "--color-surface-hero-accent",
+        "figma": {
+          "path": "sem.surface.hero-accent",
+          "type": "color"
+        },
+        "swift": {
+          "symbol": "Semantics.surfaceHeroAccent",
+          "type": "TokenColor"
+        }
+      },
+      "varies": [
+        "theme",
+        "appearance",
+        "contrast"
+      ],
+      "values": {
+        "brutalist.light.normal": "{prim.color.white}",
+        "brutalist.dark.normal": "{prim.color.black}",
+        "glass.light.normal": "{prim.color.neutral.50}",
+        "glass.light.high": "{prim.color.white}",
+        "glass.dark.normal": "{prim.color.neutral.950}",
+        "glass.dark.high": "{prim.color.black}",
+        "linen.light.normal": "{prim.color.linen.100}",
+        "linen.light.high": "{prim.color.linen.50}",
+        "linen.dark.normal": "{prim.color.navy.900}",
+        "linen.dark.high": "{prim.color.navy.950}",
+        "meridian.light.normal": "{prim.color.lagoon.500}",
+        "meridian.light.high": "{prim.color.lagoon.500}",
+        "meridian.dark.normal": "{prim.color.lagoon.500}",
+        "meridian.dark.high": "{prim.color.lagoon.500}",
+        "slate.light.normal": "{prim.color.white}",
+        "slate.dark.normal": "{prim.color.neutral.950}",
+        "solar.light.normal": "{prim.color.stone.50}",
+        "solar.light.high": "{prim.color.white}",
+        "solar.dark.normal": "{prim.color.stone.950}",
+        "solar.dark.high": "{prim.color.black}",
+        "terminal.light.normal": "{prim.color.carbon.50}",
+        "terminal.light.high": "{prim.color.white}",
+        "terminal.dark.normal": "{prim.color.carbon.950}",
+        "terminal.dark.high": "{prim.color.black}",
+        "violet.light.normal": "{prim.color.white}",
+        "violet.dark.normal": "{prim.color.neutral.900}",
+        "violet.dark.high": "{prim.color.neutral.950}",
+        "*": "{prim.color.lagoon.500}"
       }
     },
     "sem-surface-inverse": {
@@ -15754,6 +18796,10 @@
         "brutalist.dark.normal": "{prim.color.white}",
         "glass.light.normal": "{prim.color.neutral.900}",
         "glass.dark.normal": "{prim.color.neutral.50}",
+        "linen.light.normal": "{prim.color.navy.700}",
+        "linen.dark.normal": "{prim.color.linen.50}",
+        "meridian.light.normal": "{prim.color.basalt.950}",
+        "meridian.dark.normal": "{prim.color.basalt.50}",
         "slate.light.normal": "{prim.color.neutral.900}",
         "slate.dark.normal": "{prim.color.neutral.50}",
         "solar.light.normal": "{prim.color.stone.900}",
@@ -15762,7 +18808,7 @@
         "terminal.dark.normal": "{prim.color.phosphor.100}",
         "violet.light.normal": "{prim.color.neutral.900}",
         "violet.dark.normal": "{prim.color.neutral.50}",
-        "*": "{prim.color.neutral.900}"
+        "*": "{prim.color.basalt.950}"
       }
     },
     "sem-surface-overlay": {
@@ -15795,6 +18841,14 @@
         "glass.light.high": "{prim.color.white}",
         "glass.dark.normal": "{prim.color.alpha.black-64}",
         "glass.dark.high": "{prim.color.neutral.900}",
+        "linen.light.normal": "{prim.color.alpha.white-80}",
+        "linen.light.high": "{prim.color.white}",
+        "linen.dark.normal": "{prim.color.navy.900}",
+        "linen.dark.high": "{prim.color.navy.950}",
+        "meridian.light.normal": "{prim.color.alpha.white-80}",
+        "meridian.light.high": "{prim.color.white}",
+        "meridian.dark.normal": "{prim.color.basalt.900}",
+        "meridian.dark.high": "{prim.color.basalt.900}",
         "slate.light.normal": "{prim.color.white}",
         "slate.dark.normal": "{prim.color.neutral.800}",
         "solar.light.normal": "{prim.color.white}",
@@ -15836,6 +18890,14 @@
         "glass.light.high": "{prim.color.white}",
         "glass.dark.normal": "{prim.color.alpha.white-8}",
         "glass.dark.high": "{prim.color.neutral.900}",
+        "linen.light.normal": "{prim.color.white}",
+        "linen.light.high": "{prim.color.white}",
+        "linen.dark.normal": "{prim.color.navy.900}",
+        "linen.dark.high": "{prim.color.navy.950}",
+        "meridian.light.normal": "{prim.color.white}",
+        "meridian.light.high": "{prim.color.white}",
+        "meridian.dark.normal": "{prim.color.basalt.900}",
+        "meridian.dark.high": "{prim.color.basalt.900}",
         "slate.light.normal": "{prim.color.neutral.50}",
         "slate.light.high": "{prim.color.white}",
         "slate.dark.normal": "{prim.color.neutral.900}",
@@ -15852,7 +18914,7 @@
         "violet.light.high": "{prim.color.white}",
         "violet.dark.normal": "{prim.color.neutral.800}",
         "violet.dark.high": "{prim.color.neutral.900}",
-        "*": "{prim.color.alpha.white-64}"
+        "*": "{prim.color.white}"
       }
     },
     "sem-surface-scrim": {
@@ -15883,6 +18945,10 @@
         "brutalist.dark.normal": "{prim.color.black}",
         "glass.light.normal": "{prim.color.neutral.950}",
         "glass.dark.normal": "{prim.color.neutral.950}",
+        "linen.light.normal": "{prim.color.navy.950}",
+        "linen.dark.normal": "{prim.color.navy.950}",
+        "meridian.light.normal": "{prim.color.basalt.950}",
+        "meridian.dark.normal": "{prim.color.basalt.950}",
         "slate.light.normal": "{prim.color.neutral.950}",
         "slate.dark.normal": "{prim.color.neutral.950}",
         "solar.light.normal": "{prim.color.stone.950}",
@@ -15891,7 +18957,7 @@
         "terminal.dark.normal": "{prim.color.carbon.950}",
         "violet.light.normal": "{prim.color.neutral.950}",
         "violet.dark.normal": "{prim.color.neutral.950}",
-        "*": "{prim.color.neutral.950}"
+        "*": "{prim.color.basalt.950}"
       }
     },
     "sem-surface-showcase": {
@@ -15922,6 +18988,14 @@
         "brutalist.dark.normal": "{prim.color.electric.300}",
         "glass.light.normal": "{prim.color.alpha.white-64}",
         "glass.dark.normal": "{prim.color.alpha.white-8}",
+        "linen.light.normal": "{prim.color.linen.300}",
+        "linen.light.high": "{prim.color.linen.300}",
+        "linen.dark.normal": "{prim.color.navy.700}",
+        "linen.dark.high": "{prim.color.navy.700}",
+        "meridian.light.normal": "{prim.color.marine.500}",
+        "meridian.light.high": "{prim.color.marine.500}",
+        "meridian.dark.normal": "{prim.color.marine.500}",
+        "meridian.dark.high": "{prim.color.marine.500}",
         "slate.light.normal": "{prim.color.steel.100}",
         "slate.dark.normal": "{prim.color.steel.900}",
         "solar.light.normal": "{prim.color.amber.200}",
@@ -15930,7 +19004,7 @@
         "terminal.dark.normal": "{prim.color.phosphor.400}",
         "violet.light.normal": "{prim.color.violet.200}",
         "violet.dark.normal": "{prim.color.violet.900}",
-        "*": "{prim.color.alpha.white-64}"
+        "*": "{prim.color.marine.500}"
       }
     },
     "sem-surface-showcase-accent": {
@@ -15961,6 +19035,14 @@
         "brutalist.dark.normal": "{prim.color.electric.400}",
         "glass.light.normal": "{prim.color.alpha.white-48}",
         "glass.dark.normal": "{prim.color.alpha.white-16}",
+        "linen.light.normal": "{prim.color.taupe.400}",
+        "linen.light.high": "{prim.color.taupe.400}",
+        "linen.dark.normal": "{prim.color.taupe.600}",
+        "linen.dark.high": "{prim.color.taupe.600}",
+        "meridian.light.normal": "{prim.color.lagoon.500}",
+        "meridian.light.high": "{prim.color.lagoon.500}",
+        "meridian.dark.normal": "{prim.color.lagoon.500}",
+        "meridian.dark.high": "{prim.color.lagoon.500}",
         "slate.light.normal": "{prim.color.steel.200}",
         "slate.dark.normal": "{prim.color.steel.800}",
         "solar.light.normal": "{prim.color.amber.400}",
@@ -15969,7 +19051,7 @@
         "terminal.dark.normal": "{prim.color.phosphor.400}",
         "violet.light.normal": "{prim.color.violet.400}",
         "violet.dark.normal": "{prim.color.violet.700}",
-        "*": "{prim.color.alpha.white-48}"
+        "*": "{prim.color.lagoon.500}"
       }
     },
     "sem-surface-sunken": {
@@ -16002,6 +19084,14 @@
         "glass.light.high": "{prim.color.neutral.50}",
         "glass.dark.normal": "{prim.color.alpha.black-32}",
         "glass.dark.high": "{prim.color.neutral.950}",
+        "linen.light.normal": "{prim.color.linen.100}",
+        "linen.light.high": "{prim.color.linen.50}",
+        "linen.dark.normal": "{prim.color.alpha.black-32}",
+        "linen.dark.high": "{prim.color.navy.950}",
+        "meridian.light.normal": "{prim.color.basalt.100}",
+        "meridian.light.high": "{prim.color.basalt.50}",
+        "meridian.dark.normal": "{prim.color.alpha.black-32}",
+        "meridian.dark.high": "{prim.color.basalt.950}",
         "slate.light.normal": "{prim.color.neutral.100}",
         "slate.dark.normal": "{prim.color.black}",
         "solar.light.normal": "{prim.color.stone.100}",
@@ -16010,7 +19100,7 @@
         "terminal.dark.normal": "{prim.color.black}",
         "violet.light.normal": "{prim.color.neutral.100}",
         "violet.dark.normal": "{prim.color.black}",
-        "*": "{prim.color.alpha.black-4}"
+        "*": "{prim.color.basalt.100}"
       }
     },
     "sem-text-body1-family": {
@@ -16037,11 +19127,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.grotesk}",
         "slate": "{prim.font.family.sans}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.grotesk}"
       }
     },
     "sem-text-body1-leading": {
@@ -16119,11 +19211,13 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.wide}",
+        "linen": "{prim.font.tracking.none}",
+        "meridian": "{prim.font.tracking.none}",
         "slate": "{prim.font.tracking.none}",
         "solar": "{prim.font.tracking.wider}",
         "terminal": "{prim.font.tracking.wide}",
         "violet": "{prim.font.tracking.wide}",
-        "*": "{prim.font.tracking.wide}"
+        "*": "{prim.font.tracking.none}"
       }
     },
     "sem-text-body1-weight": {
@@ -16150,6 +19244,8 @@
       "values": {
         "brutalist": "{prim.font.weight.medium}",
         "glass": "{prim.font.weight.regular}",
+        "linen": "{prim.font.weight.regular}",
+        "meridian": "{prim.font.weight.regular}",
         "slate": "{prim.font.weight.regular}",
         "solar": "{prim.font.weight.regular}",
         "terminal": "{prim.font.weight.regular}",
@@ -16181,11 +19277,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.grotesk}",
         "slate": "{prim.font.family.sans}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.grotesk}"
       }
     },
     "sem-text-body2-leading": {
@@ -16263,11 +19361,13 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.wide}",
+        "linen": "{prim.font.tracking.none}",
+        "meridian": "{prim.font.tracking.none}",
         "slate": "{prim.font.tracking.none}",
         "solar": "{prim.font.tracking.wider}",
         "terminal": "{prim.font.tracking.wide}",
         "violet": "{prim.font.tracking.wide}",
-        "*": "{prim.font.tracking.wide}"
+        "*": "{prim.font.tracking.none}"
       }
     },
     "sem-text-body2-weight": {
@@ -16294,6 +19394,8 @@
       "values": {
         "brutalist": "{prim.font.weight.bold}",
         "glass": "{prim.font.weight.medium}",
+        "linen": "{prim.font.weight.semibold}",
+        "meridian": "{prim.font.weight.medium}",
         "slate": "{prim.font.weight.semibold}",
         "solar": "{prim.font.weight.semibold}",
         "terminal": "{prim.font.weight.bold}",
@@ -16325,11 +19427,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.grotesk}",
         "slate": "{prim.font.family.sans}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.grotesk}"
       }
     },
     "sem-text-button-leading": {
@@ -16407,11 +19511,13 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.wide}",
+        "linen": "{prim.font.tracking.none}",
+        "meridian": "{prim.font.tracking.none}",
         "slate": "{prim.font.tracking.none}",
         "solar": "{prim.font.tracking.wider}",
         "terminal": "{prim.font.tracking.wide}",
         "violet": "{prim.font.tracking.wide}",
-        "*": "{prim.font.tracking.wide}"
+        "*": "{prim.font.tracking.none}"
       }
     },
     "sem-text-button-weight": {
@@ -16438,11 +19544,13 @@
       "values": {
         "brutalist": "{prim.font.weight.semibold}",
         "glass": "{prim.font.weight.medium}",
+        "linen": "{prim.font.weight.medium}",
+        "meridian": "{prim.font.weight.regular}",
         "slate": "{prim.font.weight.medium}",
         "solar": "{prim.font.weight.medium}",
         "terminal": "{prim.font.weight.medium}",
         "violet": "{prim.font.weight.medium}",
-        "*": "{prim.font.weight.medium}"
+        "*": "{prim.font.weight.regular}"
       }
     },
     "sem-text-caption-family": {
@@ -16469,11 +19577,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.grotesk}",
         "slate": "{prim.font.family.sans}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.grotesk}"
       }
     },
     "sem-text-caption-leading": {
@@ -16551,11 +19661,13 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.wide}",
+        "linen": "{prim.font.tracking.none}",
+        "meridian": "{prim.font.tracking.none}",
         "slate": "{prim.font.tracking.none}",
         "solar": "{prim.font.tracking.wider}",
         "terminal": "{prim.font.tracking.wide}",
         "violet": "{prim.font.tracking.wide}",
-        "*": "{prim.font.tracking.wide}"
+        "*": "{prim.font.tracking.none}"
       }
     },
     "sem-text-caption-weight": {
@@ -16582,11 +19694,13 @@
       "values": {
         "brutalist": "{prim.font.weight.semibold}",
         "glass": "{prim.font.weight.medium}",
+        "linen": "{prim.font.weight.medium}",
+        "meridian": "{prim.font.weight.regular}",
         "slate": "{prim.font.weight.medium}",
         "solar": "{prim.font.weight.medium}",
         "terminal": "{prim.font.weight.medium}",
         "violet": "{prim.font.weight.medium}",
-        "*": "{prim.font.weight.medium}"
+        "*": "{prim.font.weight.regular}"
       }
     },
     "sem-text-h1-family": {
@@ -16613,11 +19727,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.editorial}",
         "slate": "{prim.font.family.serif}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.editorial}"
       }
     },
     "sem-text-h1-leading": {
@@ -16695,6 +19811,8 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.tight}",
+        "linen": "{prim.font.tracking.tighter}",
+        "meridian": "{prim.font.tracking.tight}",
         "slate": "{prim.font.tracking.tighter}",
         "solar": "{prim.font.tracking.tighter}",
         "terminal": "{prim.font.tracking.wide}",
@@ -16726,11 +19844,13 @@
       "values": {
         "brutalist": "{prim.font.weight.black}",
         "glass": "{prim.font.weight.semibold}",
+        "linen": "{prim.font.weight.bold}",
+        "meridian": "{prim.font.weight.medium}",
         "slate": "{prim.font.weight.semibold}",
         "solar": "{prim.font.weight.bold}",
         "terminal": "{prim.font.weight.bold}",
         "violet": "{prim.font.weight.bold}",
-        "*": "{prim.font.weight.semibold}"
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-text-h2-family": {
@@ -16757,11 +19877,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.editorial}",
         "slate": "{prim.font.family.serif}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.editorial}"
       }
     },
     "sem-text-h2-leading": {
@@ -16839,6 +19961,8 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.tight}",
+        "linen": "{prim.font.tracking.tighter}",
+        "meridian": "{prim.font.tracking.tight}",
         "slate": "{prim.font.tracking.tighter}",
         "solar": "{prim.font.tracking.tighter}",
         "terminal": "{prim.font.tracking.wide}",
@@ -16870,11 +19994,13 @@
       "values": {
         "brutalist": "{prim.font.weight.black}",
         "glass": "{prim.font.weight.semibold}",
+        "linen": "{prim.font.weight.bold}",
+        "meridian": "{prim.font.weight.medium}",
         "slate": "{prim.font.weight.semibold}",
         "solar": "{prim.font.weight.bold}",
         "terminal": "{prim.font.weight.bold}",
         "violet": "{prim.font.weight.bold}",
-        "*": "{prim.font.weight.semibold}"
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-text-h3-family": {
@@ -16901,11 +20027,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.editorial}",
         "slate": "{prim.font.family.serif}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.editorial}"
       }
     },
     "sem-text-h3-leading": {
@@ -16983,6 +20111,8 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.tight}",
+        "linen": "{prim.font.tracking.tighter}",
+        "meridian": "{prim.font.tracking.tight}",
         "slate": "{prim.font.tracking.tighter}",
         "solar": "{prim.font.tracking.tighter}",
         "terminal": "{prim.font.tracking.wide}",
@@ -17014,11 +20144,13 @@
       "values": {
         "brutalist": "{prim.font.weight.black}",
         "glass": "{prim.font.weight.semibold}",
+        "linen": "{prim.font.weight.bold}",
+        "meridian": "{prim.font.weight.medium}",
         "slate": "{prim.font.weight.semibold}",
         "solar": "{prim.font.weight.bold}",
         "terminal": "{prim.font.weight.bold}",
         "violet": "{prim.font.weight.bold}",
-        "*": "{prim.font.weight.semibold}"
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-text-h4-family": {
@@ -17045,11 +20177,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.editorial}",
         "slate": "{prim.font.family.serif}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.editorial}"
       }
     },
     "sem-text-h4-leading": {
@@ -17127,6 +20261,8 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.tight}",
+        "linen": "{prim.font.tracking.tighter}",
+        "meridian": "{prim.font.tracking.tight}",
         "slate": "{prim.font.tracking.tighter}",
         "solar": "{prim.font.tracking.tighter}",
         "terminal": "{prim.font.tracking.wide}",
@@ -17158,11 +20294,13 @@
       "values": {
         "brutalist": "{prim.font.weight.black}",
         "glass": "{prim.font.weight.semibold}",
+        "linen": "{prim.font.weight.bold}",
+        "meridian": "{prim.font.weight.medium}",
         "slate": "{prim.font.weight.semibold}",
         "solar": "{prim.font.weight.bold}",
         "terminal": "{prim.font.weight.bold}",
         "violet": "{prim.font.weight.bold}",
-        "*": "{prim.font.weight.semibold}"
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-text-h5-family": {
@@ -17189,11 +20327,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.editorial}",
         "slate": "{prim.font.family.serif}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.editorial}"
       }
     },
     "sem-text-h5-leading": {
@@ -17271,6 +20411,8 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.tight}",
+        "linen": "{prim.font.tracking.tighter}",
+        "meridian": "{prim.font.tracking.tight}",
         "slate": "{prim.font.tracking.tighter}",
         "solar": "{prim.font.tracking.tighter}",
         "terminal": "{prim.font.tracking.wide}",
@@ -17302,11 +20444,13 @@
       "values": {
         "brutalist": "{prim.font.weight.black}",
         "glass": "{prim.font.weight.semibold}",
+        "linen": "{prim.font.weight.bold}",
+        "meridian": "{prim.font.weight.medium}",
         "slate": "{prim.font.weight.semibold}",
         "solar": "{prim.font.weight.bold}",
         "terminal": "{prim.font.weight.bold}",
         "violet": "{prim.font.weight.bold}",
-        "*": "{prim.font.weight.semibold}"
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-text-h6-family": {
@@ -17333,11 +20477,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.editorial}",
         "slate": "{prim.font.family.serif}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.editorial}"
       }
     },
     "sem-text-h6-leading": {
@@ -17415,6 +20561,8 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.tight}",
+        "linen": "{prim.font.tracking.tighter}",
+        "meridian": "{prim.font.tracking.tight}",
         "slate": "{prim.font.tracking.tighter}",
         "solar": "{prim.font.tracking.tighter}",
         "terminal": "{prim.font.tracking.wide}",
@@ -17446,6 +20594,8 @@
       "values": {
         "brutalist": "{prim.font.weight.bold}",
         "glass": "{prim.font.weight.medium}",
+        "linen": "{prim.font.weight.semibold}",
+        "meridian": "{prim.font.weight.medium}",
         "slate": "{prim.font.weight.semibold}",
         "solar": "{prim.font.weight.semibold}",
         "terminal": "{prim.font.weight.bold}",
@@ -17477,11 +20627,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.grotesk}",
         "slate": "{prim.font.family.sans}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.grotesk}"
       }
     },
     "sem-text-overline-leading": {
@@ -17559,6 +20711,8 @@
       "values": {
         "brutalist": "{prim.font.tracking.widest}",
         "glass": "{prim.font.tracking.widest}",
+        "linen": "{prim.font.tracking.widest}",
+        "meridian": "{prim.font.tracking.widest}",
         "slate": "{prim.font.tracking.widest}",
         "solar": "{prim.font.tracking.widest}",
         "terminal": "{prim.font.tracking.widest}",
@@ -17590,6 +20744,8 @@
       "values": {
         "brutalist": "{prim.font.weight.bold}",
         "glass": "{prim.font.weight.medium}",
+        "linen": "{prim.font.weight.semibold}",
+        "meridian": "{prim.font.weight.medium}",
         "slate": "{prim.font.weight.semibold}",
         "solar": "{prim.font.weight.semibold}",
         "terminal": "{prim.font.weight.bold}",
@@ -17621,11 +20777,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.grotesk}",
         "slate": "{prim.font.family.sans}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.grotesk}"
       }
     },
     "sem-text-subtitle1-leading": {
@@ -17703,11 +20861,13 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.wide}",
+        "linen": "{prim.font.tracking.none}",
+        "meridian": "{prim.font.tracking.none}",
         "slate": "{prim.font.tracking.none}",
         "solar": "{prim.font.tracking.wider}",
         "terminal": "{prim.font.tracking.wide}",
         "violet": "{prim.font.tracking.wide}",
-        "*": "{prim.font.tracking.wide}"
+        "*": "{prim.font.tracking.none}"
       }
     },
     "sem-text-subtitle1-weight": {
@@ -17734,6 +20894,8 @@
       "values": {
         "brutalist": "{prim.font.weight.medium}",
         "glass": "{prim.font.weight.regular}",
+        "linen": "{prim.font.weight.regular}",
+        "meridian": "{prim.font.weight.regular}",
         "slate": "{prim.font.weight.regular}",
         "solar": "{prim.font.weight.regular}",
         "terminal": "{prim.font.weight.regular}",
@@ -17765,11 +20927,13 @@
       "values": {
         "brutalist": "{prim.font.family.mono}",
         "glass": "{prim.font.family.sans}",
+        "linen": "{prim.font.family.geometric}",
+        "meridian": "{prim.font.family.grotesk}",
         "slate": "{prim.font.family.sans}",
         "solar": "{prim.font.family.sans}",
         "terminal": "{prim.font.family.mono}",
         "violet": "{prim.font.family.sans}",
-        "*": "{prim.font.family.sans}"
+        "*": "{prim.font.family.grotesk}"
       }
     },
     "sem-text-subtitle2-leading": {
@@ -17847,11 +21011,13 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.wide}",
+        "linen": "{prim.font.tracking.none}",
+        "meridian": "{prim.font.tracking.none}",
         "slate": "{prim.font.tracking.none}",
         "solar": "{prim.font.tracking.wider}",
         "terminal": "{prim.font.tracking.wide}",
         "violet": "{prim.font.tracking.wide}",
-        "*": "{prim.font.tracking.wide}"
+        "*": "{prim.font.tracking.none}"
       }
     },
     "sem-text-subtitle2-weight": {
@@ -17878,6 +21044,8 @@
       "values": {
         "brutalist": "{prim.font.weight.medium}",
         "glass": "{prim.font.weight.regular}",
+        "linen": "{prim.font.weight.regular}",
+        "meridian": "{prim.font.weight.regular}",
         "slate": "{prim.font.weight.regular}",
         "solar": "{prim.font.weight.regular}",
         "terminal": "{prim.font.weight.regular}",
@@ -17909,11 +21077,13 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.wide}",
+        "linen": "{prim.font.tracking.none}",
+        "meridian": "{prim.font.tracking.none}",
         "slate": "{prim.font.tracking.none}",
         "solar": "{prim.font.tracking.wider}",
         "terminal": "{prim.font.tracking.wide}",
         "violet": "{prim.font.tracking.wide}",
-        "*": "{prim.font.tracking.wide}"
+        "*": "{prim.font.tracking.none}"
       }
     },
     "sem-tracking-caps": {
@@ -17940,6 +21110,8 @@
       "values": {
         "brutalist": "{prim.font.tracking.widest}",
         "glass": "{prim.font.tracking.widest}",
+        "linen": "{prim.font.tracking.widest}",
+        "meridian": "{prim.font.tracking.widest}",
         "slate": "{prim.font.tracking.widest}",
         "solar": "{prim.font.tracking.widest}",
         "terminal": "{prim.font.tracking.widest}",
@@ -17971,6 +21143,8 @@
       "values": {
         "brutalist": "{prim.font.tracking.none}",
         "glass": "{prim.font.tracking.tight}",
+        "linen": "{prim.font.tracking.tighter}",
+        "meridian": "{prim.font.tracking.tight}",
         "slate": "{prim.font.tracking.tighter}",
         "solar": "{prim.font.tracking.tighter}",
         "terminal": "{prim.font.tracking.wide}",
@@ -18002,6 +21176,8 @@
       "values": {
         "brutalist": "{prim.font.weight.medium}",
         "glass": "{prim.font.weight.regular}",
+        "linen": "{prim.font.weight.regular}",
+        "meridian": "{prim.font.weight.regular}",
         "slate": "{prim.font.weight.regular}",
         "solar": "{prim.font.weight.regular}",
         "terminal": "{prim.font.weight.regular}",
@@ -18033,11 +21209,13 @@
       "values": {
         "brutalist": "{prim.font.weight.black}",
         "glass": "{prim.font.weight.semibold}",
+        "linen": "{prim.font.weight.bold}",
+        "meridian": "{prim.font.weight.medium}",
         "slate": "{prim.font.weight.semibold}",
         "solar": "{prim.font.weight.bold}",
         "terminal": "{prim.font.weight.bold}",
         "violet": "{prim.font.weight.bold}",
-        "*": "{prim.font.weight.semibold}"
+        "*": "{prim.font.weight.medium}"
       }
     },
     "sem-weight-emphasis": {
@@ -18064,11 +21242,13 @@
       "values": {
         "brutalist": "{prim.font.weight.semibold}",
         "glass": "{prim.font.weight.medium}",
+        "linen": "{prim.font.weight.medium}",
+        "meridian": "{prim.font.weight.regular}",
         "slate": "{prim.font.weight.medium}",
         "solar": "{prim.font.weight.medium}",
         "terminal": "{prim.font.weight.medium}",
         "violet": "{prim.font.weight.medium}",
-        "*": "{prim.font.weight.medium}"
+        "*": "{prim.font.weight.regular}"
       }
     },
     "sem-weight-strong": {
@@ -18095,6 +21275,8 @@
       "values": {
         "brutalist": "{prim.font.weight.bold}",
         "glass": "{prim.font.weight.medium}",
+        "linen": "{prim.font.weight.semibold}",
+        "meridian": "{prim.font.weight.medium}",
         "slate": "{prim.font.weight.semibold}",
         "solar": "{prim.font.weight.semibold}",
         "terminal": "{prim.font.weight.bold}",

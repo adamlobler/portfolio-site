@@ -56,6 +56,8 @@ export const THEME_OPTIONS: Record<Theme, ThemeOptions> = {
 
   terminal: {},
   solar: {},
+  meridian: {},
+  linen: {},
 
   /**
    * caustics at its defaults is three sine fields with a high threshold,

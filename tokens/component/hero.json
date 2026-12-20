@@ -3,15 +3,15 @@
     "hero": {
       "$description": "The homepage hero: a backdrop and a headline, replacing the hosted Spline scene. Every colour the 2D canvas paints with is one of these, read out of the cascade with `getComputedStyle` and re-read when an axis changes — so the animation is a live demo of the token system rather than a picture of one. `bg`/`bg-accent` are the two stops of the static gradient that is in the server HTML and stays put under reduced motion, with JS off, and while the canvas lazy-loads. Every colour here carries hue, which is the point: these are display roles, not content ones. The inks used to borrow `surface.brand` and `accent.strong`, which bottom out at pure black in terminal and brutalist, and `grid` borrowed `border.subtle` — but every `border.*` role points at the neutral ramp, so a grid drawn with it was grey by construction in all six themes, and chroma 0 in glass. That is most of the canvas in lattice, whose links are grid, and in scanline, whose dim rows are. `glow` and `grid` deliberately share a reference with an ink: a bloom is a mark blooming, and a rule is a mark at low alpha.",
       "bg": {
-        "$value": "{sem.surface.sunken}",
+        "$value": "{sem.surface.hero}",
         "$type": "color"
       },
       "bg-accent": {
-        "$value": "{sem.surface.base}",
+        "$value": "{sem.surface.hero-accent}",
         "$type": "color"
       },
       "fg": {
-        "$value": "{sem.content.primary}",
+        "$value": "{sem.content.on-hero}",
         "$type": "color"
       },
       "fg-muted": {
@@ -38,6 +38,17 @@
         "$value": "{sem.accent.default}",
         "$type": "color"
       },
+      "wash": { "$value": "{sem.accent.wash}", "$type": "color" },
+      "wash-accent": { "$value": "{sem.accent.wash-alt}", "$type": "color" },
+      "case": { "$value": "{sem.heading.case}", "$type": "textTransform" },
+      "primary-bg": { "$value": "{sem.action.hero-primary}", "$type": "color" },
+      "primary-bg-hover": { "$value": "{sem.action.hero-primary-hover}", "$type": "color" },
+      "primary-bg-active": { "$value": "{sem.action.hero-primary-active}", "$type": "color" },
+      "primary-fg": { "$value": "{sem.action.hero-primary-content}", "$type": "color" },
+      "primary-border": { "$value": "{sem.action.hero-primary-border}", "$type": "color" },
+      "secondary-fg": { "$value": "{sem.action.hero-content}", "$type": "color" },
+      "secondary-border": { "$value": "{sem.border.hero}", "$type": "color" },
+      "focus": { "$value": "{sem.focus.hero}", "$type": "color" },
       "stroke-width": {
         "$value": "{sem.stroke.width-emphasis}",
         "$type": "dimension"

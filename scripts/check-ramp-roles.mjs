@@ -36,7 +36,7 @@ const VALUES = "tokens/generated/values.json";
 /**
  * Which role each step of the ramp takes, for weight, tracking and family.
  *
- * The same in all six themes — that is the claim. What differs between themes
+ * The same in every theme — that is the claim. What differs between themes
  * is what each theme calls `display` weight, not which steps use it.
  */
 const STEP_ROLES = {

@@ -37,6 +37,12 @@
             },
             "showcase-accent": {
               "$value": "{prim.color.alpha.white-48}"
+            },
+            "hero": {
+              "$value": "{prim.color.alpha.black-4}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.neutral.50}"
             }
           },
           "content": {
@@ -55,6 +61,9 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "on-hero": {
+              "$value": "{prim.color.neutral.900}"
             }
           },
           "border": {
@@ -67,6 +76,9 @@
             },
             "strong": {
               "$value": "{prim.color.neutral.500}"
+            },
+            "hero": {
+              "$value": "{prim.color.alpha.black-8}"
             }
           },
           "accent": {
@@ -84,6 +96,12 @@
               "$value": "{prim.color.azure.500}",
               "$type": "color",
               "$description": "A mark on the hero canvas, at display strength in both appearances. Not an accent: `accent.subtle` is a near-white tint in light and a near-black one in dark, which is right for a surface behind text and wrong for a glow painted on top of one — it made the light-mode hero white marks on a white page. This is the one role whose job is to be seen rather than to be sat on, so it holds its chroma either way."
+            },
+            "wash": {
+              "$value": "{prim.color.azure.500}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.azure.700}"
             }
           },
           "action": {
@@ -116,11 +134,32 @@
             },
             "secondary-content": {
               "$value": "{prim.color.neutral.800}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.azure.700}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.azure.800}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.azure.900}"
+            },
+            "hero-primary-content": {
+              "$value": "{prim.color.white}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.azure.700}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.neutral.800}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.azure.600}"
+            },
+            "hero": {
               "$value": "{prim.color.azure.600}"
             }
           }
@@ -145,6 +184,12 @@
             },
             "brand-accent": {
               "$value": "{prim.color.azure.900}"
+            },
+            "hero": {
+              "$value": "{prim.color.neutral.50}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.white}"
             }
           },
           "content": {
@@ -166,6 +211,9 @@
             },
             "strong": {
               "$value": "{prim.color.neutral.800}"
+            },
+            "hero": {
+              "$value": "{prim.color.neutral.500}"
             }
           },
           "accent": {
@@ -178,6 +226,9 @@
             },
             "subtle": {
               "$value": "{prim.color.neutral.100}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.azure.800}"
             }
           },
           "action": {
@@ -209,11 +260,29 @@
             },
             "secondary-content": {
               "$value": "{prim.color.neutral.900}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.azure.800}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.azure.700}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.azure.900}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.neutral.800}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.neutral.900}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.azure.700}"
+            },
+            "hero": {
               "$value": "{prim.color.azure.700}"
             }
           }
@@ -253,6 +322,12 @@
             },
             "showcase-accent": {
               "$value": "{prim.color.alpha.white-16}"
+            },
+            "hero": {
+              "$value": "{prim.color.alpha.black-32}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.neutral.950}"
             }
           },
           "content": {
@@ -271,6 +346,9 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.900}"
+            },
+            "on-hero": {
+              "$value": "{prim.color.neutral.50}"
             }
           },
           "border": {
@@ -283,6 +361,9 @@
             },
             "strong": {
               "$value": "{prim.color.alpha.white-48}"
+            },
+            "hero": {
+              "$value": "{prim.color.alpha.white-16}"
             }
           },
           "accent": {
@@ -300,6 +381,12 @@
               "$value": "{prim.color.azure.300}",
               "$type": "color",
               "$description": "See `glass.light.normal.accent.vivid`."
+            },
+            "wash": {
+              "$value": "{prim.color.azure.300}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.azure.300}"
             }
           },
           "action": {
@@ -331,11 +418,32 @@
             },
             "secondary-content": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.azure.400}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.azure.300}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.azure.500}"
+            },
+            "hero-primary-content": {
+              "$value": "{prim.color.neutral.950}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.azure.400}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.neutral.50}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.azure.300}"
+            },
+            "hero": {
               "$value": "{prim.color.azure.300}"
             }
           }
@@ -360,6 +468,12 @@
             },
             "brand-accent": {
               "$value": "{prim.color.black}"
+            },
+            "hero": {
+              "$value": "{prim.color.neutral.950}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.black}"
             }
           },
           "content": {
@@ -381,6 +495,9 @@
             },
             "strong": {
               "$value": "{prim.color.neutral.200}"
+            },
+            "hero": {
+              "$value": "{prim.color.neutral.400}"
             }
           },
           "accent": {
@@ -393,6 +510,9 @@
             },
             "subtle": {
               "$value": "{prim.color.neutral.800}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.azure.200}"
             }
           },
           "action": {
@@ -424,11 +544,29 @@
             },
             "secondary-content": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.azure.300}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.azure.200}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.azure.400}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.neutral.200}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.neutral.50}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.azure.200}"
+            },
+            "hero": {
               "$value": "{prim.color.azure.200}"
             }
           }

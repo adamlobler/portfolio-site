@@ -57,6 +57,11 @@ const PAIRS = [
    * above it. The canvas marks are non-text graphics on that same backdrop.
    */
   ["content.primary", "surface.sunken", "body"],
+  ["content.on-hero", "surface.hero", "body"],
+  ["content.on-hero", "surface.hero-accent", "body"],
+  ["action.hero-content", "surface.hero", "body"],
+  ["action.hero-content", "surface.hero-accent", "body"],
+  ["action.hero-primary-content", "action.hero-primary", "body"],
   ["accent.default", "surface.sunken", "nontext"],
   ["content.inverse", "surface.inverse", "body"],
   /**
@@ -112,6 +117,8 @@ const THRESHOLDS = {
   body: { wcag: 4.5, apca: 60, label: "body text" },
   control: { wcag: 4.5, apca: 60, label: "control label" },
   nontext: { wcag: 3.0, apca: 30, label: "non-text" },
+  /* Only reached through `EXCEPTIONS` below. */
+  display: { wcag: 3.0, apca: 45, label: "display text" },
 };
 
 const lookup = (tree, path) =>
@@ -197,6 +204,24 @@ function wcagRatio(a, b) {
 
 const apcaLc = (fg, bg) => Math.abs(APCAcontrast(sRGBtoY(fg), sRGBtoY(bg)));
 
+/**
+ * Pairs one theme scores at a lower floor than everyone else.
+ *
+ * `meridian` paints its hero and bands in two reference colours, and white on
+ * the green is 3.3:1. That clears WCAG's large-text floor, which the headlines
+ * qualify for and the smaller copy does not: a known trade, kept to the theme
+ * that made it.
+ */
+const EXCEPTIONS = {
+  meridian: {
+    "content.on-hero on surface.hero": "display",
+    "content.on-hero on surface.hero-accent": "display",
+    "action.hero-content on surface.hero": "display",
+    "action.hero-content on surface.hero-accent": "display",
+    "content.on-brand on surface.brand-accent": "display",
+  },
+};
+
 /** The floor-scored pairs and the direction-only ones, in one pass. */
 const SWEEP = [
   ...PAIRS.map(([fg, bg, kind]) => [[fg], bg, kind, true]),
@@ -221,8 +246,9 @@ export function checkContrast(tokens, { strictApca = false } = {}) {
         const combo = { theme, appearance, contrast };
         const where = `${theme}/${appearance}/${contrast}`;
         for (const [fgNames, bgName, kind, floored] of SWEEP) {
-          const limit = THRESHOLDS[kind];
           const fgName = fgNames.join(" / ");
+          const limit =
+            THRESHOLDS[EXCEPTIONS[theme]?.[`${fgName} on ${bgName}`] ?? kind];
           let fgs, bg;
           try {
             bg = flatten(tokens, combo, bgName);

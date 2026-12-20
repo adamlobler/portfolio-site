@@ -1,7 +1,6 @@
 import Link from "next/link";
 
 import Project from "./Project";
-import { Fade } from "./Reveal";
 import type { Project as ProjectData } from "../data/projects";
 
 /**
@@ -26,28 +25,24 @@ export default function ProjectCard({ project }: { project: ProjectData }) {
 
   if (project.path) {
     return (
-      <Fade triggerOnce>
-        <Link href={`/${project.path}`} className="block">
-          {card}
-        </Link>
-      </Fade>
+      <Link href={`/${project.path}`} className="rule-box block">
+        {card}
+      </Link>
     );
   }
 
   if (project.link) {
     return (
-      <Fade triggerOnce>
-        <a
-          href={project.link}
-          rel="noopener noreferrer"
-          target="_blank"
-          className="block"
-        >
-          {card}
-        </a>
-      </Fade>
+      <a
+        href={project.link}
+        rel="noopener noreferrer"
+        target="_blank"
+        className="rule-box block"
+      >
+        {card}
+      </a>
     );
   }
 
-  return <Fade triggerOnce>{card}</Fade>;
+  return <div className="rule-box">{card}</div>;
 }

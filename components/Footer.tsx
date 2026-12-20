@@ -15,7 +15,7 @@ import Button from "./ui/Button";
  */
 const Footer = () => {
   return (
-    <footer className="band">
+    <footer className="band rule-top">
       <div className="band__inner">
         <div className="flex w-full flex-col justify-between gap-stack-xl xl:flex-row xl:items-center">
           <div className="flex flex-col items-start gap-stack-lg">

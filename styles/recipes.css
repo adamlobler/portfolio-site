@@ -442,6 +442,23 @@
   }
 
   /**
+   * Ruled lines. Every one of these is zero wide, and zero padded, unless the
+   * theme draws its pages with rules.
+   */
+  .rule-top,
+  .rule-box {
+    border-style: var(--cmp-rule-style);
+    border-color: var(--cmp-rule-color);
+    border-width: 0;
+  }
+  .rule-top {
+    border-top-width: var(--cmp-rule-width);
+  }
+  .rule-box {
+    border-width: var(--cmp-rule-width);
+    padding: var(--cmp-rule-inset);
+  }
+  /**
    * The same geometry the Spline hero had — a wide radial pool behind the
    * headline — with both stops now coming off the token layer instead of two
    * hard-coded `rgba()` values that only ever suited the one palette.
@@ -485,13 +502,32 @@
   }
   .hero__content :is(a, button) {
     pointer-events: auto;
+    --cmp-focus-ring-color: var(--cmp-hero-focus);
+  }
+
+  /**
+   * The hero can be a different colour from the page, so its buttons take
+   * their colours from the hero's own roles. Most themes point those at the
+   * same values as everywhere else.
+   */
+  .hero .btn--primary {
+    --cmp-button-primary-bg: var(--cmp-hero-primary-bg);
+    --cmp-button-primary-bg-hover: var(--cmp-hero-primary-bg-hover);
+    --cmp-button-primary-bg-active: var(--cmp-hero-primary-bg-active);
+    --cmp-button-primary-fg: var(--cmp-hero-primary-fg);
+    --cmp-button-primary-border-color: var(--cmp-hero-primary-border);
+  }
+  .hero .btn--secondary {
+    --cmp-button-secondary-fg: var(--cmp-hero-secondary-fg);
+    --cmp-button-secondary-border-color: var(--cmp-hero-secondary-border);
   }
 
   .hero__title {
     font-family: var(--cmp-hero-font-family);
     font-weight: var(--cmp-hero-font-weight);
     letter-spacing: var(--cmp-hero-tracking);
-    text-transform: uppercase;
+    text-transform: var(--cmp-hero-case);
+    text-wrap: balance;
     text-align: center;
     line-height: 1.05;
     /**
@@ -1463,7 +1499,7 @@
 .hero-matrix__head,
 .hero-matrix__row {
   display: grid;
-  grid-template-columns: minmax(9rem, 1fr) repeat(7, minmax(0, 1fr));
+  grid-template-columns: minmax(9rem, 1fr) repeat(9, minmax(0, 1fr));
   gap: var(--sem-space-inline-sm);
   align-items: center;
 }

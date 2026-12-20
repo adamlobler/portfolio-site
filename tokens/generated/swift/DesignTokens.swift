@@ -23,9 +23,11 @@ public enum Theme: String, CaseIterable, Sendable {
   case terminal
   case solar
   case glass
+  case meridian
+  case linen
 
   /// The value a first run lands on, from `tokens/lib/axes.mjs`.
-  public static let standard: Theme = .glass
+  public static let standard: Theme = .meridian
 }
 
 /// Deliberately independent of theme, so all six themes get both for free.
@@ -274,6 +276,72 @@ public enum Primitives {
   public static let colorAzure800: TokenColor = TokenColor(red: 0.078097, green: 0.310206, blue: 0.440271, opacity: 1)
   public static let colorAzure900: TokenColor = TokenColor(red: 0.056012, green: 0.216708, blue: 0.309305, opacity: 1)
   public static let colorAzure950: TokenColor = TokenColor(red: 0.020034, green: 0.115037, blue: 0.172326, opacity: 1)
+  public static let colorBasalt50: TokenColor = TokenColor(red: 0.980617, green: 0.980616, blue: 0.977098, opacity: 1)
+  public static let colorBasalt100: TokenColor = TokenColor(red: 0.941352, green: 0.941352, blue: 0.93786, opacity: 1)
+  public static let colorBasalt200: TokenColor = TokenColor(red: 0.862845, green: 0.862845, blue: 0.855711, opacity: 1)
+  public static let colorBasalt300: TokenColor = TokenColor(red: 0.748934, green: 0.748933, blue: 0.741728, opacity: 1)
+  public static let colorBasalt400: TokenColor = TokenColor(red: 0.616033, green: 0.616034, blue: 0.612559, opacity: 1)
+  public static let colorBasalt500: TokenColor = TokenColor(red: 0.486274, green: 0.486274, blue: 0.482708, opacity: 1)
+  public static let colorBasalt600: TokenColor = TokenColor(red: 0.37678, green: 0.37678, blue: 0.373144, opacity: 1)
+  public static let colorBasalt700: TokenColor = TokenColor(red: 0.270522, green: 0.270522, blue: 0.266871, opacity: 1)
+  public static let colorBasalt800: TokenColor = TokenColor(red: 0.180581, green: 0.180581, blue: 0.176957, opacity: 1)
+  public static let colorBasalt900: TokenColor = TokenColor(red: 0.109756, green: 0.109755, blue: 0.106194, opacity: 1)
+  public static let colorBasalt950: TokenColor = TokenColor(red: 0.058822, green: 0.058823, blue: 0.05534, opacity: 1)
+  public static let colorLagoon50: TokenColor = TokenColor(red: 0.929621, green: 0.98553, blue: 0.956318, opacity: 1)
+  public static let colorLagoon100: TokenColor = TokenColor(red: 0.806301, green: 0.911121, blue: 0.857371, opacity: 1)
+  public static let colorLagoon200: TokenColor = TokenColor(red: 0.660651, green: 0.846109, blue: 0.754492, opacity: 1)
+  public static let colorLagoon300: TokenColor = TokenColor(red: 0.521067, green: 0.776992, blue: 0.656162, opacity: 1)
+  public static let colorLagoon400: TokenColor = TokenColor(red: 0.396652, green: 0.700125, blue: 0.563638, opacity: 1)
+  public static let colorLagoon500: TokenColor = TokenColor(red: 0.299658, green: 0.618272, blue: 0.480804, opacity: 1)
+  public static let colorLagoon600: TokenColor = TokenColor(red: 0.218367, green: 0.514965, blue: 0.390762, opacity: 1)
+  public static let colorLagoon700: TokenColor = TokenColor(red: 0.16172, green: 0.412788, blue: 0.308783, opacity: 1)
+  public static let colorLagoon800: TokenColor = TokenColor(red: 0.120532, green: 0.311275, blue: 0.23142, opacity: 1)
+  public static let colorLagoon900: TokenColor = TokenColor(red: 0.080858, green: 0.215129, blue: 0.158051, opacity: 1)
+  public static let colorLagoon950: TokenColor = TokenColor(red: 0.042829, green: 0.125442, blue: 0.089464, opacity: 1)
+  public static let colorMarine50: TokenColor = TokenColor(red: 0.937034, green: 0.970137, blue: 1.027846, opacity: 1)
+  public static let colorMarine100: TokenColor = TokenColor(red: 0.803562, green: 0.864123, blue: 0.970536, opacity: 1)
+  public static let colorMarine200: TokenColor = TokenColor(red: 0.654966, green: 0.757955, blue: 0.942075, opacity: 1)
+  public static let colorMarine300: TokenColor = TokenColor(red: 0.517199, green: 0.652533, blue: 0.899601, opacity: 1)
+  public static let colorMarine400: TokenColor = TokenColor(red: 0.394704, green: 0.546962, blue: 0.83071, opacity: 1)
+  public static let colorMarine500: TokenColor = TokenColor(red: 0.293424, green: 0.445855, blue: 0.734533, opacity: 1)
+  public static let colorMarine600: TokenColor = TokenColor(red: 0.230496, green: 0.368996, blue: 0.632955, opacity: 1)
+  public static let colorMarine700: TokenColor = TokenColor(red: 0.181063, green: 0.297502, blue: 0.519636, opacity: 1)
+  public static let colorMarine800: TokenColor = TokenColor(red: 0.139265, green: 0.229091, blue: 0.399788, opacity: 1)
+  public static let colorMarine900: TokenColor = TokenColor(red: 0.100109, green: 0.164771, blue: 0.28686, opacity: 1)
+  public static let colorMarine950: TokenColor = TokenColor(red: 0.061706, green: 0.102925, blue: 0.179943, opacity: 1)
+  public static let colorLinen50: TokenColor = TokenColor(red: 0.978277, green: 0.968938, blue: 0.950838, opacity: 1)
+  public static let colorLinen100: TokenColor = TokenColor(red: 0.940671, green: 0.921998, blue: 0.889472, opacity: 1)
+  public static let colorLinen200: TokenColor = TokenColor(red: 0.899131, green: 0.871212, blue: 0.828033, opacity: 1)
+  public static let colorLinen300: TokenColor = TokenColor(red: 0.839503, green: 0.802104, blue: 0.744463, opacity: 1)
+  public static let colorLinen400: TokenColor = TokenColor(red: 0.717644, green: 0.680311, blue: 0.629921, opacity: 1)
+  public static let colorLinen500: TokenColor = TokenColor(red: 0.573708, green: 0.542548, blue: 0.502856, opacity: 1)
+  public static let colorLinen600: TokenColor = TokenColor(red: 0.430263, green: 0.405309, blue: 0.376362, opacity: 1)
+  public static let colorLinen700: TokenColor = TokenColor(red: 0.321328, green: 0.302654, blue: 0.280979, opacity: 1)
+  public static let colorLinen800: TokenColor = TokenColor(red: 0.216429, green: 0.204023, blue: 0.186092, opacity: 1)
+  public static let colorLinen900: TokenColor = TokenColor(red: 0.139197, green: 0.129849, blue: 0.118994, opacity: 1)
+  public static let colorLinen950: TokenColor = TokenColor(red: 0.085073, green: 0.07887, blue: 0.071662, opacity: 1)
+  public static let colorNavy50: TokenColor = TokenColor(red: 0.934704, green: 0.940863, blue: 0.958793, opacity: 1)
+  public static let colorNavy100: TokenColor = TokenColor(red: 0.858702, green: 0.874178, blue: 0.910378, opacity: 1)
+  public static let colorNavy200: TokenColor = TokenColor(red: 0.719797, green: 0.747528, blue: 0.812746, opacity: 1)
+  public static let colorNavy300: TokenColor = TokenColor(red: 0.566116, green: 0.602993, blue: 0.697553, opacity: 1)
+  public static let colorNavy400: TokenColor = TokenColor(red: 0.412817, green: 0.449598, blue: 0.558954, opacity: 1)
+  public static let colorNavy500: TokenColor = TokenColor(red: 0.299416, green: 0.336021, blue: 0.449223, opacity: 1)
+  public static let colorNavy600: TokenColor = TokenColor(red: 0.228352, green: 0.261858, blue: 0.364294, opacity: 1)
+  public static let colorNavy700: TokenColor = TokenColor(red: 0.161887, green: 0.195209, blue: 0.28318, opacity: 1)
+  public static let colorNavy800: TokenColor = TokenColor(red: 0.124647, green: 0.151907, blue: 0.217845, opacity: 1)
+  public static let colorNavy900: TokenColor = TokenColor(red: 0.095858, green: 0.11712, blue: 0.172109, opacity: 1)
+  public static let colorNavy950: TokenColor = TokenColor(red: 0.06672, green: 0.081913, blue: 0.12576, opacity: 1)
+  public static let colorTaupe50: TokenColor = TokenColor(red: 0.969301, green: 0.956858, blue: 0.945865, opacity: 1)
+  public static let colorTaupe100: TokenColor = TokenColor(red: 0.932718, green: 0.910972, blue: 0.889129, opacity: 1)
+  public static let colorTaupe200: TokenColor = TokenColor(red: 0.866299, green: 0.829037, blue: 0.796302, opacity: 1)
+  public static let colorTaupe300: TokenColor = TokenColor(red: 0.785263, green: 0.735427, blue: 0.691816, opacity: 1)
+  public static let colorTaupe400: TokenColor = TokenColor(red: 0.698424, green: 0.642129, blue: 0.598325, opacity: 1)
+  public static let colorTaupe500: TokenColor = TokenColor(red: 0.587227, green: 0.527836, blue: 0.477116, opacity: 1)
+  public static let colorTaupe600: TokenColor = TokenColor(red: 0.477476, green: 0.417927, blue: 0.3673, opacity: 1)
+  public static let colorTaupe700: TokenColor = TokenColor(red: 0.385968, green: 0.335766, blue: 0.292374, opacity: 1)
+  public static let colorTaupe800: TokenColor = TokenColor(red: 0.28298, green: 0.245264, blue: 0.212648, opacity: 1)
+  public static let colorTaupe900: TokenColor = TokenColor(red: 0.183284, green: 0.158267, blue: 0.1366, opacity: 1)
+  public static let colorTaupe950: TokenColor = TokenColor(red: 0.106073, green: 0.090489, blue: 0.079584, opacity: 1)
   public static let space0: CGFloat = 0
   public static let space1: CGFloat = 4
   public static let space2: CGFloat = 8
@@ -403,6 +471,10 @@ public enum Primitives {
   public static let fontFamilySans: [String] = ["Inter", "ui-sans-serif", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "Noto Sans", "sans-serif"]
   public static let fontFamilySerif: [String] = ["ui-serif", "Georgia", "Cambria", "Times New Roman", "Times", "serif"]
   public static let fontFamilyMono: [String] = ["ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"]
+  public static let fontFamilyEditorial: [String] = ["Newsreader", "ui-serif", "Georgia", "Cambria", "Times New Roman", "Times", "serif"]
+  public static let fontFamilyGrotesk: [String] = ["Geist", "ui-sans-serif", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"]
+  public static let fontFamilyGeometric: [String] = ["Plus Jakarta Sans", "ui-sans-serif", "system-ui", "-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"]
+  public static let fontFamilyGroteskMono: [String] = ["Geist Mono", "ui-monospace", "SFMono-Regular", "Menlo", "Monaco", "Consolas", "Liberation Mono", "Courier New", "monospace"]
   public static let fontSize10: CGFloat = 10
   public static let fontSize11: CGFloat = 11
   public static let fontSize12: CGFloat = 12
@@ -486,6 +558,14 @@ public struct Semantics: Sendable {
   public var accentStrong: TokenColor
   public var accentSubtle: TokenColor
   public var accentVivid: TokenColor
+  public var accentWash: TokenColor
+  public var accentWashAlt: TokenColor
+  public var actionHeroContent: TokenColor
+  public var actionHeroPrimary: TokenColor
+  public var actionHeroPrimaryActive: TokenColor
+  public var actionHeroPrimaryBorder: TokenColor
+  public var actionHeroPrimaryContent: TokenColor
+  public var actionHeroPrimaryHover: TokenColor
   public var actionPrimary: TokenColor
   public var actionPrimaryActive: TokenColor
   public var actionPrimaryBorder: TokenColor
@@ -496,17 +576,22 @@ public struct Semantics: Sendable {
   public var actionSecondaryContent: TokenColor
   public var actionSecondaryHover: TokenColor
   public var borderDefault: TokenColor
+  public var borderHero: TokenColor
   public var borderStrong: TokenColor
   public var borderSubtle: TokenColor
   public var contentInverse: TokenColor
   public var contentMuted: TokenColor
   public var contentOnBrand: TokenColor
+  public var contentOnHero: TokenColor
   public var contentPrimary: TokenColor
   public var contentSecondary: TokenColor
+  public var focusHero: TokenColor
   public var focusRing: TokenColor
   public var surfaceBase: TokenColor
   public var surfaceBrand: TokenColor
   public var surfaceBrandAccent: TokenColor
+  public var surfaceHero: TokenColor
+  public var surfaceHeroAccent: TokenColor
   public var surfaceInverse: TokenColor
   public var surfaceOverlay: TokenColor
   public var surfaceRaised: TokenColor
@@ -554,6 +639,7 @@ public struct Semantics: Sendable {
 
   // MARK: theme
   public var actionCase: TokenTextCase
+  public var actionFont: [String]
   public var actionPrimaryPressOffset: CGFloat
   public var actionPrimaryShadowHover: [TokenShadowLayer]
   public var actionPrimaryShadowPress: [TokenShadowLayer]
@@ -566,6 +652,7 @@ public struct Semantics: Sendable {
   public var fontBody: [String]
   public var fontDisplay: [String]
   public var fontMono: [String]
+  public var headingCase: TokenTextCase
   public var materialBlur: CGFloat
   public var radiusCard: CGFloat
   public var radiusControl: CGFloat
@@ -579,9 +666,11 @@ public struct Semantics: Sendable {
   public var shadowFocus: [TokenShadowLayer]
   public var shadowOverlay: [TokenShadowLayer]
   public var shadowRaised: [TokenShadowLayer]
+  public var strokeRuleInset: CGFloat
   public var strokeStyle: TokenStrokeStyle
   public var strokeWidthEmphasis: CGFloat
   public var strokeWidthHairline: CGFloat
+  public var strokeWidthRule: CGFloat
   public var textBody1Family: [String]
   public var textBody1Tracking: TokenEm
   public var textBody1Weight: Int
@@ -656,6 +745,14 @@ public struct Semantics: Sendable {
     accentStrong: TokenColor,
     accentSubtle: TokenColor,
     accentVivid: TokenColor,
+    accentWash: TokenColor,
+    accentWashAlt: TokenColor,
+    actionHeroContent: TokenColor,
+    actionHeroPrimary: TokenColor,
+    actionHeroPrimaryActive: TokenColor,
+    actionHeroPrimaryBorder: TokenColor,
+    actionHeroPrimaryContent: TokenColor,
+    actionHeroPrimaryHover: TokenColor,
     actionPrimary: TokenColor,
     actionPrimaryActive: TokenColor,
     actionPrimaryBorder: TokenColor,
@@ -666,17 +763,22 @@ public struct Semantics: Sendable {
     actionSecondaryContent: TokenColor,
     actionSecondaryHover: TokenColor,
     borderDefault: TokenColor,
+    borderHero: TokenColor,
     borderStrong: TokenColor,
     borderSubtle: TokenColor,
     contentInverse: TokenColor,
     contentMuted: TokenColor,
     contentOnBrand: TokenColor,
+    contentOnHero: TokenColor,
     contentPrimary: TokenColor,
     contentSecondary: TokenColor,
+    focusHero: TokenColor,
     focusRing: TokenColor,
     surfaceBase: TokenColor,
     surfaceBrand: TokenColor,
     surfaceBrandAccent: TokenColor,
+    surfaceHero: TokenColor,
+    surfaceHeroAccent: TokenColor,
     surfaceInverse: TokenColor,
     surfaceOverlay: TokenColor,
     surfaceRaised: TokenColor,
@@ -720,6 +822,7 @@ public struct Semantics: Sendable {
     textSubtitle1Size: CGFloat,
     textSubtitle2Size: CGFloat,
     actionCase: TokenTextCase,
+    actionFont: [String],
     actionPrimaryPressOffset: CGFloat,
     actionPrimaryShadowHover: [TokenShadowLayer],
     actionPrimaryShadowPress: [TokenShadowLayer],
@@ -732,6 +835,7 @@ public struct Semantics: Sendable {
     fontBody: [String],
     fontDisplay: [String],
     fontMono: [String],
+    headingCase: TokenTextCase,
     materialBlur: CGFloat,
     radiusCard: CGFloat,
     radiusControl: CGFloat,
@@ -745,9 +849,11 @@ public struct Semantics: Sendable {
     shadowFocus: [TokenShadowLayer],
     shadowOverlay: [TokenShadowLayer],
     shadowRaised: [TokenShadowLayer],
+    strokeRuleInset: CGFloat,
     strokeStyle: TokenStrokeStyle,
     strokeWidthEmphasis: CGFloat,
     strokeWidthHairline: CGFloat,
+    strokeWidthRule: CGFloat,
     textBody1Family: [String],
     textBody1Tracking: TokenEm,
     textBody1Weight: Int,
@@ -821,6 +927,14 @@ public struct Semantics: Sendable {
     self.accentStrong = accentStrong
     self.accentSubtle = accentSubtle
     self.accentVivid = accentVivid
+    self.accentWash = accentWash
+    self.accentWashAlt = accentWashAlt
+    self.actionHeroContent = actionHeroContent
+    self.actionHeroPrimary = actionHeroPrimary
+    self.actionHeroPrimaryActive = actionHeroPrimaryActive
+    self.actionHeroPrimaryBorder = actionHeroPrimaryBorder
+    self.actionHeroPrimaryContent = actionHeroPrimaryContent
+    self.actionHeroPrimaryHover = actionHeroPrimaryHover
     self.actionPrimary = actionPrimary
     self.actionPrimaryActive = actionPrimaryActive
     self.actionPrimaryBorder = actionPrimaryBorder
@@ -831,17 +945,22 @@ public struct Semantics: Sendable {
     self.actionSecondaryContent = actionSecondaryContent
     self.actionSecondaryHover = actionSecondaryHover
     self.borderDefault = borderDefault
+    self.borderHero = borderHero
     self.borderStrong = borderStrong
     self.borderSubtle = borderSubtle
     self.contentInverse = contentInverse
     self.contentMuted = contentMuted
     self.contentOnBrand = contentOnBrand
+    self.contentOnHero = contentOnHero
     self.contentPrimary = contentPrimary
     self.contentSecondary = contentSecondary
+    self.focusHero = focusHero
     self.focusRing = focusRing
     self.surfaceBase = surfaceBase
     self.surfaceBrand = surfaceBrand
     self.surfaceBrandAccent = surfaceBrandAccent
+    self.surfaceHero = surfaceHero
+    self.surfaceHeroAccent = surfaceHeroAccent
     self.surfaceInverse = surfaceInverse
     self.surfaceOverlay = surfaceOverlay
     self.surfaceRaised = surfaceRaised
@@ -885,6 +1004,7 @@ public struct Semantics: Sendable {
     self.textSubtitle1Size = textSubtitle1Size
     self.textSubtitle2Size = textSubtitle2Size
     self.actionCase = actionCase
+    self.actionFont = actionFont
     self.actionPrimaryPressOffset = actionPrimaryPressOffset
     self.actionPrimaryShadowHover = actionPrimaryShadowHover
     self.actionPrimaryShadowPress = actionPrimaryShadowPress
@@ -897,6 +1017,7 @@ public struct Semantics: Sendable {
     self.fontBody = fontBody
     self.fontDisplay = fontDisplay
     self.fontMono = fontMono
+    self.headingCase = headingCase
     self.materialBlur = materialBlur
     self.radiusCard = radiusCard
     self.radiusControl = radiusControl
@@ -910,9 +1031,11 @@ public struct Semantics: Sendable {
     self.shadowFocus = shadowFocus
     self.shadowOverlay = shadowOverlay
     self.shadowRaised = shadowRaised
+    self.strokeRuleInset = strokeRuleInset
     self.strokeStyle = strokeStyle
     self.strokeWidthEmphasis = strokeWidthEmphasis
     self.strokeWidthHairline = strokeWidthHairline
+    self.strokeWidthRule = strokeWidthRule
     self.textBody1Family = textBody1Family
     self.textBody1Tracking = textBody1Tracking
     self.textBody1Weight = textBody1Weight
@@ -988,38 +1111,51 @@ public extension Semantics {
     textOverlineLeading: Primitives.fontLeadingRatio16,
     textSubtitle1Leading: Primitives.fontLeadingRatio16,
     textSubtitle2Leading: Primitives.fontLeadingNormal,
-    accentDefault: Primitives.colorAzure700,
-    accentStrong: Primitives.colorAzure800,
-    accentSubtle: Primitives.colorAlphaWhite48,
-    accentVivid: Primitives.colorAzure500,
-    actionPrimary: Primitives.colorAzure700,
-    actionPrimaryActive: Primitives.colorAzure900,
-    actionPrimaryBorder: Primitives.colorAzure700,
-    actionPrimaryContent: Primitives.colorWhite,
-    actionPrimaryHover: Primitives.colorAzure800,
-    actionSecondary: Primitives.colorAlphaWhite48,
-    actionSecondaryActive: Primitives.colorAlphaWhite80,
-    actionSecondaryContent: Primitives.colorNeutral800,
-    actionSecondaryHover: Primitives.colorAlphaWhite64,
-    borderDefault: Primitives.colorAlphaBlack8,
-    borderStrong: Primitives.colorNeutral500,
-    borderSubtle: Primitives.colorAlphaWhite48,
-    contentInverse: Primitives.colorNeutral50,
-    contentMuted: Primitives.colorNeutral600,
+    accentDefault: Primitives.colorLagoon700,
+    accentStrong: Primitives.colorLagoon800,
+    accentSubtle: Primitives.colorMarine100,
+    accentVivid: Primitives.colorMarine500,
+    accentWash: Primitives.colorLagoon500,
+    accentWashAlt: Primitives.colorMarine500,
+    actionHeroContent: Primitives.colorWhite,
+    actionHeroPrimary: Primitives.colorWhite,
+    actionHeroPrimaryActive: Primitives.colorBasalt200,
+    actionHeroPrimaryBorder: Primitives.colorWhite,
+    actionHeroPrimaryContent: Primitives.colorBasalt950,
+    actionHeroPrimaryHover: Primitives.colorBasalt100,
+    actionPrimary: Primitives.colorBasalt950,
+    actionPrimaryActive: Primitives.colorBasalt700,
+    actionPrimaryBorder: Primitives.colorBasalt950,
+    actionPrimaryContent: Primitives.colorBasalt50,
+    actionPrimaryHover: Primitives.colorBasalt800,
+    actionSecondary: Primitives.colorTransparent,
+    actionSecondaryActive: Primitives.colorAlphaBlack8,
+    actionSecondaryContent: Primitives.colorBasalt950,
+    actionSecondaryHover: Primitives.colorAlphaBlack4,
+    borderDefault: Primitives.colorBasalt950,
+    borderHero: Primitives.colorWhite,
+    borderStrong: Primitives.colorBlack,
+    borderSubtle: Primitives.colorBasalt900,
+    contentInverse: Primitives.colorBasalt50,
+    contentMuted: Primitives.colorBasalt600,
     contentOnBrand: Primitives.colorWhite,
-    contentPrimary: Primitives.colorNeutral900,
-    contentSecondary: Primitives.colorNeutral700,
-    focusRing: Primitives.colorAzure600,
-    surfaceBase: Primitives.colorNeutral50,
-    surfaceBrand: Primitives.colorAzure900,
-    surfaceBrandAccent: Primitives.colorAzure800,
-    surfaceInverse: Primitives.colorNeutral900,
+    contentOnHero: Primitives.colorWhite,
+    contentPrimary: Primitives.colorBasalt950,
+    contentSecondary: Primitives.colorBasalt700,
+    focusHero: Primitives.colorWhite,
+    focusRing: Primitives.colorMarine500,
+    surfaceBase: Primitives.colorWhite,
+    surfaceBrand: Primitives.colorMarine500,
+    surfaceBrandAccent: Primitives.colorLagoon500,
+    surfaceHero: Primitives.colorMarine500,
+    surfaceHeroAccent: Primitives.colorLagoon500,
+    surfaceInverse: Primitives.colorBasalt950,
     surfaceOverlay: Primitives.colorAlphaWhite80,
-    surfaceRaised: Primitives.colorAlphaWhite64,
-    surfaceScrim: Primitives.colorNeutral950,
-    surfaceShowcase: Primitives.colorAlphaWhite64,
-    surfaceShowcaseAccent: Primitives.colorAlphaWhite48,
-    surfaceSunken: Primitives.colorAlphaBlack4,
+    surfaceRaised: Primitives.colorWhite,
+    surfaceScrim: Primitives.colorBasalt950,
+    surfaceShowcase: Primitives.colorMarine500,
+    surfaceShowcaseAccent: Primitives.colorLagoon500,
+    surfaceSunken: Primitives.colorBasalt100,
     blockNavHeight: Primitives.space20,
     blockPad: Primitives.space5,
     controlHeightLg: Primitives.space14,
@@ -1055,80 +1191,84 @@ public extension Semantics {
     textOverlineSize: Primitives.fontSize10,
     textSubtitle1Size: Primitives.fontSize18,
     textSubtitle2Size: Primitives.fontSize16,
-    actionCase: Primitives.textTransformNone,
+    actionCase: Primitives.textTransformUppercase,
+    actionFont: Primitives.fontFamilyGroteskMono,
     actionPrimaryPressOffset: Primitives.pressNone,
-    actionPrimaryShadowHover: Primitives.shadowGlassMd,
-    actionPrimaryShadowPress: Primitives.shadowGlassSm,
-    actionPrimaryShadowRest: Primitives.shadowGlassSm,
+    actionPrimaryShadowHover: Primitives.shadowNone,
+    actionPrimaryShadowPress: Primitives.shadowNone,
+    actionPrimaryShadowRest: Primitives.shadowNone,
     actionSecondaryPressOffset: Primitives.pressNone,
-    actionSecondaryShadowHover: Primitives.shadowGlassSm,
+    actionSecondaryShadowHover: Primitives.shadowNone,
     actionSecondaryShadowPress: Primitives.shadowNone,
     actionSecondaryShadowRest: Primitives.shadowNone,
     actionTracking: Primitives.fontTrackingWide,
-    fontBody: Primitives.fontFamilySans,
-    fontDisplay: Primitives.fontFamilySans,
-    fontMono: Primitives.fontFamilyMono,
-    materialBlur: Primitives.blurLg,
-    radiusCard: Primitives.radius2xl,
-    radiusControl: Primitives.radiusXl,
+    fontBody: Primitives.fontFamilyGrotesk,
+    fontDisplay: Primitives.fontFamilyEditorial,
+    fontMono: Primitives.fontFamilyGroteskMono,
+    headingCase: Primitives.textTransformNone,
+    materialBlur: Primitives.blurMd,
+    radiusCard: Primitives.radiusNone,
+    radiusControl: Primitives.radiusFull,
     radiusPill: Primitives.radiusFull,
     selectionFillOpacity: Primitives.opacity100,
     selectionIndicatorWidth: Primitives.stroke0,
-    selectionRadius: Primitives.radiusXl,
+    selectionRadius: Primitives.radiusFull,
     selectionRingWidth: Primitives.stroke0,
-    selectionShadow: Primitives.shadowGlassSm,
+    selectionShadow: Primitives.shadowNone,
     shadowFlat: Primitives.shadowNone,
-    shadowFocus: Primitives.shadowSoftSm,
-    shadowOverlay: Primitives.shadowGlassLg,
-    shadowRaised: Primitives.shadowGlassMd,
+    shadowFocus: Primitives.shadowNone,
+    shadowOverlay: Primitives.shadowSoftLg,
+    shadowRaised: Primitives.shadowNone,
+    strokeRuleInset: Primitives.space6,
     strokeStyle: Primitives.strokeStyleSolid,
     strokeWidthEmphasis: Primitives.strokeHairline,
     strokeWidthHairline: Primitives.strokeHairline,
-    textBody1Family: Primitives.fontFamilySans,
-    textBody1Tracking: Primitives.fontTrackingWide,
+    strokeWidthRule: Primitives.strokeHairline,
+    textBody1Family: Primitives.fontFamilyGrotesk,
+    textBody1Tracking: Primitives.fontTrackingNone,
     textBody1Weight: Primitives.fontWeightRegular,
-    textBody2Family: Primitives.fontFamilySans,
-    textBody2Tracking: Primitives.fontTrackingWide,
+    textBody2Family: Primitives.fontFamilyGrotesk,
+    textBody2Tracking: Primitives.fontTrackingNone,
     textBody2Weight: Primitives.fontWeightMedium,
-    textButtonFamily: Primitives.fontFamilySans,
-    textButtonTracking: Primitives.fontTrackingWide,
-    textButtonWeight: Primitives.fontWeightMedium,
-    textCaptionFamily: Primitives.fontFamilySans,
-    textCaptionTracking: Primitives.fontTrackingWide,
-    textCaptionWeight: Primitives.fontWeightMedium,
-    textH1Family: Primitives.fontFamilySans,
+    textButtonFamily: Primitives.fontFamilyGrotesk,
+    textButtonTracking: Primitives.fontTrackingNone,
+    textButtonWeight: Primitives.fontWeightRegular,
+    textCaptionFamily: Primitives.fontFamilyGrotesk,
+    textCaptionTracking: Primitives.fontTrackingNone,
+    textCaptionWeight: Primitives.fontWeightRegular,
+    textH1Family: Primitives.fontFamilyEditorial,
     textH1Tracking: Primitives.fontTrackingTight,
-    textH1Weight: Primitives.fontWeightSemibold,
-    textH2Family: Primitives.fontFamilySans,
+    textH1Weight: Primitives.fontWeightMedium,
+    textH2Family: Primitives.fontFamilyEditorial,
     textH2Tracking: Primitives.fontTrackingTight,
-    textH2Weight: Primitives.fontWeightSemibold,
-    textH3Family: Primitives.fontFamilySans,
+    textH2Weight: Primitives.fontWeightMedium,
+    textH3Family: Primitives.fontFamilyEditorial,
     textH3Tracking: Primitives.fontTrackingTight,
-    textH3Weight: Primitives.fontWeightSemibold,
-    textH4Family: Primitives.fontFamilySans,
+    textH3Weight: Primitives.fontWeightMedium,
+    textH4Family: Primitives.fontFamilyEditorial,
     textH4Tracking: Primitives.fontTrackingTight,
-    textH4Weight: Primitives.fontWeightSemibold,
-    textH5Family: Primitives.fontFamilySans,
+    textH4Weight: Primitives.fontWeightMedium,
+    textH5Family: Primitives.fontFamilyEditorial,
     textH5Tracking: Primitives.fontTrackingTight,
-    textH5Weight: Primitives.fontWeightSemibold,
-    textH6Family: Primitives.fontFamilySans,
+    textH5Weight: Primitives.fontWeightMedium,
+    textH6Family: Primitives.fontFamilyEditorial,
     textH6Tracking: Primitives.fontTrackingTight,
     textH6Weight: Primitives.fontWeightMedium,
-    textOverlineFamily: Primitives.fontFamilySans,
+    textOverlineFamily: Primitives.fontFamilyGrotesk,
     textOverlineTracking: Primitives.fontTrackingWidest,
     textOverlineWeight: Primitives.fontWeightMedium,
-    textSubtitle1Family: Primitives.fontFamilySans,
-    textSubtitle1Tracking: Primitives.fontTrackingWide,
+    textSubtitle1Family: Primitives.fontFamilyGrotesk,
+    textSubtitle1Tracking: Primitives.fontTrackingNone,
     textSubtitle1Weight: Primitives.fontWeightRegular,
-    textSubtitle2Family: Primitives.fontFamilySans,
-    textSubtitle2Tracking: Primitives.fontTrackingWide,
+    textSubtitle2Family: Primitives.fontFamilyGrotesk,
+    textSubtitle2Tracking: Primitives.fontTrackingNone,
     textSubtitle2Weight: Primitives.fontWeightRegular,
-    trackingBody: Primitives.fontTrackingWide,
+    trackingBody: Primitives.fontTrackingNone,
     trackingCaps: Primitives.fontTrackingWidest,
     trackingDisplay: Primitives.fontTrackingTight,
     weightBody: Primitives.fontWeightRegular,
-    weightDisplay: Primitives.fontWeightSemibold,
-    weightEmphasis: Primitives.fontWeightMedium,
+    weightDisplay: Primitives.fontWeightMedium,
+    weightEmphasis: Primitives.fontWeightRegular,
     weightStrong: Primitives.fontWeightMedium
   )
 }
@@ -1150,18 +1290,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorBlack
     semantics.surfaceShowcase = Primitives.colorElectric300
     semantics.surfaceShowcaseAccent = Primitives.colorElectric400
+    semantics.surfaceHero = Primitives.colorInk50
+    semantics.surfaceHeroAccent = Primitives.colorWhite
     semantics.contentPrimary = Primitives.colorBlack
     semantics.contentSecondary = Primitives.colorBlack
     semantics.contentMuted = Primitives.colorInk900
     semantics.contentOnBrand = Primitives.colorBlack
     semantics.contentInverse = Primitives.colorWhite
+    semantics.contentOnHero = Primitives.colorBlack
     semantics.borderSubtle = Primitives.colorBlack
     semantics.borderDefault = Primitives.colorBlack
     semantics.borderStrong = Primitives.colorBlack
+    semantics.borderHero = Primitives.colorBlack
     semantics.accentDefault = Primitives.colorElectric800
     semantics.accentStrong = Primitives.colorElectric900
     semantics.accentSubtle = Primitives.colorElectric100
     semantics.accentVivid = Primitives.colorElectric500
+    semantics.accentWash = Primitives.colorElectric500
+    semantics.accentWashAlt = Primitives.colorElectric800
     semantics.actionPrimary = Primitives.colorElectric400
     semantics.actionPrimaryHover = Primitives.colorElectric300
     semantics.actionPrimaryActive = Primitives.colorElectric500
@@ -1171,7 +1317,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorInk100
     semantics.actionSecondaryActive = Primitives.colorInk200
     semantics.actionSecondaryContent = Primitives.colorBlack
+    semantics.actionHeroPrimary = Primitives.colorElectric400
+    semantics.actionHeroPrimaryHover = Primitives.colorElectric300
+    semantics.actionHeroPrimaryActive = Primitives.colorElectric500
+    semantics.actionHeroPrimaryContent = Primitives.colorBlack
+    semantics.actionHeroPrimaryBorder = Primitives.colorElectric400
+    semantics.actionHeroContent = Primitives.colorBlack
     semantics.focusRing = Primitives.colorElectric600
+    semantics.focusHero = Primitives.colorElectric600
   }
 
   /// theme: brutalist, appearance: light, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1182,11 +1335,17 @@ private extension Semantics {
     semantics.borderSubtle = Primitives.colorBlack
     semantics.accentDefault = Primitives.colorElectric900
     semantics.accentStrong = Primitives.colorBlack
+    semantics.accentWashAlt = Primitives.colorElectric900
     semantics.actionPrimary = Primitives.colorElectric300
     semantics.actionPrimaryHover = Primitives.colorElectric200
     semantics.actionPrimaryActive = Primitives.colorElectric400
     semantics.actionPrimaryBorder = Primitives.colorBlack
+    semantics.actionHeroPrimary = Primitives.colorElectric300
+    semantics.actionHeroPrimaryHover = Primitives.colorElectric200
+    semantics.actionHeroPrimaryActive = Primitives.colorElectric400
+    semantics.actionHeroPrimaryBorder = Primitives.colorBlack
     semantics.focusRing = Primitives.colorElectric800
+    semantics.focusHero = Primitives.colorElectric800
     semantics.surfaceBrand = Primitives.colorElectric200
     semantics.surfaceBrandAccent = Primitives.colorElectric200
   }
@@ -1204,18 +1363,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorBlack
     semantics.surfaceShowcase = Primitives.colorElectric300
     semantics.surfaceShowcaseAccent = Primitives.colorElectric400
+    semantics.surfaceHero = Primitives.colorBlack
+    semantics.surfaceHeroAccent = Primitives.colorBlack
     semantics.contentPrimary = Primitives.colorWhite
     semantics.contentSecondary = Primitives.colorWhite
     semantics.contentMuted = Primitives.colorInk100
     semantics.contentOnBrand = Primitives.colorBlack
     semantics.contentInverse = Primitives.colorBlack
+    semantics.contentOnHero = Primitives.colorWhite
     semantics.borderSubtle = Primitives.colorWhite
     semantics.borderDefault = Primitives.colorWhite
     semantics.borderStrong = Primitives.colorWhite
+    semantics.borderHero = Primitives.colorWhite
     semantics.accentDefault = Primitives.colorElectric400
     semantics.accentStrong = Primitives.colorElectric300
     semantics.accentSubtle = Primitives.colorElectric900
     semantics.accentVivid = Primitives.colorElectric300
+    semantics.accentWash = Primitives.colorElectric300
+    semantics.accentWashAlt = Primitives.colorElectric400
     semantics.actionPrimary = Primitives.colorElectric400
     semantics.actionPrimaryHover = Primitives.colorElectric300
     semantics.actionPrimaryActive = Primitives.colorElectric500
@@ -1225,7 +1390,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorInk900
     semantics.actionSecondaryActive = Primitives.colorInk800
     semantics.actionSecondaryContent = Primitives.colorWhite
+    semantics.actionHeroPrimary = Primitives.colorElectric400
+    semantics.actionHeroPrimaryHover = Primitives.colorElectric300
+    semantics.actionHeroPrimaryActive = Primitives.colorElectric500
+    semantics.actionHeroPrimaryContent = Primitives.colorBlack
+    semantics.actionHeroPrimaryBorder = Primitives.colorElectric400
+    semantics.actionHeroContent = Primitives.colorWhite
     semantics.focusRing = Primitives.colorElectric400
+    semantics.focusHero = Primitives.colorElectric400
   }
 
   /// theme: brutalist, appearance: dark, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1236,11 +1408,17 @@ private extension Semantics {
     semantics.borderSubtle = Primitives.colorWhite
     semantics.accentDefault = Primitives.colorElectric300
     semantics.accentStrong = Primitives.colorElectric200
+    semantics.accentWashAlt = Primitives.colorElectric300
     semantics.actionPrimary = Primitives.colorElectric300
     semantics.actionPrimaryHover = Primitives.colorElectric200
     semantics.actionPrimaryActive = Primitives.colorElectric400
     semantics.actionPrimaryBorder = Primitives.colorWhite
+    semantics.actionHeroPrimary = Primitives.colorElectric300
+    semantics.actionHeroPrimaryHover = Primitives.colorElectric200
+    semantics.actionHeroPrimaryActive = Primitives.colorElectric400
+    semantics.actionHeroPrimaryBorder = Primitives.colorWhite
     semantics.focusRing = Primitives.colorElectric200
+    semantics.focusHero = Primitives.colorElectric200
     semantics.surfaceBrand = Primitives.colorElectric200
     semantics.surfaceBrandAccent = Primitives.colorElectric200
   }
@@ -1258,18 +1436,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorNeutral950
     semantics.surfaceShowcase = Primitives.colorAlphaWhite64
     semantics.surfaceShowcaseAccent = Primitives.colorAlphaWhite48
+    semantics.surfaceHero = Primitives.colorAlphaBlack4
+    semantics.surfaceHeroAccent = Primitives.colorNeutral50
     semantics.contentPrimary = Primitives.colorNeutral900
     semantics.contentSecondary = Primitives.colorNeutral700
     semantics.contentMuted = Primitives.colorNeutral600
     semantics.contentOnBrand = Primitives.colorWhite
     semantics.contentInverse = Primitives.colorNeutral50
+    semantics.contentOnHero = Primitives.colorNeutral900
     semantics.borderSubtle = Primitives.colorAlphaWhite48
     semantics.borderDefault = Primitives.colorAlphaBlack8
     semantics.borderStrong = Primitives.colorNeutral500
+    semantics.borderHero = Primitives.colorAlphaBlack8
     semantics.accentDefault = Primitives.colorAzure700
     semantics.accentStrong = Primitives.colorAzure800
     semantics.accentSubtle = Primitives.colorAlphaWhite48
     semantics.accentVivid = Primitives.colorAzure500
+    semantics.accentWash = Primitives.colorAzure500
+    semantics.accentWashAlt = Primitives.colorAzure700
     semantics.actionPrimary = Primitives.colorAzure700
     semantics.actionPrimaryHover = Primitives.colorAzure800
     semantics.actionPrimaryActive = Primitives.colorAzure900
@@ -1279,7 +1463,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorAlphaWhite64
     semantics.actionSecondaryActive = Primitives.colorAlphaWhite80
     semantics.actionSecondaryContent = Primitives.colorNeutral800
+    semantics.actionHeroPrimary = Primitives.colorAzure700
+    semantics.actionHeroPrimaryHover = Primitives.colorAzure800
+    semantics.actionHeroPrimaryActive = Primitives.colorAzure900
+    semantics.actionHeroPrimaryContent = Primitives.colorWhite
+    semantics.actionHeroPrimaryBorder = Primitives.colorAzure700
+    semantics.actionHeroContent = Primitives.colorNeutral800
     semantics.focusRing = Primitives.colorAzure600
+    semantics.focusHero = Primitives.colorAzure600
   }
 
   /// theme: glass, appearance: light, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1291,14 +1482,18 @@ private extension Semantics {
     semantics.surfaceOverlay = Primitives.colorWhite
     semantics.surfaceBrand = Primitives.colorAzure950
     semantics.surfaceBrandAccent = Primitives.colorAzure900
+    semantics.surfaceHero = Primitives.colorNeutral50
+    semantics.surfaceHeroAccent = Primitives.colorWhite
     semantics.contentSecondary = Primitives.colorNeutral900
     semantics.contentMuted = Primitives.colorNeutral700
     semantics.borderSubtle = Primitives.colorNeutral300
     semantics.borderDefault = Primitives.colorNeutral500
     semantics.borderStrong = Primitives.colorNeutral800
+    semantics.borderHero = Primitives.colorNeutral500
     semantics.accentDefault = Primitives.colorAzure800
     semantics.accentStrong = Primitives.colorAzure900
     semantics.accentSubtle = Primitives.colorNeutral100
+    semantics.accentWashAlt = Primitives.colorAzure800
     semantics.actionPrimary = Primitives.colorAzure800
     semantics.actionPrimaryHover = Primitives.colorAzure700
     semantics.actionPrimaryActive = Primitives.colorAzure900
@@ -1307,7 +1502,13 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorNeutral50
     semantics.actionSecondaryActive = Primitives.colorNeutral100
     semantics.actionSecondaryContent = Primitives.colorNeutral900
+    semantics.actionHeroPrimary = Primitives.colorAzure800
+    semantics.actionHeroPrimaryHover = Primitives.colorAzure700
+    semantics.actionHeroPrimaryActive = Primitives.colorAzure900
+    semantics.actionHeroPrimaryBorder = Primitives.colorNeutral800
+    semantics.actionHeroContent = Primitives.colorNeutral900
     semantics.focusRing = Primitives.colorAzure700
+    semantics.focusHero = Primitives.colorAzure700
   }
 
   /// theme: glass, appearance: dark, contrast: normal
@@ -1323,18 +1524,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorNeutral950
     semantics.surfaceShowcase = Primitives.colorAlphaWhite8
     semantics.surfaceShowcaseAccent = Primitives.colorAlphaWhite16
+    semantics.surfaceHero = Primitives.colorAlphaBlack32
+    semantics.surfaceHeroAccent = Primitives.colorNeutral950
     semantics.contentPrimary = Primitives.colorNeutral50
     semantics.contentSecondary = Primitives.colorNeutral200
     semantics.contentMuted = Primitives.colorNeutral400
     semantics.contentOnBrand = Primitives.colorNeutral50
     semantics.contentInverse = Primitives.colorNeutral900
+    semantics.contentOnHero = Primitives.colorNeutral50
     semantics.borderSubtle = Primitives.colorAlphaWhite8
     semantics.borderDefault = Primitives.colorAlphaWhite16
     semantics.borderStrong = Primitives.colorAlphaWhite48
+    semantics.borderHero = Primitives.colorAlphaWhite16
     semantics.accentDefault = Primitives.colorAzure300
     semantics.accentStrong = Primitives.colorAzure200
     semantics.accentSubtle = Primitives.colorAlphaWhite8
     semantics.accentVivid = Primitives.colorAzure300
+    semantics.accentWash = Primitives.colorAzure300
+    semantics.accentWashAlt = Primitives.colorAzure300
     semantics.actionPrimary = Primitives.colorAzure400
     semantics.actionPrimaryHover = Primitives.colorAzure300
     semantics.actionPrimaryActive = Primitives.colorAzure500
@@ -1344,7 +1551,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorAlphaWhite16
     semantics.actionSecondaryActive = Primitives.colorAlphaWhite24
     semantics.actionSecondaryContent = Primitives.colorNeutral50
+    semantics.actionHeroPrimary = Primitives.colorAzure400
+    semantics.actionHeroPrimaryHover = Primitives.colorAzure300
+    semantics.actionHeroPrimaryActive = Primitives.colorAzure500
+    semantics.actionHeroPrimaryContent = Primitives.colorNeutral950
+    semantics.actionHeroPrimaryBorder = Primitives.colorAzure400
+    semantics.actionHeroContent = Primitives.colorNeutral50
     semantics.focusRing = Primitives.colorAzure300
+    semantics.focusHero = Primitives.colorAzure300
   }
 
   /// theme: glass, appearance: dark, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1356,14 +1570,18 @@ private extension Semantics {
     semantics.surfaceOverlay = Primitives.colorNeutral900
     semantics.surfaceBrand = Primitives.colorBlack
     semantics.surfaceBrandAccent = Primitives.colorBlack
+    semantics.surfaceHero = Primitives.colorNeutral950
+    semantics.surfaceHeroAccent = Primitives.colorBlack
     semantics.contentSecondary = Primitives.colorNeutral50
     semantics.contentMuted = Primitives.colorNeutral100
     semantics.borderSubtle = Primitives.colorNeutral600
     semantics.borderDefault = Primitives.colorNeutral400
     semantics.borderStrong = Primitives.colorNeutral200
+    semantics.borderHero = Primitives.colorNeutral400
     semantics.accentDefault = Primitives.colorAzure200
     semantics.accentStrong = Primitives.colorAzure100
     semantics.accentSubtle = Primitives.colorNeutral800
+    semantics.accentWashAlt = Primitives.colorAzure200
     semantics.actionPrimary = Primitives.colorAzure300
     semantics.actionPrimaryHover = Primitives.colorAzure200
     semantics.actionPrimaryActive = Primitives.colorAzure400
@@ -1372,7 +1590,385 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorNeutral800
     semantics.actionSecondaryActive = Primitives.colorNeutral700
     semantics.actionSecondaryContent = Primitives.colorNeutral50
+    semantics.actionHeroPrimary = Primitives.colorAzure300
+    semantics.actionHeroPrimaryHover = Primitives.colorAzure200
+    semantics.actionHeroPrimaryActive = Primitives.colorAzure400
+    semantics.actionHeroPrimaryBorder = Primitives.colorNeutral200
+    semantics.actionHeroContent = Primitives.colorNeutral50
     semantics.focusRing = Primitives.colorAzure200
+    semantics.focusHero = Primitives.colorAzure200
+  }
+
+  /// theme: linen, appearance: light, contrast: normal
+  /// Web equivalent: `[data-theme="linen"][data-appearance="light"]`
+  static func applyColorLinenLightNormal(_ semantics: inout Semantics) {
+    semantics.surfaceBase = Primitives.colorLinen50
+    semantics.surfaceRaised = Primitives.colorWhite
+    semantics.surfaceSunken = Primitives.colorLinen100
+    semantics.surfaceBrand = Primitives.colorLinen200
+    semantics.surfaceBrandAccent = Primitives.colorLinen100
+    semantics.surfaceOverlay = Primitives.colorAlphaWhite80
+    semantics.surfaceInverse = Primitives.colorNavy700
+    semantics.surfaceScrim = Primitives.colorNavy950
+    semantics.surfaceShowcase = Primitives.colorLinen300
+    semantics.surfaceShowcaseAccent = Primitives.colorTaupe400
+    semantics.surfaceHero = Primitives.colorLinen50
+    semantics.surfaceHeroAccent = Primitives.colorLinen100
+    semantics.contentPrimary = Primitives.colorNavy700
+    semantics.contentSecondary = Primitives.colorLinen700
+    semantics.contentMuted = Primitives.colorLinen600
+    semantics.contentOnBrand = Primitives.colorNavy700
+    semantics.contentInverse = Primitives.colorLinen50
+    semantics.contentOnHero = Primitives.colorNavy700
+    semantics.borderSubtle = Primitives.colorLinen200
+    semantics.borderDefault = Primitives.colorLinen300
+    semantics.borderStrong = Primitives.colorTaupe600
+    semantics.borderHero = Primitives.colorNavy700
+    semantics.accentDefault = Primitives.colorTaupe700
+    semantics.accentStrong = Primitives.colorTaupe800
+    semantics.accentSubtle = Primitives.colorTaupe100
+    semantics.accentVivid = Primitives.colorTaupe400
+    semantics.accentWash = Primitives.colorLinen300
+    semantics.accentWashAlt = Primitives.colorWhite
+    semantics.actionPrimary = Primitives.colorNavy700
+    semantics.actionPrimaryHover = Primitives.colorNavy800
+    semantics.actionPrimaryActive = Primitives.colorNavy900
+    semantics.actionPrimaryContent = Primitives.colorLinen50
+    semantics.actionPrimaryBorder = Primitives.colorNavy700
+    semantics.actionSecondary = Primitives.colorTransparent
+    semantics.actionSecondaryHover = Primitives.colorAlphaBlack4
+    semantics.actionSecondaryActive = Primitives.colorAlphaBlack8
+    semantics.actionSecondaryContent = Primitives.colorNavy700
+    semantics.actionHeroPrimary = Primitives.colorNavy700
+    semantics.actionHeroPrimaryHover = Primitives.colorNavy800
+    semantics.actionHeroPrimaryActive = Primitives.colorNavy900
+    semantics.actionHeroPrimaryContent = Primitives.colorLinen50
+    semantics.actionHeroPrimaryBorder = Primitives.colorNavy700
+    semantics.actionHeroContent = Primitives.colorNavy700
+    semantics.focusRing = Primitives.colorNavy500
+    semantics.focusHero = Primitives.colorNavy500
+  }
+
+  /// theme: linen, appearance: light, contrast: high — a delta over the slice below it, exactly as the CSS block is
+  /// Web equivalent: `[data-theme="linen"][data-appearance="light"][data-contrast="high"]`
+  static func applyColorLinenLightHigh(_ semantics: inout Semantics) {
+    semantics.surfaceBase = Primitives.colorWhite
+    semantics.surfaceRaised = Primitives.colorWhite
+    semantics.surfaceSunken = Primitives.colorLinen50
+    semantics.surfaceOverlay = Primitives.colorWhite
+    semantics.surfaceBrand = Primitives.colorLinen200
+    semantics.surfaceBrandAccent = Primitives.colorLinen200
+    semantics.surfaceHero = Primitives.colorWhite
+    semantics.surfaceHeroAccent = Primitives.colorLinen50
+    semantics.surfaceShowcase = Primitives.colorLinen300
+    semantics.surfaceShowcaseAccent = Primitives.colorTaupe400
+    semantics.contentSecondary = Primitives.colorNavy900
+    semantics.contentMuted = Primitives.colorLinen800
+    semantics.contentOnHero = Primitives.colorNavy950
+    semantics.borderSubtle = Primitives.colorLinen600
+    semantics.borderDefault = Primitives.colorLinen700
+    semantics.borderStrong = Primitives.colorNavy950
+    semantics.borderHero = Primitives.colorNavy950
+    semantics.accentDefault = Primitives.colorTaupe800
+    semantics.accentStrong = Primitives.colorTaupe900
+    semantics.accentSubtle = Primitives.colorLinen100
+    semantics.accentWashAlt = Primitives.colorWhite
+    semantics.accentWash = Primitives.colorLinen300
+    semantics.actionPrimary = Primitives.colorNavy950
+    semantics.actionPrimaryHover = Primitives.colorNavy900
+    semantics.actionPrimaryActive = Primitives.colorNavy800
+    semantics.actionPrimaryBorder = Primitives.colorNavy950
+    semantics.actionSecondary = Primitives.colorTransparent
+    semantics.actionSecondaryHover = Primitives.colorAlphaBlack8
+    semantics.actionSecondaryActive = Primitives.colorAlphaBlack12
+    semantics.actionSecondaryContent = Primitives.colorNavy950
+    semantics.actionHeroPrimary = Primitives.colorNavy950
+    semantics.actionHeroPrimaryHover = Primitives.colorNavy900
+    semantics.actionHeroPrimaryActive = Primitives.colorNavy800
+    semantics.actionHeroPrimaryBorder = Primitives.colorNavy950
+    semantics.actionHeroContent = Primitives.colorNavy950
+    semantics.actionHeroPrimaryContent = Primitives.colorWhite
+    semantics.focusRing = Primitives.colorNavy800
+    semantics.focusHero = Primitives.colorNavy800
+  }
+
+  /// theme: linen, appearance: dark, contrast: normal
+  /// Web equivalent: `[data-theme="linen"][data-appearance="dark"]`
+  static func applyColorLinenDarkNormal(_ semantics: inout Semantics) {
+    semantics.surfaceBase = Primitives.colorNavy950
+    semantics.surfaceRaised = Primitives.colorNavy900
+    semantics.surfaceSunken = Primitives.colorAlphaBlack32
+    semantics.surfaceBrand = Primitives.colorNavy800
+    semantics.surfaceBrandAccent = Primitives.colorNavy900
+    semantics.surfaceOverlay = Primitives.colorNavy900
+    semantics.surfaceInverse = Primitives.colorLinen50
+    semantics.surfaceScrim = Primitives.colorNavy950
+    semantics.surfaceShowcase = Primitives.colorNavy700
+    semantics.surfaceShowcaseAccent = Primitives.colorTaupe600
+    semantics.surfaceHero = Primitives.colorNavy950
+    semantics.surfaceHeroAccent = Primitives.colorNavy900
+    semantics.contentPrimary = Primitives.colorLinen50
+    semantics.contentSecondary = Primitives.colorLinen200
+    semantics.contentMuted = Primitives.colorLinen300
+    semantics.contentOnBrand = Primitives.colorLinen50
+    semantics.contentInverse = Primitives.colorNavy900
+    semantics.contentOnHero = Primitives.colorLinen50
+    semantics.borderSubtle = Primitives.colorNavy800
+    semantics.borderDefault = Primitives.colorNavy700
+    semantics.borderStrong = Primitives.colorTaupe400
+    semantics.borderHero = Primitives.colorLinen50
+    semantics.accentDefault = Primitives.colorTaupe300
+    semantics.accentStrong = Primitives.colorTaupe200
+    semantics.accentSubtle = Primitives.colorNavy800
+    semantics.accentVivid = Primitives.colorTaupe400
+    semantics.accentWash = Primitives.colorNavy800
+    semantics.accentWashAlt = Primitives.colorTaupe600
+    semantics.actionPrimary = Primitives.colorLinen50
+    semantics.actionPrimaryHover = Primitives.colorLinen100
+    semantics.actionPrimaryActive = Primitives.colorLinen200
+    semantics.actionPrimaryContent = Primitives.colorNavy900
+    semantics.actionPrimaryBorder = Primitives.colorLinen50
+    semantics.actionSecondary = Primitives.colorTransparent
+    semantics.actionSecondaryHover = Primitives.colorAlphaWhite8
+    semantics.actionSecondaryActive = Primitives.colorAlphaWhite16
+    semantics.actionSecondaryContent = Primitives.colorLinen50
+    semantics.actionHeroPrimary = Primitives.colorLinen50
+    semantics.actionHeroPrimaryHover = Primitives.colorLinen100
+    semantics.actionHeroPrimaryActive = Primitives.colorLinen200
+    semantics.actionHeroPrimaryContent = Primitives.colorNavy900
+    semantics.actionHeroPrimaryBorder = Primitives.colorLinen50
+    semantics.actionHeroContent = Primitives.colorLinen50
+    semantics.focusRing = Primitives.colorTaupe300
+    semantics.focusHero = Primitives.colorTaupe300
+  }
+
+  /// theme: linen, appearance: dark, contrast: high — a delta over the slice below it, exactly as the CSS block is
+  /// Web equivalent: `[data-theme="linen"][data-appearance="dark"][data-contrast="high"]`
+  static func applyColorLinenDarkHigh(_ semantics: inout Semantics) {
+    semantics.surfaceBase = Primitives.colorBlack
+    semantics.surfaceRaised = Primitives.colorNavy950
+    semantics.surfaceSunken = Primitives.colorNavy950
+    semantics.surfaceOverlay = Primitives.colorNavy950
+    semantics.surfaceBrand = Primitives.colorNavy800
+    semantics.surfaceBrandAccent = Primitives.colorNavy800
+    semantics.surfaceHero = Primitives.colorBlack
+    semantics.surfaceHeroAccent = Primitives.colorNavy950
+    semantics.surfaceShowcase = Primitives.colorNavy700
+    semantics.surfaceShowcaseAccent = Primitives.colorTaupe600
+    semantics.contentSecondary = Primitives.colorLinen50
+    semantics.contentMuted = Primitives.colorLinen200
+    semantics.contentOnHero = Primitives.colorWhite
+    semantics.borderSubtle = Primitives.colorLinen500
+    semantics.borderDefault = Primitives.colorLinen400
+    semantics.borderStrong = Primitives.colorWhite
+    semantics.borderHero = Primitives.colorWhite
+    semantics.accentDefault = Primitives.colorTaupe200
+    semantics.accentStrong = Primitives.colorTaupe100
+    semantics.accentSubtle = Primitives.colorNavy800
+    semantics.accentWashAlt = Primitives.colorTaupe700
+    semantics.accentWash = Primitives.colorNavy800
+    semantics.actionPrimary = Primitives.colorWhite
+    semantics.actionPrimaryHover = Primitives.colorLinen100
+    semantics.actionPrimaryActive = Primitives.colorLinen200
+    semantics.actionPrimaryBorder = Primitives.colorWhite
+    semantics.actionSecondary = Primitives.colorTransparent
+    semantics.actionSecondaryHover = Primitives.colorAlphaWhite16
+    semantics.actionSecondaryActive = Primitives.colorAlphaWhite24
+    semantics.actionSecondaryContent = Primitives.colorLinen50
+    semantics.actionHeroPrimary = Primitives.colorWhite
+    semantics.actionHeroPrimaryHover = Primitives.colorLinen100
+    semantics.actionHeroPrimaryActive = Primitives.colorLinen200
+    semantics.actionHeroPrimaryBorder = Primitives.colorWhite
+    semantics.actionHeroContent = Primitives.colorWhite
+    semantics.actionHeroPrimaryContent = Primitives.colorBlack
+    semantics.focusRing = Primitives.colorTaupe200
+    semantics.focusHero = Primitives.colorTaupe200
+  }
+
+  /// theme: meridian, appearance: light, contrast: normal
+  /// Web equivalent: `[data-theme="meridian"][data-appearance="light"]`
+  static func applyColorMeridianLightNormal(_ semantics: inout Semantics) {
+    semantics.surfaceBase = Primitives.colorWhite
+    semantics.surfaceRaised = Primitives.colorWhite
+    semantics.surfaceSunken = Primitives.colorBasalt100
+    semantics.surfaceBrand = Primitives.colorMarine500
+    semantics.surfaceBrandAccent = Primitives.colorLagoon500
+    semantics.surfaceOverlay = Primitives.colorAlphaWhite80
+    semantics.surfaceInverse = Primitives.colorBasalt950
+    semantics.surfaceScrim = Primitives.colorBasalt950
+    semantics.surfaceShowcase = Primitives.colorMarine500
+    semantics.surfaceShowcaseAccent = Primitives.colorLagoon500
+    semantics.surfaceHero = Primitives.colorMarine500
+    semantics.surfaceHeroAccent = Primitives.colorLagoon500
+    semantics.contentPrimary = Primitives.colorBasalt950
+    semantics.contentSecondary = Primitives.colorBasalt700
+    semantics.contentMuted = Primitives.colorBasalt600
+    semantics.contentOnBrand = Primitives.colorWhite
+    semantics.contentInverse = Primitives.colorBasalt50
+    semantics.contentOnHero = Primitives.colorWhite
+    semantics.borderSubtle = Primitives.colorBasalt900
+    semantics.borderDefault = Primitives.colorBasalt950
+    semantics.borderStrong = Primitives.colorBlack
+    semantics.borderHero = Primitives.colorWhite
+    semantics.accentDefault = Primitives.colorLagoon700
+    semantics.accentStrong = Primitives.colorLagoon800
+    semantics.accentSubtle = Primitives.colorMarine100
+    semantics.accentVivid = Primitives.colorMarine500
+    semantics.accentWash = Primitives.colorLagoon500
+    semantics.accentWashAlt = Primitives.colorMarine500
+    semantics.actionPrimary = Primitives.colorBasalt950
+    semantics.actionPrimaryHover = Primitives.colorBasalt800
+    semantics.actionPrimaryActive = Primitives.colorBasalt700
+    semantics.actionPrimaryContent = Primitives.colorBasalt50
+    semantics.actionPrimaryBorder = Primitives.colorBasalt950
+    semantics.actionSecondary = Primitives.colorTransparent
+    semantics.actionSecondaryHover = Primitives.colorAlphaBlack4
+    semantics.actionSecondaryActive = Primitives.colorAlphaBlack8
+    semantics.actionSecondaryContent = Primitives.colorBasalt950
+    semantics.actionHeroPrimary = Primitives.colorWhite
+    semantics.actionHeroPrimaryHover = Primitives.colorBasalt100
+    semantics.actionHeroPrimaryActive = Primitives.colorBasalt200
+    semantics.actionHeroPrimaryContent = Primitives.colorBasalt950
+    semantics.actionHeroPrimaryBorder = Primitives.colorWhite
+    semantics.actionHeroContent = Primitives.colorWhite
+    semantics.focusRing = Primitives.colorMarine500
+    semantics.focusHero = Primitives.colorWhite
+  }
+
+  /// theme: meridian, appearance: light, contrast: high — a delta over the slice below it, exactly as the CSS block is
+  /// Web equivalent: `[data-theme="meridian"][data-appearance="light"][data-contrast="high"]`
+  static func applyColorMeridianLightHigh(_ semantics: inout Semantics) {
+    semantics.surfaceBase = Primitives.colorWhite
+    semantics.surfaceRaised = Primitives.colorWhite
+    semantics.surfaceSunken = Primitives.colorBasalt50
+    semantics.surfaceOverlay = Primitives.colorWhite
+    semantics.surfaceBrand = Primitives.colorMarine500
+    semantics.surfaceBrandAccent = Primitives.colorLagoon500
+    semantics.surfaceHero = Primitives.colorMarine500
+    semantics.surfaceHeroAccent = Primitives.colorLagoon500
+    semantics.surfaceShowcase = Primitives.colorMarine500
+    semantics.surfaceShowcaseAccent = Primitives.colorLagoon500
+    semantics.contentSecondary = Primitives.colorBasalt900
+    semantics.contentMuted = Primitives.colorBasalt700
+    semantics.contentOnHero = Primitives.colorWhite
+    semantics.borderSubtle = Primitives.colorBlack
+    semantics.borderDefault = Primitives.colorBlack
+    semantics.borderStrong = Primitives.colorBlack
+    semantics.borderHero = Primitives.colorWhite
+    semantics.accentDefault = Primitives.colorLagoon800
+    semantics.accentStrong = Primitives.colorLagoon900
+    semantics.accentSubtle = Primitives.colorBasalt100
+    semantics.accentWashAlt = Primitives.colorMarine500
+    semantics.accentWash = Primitives.colorLagoon500
+    semantics.actionPrimary = Primitives.colorBlack
+    semantics.actionPrimaryHover = Primitives.colorBasalt900
+    semantics.actionPrimaryActive = Primitives.colorBasalt800
+    semantics.actionPrimaryBorder = Primitives.colorBasalt950
+    semantics.actionSecondary = Primitives.colorTransparent
+    semantics.actionSecondaryHover = Primitives.colorAlphaBlack8
+    semantics.actionSecondaryActive = Primitives.colorAlphaBlack12
+    semantics.actionSecondaryContent = Primitives.colorBasalt950
+    semantics.actionHeroPrimary = Primitives.colorWhite
+    semantics.actionHeroPrimaryHover = Primitives.colorBasalt100
+    semantics.actionHeroPrimaryActive = Primitives.colorBasalt200
+    semantics.actionHeroPrimaryBorder = Primitives.colorWhite
+    semantics.actionHeroContent = Primitives.colorWhite
+    semantics.actionHeroPrimaryContent = Primitives.colorBlack
+    semantics.focusRing = Primitives.colorMarine700
+    semantics.focusHero = Primitives.colorWhite
+  }
+
+  /// theme: meridian, appearance: dark, contrast: normal
+  /// Web equivalent: `[data-theme="meridian"][data-appearance="dark"]`
+  static func applyColorMeridianDarkNormal(_ semantics: inout Semantics) {
+    semantics.surfaceBase = Primitives.colorBasalt950
+    semantics.surfaceRaised = Primitives.colorBasalt900
+    semantics.surfaceSunken = Primitives.colorAlphaBlack32
+    semantics.surfaceBrand = Primitives.colorMarine500
+    semantics.surfaceBrandAccent = Primitives.colorLagoon500
+    semantics.surfaceOverlay = Primitives.colorBasalt900
+    semantics.surfaceInverse = Primitives.colorBasalt50
+    semantics.surfaceScrim = Primitives.colorBasalt950
+    semantics.surfaceShowcase = Primitives.colorMarine500
+    semantics.surfaceShowcaseAccent = Primitives.colorLagoon500
+    semantics.surfaceHero = Primitives.colorMarine500
+    semantics.surfaceHeroAccent = Primitives.colorLagoon500
+    semantics.contentPrimary = Primitives.colorBasalt50
+    semantics.contentSecondary = Primitives.colorBasalt200
+    semantics.contentMuted = Primitives.colorBasalt400
+    semantics.contentOnBrand = Primitives.colorWhite
+    semantics.contentInverse = Primitives.colorBasalt950
+    semantics.contentOnHero = Primitives.colorWhite
+    semantics.borderSubtle = Primitives.colorBasalt200
+    semantics.borderDefault = Primitives.colorBasalt50
+    semantics.borderStrong = Primitives.colorWhite
+    semantics.borderHero = Primitives.colorWhite
+    semantics.accentDefault = Primitives.colorLagoon300
+    semantics.accentStrong = Primitives.colorLagoon200
+    semantics.accentSubtle = Primitives.colorMarine900
+    semantics.accentVivid = Primitives.colorMarine500
+    semantics.accentWash = Primitives.colorLagoon500
+    semantics.accentWashAlt = Primitives.colorMarine500
+    semantics.actionPrimary = Primitives.colorBasalt50
+    semantics.actionPrimaryHover = Primitives.colorBasalt200
+    semantics.actionPrimaryActive = Primitives.colorBasalt300
+    semantics.actionPrimaryContent = Primitives.colorBasalt950
+    semantics.actionPrimaryBorder = Primitives.colorBasalt50
+    semantics.actionSecondary = Primitives.colorTransparent
+    semantics.actionSecondaryHover = Primitives.colorAlphaWhite8
+    semantics.actionSecondaryActive = Primitives.colorAlphaWhite16
+    semantics.actionSecondaryContent = Primitives.colorBasalt50
+    semantics.actionHeroPrimary = Primitives.colorWhite
+    semantics.actionHeroPrimaryHover = Primitives.colorBasalt100
+    semantics.actionHeroPrimaryActive = Primitives.colorBasalt200
+    semantics.actionHeroPrimaryContent = Primitives.colorBasalt950
+    semantics.actionHeroPrimaryBorder = Primitives.colorWhite
+    semantics.actionHeroContent = Primitives.colorWhite
+    semantics.focusRing = Primitives.colorMarine300
+    semantics.focusHero = Primitives.colorWhite
+  }
+
+  /// theme: meridian, appearance: dark, contrast: high — a delta over the slice below it, exactly as the CSS block is
+  /// Web equivalent: `[data-theme="meridian"][data-appearance="dark"][data-contrast="high"]`
+  static func applyColorMeridianDarkHigh(_ semantics: inout Semantics) {
+    semantics.surfaceBase = Primitives.colorBlack
+    semantics.surfaceRaised = Primitives.colorBasalt900
+    semantics.surfaceSunken = Primitives.colorBasalt950
+    semantics.surfaceOverlay = Primitives.colorBasalt900
+    semantics.surfaceBrand = Primitives.colorMarine500
+    semantics.surfaceBrandAccent = Primitives.colorLagoon500
+    semantics.surfaceHero = Primitives.colorMarine500
+    semantics.surfaceHeroAccent = Primitives.colorLagoon500
+    semantics.surfaceShowcase = Primitives.colorMarine500
+    semantics.surfaceShowcaseAccent = Primitives.colorLagoon500
+    semantics.contentSecondary = Primitives.colorBasalt50
+    semantics.contentMuted = Primitives.colorBasalt100
+    semantics.contentOnHero = Primitives.colorWhite
+    semantics.borderSubtle = Primitives.colorWhite
+    semantics.borderDefault = Primitives.colorWhite
+    semantics.borderStrong = Primitives.colorWhite
+    semantics.borderHero = Primitives.colorWhite
+    semantics.accentDefault = Primitives.colorLagoon200
+    semantics.accentStrong = Primitives.colorLagoon100
+    semantics.accentSubtle = Primitives.colorBasalt800
+    semantics.accentWashAlt = Primitives.colorMarine500
+    semantics.accentWash = Primitives.colorLagoon500
+    semantics.actionPrimary = Primitives.colorWhite
+    semantics.actionPrimaryHover = Primitives.colorBasalt100
+    semantics.actionPrimaryActive = Primitives.colorBasalt200
+    semantics.actionPrimaryBorder = Primitives.colorBasalt200
+    semantics.actionSecondary = Primitives.colorTransparent
+    semantics.actionSecondaryHover = Primitives.colorAlphaWhite16
+    semantics.actionSecondaryActive = Primitives.colorAlphaWhite24
+    semantics.actionSecondaryContent = Primitives.colorBasalt50
+    semantics.actionHeroPrimary = Primitives.colorWhite
+    semantics.actionHeroPrimaryHover = Primitives.colorBasalt100
+    semantics.actionHeroPrimaryActive = Primitives.colorBasalt200
+    semantics.actionHeroPrimaryBorder = Primitives.colorWhite
+    semantics.actionHeroContent = Primitives.colorWhite
+    semantics.actionHeroPrimaryContent = Primitives.colorBlack
+    semantics.focusRing = Primitives.colorMarine200
+    semantics.focusHero = Primitives.colorWhite
   }
 
   /// theme: slate, appearance: light, contrast: normal
@@ -1388,18 +1984,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorNeutral950
     semantics.surfaceShowcase = Primitives.colorSteel100
     semantics.surfaceShowcaseAccent = Primitives.colorSteel200
+    semantics.surfaceHero = Primitives.colorNeutral100
+    semantics.surfaceHeroAccent = Primitives.colorWhite
     semantics.contentPrimary = Primitives.colorNeutral900
     semantics.contentSecondary = Primitives.colorNeutral700
     semantics.contentMuted = Primitives.colorNeutral600
     semantics.contentOnBrand = Primitives.colorWhite
     semantics.contentInverse = Primitives.colorNeutral50
+    semantics.contentOnHero = Primitives.colorNeutral900
     semantics.borderSubtle = Primitives.colorNeutral100
     semantics.borderDefault = Primitives.colorNeutral200
     semantics.borderStrong = Primitives.colorNeutral400
+    semantics.borderHero = Primitives.colorNeutral200
     semantics.accentDefault = Primitives.colorSteel700
     semantics.accentStrong = Primitives.colorSteel800
     semantics.accentSubtle = Primitives.colorSteel50
     semantics.accentVivid = Primitives.colorSteel500
+    semantics.accentWash = Primitives.colorSteel500
+    semantics.accentWashAlt = Primitives.colorSteel700
     semantics.actionPrimary = Primitives.colorSteel800
     semantics.actionPrimaryHover = Primitives.colorSteel700
     semantics.actionPrimaryActive = Primitives.colorSteel900
@@ -1409,7 +2011,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorNeutral100
     semantics.actionSecondaryActive = Primitives.colorNeutral200
     semantics.actionSecondaryContent = Primitives.colorNeutral800
+    semantics.actionHeroPrimary = Primitives.colorSteel800
+    semantics.actionHeroPrimaryHover = Primitives.colorSteel700
+    semantics.actionHeroPrimaryActive = Primitives.colorSteel900
+    semantics.actionHeroPrimaryContent = Primitives.colorWhite
+    semantics.actionHeroPrimaryBorder = Primitives.colorSteel800
+    semantics.actionHeroContent = Primitives.colorNeutral800
     semantics.focusRing = Primitives.colorSteel500
+    semantics.focusHero = Primitives.colorSteel500
   }
 
   /// theme: slate, appearance: light, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1423,8 +2032,10 @@ private extension Semantics {
     semantics.borderSubtle = Primitives.colorNeutral300
     semantics.borderDefault = Primitives.colorNeutral500
     semantics.borderStrong = Primitives.colorNeutral800
+    semantics.borderHero = Primitives.colorNeutral500
     semantics.accentDefault = Primitives.colorSteel800
     semantics.accentStrong = Primitives.colorSteel900
+    semantics.accentWashAlt = Primitives.colorSteel800
     semantics.actionPrimary = Primitives.colorSteel900
     semantics.actionPrimaryHover = Primitives.colorSteel800
     semantics.actionPrimaryActive = Primitives.colorNeutral900
@@ -1433,7 +2044,13 @@ private extension Semantics {
     semantics.actionSecondaryContent = Primitives.colorNeutral900
     semantics.actionSecondaryHover = Primitives.colorNeutral50
     semantics.actionSecondaryActive = Primitives.colorNeutral100
+    semantics.actionHeroPrimary = Primitives.colorSteel900
+    semantics.actionHeroPrimaryHover = Primitives.colorSteel800
+    semantics.actionHeroPrimaryActive = Primitives.colorNeutral900
+    semantics.actionHeroPrimaryBorder = Primitives.colorNeutral800
+    semantics.actionHeroContent = Primitives.colorNeutral900
     semantics.focusRing = Primitives.colorSteel800
+    semantics.focusHero = Primitives.colorSteel800
   }
 
   /// theme: slate, appearance: dark, contrast: normal
@@ -1449,18 +2066,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorNeutral950
     semantics.surfaceShowcase = Primitives.colorSteel900
     semantics.surfaceShowcaseAccent = Primitives.colorSteel800
+    semantics.surfaceHero = Primitives.colorBlack
+    semantics.surfaceHeroAccent = Primitives.colorNeutral950
     semantics.contentPrimary = Primitives.colorNeutral50
     semantics.contentSecondary = Primitives.colorNeutral200
     semantics.contentMuted = Primitives.colorNeutral400
     semantics.contentOnBrand = Primitives.colorNeutral50
     semantics.contentInverse = Primitives.colorNeutral900
+    semantics.contentOnHero = Primitives.colorNeutral50
     semantics.borderSubtle = Primitives.colorNeutral800
     semantics.borderDefault = Primitives.colorNeutral700
     semantics.borderStrong = Primitives.colorNeutral500
+    semantics.borderHero = Primitives.colorNeutral700
     semantics.accentDefault = Primitives.colorSteel300
     semantics.accentStrong = Primitives.colorSteel200
     semantics.accentSubtle = Primitives.colorSteel900
     semantics.accentVivid = Primitives.colorSteel400
+    semantics.accentWash = Primitives.colorSteel400
+    semantics.accentWashAlt = Primitives.colorSteel300
     semantics.actionPrimary = Primitives.colorSteel300
     semantics.actionPrimaryHover = Primitives.colorSteel200
     semantics.actionPrimaryActive = Primitives.colorSteel400
@@ -1470,7 +2093,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorNeutral700
     semantics.actionSecondaryActive = Primitives.colorNeutral600
     semantics.actionSecondaryContent = Primitives.colorNeutral50
+    semantics.actionHeroPrimary = Primitives.colorSteel300
+    semantics.actionHeroPrimaryHover = Primitives.colorSteel200
+    semantics.actionHeroPrimaryActive = Primitives.colorSteel400
+    semantics.actionHeroPrimaryContent = Primitives.colorNeutral950
+    semantics.actionHeroPrimaryBorder = Primitives.colorSteel300
+    semantics.actionHeroContent = Primitives.colorNeutral50
     semantics.focusRing = Primitives.colorSteel300
+    semantics.focusHero = Primitives.colorSteel300
   }
 
   /// theme: slate, appearance: dark, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1482,8 +2112,10 @@ private extension Semantics {
     semantics.borderSubtle = Primitives.colorNeutral600
     semantics.borderDefault = Primitives.colorNeutral400
     semantics.borderStrong = Primitives.colorNeutral200
+    semantics.borderHero = Primitives.colorNeutral400
     semantics.accentDefault = Primitives.colorSteel200
     semantics.accentStrong = Primitives.colorSteel100
+    semantics.accentWashAlt = Primitives.colorSteel200
     semantics.actionPrimary = Primitives.colorSteel200
     semantics.actionPrimaryHover = Primitives.colorSteel100
     semantics.actionPrimaryActive = Primitives.colorSteel300
@@ -1492,7 +2124,13 @@ private extension Semantics {
     semantics.actionSecondaryContent = Primitives.colorNeutral50
     semantics.actionSecondaryHover = Primitives.colorNeutral800
     semantics.actionSecondaryActive = Primitives.colorNeutral700
+    semantics.actionHeroPrimary = Primitives.colorSteel200
+    semantics.actionHeroPrimaryHover = Primitives.colorSteel100
+    semantics.actionHeroPrimaryActive = Primitives.colorSteel300
+    semantics.actionHeroPrimaryBorder = Primitives.colorNeutral200
+    semantics.actionHeroContent = Primitives.colorNeutral50
     semantics.focusRing = Primitives.colorSteel200
+    semantics.focusHero = Primitives.colorSteel200
   }
 
   /// theme: solar, appearance: light, contrast: normal
@@ -1508,18 +2146,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorStone950
     semantics.surfaceShowcase = Primitives.colorAmber200
     semantics.surfaceShowcaseAccent = Primitives.colorAmber400
+    semantics.surfaceHero = Primitives.colorStone100
+    semantics.surfaceHeroAccent = Primitives.colorStone50
     semantics.contentPrimary = Primitives.colorStone900
     semantics.contentSecondary = Primitives.colorStone700
     semantics.contentMuted = Primitives.colorStone700
     semantics.contentOnBrand = Primitives.colorStone950
     semantics.contentInverse = Primitives.colorStone50
+    semantics.contentOnHero = Primitives.colorStone900
     semantics.borderSubtle = Primitives.colorStone200
     semantics.borderDefault = Primitives.colorStone300
     semantics.borderStrong = Primitives.colorStone600
+    semantics.borderHero = Primitives.colorStone300
     semantics.accentDefault = Primitives.colorAmber800
     semantics.accentStrong = Primitives.colorAmber900
     semantics.accentSubtle = Primitives.colorAmber100
     semantics.accentVivid = Primitives.colorAmber500
+    semantics.accentWash = Primitives.colorAmber500
+    semantics.accentWashAlt = Primitives.colorAmber800
     semantics.actionPrimary = Primitives.colorAmber400
     semantics.actionPrimaryHover = Primitives.colorAmber300
     semantics.actionPrimaryActive = Primitives.colorAmber500
@@ -1529,7 +2173,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorStone200
     semantics.actionSecondaryActive = Primitives.colorStone300
     semantics.actionSecondaryContent = Primitives.colorStone900
+    semantics.actionHeroPrimary = Primitives.colorAmber400
+    semantics.actionHeroPrimaryHover = Primitives.colorAmber300
+    semantics.actionHeroPrimaryActive = Primitives.colorAmber500
+    semantics.actionHeroPrimaryContent = Primitives.colorStone950
+    semantics.actionHeroPrimaryBorder = Primitives.colorAmber400
+    semantics.actionHeroContent = Primitives.colorStone900
     semantics.focusRing = Primitives.colorAmber600
+    semantics.focusHero = Primitives.colorAmber600
   }
 
   /// theme: solar, appearance: light, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1539,14 +2190,18 @@ private extension Semantics {
     semantics.surfaceRaised = Primitives.colorWhite
     semantics.surfaceBrand = Primitives.colorAmber200
     semantics.surfaceBrandAccent = Primitives.colorAmber100
+    semantics.surfaceHeroAccent = Primitives.colorWhite
     semantics.contentPrimary = Primitives.colorStone950
     semantics.contentSecondary = Primitives.colorStone900
     semantics.contentMuted = Primitives.colorStone800
+    semantics.contentOnHero = Primitives.colorStone950
     semantics.borderSubtle = Primitives.colorStone400
     semantics.borderDefault = Primitives.colorStone600
     semantics.borderStrong = Primitives.colorStone900
+    semantics.borderHero = Primitives.colorStone600
     semantics.accentDefault = Primitives.colorAmber900
     semantics.accentStrong = Primitives.colorStone950
+    semantics.accentWashAlt = Primitives.colorAmber900
     semantics.actionPrimary = Primitives.colorAmber300
     semantics.actionPrimaryHover = Primitives.colorAmber200
     semantics.actionPrimaryActive = Primitives.colorAmber400
@@ -1555,7 +2210,13 @@ private extension Semantics {
     semantics.actionSecondaryContent = Primitives.colorStone950
     semantics.actionSecondaryHover = Primitives.colorStone100
     semantics.actionSecondaryActive = Primitives.colorStone200
+    semantics.actionHeroPrimary = Primitives.colorAmber300
+    semantics.actionHeroPrimaryHover = Primitives.colorAmber200
+    semantics.actionHeroPrimaryActive = Primitives.colorAmber400
+    semantics.actionHeroPrimaryBorder = Primitives.colorStone900
+    semantics.actionHeroContent = Primitives.colorStone950
     semantics.focusRing = Primitives.colorAmber800
+    semantics.focusHero = Primitives.colorAmber800
   }
 
   /// theme: solar, appearance: dark, contrast: normal
@@ -1571,18 +2232,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorStone950
     semantics.surfaceShowcase = Primitives.colorAmber950
     semantics.surfaceShowcaseAccent = Primitives.colorAmber800
+    semantics.surfaceHero = Primitives.colorBlack
+    semantics.surfaceHeroAccent = Primitives.colorStone950
     semantics.contentPrimary = Primitives.colorStone50
     semantics.contentSecondary = Primitives.colorStone200
     semantics.contentMuted = Primitives.colorStone400
     semantics.contentOnBrand = Primitives.colorStone50
     semantics.contentInverse = Primitives.colorStone950
+    semantics.contentOnHero = Primitives.colorStone50
     semantics.borderSubtle = Primitives.colorStone800
     semantics.borderDefault = Primitives.colorStone700
     semantics.borderStrong = Primitives.colorStone500
+    semantics.borderHero = Primitives.colorStone700
     semantics.accentDefault = Primitives.colorAmber400
     semantics.accentStrong = Primitives.colorAmber300
     semantics.accentSubtle = Primitives.colorStone800
     semantics.accentVivid = Primitives.colorAmber300
+    semantics.accentWash = Primitives.colorAmber300
+    semantics.accentWashAlt = Primitives.colorAmber400
     semantics.actionPrimary = Primitives.colorAmber400
     semantics.actionPrimaryHover = Primitives.colorAmber300
     semantics.actionPrimaryActive = Primitives.colorAmber500
@@ -1592,7 +2259,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorStone700
     semantics.actionSecondaryActive = Primitives.colorStone900
     semantics.actionSecondaryContent = Primitives.colorStone50
+    semantics.actionHeroPrimary = Primitives.colorAmber400
+    semantics.actionHeroPrimaryHover = Primitives.colorAmber300
+    semantics.actionHeroPrimaryActive = Primitives.colorAmber500
+    semantics.actionHeroPrimaryContent = Primitives.colorStone950
+    semantics.actionHeroPrimaryBorder = Primitives.colorAmber400
+    semantics.actionHeroContent = Primitives.colorStone50
     semantics.focusRing = Primitives.colorAmber400
+    semantics.focusHero = Primitives.colorAmber400
   }
 
   /// theme: solar, appearance: dark, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1602,13 +2276,16 @@ private extension Semantics {
     semantics.surfaceRaised = Primitives.colorStone950
     semantics.surfaceBrand = Primitives.colorAmber950
     semantics.surfaceBrandAccent = Primitives.colorAmber800
+    semantics.surfaceHeroAccent = Primitives.colorBlack
     semantics.contentSecondary = Primitives.colorStone50
     semantics.contentMuted = Primitives.colorStone100
     semantics.borderSubtle = Primitives.colorStone600
     semantics.borderDefault = Primitives.colorStone400
     semantics.borderStrong = Primitives.colorStone200
+    semantics.borderHero = Primitives.colorStone400
     semantics.accentDefault = Primitives.colorAmber300
     semantics.accentStrong = Primitives.colorAmber200
+    semantics.accentWashAlt = Primitives.colorAmber300
     semantics.actionPrimary = Primitives.colorAmber300
     semantics.actionPrimaryHover = Primitives.colorAmber200
     semantics.actionPrimaryActive = Primitives.colorAmber400
@@ -1617,7 +2294,13 @@ private extension Semantics {
     semantics.actionSecondaryContent = Primitives.colorStone50
     semantics.actionSecondaryHover = Primitives.colorStone800
     semantics.actionSecondaryActive = Primitives.colorStone950
+    semantics.actionHeroPrimary = Primitives.colorAmber300
+    semantics.actionHeroPrimaryHover = Primitives.colorAmber200
+    semantics.actionHeroPrimaryActive = Primitives.colorAmber400
+    semantics.actionHeroPrimaryBorder = Primitives.colorStone200
+    semantics.actionHeroContent = Primitives.colorStone50
     semantics.focusRing = Primitives.colorAmber200
+    semantics.focusHero = Primitives.colorAmber200
   }
 
   /// theme: terminal, appearance: light, contrast: normal
@@ -1633,18 +2316,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorCarbon950
     semantics.surfaceShowcase = Primitives.colorPhosphor800
     semantics.surfaceShowcaseAccent = Primitives.colorPhosphor800
+    semantics.surfaceHero = Primitives.colorCarbon100
+    semantics.surfaceHeroAccent = Primitives.colorCarbon50
     semantics.contentPrimary = Primitives.colorCarbon900
     semantics.contentSecondary = Primitives.colorCarbon700
     semantics.contentMuted = Primitives.colorCarbon700
     semantics.contentOnBrand = Primitives.colorPhosphor300
     semantics.contentInverse = Primitives.colorCarbon50
+    semantics.contentOnHero = Primitives.colorCarbon900
     semantics.borderSubtle = Primitives.colorCarbon200
     semantics.borderDefault = Primitives.colorCarbon300
     semantics.borderStrong = Primitives.colorCarbon600
+    semantics.borderHero = Primitives.colorCarbon300
     semantics.accentDefault = Primitives.colorPhosphor800
     semantics.accentStrong = Primitives.colorPhosphor900
     semantics.accentSubtle = Primitives.colorPhosphor100
     semantics.accentVivid = Primitives.colorPhosphor500
+    semantics.accentWash = Primitives.colorPhosphor500
+    semantics.accentWashAlt = Primitives.colorPhosphor800
     semantics.actionPrimary = Primitives.colorPhosphor800
     semantics.actionPrimaryHover = Primitives.colorPhosphor700
     semantics.actionPrimaryActive = Primitives.colorPhosphor900
@@ -1654,7 +2343,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorCarbon200
     semantics.actionSecondaryActive = Primitives.colorCarbon300
     semantics.actionSecondaryContent = Primitives.colorCarbon900
+    semantics.actionHeroPrimary = Primitives.colorPhosphor800
+    semantics.actionHeroPrimaryHover = Primitives.colorPhosphor700
+    semantics.actionHeroPrimaryActive = Primitives.colorPhosphor900
+    semantics.actionHeroPrimaryContent = Primitives.colorWhite
+    semantics.actionHeroPrimaryBorder = Primitives.colorPhosphor800
+    semantics.actionHeroContent = Primitives.colorCarbon900
     semantics.focusRing = Primitives.colorPhosphor700
+    semantics.focusHero = Primitives.colorPhosphor700
   }
 
   /// theme: terminal, appearance: light, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1664,15 +2360,19 @@ private extension Semantics {
     semantics.surfaceRaised = Primitives.colorWhite
     semantics.surfaceBrand = Primitives.colorBlack
     semantics.surfaceBrandAccent = Primitives.colorBlack
+    semantics.surfaceHeroAccent = Primitives.colorWhite
     semantics.contentPrimary = Primitives.colorCarbon950
     semantics.contentSecondary = Primitives.colorCarbon900
     semantics.contentMuted = Primitives.colorCarbon800
     semantics.contentOnBrand = Primitives.colorPhosphor200
+    semantics.contentOnHero = Primitives.colorCarbon950
     semantics.borderSubtle = Primitives.colorCarbon400
     semantics.borderDefault = Primitives.colorCarbon600
     semantics.borderStrong = Primitives.colorCarbon900
+    semantics.borderHero = Primitives.colorCarbon600
     semantics.accentDefault = Primitives.colorPhosphor900
     semantics.accentStrong = Primitives.colorCarbon950
+    semantics.accentWashAlt = Primitives.colorPhosphor900
     semantics.actionPrimary = Primitives.colorPhosphor900
     semantics.actionPrimaryHover = Primitives.colorPhosphor800
     semantics.actionPrimaryActive = Primitives.colorCarbon950
@@ -1681,7 +2381,13 @@ private extension Semantics {
     semantics.actionSecondaryContent = Primitives.colorCarbon950
     semantics.actionSecondaryHover = Primitives.colorCarbon100
     semantics.actionSecondaryActive = Primitives.colorCarbon200
+    semantics.actionHeroPrimary = Primitives.colorPhosphor900
+    semantics.actionHeroPrimaryHover = Primitives.colorPhosphor800
+    semantics.actionHeroPrimaryActive = Primitives.colorCarbon950
+    semantics.actionHeroPrimaryBorder = Primitives.colorCarbon900
+    semantics.actionHeroContent = Primitives.colorCarbon950
     semantics.focusRing = Primitives.colorPhosphor900
+    semantics.focusHero = Primitives.colorPhosphor900
   }
 
   /// theme: terminal, appearance: dark, contrast: normal
@@ -1697,18 +2403,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorCarbon950
     semantics.surfaceShowcase = Primitives.colorPhosphor400
     semantics.surfaceShowcaseAccent = Primitives.colorPhosphor400
+    semantics.surfaceHero = Primitives.colorBlack
+    semantics.surfaceHeroAccent = Primitives.colorCarbon950
     semantics.contentPrimary = Primitives.colorPhosphor300
     semantics.contentSecondary = Primitives.colorPhosphor400
     semantics.contentMuted = Primitives.colorCarbon400
     semantics.contentOnBrand = Primitives.colorPhosphor300
     semantics.contentInverse = Primitives.colorCarbon950
+    semantics.contentOnHero = Primitives.colorPhosphor300
     semantics.borderSubtle = Primitives.colorCarbon800
     semantics.borderDefault = Primitives.colorCarbon700
     semantics.borderStrong = Primitives.colorPhosphor600
+    semantics.borderHero = Primitives.colorCarbon700
     semantics.accentDefault = Primitives.colorPhosphor400
     semantics.accentStrong = Primitives.colorPhosphor300
     semantics.accentSubtle = Primitives.colorCarbon800
     semantics.accentVivid = Primitives.colorPhosphor300
+    semantics.accentWash = Primitives.colorPhosphor300
+    semantics.accentWashAlt = Primitives.colorPhosphor400
     semantics.actionPrimary = Primitives.colorPhosphor400
     semantics.actionPrimaryHover = Primitives.colorPhosphor300
     semantics.actionPrimaryActive = Primitives.colorPhosphor500
@@ -1718,7 +2430,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorCarbon800
     semantics.actionSecondaryActive = Primitives.colorCarbon950
     semantics.actionSecondaryContent = Primitives.colorPhosphor300
+    semantics.actionHeroPrimary = Primitives.colorPhosphor400
+    semantics.actionHeroPrimaryHover = Primitives.colorPhosphor300
+    semantics.actionHeroPrimaryActive = Primitives.colorPhosphor500
+    semantics.actionHeroPrimaryContent = Primitives.colorCarbon950
+    semantics.actionHeroPrimaryBorder = Primitives.colorPhosphor400
+    semantics.actionHeroContent = Primitives.colorPhosphor300
     semantics.focusRing = Primitives.colorPhosphor400
+    semantics.focusHero = Primitives.colorPhosphor400
   }
 
   /// theme: terminal, appearance: dark, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1728,15 +2447,19 @@ private extension Semantics {
     semantics.surfaceRaised = Primitives.colorCarbon950
     semantics.surfaceBrand = Primitives.colorBlack
     semantics.surfaceBrandAccent = Primitives.colorBlack
+    semantics.surfaceHeroAccent = Primitives.colorBlack
     semantics.contentPrimary = Primitives.colorPhosphor200
     semantics.contentSecondary = Primitives.colorPhosphor300
     semantics.contentMuted = Primitives.colorCarbon300
     semantics.contentOnBrand = Primitives.colorPhosphor200
+    semantics.contentOnHero = Primitives.colorPhosphor200
     semantics.borderSubtle = Primitives.colorCarbon600
     semantics.borderDefault = Primitives.colorCarbon400
     semantics.borderStrong = Primitives.colorPhosphor400
+    semantics.borderHero = Primitives.colorCarbon400
     semantics.accentDefault = Primitives.colorPhosphor200
     semantics.accentStrong = Primitives.colorPhosphor100
+    semantics.accentWashAlt = Primitives.colorPhosphor200
     semantics.actionPrimary = Primitives.colorPhosphor300
     semantics.actionPrimaryHover = Primitives.colorPhosphor200
     semantics.actionPrimaryActive = Primitives.colorPhosphor400
@@ -1745,7 +2468,13 @@ private extension Semantics {
     semantics.actionSecondaryContent = Primitives.colorPhosphor200
     semantics.actionSecondaryHover = Primitives.colorCarbon900
     semantics.actionSecondaryActive = Primitives.colorBlack
+    semantics.actionHeroPrimary = Primitives.colorPhosphor300
+    semantics.actionHeroPrimaryHover = Primitives.colorPhosphor200
+    semantics.actionHeroPrimaryActive = Primitives.colorPhosphor400
+    semantics.actionHeroPrimaryBorder = Primitives.colorWhite
+    semantics.actionHeroContent = Primitives.colorPhosphor200
     semantics.focusRing = Primitives.colorPhosphor200
+    semantics.focusHero = Primitives.colorPhosphor200
   }
 
   /// theme: violet, appearance: light, contrast: normal
@@ -1761,18 +2490,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorNeutral950
     semantics.surfaceShowcase = Primitives.colorViolet200
     semantics.surfaceShowcaseAccent = Primitives.colorViolet400
+    semantics.surfaceHero = Primitives.colorNeutral100
+    semantics.surfaceHeroAccent = Primitives.colorWhite
     semantics.contentPrimary = Primitives.colorNeutral800
     semantics.contentSecondary = Primitives.colorNeutral700
     semantics.contentMuted = Primitives.colorNeutral600
     semantics.contentOnBrand = Primitives.colorWhite
     semantics.contentInverse = Primitives.colorNeutral50
+    semantics.contentOnHero = Primitives.colorNeutral800
     semantics.borderSubtle = Primitives.colorNeutral100
     semantics.borderDefault = Primitives.colorNeutral200
     semantics.borderStrong = Primitives.colorNeutral400
+    semantics.borderHero = Primitives.colorNeutral200
     semantics.accentDefault = Primitives.colorViolet500
     semantics.accentStrong = Primitives.colorViolet600
     semantics.accentSubtle = Primitives.colorViolet50
     semantics.accentVivid = Primitives.colorViolet400
+    semantics.accentWash = Primitives.colorViolet400
+    semantics.accentWashAlt = Primitives.colorViolet500
     semantics.actionPrimary = Primitives.colorViolet500
     semantics.actionPrimaryHover = Primitives.colorViolet400
     semantics.actionPrimaryActive = Primitives.colorViolet600
@@ -1782,7 +2517,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorNeutral200
     semantics.actionSecondaryActive = Primitives.colorNeutral300
     semantics.actionSecondaryContent = Primitives.colorNeutral800
+    semantics.actionHeroPrimary = Primitives.colorViolet500
+    semantics.actionHeroPrimaryHover = Primitives.colorViolet400
+    semantics.actionHeroPrimaryActive = Primitives.colorViolet600
+    semantics.actionHeroPrimaryContent = Primitives.colorWhite
+    semantics.actionHeroPrimaryBorder = Primitives.colorViolet500
+    semantics.actionHeroContent = Primitives.colorNeutral800
     semantics.focusRing = Primitives.colorViolet400
+    semantics.focusHero = Primitives.colorViolet400
   }
 
   /// theme: violet, appearance: light, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1792,11 +2534,14 @@ private extension Semantics {
     semantics.contentPrimary = Primitives.colorNeutral900
     semantics.contentSecondary = Primitives.colorNeutral800
     semantics.contentMuted = Primitives.colorNeutral700
+    semantics.contentOnHero = Primitives.colorNeutral900
     semantics.borderSubtle = Primitives.colorNeutral300
     semantics.borderDefault = Primitives.colorNeutral500
     semantics.borderStrong = Primitives.colorNeutral800
+    semantics.borderHero = Primitives.colorNeutral500
     semantics.accentDefault = Primitives.colorViolet600
     semantics.accentStrong = Primitives.colorViolet700
+    semantics.accentWashAlt = Primitives.colorViolet600
     semantics.actionPrimary = Primitives.colorViolet600
     semantics.actionPrimaryHover = Primitives.colorViolet500
     semantics.actionPrimaryActive = Primitives.colorViolet700
@@ -1805,7 +2550,13 @@ private extension Semantics {
     semantics.actionSecondaryContent = Primitives.colorNeutral900
     semantics.actionSecondaryHover = Primitives.colorNeutral100
     semantics.actionSecondaryActive = Primitives.colorNeutral200
+    semantics.actionHeroPrimary = Primitives.colorViolet600
+    semantics.actionHeroPrimaryHover = Primitives.colorViolet500
+    semantics.actionHeroPrimaryActive = Primitives.colorViolet700
+    semantics.actionHeroPrimaryBorder = Primitives.colorNeutral800
+    semantics.actionHeroContent = Primitives.colorNeutral900
     semantics.focusRing = Primitives.colorViolet600
+    semantics.focusHero = Primitives.colorViolet600
   }
 
   /// theme: violet, appearance: dark, contrast: normal
@@ -1821,18 +2572,24 @@ private extension Semantics {
     semantics.surfaceScrim = Primitives.colorNeutral950
     semantics.surfaceShowcase = Primitives.colorViolet900
     semantics.surfaceShowcaseAccent = Primitives.colorViolet700
+    semantics.surfaceHero = Primitives.colorBlack
+    semantics.surfaceHeroAccent = Primitives.colorNeutral900
     semantics.contentPrimary = Primitives.colorNeutral50
     semantics.contentSecondary = Primitives.colorNeutral200
     semantics.contentMuted = Primitives.colorNeutral400
     semantics.contentOnBrand = Primitives.colorWhite
     semantics.contentInverse = Primitives.colorNeutral900
+    semantics.contentOnHero = Primitives.colorNeutral50
     semantics.borderSubtle = Primitives.colorNeutral800
     semantics.borderDefault = Primitives.colorNeutral700
     semantics.borderStrong = Primitives.colorNeutral500
+    semantics.borderHero = Primitives.colorNeutral700
     semantics.accentDefault = Primitives.colorViolet300
     semantics.accentStrong = Primitives.colorViolet200
     semantics.accentSubtle = Primitives.colorViolet800
     semantics.accentVivid = Primitives.colorViolet400
+    semantics.accentWash = Primitives.colorViolet400
+    semantics.accentWashAlt = Primitives.colorViolet300
     semantics.actionPrimary = Primitives.colorViolet400
     semantics.actionPrimaryHover = Primitives.colorViolet500
     semantics.actionPrimaryActive = Primitives.colorViolet600
@@ -1842,7 +2599,14 @@ private extension Semantics {
     semantics.actionSecondaryHover = Primitives.colorNeutral600
     semantics.actionSecondaryActive = Primitives.colorNeutral500
     semantics.actionSecondaryContent = Primitives.colorNeutral50
+    semantics.actionHeroPrimary = Primitives.colorViolet400
+    semantics.actionHeroPrimaryHover = Primitives.colorViolet500
+    semantics.actionHeroPrimaryActive = Primitives.colorViolet600
+    semantics.actionHeroPrimaryContent = Primitives.colorWhite
+    semantics.actionHeroPrimaryBorder = Primitives.colorViolet400
+    semantics.actionHeroContent = Primitives.colorNeutral50
     semantics.focusRing = Primitives.colorViolet300
+    semantics.focusHero = Primitives.colorViolet300
   }
 
   /// theme: violet, appearance: dark, contrast: high — a delta over the slice below it, exactly as the CSS block is
@@ -1850,13 +2614,16 @@ private extension Semantics {
   static func applyColorVioletDarkHigh(_ semantics: inout Semantics) {
     semantics.surfaceBase = Primitives.colorNeutral950
     semantics.surfaceRaised = Primitives.colorNeutral900
+    semantics.surfaceHeroAccent = Primitives.colorNeutral950
     semantics.contentSecondary = Primitives.colorNeutral50
     semantics.contentMuted = Primitives.colorNeutral100
     semantics.borderSubtle = Primitives.colorNeutral600
     semantics.borderDefault = Primitives.colorNeutral400
     semantics.borderStrong = Primitives.colorNeutral200
+    semantics.borderHero = Primitives.colorNeutral400
     semantics.accentDefault = Primitives.colorViolet200
     semantics.accentStrong = Primitives.colorViolet100
+    semantics.accentWashAlt = Primitives.colorViolet200
     semantics.actionPrimary = Primitives.colorViolet200
     semantics.actionPrimaryHover = Primitives.colorViolet100
     semantics.actionPrimaryActive = Primitives.colorViolet50
@@ -1866,7 +2633,14 @@ private extension Semantics {
     semantics.actionSecondaryContent = Primitives.colorNeutral50
     semantics.actionSecondaryHover = Primitives.colorNeutral700
     semantics.actionSecondaryActive = Primitives.colorNeutral600
+    semantics.actionHeroPrimary = Primitives.colorViolet200
+    semantics.actionHeroPrimaryHover = Primitives.colorViolet100
+    semantics.actionHeroPrimaryActive = Primitives.colorViolet50
+    semantics.actionHeroPrimaryContent = Primitives.colorNeutral900
+    semantics.actionHeroPrimaryBorder = Primitives.colorNeutral200
+    semantics.actionHeroContent = Primitives.colorNeutral50
     semantics.focusRing = Primitives.colorViolet200
+    semantics.focusHero = Primitives.colorViolet200
   }
 
   /// density: comfortable
@@ -1995,6 +2769,8 @@ private extension Semantics {
     semantics.radiusControl = Primitives.radiusNone
     semantics.radiusCard = Primitives.radiusNone
     semantics.radiusPill = Primitives.radiusNone
+    semantics.strokeWidthRule = Primitives.stroke0
+    semantics.strokeRuleInset = Primitives.space0
     semantics.strokeWidthHairline = Primitives.strokeThin
     semantics.strokeWidthEmphasis = Primitives.strokeHeavy
     semantics.strokeStyle = Primitives.strokeStyleSolid
@@ -2057,6 +2833,7 @@ private extension Semantics {
     semantics.selectionRingWidth = Primitives.stroke0
     semantics.selectionRadius = Primitives.radiusNone
     semantics.selectionShadow = Primitives.shadowHardSmInk
+    semantics.headingCase = Primitives.textTransformUppercase
     semantics.actionPrimaryShadowRest = Primitives.shadowHardMdInk
     semantics.actionPrimaryShadowHover = Primitives.shadowHardLgInk
     semantics.actionPrimaryShadowPress = Primitives.shadowHardSmInk
@@ -2065,6 +2842,7 @@ private extension Semantics {
     semantics.actionSecondaryShadowHover = Primitives.shadowHardMdInk
     semantics.actionSecondaryShadowPress = Primitives.shadowNone
     semantics.actionSecondaryPressOffset = Primitives.pressSm
+    semantics.actionFont = Primitives.fontFamilyMono
     semantics.actionCase = Primitives.textTransformUppercase
     semantics.actionTracking = Primitives.fontTrackingWidest
   }
@@ -2075,6 +2853,8 @@ private extension Semantics {
     semantics.radiusControl = Primitives.radiusXl
     semantics.radiusCard = Primitives.radius2xl
     semantics.radiusPill = Primitives.radiusFull
+    semantics.strokeWidthRule = Primitives.stroke0
+    semantics.strokeRuleInset = Primitives.space0
     semantics.strokeWidthHairline = Primitives.strokeHairline
     semantics.strokeWidthEmphasis = Primitives.strokeHairline
     semantics.strokeStyle = Primitives.strokeStyleSolid
@@ -2137,6 +2917,7 @@ private extension Semantics {
     semantics.selectionRingWidth = Primitives.stroke0
     semantics.selectionRadius = Primitives.radiusXl
     semantics.selectionShadow = Primitives.shadowGlassSm
+    semantics.headingCase = Primitives.textTransformUppercase
     semantics.actionPrimaryShadowRest = Primitives.shadowGlassSm
     semantics.actionPrimaryShadowHover = Primitives.shadowGlassMd
     semantics.actionPrimaryShadowPress = Primitives.shadowGlassSm
@@ -2145,7 +2926,176 @@ private extension Semantics {
     semantics.actionSecondaryShadowHover = Primitives.shadowGlassSm
     semantics.actionSecondaryShadowPress = Primitives.shadowNone
     semantics.actionSecondaryPressOffset = Primitives.pressNone
+    semantics.actionFont = Primitives.fontFamilySans
     semantics.actionCase = Primitives.textTransformNone
+    semantics.actionTracking = Primitives.fontTrackingWide
+  }
+
+  /// theme: linen
+  /// Web equivalent: `[data-theme="linen"]`
+  static func applyExprLinen(_ semantics: inout Semantics) {
+    semantics.radiusControl = Primitives.radiusFull
+    semantics.radiusCard = Primitives.radiusNone
+    semantics.radiusPill = Primitives.radiusFull
+    semantics.strokeWidthRule = Primitives.stroke0
+    semantics.strokeRuleInset = Primitives.space0
+    semantics.strokeWidthHairline = Primitives.strokeHairline
+    semantics.strokeWidthEmphasis = Primitives.strokeHairline
+    semantics.strokeStyle = Primitives.strokeStyleSolid
+    semantics.shadowFlat = Primitives.shadowNone
+    semantics.shadowRaised = Primitives.shadowNone
+    semantics.shadowOverlay = Primitives.shadowSoftLg
+    semantics.shadowFocus = Primitives.shadowNone
+    semantics.fontDisplay = Primitives.fontFamilyGeometric
+    semantics.fontBody = Primitives.fontFamilyGeometric
+    semantics.fontMono = Primitives.fontFamilyMono
+    semantics.weightDisplay = Primitives.fontWeightBold
+    semantics.weightBody = Primitives.fontWeightRegular
+    semantics.weightEmphasis = Primitives.fontWeightMedium
+    semantics.weightStrong = Primitives.fontWeightSemibold
+    semantics.trackingDisplay = Primitives.fontTrackingTighter
+    semantics.trackingBody = Primitives.fontTrackingNone
+    semantics.trackingCaps = Primitives.fontTrackingWidest
+    semantics.textOverlineWeight = Primitives.fontWeightSemibold
+    semantics.textOverlineTracking = Primitives.fontTrackingWidest
+    semantics.textOverlineFamily = Primitives.fontFamilyGeometric
+    semantics.textCaptionWeight = Primitives.fontWeightMedium
+    semantics.textCaptionTracking = Primitives.fontTrackingNone
+    semantics.textCaptionFamily = Primitives.fontFamilyGeometric
+    semantics.textButtonWeight = Primitives.fontWeightMedium
+    semantics.textButtonTracking = Primitives.fontTrackingNone
+    semantics.textButtonFamily = Primitives.fontFamilyGeometric
+    semantics.textBody2Weight = Primitives.fontWeightSemibold
+    semantics.textBody2Tracking = Primitives.fontTrackingNone
+    semantics.textBody2Family = Primitives.fontFamilyGeometric
+    semantics.textBody1Weight = Primitives.fontWeightRegular
+    semantics.textBody1Tracking = Primitives.fontTrackingNone
+    semantics.textBody1Family = Primitives.fontFamilyGeometric
+    semantics.textSubtitle2Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle2Tracking = Primitives.fontTrackingNone
+    semantics.textSubtitle2Family = Primitives.fontFamilyGeometric
+    semantics.textSubtitle1Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle1Tracking = Primitives.fontTrackingNone
+    semantics.textSubtitle1Family = Primitives.fontFamilyGeometric
+    semantics.textH6Weight = Primitives.fontWeightSemibold
+    semantics.textH6Tracking = Primitives.fontTrackingTighter
+    semantics.textH6Family = Primitives.fontFamilyGeometric
+    semantics.textH5Weight = Primitives.fontWeightBold
+    semantics.textH5Tracking = Primitives.fontTrackingTighter
+    semantics.textH5Family = Primitives.fontFamilyGeometric
+    semantics.textH4Weight = Primitives.fontWeightBold
+    semantics.textH4Tracking = Primitives.fontTrackingTighter
+    semantics.textH4Family = Primitives.fontFamilyGeometric
+    semantics.textH3Weight = Primitives.fontWeightBold
+    semantics.textH3Tracking = Primitives.fontTrackingTighter
+    semantics.textH3Family = Primitives.fontFamilyGeometric
+    semantics.textH2Weight = Primitives.fontWeightBold
+    semantics.textH2Tracking = Primitives.fontTrackingTighter
+    semantics.textH2Family = Primitives.fontFamilyGeometric
+    semantics.textH1Weight = Primitives.fontWeightBold
+    semantics.textH1Tracking = Primitives.fontTrackingTighter
+    semantics.textH1Family = Primitives.fontFamilyGeometric
+    semantics.materialBlur = Primitives.blurMd
+    semantics.selectionFillOpacity = Primitives.opacity100
+    semantics.selectionIndicatorWidth = Primitives.stroke0
+    semantics.selectionRingWidth = Primitives.stroke0
+    semantics.selectionRadius = Primitives.radiusFull
+    semantics.selectionShadow = Primitives.shadowNone
+    semantics.headingCase = Primitives.textTransformNone
+    semantics.actionPrimaryShadowRest = Primitives.shadowNone
+    semantics.actionPrimaryShadowHover = Primitives.shadowNone
+    semantics.actionPrimaryShadowPress = Primitives.shadowNone
+    semantics.actionPrimaryPressOffset = Primitives.pressNone
+    semantics.actionSecondaryShadowRest = Primitives.shadowNone
+    semantics.actionSecondaryShadowHover = Primitives.shadowNone
+    semantics.actionSecondaryShadowPress = Primitives.shadowNone
+    semantics.actionSecondaryPressOffset = Primitives.pressNone
+    semantics.actionFont = Primitives.fontFamilyGeometric
+    semantics.actionCase = Primitives.textTransformNone
+    semantics.actionTracking = Primitives.fontTrackingNone
+  }
+
+  /// theme: meridian
+  /// Web equivalent: `[data-theme="meridian"]`
+  static func applyExprMeridian(_ semantics: inout Semantics) {
+    semantics.radiusControl = Primitives.radiusFull
+    semantics.radiusCard = Primitives.radiusNone
+    semantics.radiusPill = Primitives.radiusFull
+    semantics.strokeWidthRule = Primitives.strokeHairline
+    semantics.strokeRuleInset = Primitives.space6
+    semantics.strokeWidthHairline = Primitives.strokeHairline
+    semantics.strokeWidthEmphasis = Primitives.strokeHairline
+    semantics.strokeStyle = Primitives.strokeStyleSolid
+    semantics.shadowFlat = Primitives.shadowNone
+    semantics.shadowRaised = Primitives.shadowNone
+    semantics.shadowOverlay = Primitives.shadowSoftLg
+    semantics.shadowFocus = Primitives.shadowNone
+    semantics.fontDisplay = Primitives.fontFamilyEditorial
+    semantics.fontBody = Primitives.fontFamilyGrotesk
+    semantics.fontMono = Primitives.fontFamilyGroteskMono
+    semantics.weightDisplay = Primitives.fontWeightMedium
+    semantics.weightBody = Primitives.fontWeightRegular
+    semantics.weightEmphasis = Primitives.fontWeightRegular
+    semantics.weightStrong = Primitives.fontWeightMedium
+    semantics.trackingDisplay = Primitives.fontTrackingTight
+    semantics.trackingBody = Primitives.fontTrackingNone
+    semantics.trackingCaps = Primitives.fontTrackingWidest
+    semantics.textOverlineWeight = Primitives.fontWeightMedium
+    semantics.textOverlineTracking = Primitives.fontTrackingWidest
+    semantics.textOverlineFamily = Primitives.fontFamilyGrotesk
+    semantics.textCaptionWeight = Primitives.fontWeightRegular
+    semantics.textCaptionTracking = Primitives.fontTrackingNone
+    semantics.textCaptionFamily = Primitives.fontFamilyGrotesk
+    semantics.textButtonWeight = Primitives.fontWeightRegular
+    semantics.textButtonTracking = Primitives.fontTrackingNone
+    semantics.textButtonFamily = Primitives.fontFamilyGrotesk
+    semantics.textBody2Weight = Primitives.fontWeightMedium
+    semantics.textBody2Tracking = Primitives.fontTrackingNone
+    semantics.textBody2Family = Primitives.fontFamilyGrotesk
+    semantics.textBody1Weight = Primitives.fontWeightRegular
+    semantics.textBody1Tracking = Primitives.fontTrackingNone
+    semantics.textBody1Family = Primitives.fontFamilyGrotesk
+    semantics.textSubtitle2Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle2Tracking = Primitives.fontTrackingNone
+    semantics.textSubtitle2Family = Primitives.fontFamilyGrotesk
+    semantics.textSubtitle1Weight = Primitives.fontWeightRegular
+    semantics.textSubtitle1Tracking = Primitives.fontTrackingNone
+    semantics.textSubtitle1Family = Primitives.fontFamilyGrotesk
+    semantics.textH6Weight = Primitives.fontWeightMedium
+    semantics.textH6Tracking = Primitives.fontTrackingTight
+    semantics.textH6Family = Primitives.fontFamilyEditorial
+    semantics.textH5Weight = Primitives.fontWeightMedium
+    semantics.textH5Tracking = Primitives.fontTrackingTight
+    semantics.textH5Family = Primitives.fontFamilyEditorial
+    semantics.textH4Weight = Primitives.fontWeightMedium
+    semantics.textH4Tracking = Primitives.fontTrackingTight
+    semantics.textH4Family = Primitives.fontFamilyEditorial
+    semantics.textH3Weight = Primitives.fontWeightMedium
+    semantics.textH3Tracking = Primitives.fontTrackingTight
+    semantics.textH3Family = Primitives.fontFamilyEditorial
+    semantics.textH2Weight = Primitives.fontWeightMedium
+    semantics.textH2Tracking = Primitives.fontTrackingTight
+    semantics.textH2Family = Primitives.fontFamilyEditorial
+    semantics.textH1Weight = Primitives.fontWeightMedium
+    semantics.textH1Tracking = Primitives.fontTrackingTight
+    semantics.textH1Family = Primitives.fontFamilyEditorial
+    semantics.materialBlur = Primitives.blurMd
+    semantics.selectionFillOpacity = Primitives.opacity100
+    semantics.selectionIndicatorWidth = Primitives.stroke0
+    semantics.selectionRingWidth = Primitives.stroke0
+    semantics.selectionRadius = Primitives.radiusFull
+    semantics.selectionShadow = Primitives.shadowNone
+    semantics.headingCase = Primitives.textTransformNone
+    semantics.actionPrimaryShadowRest = Primitives.shadowNone
+    semantics.actionPrimaryShadowHover = Primitives.shadowNone
+    semantics.actionPrimaryShadowPress = Primitives.shadowNone
+    semantics.actionPrimaryPressOffset = Primitives.pressNone
+    semantics.actionSecondaryShadowRest = Primitives.shadowNone
+    semantics.actionSecondaryShadowHover = Primitives.shadowNone
+    semantics.actionSecondaryShadowPress = Primitives.shadowNone
+    semantics.actionSecondaryPressOffset = Primitives.pressNone
+    semantics.actionFont = Primitives.fontFamilyGroteskMono
+    semantics.actionCase = Primitives.textTransformUppercase
     semantics.actionTracking = Primitives.fontTrackingWide
   }
 
@@ -2155,6 +3105,8 @@ private extension Semantics {
     semantics.radiusControl = Primitives.radiusXs
     semantics.radiusCard = Primitives.radiusSm
     semantics.radiusPill = Primitives.radiusFull
+    semantics.strokeWidthRule = Primitives.stroke0
+    semantics.strokeRuleInset = Primitives.space0
     semantics.strokeWidthHairline = Primitives.strokeHairline
     semantics.strokeWidthEmphasis = Primitives.strokeHairline
     semantics.strokeStyle = Primitives.strokeStyleSolid
@@ -2217,6 +3169,7 @@ private extension Semantics {
     semantics.selectionRingWidth = Primitives.stroke0
     semantics.selectionRadius = Primitives.radiusXs
     semantics.selectionShadow = Primitives.shadowNone
+    semantics.headingCase = Primitives.textTransformUppercase
     semantics.actionPrimaryShadowRest = Primitives.shadowNone
     semantics.actionPrimaryShadowHover = Primitives.shadowSoftMd
     semantics.actionPrimaryShadowPress = Primitives.shadowNone
@@ -2225,6 +3178,7 @@ private extension Semantics {
     semantics.actionSecondaryShadowHover = Primitives.shadowSoftSm
     semantics.actionSecondaryShadowPress = Primitives.shadowNone
     semantics.actionSecondaryPressOffset = Primitives.pressNone
+    semantics.actionFont = Primitives.fontFamilySans
     semantics.actionCase = Primitives.textTransformNone
     semantics.actionTracking = Primitives.fontTrackingNone
   }
@@ -2235,6 +3189,8 @@ private extension Semantics {
     semantics.radiusControl = Primitives.radiusXl
     semantics.radiusCard = Primitives.radius3xl
     semantics.radiusPill = Primitives.radiusFull
+    semantics.strokeWidthRule = Primitives.stroke0
+    semantics.strokeRuleInset = Primitives.space0
     semantics.strokeWidthHairline = Primitives.strokeHairline
     semantics.strokeWidthEmphasis = Primitives.strokeThin
     semantics.strokeStyle = Primitives.strokeStyleSolid
@@ -2297,6 +3253,7 @@ private extension Semantics {
     semantics.selectionRingWidth = Primitives.stroke0
     semantics.selectionRadius = Primitives.radiusFull
     semantics.selectionShadow = Primitives.shadowGlowSm
+    semantics.headingCase = Primitives.textTransformUppercase
     semantics.actionPrimaryShadowRest = Primitives.shadowGlowSm
     semantics.actionPrimaryShadowHover = Primitives.shadowGlowMd
     semantics.actionPrimaryShadowPress = Primitives.shadowGlowLg
@@ -2305,6 +3262,7 @@ private extension Semantics {
     semantics.actionSecondaryShadowHover = Primitives.shadowGlowSm
     semantics.actionSecondaryShadowPress = Primitives.shadowGlowMd
     semantics.actionSecondaryPressOffset = Primitives.pressNone
+    semantics.actionFont = Primitives.fontFamilySans
     semantics.actionCase = Primitives.textTransformNone
     semantics.actionTracking = Primitives.fontTrackingWider
   }
@@ -2315,6 +3273,8 @@ private extension Semantics {
     semantics.radiusControl = Primitives.radiusNone
     semantics.radiusCard = Primitives.radiusXs
     semantics.radiusPill = Primitives.radiusNone
+    semantics.strokeWidthRule = Primitives.stroke0
+    semantics.strokeRuleInset = Primitives.space0
     semantics.strokeWidthHairline = Primitives.strokeHairline
     semantics.strokeWidthEmphasis = Primitives.strokeHairline
     semantics.strokeStyle = Primitives.strokeStyleDashed
@@ -2377,6 +3337,7 @@ private extension Semantics {
     semantics.selectionRingWidth = Primitives.strokeHairline
     semantics.selectionRadius = Primitives.radiusNone
     semantics.selectionShadow = Primitives.shadowPhosphorSm
+    semantics.headingCase = Primitives.textTransformUppercase
     semantics.actionPrimaryShadowRest = Primitives.shadowPhosphorSm
     semantics.actionPrimaryShadowHover = Primitives.shadowPhosphorMd
     semantics.actionPrimaryShadowPress = Primitives.shadowPhosphorLg
@@ -2385,6 +3346,7 @@ private extension Semantics {
     semantics.actionSecondaryShadowHover = Primitives.shadowPhosphorSm
     semantics.actionSecondaryShadowPress = Primitives.shadowPhosphorMd
     semantics.actionSecondaryPressOffset = Primitives.pressNone
+    semantics.actionFont = Primitives.fontFamilyMono
     semantics.actionCase = Primitives.textTransformUppercase
     semantics.actionTracking = Primitives.fontTrackingWidest
   }
@@ -2395,6 +3357,8 @@ private extension Semantics {
     semantics.radiusControl = Primitives.radiusMd
     semantics.radiusCard = Primitives.radiusMd
     semantics.radiusPill = Primitives.radiusFull
+    semantics.strokeWidthRule = Primitives.stroke0
+    semantics.strokeRuleInset = Primitives.space0
     semantics.strokeWidthHairline = Primitives.strokeHairline
     semantics.strokeWidthEmphasis = Primitives.strokeThin
     semantics.strokeStyle = Primitives.strokeStyleSolid
@@ -2457,6 +3421,7 @@ private extension Semantics {
     semantics.selectionRingWidth = Primitives.stroke0
     semantics.selectionRadius = Primitives.radiusXs
     semantics.selectionShadow = Primitives.shadowNone
+    semantics.headingCase = Primitives.textTransformUppercase
     semantics.actionPrimaryShadowRest = Primitives.shadowSoftSm
     semantics.actionPrimaryShadowHover = Primitives.shadowSoftMd
     semantics.actionPrimaryShadowPress = Primitives.shadowNone
@@ -2465,6 +3430,7 @@ private extension Semantics {
     semantics.actionSecondaryShadowHover = Primitives.shadowSoftSm
     semantics.actionSecondaryShadowPress = Primitives.shadowNone
     semantics.actionSecondaryPressOffset = Primitives.pressNone
+    semantics.actionFont = Primitives.fontFamilySans
     semantics.actionCase = Primitives.textTransformNone
     semantics.actionTracking = Primitives.fontTrackingWide
   }
@@ -2493,6 +3459,8 @@ public extension Semantics {
     case .terminal: applyExprTerminal(&semantics)
     case .solar: applyExprSolar(&semantics)
     case .glass: applyExprGlass(&semantics)
+    case .meridian: applyExprMeridian(&semantics)
+    case .linen: applyExprLinen(&semantics)
     }
     switch density {
     case .compact: applyDimCompact(&semantics)
@@ -2536,6 +3504,18 @@ public extension Semantics {
     case (.glass, .dark):
       applyColorGlassDarkNormal(&semantics)
       if contrast == .high { applyColorGlassDarkHigh(&semantics) }
+    case (.meridian, .light):
+      applyColorMeridianLightNormal(&semantics)
+      if contrast == .high { applyColorMeridianLightHigh(&semantics) }
+    case (.meridian, .dark):
+      applyColorMeridianDarkNormal(&semantics)
+      if contrast == .high { applyColorMeridianDarkHigh(&semantics) }
+    case (.linen, .light):
+      applyColorLinenLightNormal(&semantics)
+      if contrast == .high { applyColorLinenLightHigh(&semantics) }
+    case (.linen, .dark):
+      applyColorLinenDarkNormal(&semantics)
+      if contrast == .high { applyColorLinenDarkHigh(&semantics) }
     }
     return semantics
   }
@@ -2560,7 +3540,7 @@ public struct Components: Sendable {
   public var buttonCase: TokenTextCase { semantics.actionCase }
   public var buttonDuration: TimeInterval { semantics.motionDurationSlow }
   public var buttonEasing: TokenCurve { semantics.motionEaseStandard }
-  public var buttonFontFamily: [String] { semantics.fontBody }
+  public var buttonFontFamily: [String] { semantics.actionFont }
   public var buttonFontSize: CGFloat { semantics.textButtonSize }
   public var buttonFontWeight: Int { semantics.textButtonWeight }
   public var buttonLeading: Double { semantics.textButtonLeading }
@@ -2619,12 +3599,14 @@ public struct Components: Sendable {
   public var headingFontFamily: [String] { semantics.fontDisplay }
   public var headingFontWeight: Int { semantics.weightDisplay }
   public var headingTracking: TokenEm { semantics.trackingDisplay }
-  public var heroBg: TokenColor { semantics.surfaceSunken }
-  public var heroBgAccent: TokenColor { semantics.surfaceBase }
+  public var heroBg: TokenColor { semantics.surfaceHero }
+  public var heroBgAccent: TokenColor { semantics.surfaceHeroAccent }
+  public var heroCase: TokenTextCase { semantics.headingCase }
   public var heroDuration: TimeInterval { semantics.motionDurationSlow }
   public var heroEasing: TokenCurve { semantics.motionEaseEntrance }
-  public var heroFg: TokenColor { semantics.contentPrimary }
+  public var heroFg: TokenColor { semantics.contentOnHero }
   public var heroFgMuted: TokenColor { semantics.contentSecondary }
+  public var heroFocus: TokenColor { semantics.focusHero }
   public var heroFontFamily: [String] { semantics.fontDisplay }
   public var heroFontSizeMax: CGFloat { semantics.displayHeroMax }
   public var heroFontSizeMaxWide: CGFloat { semantics.displayHeroMaxWide }
@@ -2640,8 +3622,17 @@ public struct Components: Sendable {
   public var heroInkTertiary: TokenColor { semantics.accentDefault }
   public var heroMaxWidth: CGFloat { semantics.measurePage }
   public var heroPadX: CGFloat { semantics.spaceGutter }
+  public var heroPrimaryBg: TokenColor { semantics.actionHeroPrimary }
+  public var heroPrimaryBgActive: TokenColor { semantics.actionHeroPrimaryActive }
+  public var heroPrimaryBgHover: TokenColor { semantics.actionHeroPrimaryHover }
+  public var heroPrimaryBorder: TokenColor { semantics.actionHeroPrimaryBorder }
+  public var heroPrimaryFg: TokenColor { semantics.actionHeroPrimaryContent }
+  public var heroSecondaryBorder: TokenColor { semantics.borderHero }
+  public var heroSecondaryFg: TokenColor { semantics.actionHeroContent }
   public var heroStrokeWidth: CGFloat { semantics.strokeWidthEmphasis }
   public var heroTracking: TokenEm { semantics.trackingDisplay }
+  public var heroWash: TokenColor { semantics.accentWash }
+  public var heroWashAccent: TokenColor { semantics.accentWashAlt }
   public var inputBg: TokenColor { semantics.surfaceRaised }
   public var inputBgDisabled: TokenColor { semantics.surfaceSunken }
   public var inputBorderColor: TokenColor { semantics.borderDefault }
@@ -2758,6 +3749,10 @@ public struct Components: Sendable {
   public var radioGroupOptionRingWidth: CGFloat { semantics.selectionRingWidth }
   public var radioGroupOptionShadowSelected: [TokenShadowLayer] { semantics.selectionShadow }
   public var radioGroupRowGap: CGFloat { semantics.spaceStackXs }
+  public var ruleColor: TokenColor { semantics.borderDefault }
+  public var ruleInset: CGFloat { semantics.strokeRuleInset }
+  public var ruleStyle: TokenStrokeStyle { semantics.strokeStyle }
+  public var ruleWidth: CGFloat { semantics.strokeWidthRule }
   public var sectionGap: CGFloat { semantics.spaceSection }
   public var sectionMaxWidth: CGFloat { semantics.measurePage }
   public var sectionPadX: CGFloat { semantics.spaceGutter }

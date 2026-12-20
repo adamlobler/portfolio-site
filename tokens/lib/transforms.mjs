@@ -18,13 +18,19 @@
 /**
  * Families that the web resolves through a variable rather than by name.
  *
- * `--font-inter` is the self-hosted subset `next/font` emits in
- * `app/layout.tsx`. It is deliberately *not* in the token: loading a font is an
+ * `--font-inter` and its neighbours are the self-hosted subsets `next/font`
+ * emits in `app/layout.tsx`. It is deliberately *not* in the token: loading a font is an
  * application concern, and a token that named a CSS variable would be a token
  * that only works inside this app. The alias is applied on output, here, where
  * the target is already known to be the web.
  */
-const WEB_FONT_ALIAS = { Inter: "var(--font-inter)" };
+const WEB_FONT_ALIAS = {
+  Inter: "var(--font-inter)",
+  Newsreader: "var(--font-newsreader)",
+  Geist: "var(--font-geist)",
+  "Geist Mono": "var(--font-geist-mono)",
+  "Plus Jakarta Sans": "var(--font-jakarta)",
+};
 
 /** Exactly as authored — these are decimals from JSON, so no rounding. */
 const num = (n) => String(n);

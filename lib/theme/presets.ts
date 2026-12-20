@@ -9,7 +9,7 @@
  * It lives here rather than in `tokens/lib/axes.mjs` because it is an
  * editorial pairing, not a structural fact: the token build has no business
  * knowing that brutalist reads better tight. The `Record<Theme, Density>` is
- * what keeps it honest — a seventh theme added to the manifest is a type error
+ * what keeps it honest — a new theme added to the manifest is a type error
  * until someone decides what density it wants.
  */
 
@@ -24,6 +24,8 @@ export const THEME_DENSITY: Record<Theme, Density> = {
   terminal: "compact",
   solar: "spacious",
   glass: "comfortable",
+  meridian: "comfortable",
+  linen: "spacious",
 };
 
 /**
@@ -32,12 +34,12 @@ export const THEME_DENSITY: Record<Theme, Density> = {
  * The same kind of editorial pairing as `THEME_DENSITY` above, applied the
  * same way: picking a theme writes it, and `/lab` owns the choice again the
  * moment it is used. A theme is a whole visual argument — `brutalist` is hard
- * edges and no easing, `glass` is refraction — and soft blobs behind all six
+ * edges and no easing, `glass` is refraction — and soft blobs behind every one
  * was the one place that argument stopped being made.
  *
  * It imports `TreatmentId` from `lib/hero/ids` and nothing else, so this file
  * stays in the eagerly-loaded half: naming a treatment must not drag the
- * registry, and with it all seven treatments, into the homepage's first chunk.
+ * registry, and with it all the treatments, into the homepage's first chunk.
  *
  * Provisional. These are first guesses to be judged in `/lab`'s matrix, not
  * conclusions.
@@ -49,6 +51,8 @@ export const THEME_TREATMENT: Record<Theme, TreatmentId> = {
   terminal: "scanline",
   solar: "rays",
   glass: "caustics",
+  meridian: "curtain",
+  linen: "daylight",
 };
 
 /**

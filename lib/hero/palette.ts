@@ -18,7 +18,7 @@
 import { useEffect, useState } from "react";
 
 import { useAxes } from "../theme/store";
-import { inkCeiling, type Rgb } from "./contrast";
+import { contrastRatio, inkCeiling, type Rgb } from "./contrast";
 import type { HeroPalette } from "./types";
 
 /** The CSS custom properties the canvas is allowed to know about. */
@@ -31,6 +31,8 @@ const VARS = [
   "--cmp-hero-ink-tertiary",
   "--cmp-hero-glow",
   "--cmp-hero-grid",
+  "--cmp-hero-wash",
+  "--cmp-hero-wash-accent",
   "--cmp-hero-stroke-width",
 ] as const;
 
@@ -82,6 +84,10 @@ const ROOT: Record<string, Rgb> = {
  */
 const MIN_RATIO = 4.5;
 
+/** The floor for a theme's own two-colour wash: WCAG's large-text ratio, the
+ *  same one the build scores `surface.hero` against. */
+const WASH_RATIO = 3;
+
 export function readPalette(element: Element): HeroPalette {
   const style = getComputedStyle(element);
   const read = (name: (typeof VARS)[number]) =>
@@ -111,7 +117,14 @@ export function readPalette(element: Element): HeroPalette {
   const sunken = readRgb(bg, base);
   const fgRgb = readRgb(read("--cmp-hero-fg"), base);
 
+  const wash = [
+    readRgb(read("--cmp-hero-wash"), sunken),
+    readRgb(read("--cmp-hero-wash-accent"), sunken),
+  ] as const;
+
   return {
+    wash,
+    washSafe: wash.every((rgb) => contrastRatio(rgb, fgRgb) >= WASH_RATIO),
     bg,
     ink: [
       read("--cmp-hero-ink-primary"),

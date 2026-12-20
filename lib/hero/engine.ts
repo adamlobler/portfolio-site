@@ -236,7 +236,8 @@ export function createEngine({
    * doing it in six places that could each drift from the gate.
    */
   const clampInk = () => {
-    const ceiling = current.maxInkAlpha;
+    const ceiling =
+      treatment.washOnly && current.washSafe ? 1 : current.maxInkAlpha;
     if (!(ceiling < 1)) return;
     ctx.save();
     /**

@@ -24,6 +24,8 @@ import { AXES } from "../tokens/lib/axes.mjs";
 
 /** Must match `MIN_RATIO` in `lib/hero/palette.ts`. */
 const MIN_RATIO = 4.5;
+/** Must match `WASH_RATIO` in `lib/hero/palette.ts`. */
+const WASH_RATIO = 3;
 
 /**
  * The least canvas a theme may be left with. Below this the treatment is a
@@ -130,14 +132,29 @@ for (const theme of AXES.theme.values) {
       };
 
       const base = over(value("--sem-surface-base"), ROOT[appearance]);
-      const sunken = over(value("--sem-surface-sunken"), base);
-      const ink = over(value("--sem-content-primary"), base);
+      const hero = over(
+        value("--sem-surface-hero"),
+        over(value("--sem-surface-hero-accent"), ROOT[appearance])
+      );
+      const heroAccent = over(
+        value("--sem-surface-hero-accent"),
+        ROOT[appearance]
+      );
+      const ink = over(value("--sem-content-on-hero"), base);
 
       /** Both gradient stops: `--cmp-hero-bg` and `--cmp-hero-bg-accent`. */
-      const ceiling = Math.min(
-        inkCeiling(sunken, ink, MIN_RATIO),
-        inkCeiling(base, ink, MIN_RATIO)
+      const clamped = Math.min(
+        inkCeiling(hero, ink, MIN_RATIO),
+        inkCeiling(heroAccent, ink, MIN_RATIO)
       );
+      /** The port of `washSafe`: a theme whose wash is legible on its own
+       *  paints it unclamped, so the ceiling does not limit its hero. */
+      const washSafe = ["--sem-accent-wash", "--sem-accent-wash-alt"].every(
+        (name) =>
+          ratio(luminance(over(value(name), hero)), luminance(ink)) >=
+          WASH_RATIO
+      );
+      const ceiling = washSafe ? 1 : clamped;
       const combo = `${theme}/${appearance}/${contrast}`;
       rows.push({ combo, ceiling });
       if (ceiling < FLOOR) failures.push({ combo, ceiling });

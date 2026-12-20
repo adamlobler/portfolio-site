@@ -36,6 +36,12 @@
             },
             "showcase-accent": {
               "$value": "{prim.color.steel.200}"
+            },
+            "hero": {
+              "$value": "{prim.color.neutral.100}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.white}"
             }
           },
           "content": {
@@ -54,6 +60,9 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "on-hero": {
+              "$value": "{prim.color.neutral.900}"
             }
           },
           "border": {
@@ -66,6 +75,9 @@
             },
             "strong": {
               "$value": "{prim.color.neutral.400}"
+            },
+            "hero": {
+              "$value": "{prim.color.neutral.200}"
             }
           },
           "accent": {
@@ -83,6 +95,12 @@
               "$value": "{prim.color.steel.500}",
               "$type": "color",
               "$description": "A mark on the hero canvas, at display strength in both appearances. Not an accent: `accent.subtle` is a near-white tint in light and a near-black one in dark, which is right for a surface behind text and wrong for a glow painted on top of one — it made the light-mode hero white marks on a white page. This is the one role whose job is to be seen rather than to be sat on, so it holds its chroma either way."
+            },
+            "wash": {
+              "$value": "{prim.color.steel.500}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.steel.700}"
             }
           },
           "action": {
@@ -114,11 +132,32 @@
             },
             "secondary-content": {
               "$value": "{prim.color.neutral.800}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.steel.800}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.steel.700}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.steel.900}"
+            },
+            "hero-primary-content": {
+              "$value": "{prim.color.white}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.steel.800}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.neutral.800}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.steel.500}"
+            },
+            "hero": {
               "$value": "{prim.color.steel.500}"
             }
           }
@@ -155,6 +194,9 @@
             },
             "strong": {
               "$value": "{prim.color.neutral.800}"
+            },
+            "hero": {
+              "$value": "{prim.color.neutral.500}"
             }
           },
           "accent": {
@@ -164,6 +206,9 @@
             },
             "strong": {
               "$value": "{prim.color.steel.900}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.steel.800}"
             }
           },
           "action": {
@@ -196,11 +241,29 @@
             "secondary-active": {
               "$value": "{prim.color.neutral.100}",
               "$type": "color"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.steel.900}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.steel.800}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.neutral.900}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.neutral.800}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.neutral.900}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.steel.800}"
+            },
+            "hero": {
               "$value": "{prim.color.steel.800}"
             }
           }
@@ -240,6 +303,12 @@
             },
             "showcase-accent": {
               "$value": "{prim.color.steel.800}"
+            },
+            "hero": {
+              "$value": "{prim.color.black}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.neutral.950}"
             }
           },
           "content": {
@@ -258,6 +327,9 @@
             },
             "inverse": {
               "$value": "{prim.color.neutral.900}"
+            },
+            "on-hero": {
+              "$value": "{prim.color.neutral.50}"
             }
           },
           "border": {
@@ -270,6 +342,9 @@
             },
             "strong": {
               "$value": "{prim.color.neutral.500}"
+            },
+            "hero": {
+              "$value": "{prim.color.neutral.700}"
             }
           },
           "accent": {
@@ -287,6 +362,12 @@
               "$value": "{prim.color.steel.400}",
               "$type": "color",
               "$description": "See `slate.light.normal.accent.vivid`."
+            },
+            "wash": {
+              "$value": "{prim.color.steel.400}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.steel.300}"
             }
           },
           "action": {
@@ -318,11 +399,32 @@
             },
             "secondary-content": {
               "$value": "{prim.color.neutral.50}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.steel.300}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.steel.200}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.steel.400}"
+            },
+            "hero-primary-content": {
+              "$value": "{prim.color.neutral.950}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.steel.300}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.neutral.50}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.steel.300}"
+            },
+            "hero": {
               "$value": "{prim.color.steel.300}"
             }
           }
@@ -353,6 +455,9 @@
             },
             "strong": {
               "$value": "{prim.color.neutral.200}"
+            },
+            "hero": {
+              "$value": "{prim.color.neutral.400}"
             }
           },
           "accent": {
@@ -362,6 +467,9 @@
             },
             "strong": {
               "$value": "{prim.color.steel.100}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.steel.200}"
             }
           },
           "action": {
@@ -393,11 +501,29 @@
             "secondary-active": {
               "$value": "{prim.color.neutral.700}",
               "$type": "color"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.steel.200}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.steel.100}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.steel.300}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.neutral.200}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.neutral.50}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.steel.200}"
+            },
+            "hero": {
               "$value": "{prim.color.steel.200}"
             }
           }

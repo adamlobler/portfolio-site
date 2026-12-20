@@ -159,6 +159,84 @@
   --prim-color-azure-900: oklch(0.32 0.0725 232);
   --prim-color-azure-950: oklch(0.22 0.0493 232);
 
+  /* color.basalt */
+  --prim-color-basalt-50: oklch(0.985 0.0013 106.42);
+  --prim-color-basalt-100: oklch(0.955 0.0013 106.42);
+  --prim-color-basalt-200: oklch(0.894 0.0027 106.45);
+  --prim-color-basalt-300: oklch(0.804 0.0028 106.46);
+  --prim-color-basalt-400: oklch(0.696 0.0014 106.44);
+  --prim-color-basalt-500: oklch(0.586 0.0015 106.45);
+  --prim-color-basalt-600: oklch(0.489 0.0016 106.46);
+  --prim-color-basalt-700: oklch(0.39 0.0017 106.48);
+  --prim-color-basalt-800: oklch(0.301 0.0018 106.51);
+  --prim-color-basalt-900: oklch(0.226 0.0019 106.55);
+  --prim-color-basalt-950: oklch(0.168 0.002 106.62);
+
+  /* color.lagoon */
+  --prim-color-lagoon-50: oklch(0.975 0.0221 166.28);
+  --prim-color-lagoon-100: oklch(0.906 0.0418 166.28);
+  --prim-color-lagoon-200: oklch(0.837 0.0738 166.28);
+  --prim-color-lagoon-300: oklch(0.768 0.1009 166.28);
+  --prim-color-lagoon-400: oklch(0.698 0.1181 166.28);
+  --prim-color-lagoon-500: oklch(0.6293 0.123 166.28);
+  --prim-color-lagoon-600: oklch(0.547 0.1156 166.28);
+  --prim-color-lagoon-700: oklch(0.466 0.1009 166.28);
+  --prim-color-lagoon-800: oklch(0.384 0.0812 166.28);
+  --prim-color-lagoon-900: oklch(0.302 0.0615 166.28);
+  --prim-color-lagoon-950: oklch(0.22 0.0418 166.28);
+
+  /* color.marine */
+  --prim-color-marine-50: oklch(0.975 0.0242 258.06);
+  --prim-color-marine-100: oklch(0.892 0.0456 258.06);
+  --prim-color-marine-200: oklch(0.808 0.0805 258.06);
+  --prim-color-marine-300: oklch(0.725 0.11 258.06);
+  --prim-color-marine-400: oklch(0.641 0.1288 258.06);
+  --prim-color-marine-500: oklch(0.5576 0.1342 258.06);
+  --prim-color-marine-600: oklch(0.49 0.1261 258.06);
+  --prim-color-marine-700: oklch(0.423 0.11 258.06);
+  --prim-color-marine-800: oklch(0.355 0.0886 258.06);
+  --prim-color-marine-900: oklch(0.288 0.0671 258.06);
+  --prim-color-marine-950: oklch(0.22 0.0456 258.06);
+
+  /* color.linen */
+  --prim-color-linen-50: oklch(0.977 0.0074 80.72);
+  --prim-color-linen-100: oklch(0.942 0.0137 78.26);
+  --prim-color-linen-200: oklch(0.904 0.0189 75.31);
+  --prim-color-linen-300: oklch(0.851 0.0256 75.24);
+  --prim-color-linen-400: oklch(0.754 0.024 71.7);
+  --prim-color-linen-500: oklch(0.639 0.0201 70.1);
+  --prim-color-linen-600: oklch(0.519 0.016 67.46);
+  --prim-color-linen-700: oklch(0.424 0.0126 67.48);
+  --prim-color-linen-800: oklch(0.327 0.0103 73.55);
+  --prim-color-linen-900: oklch(0.25 0.0072 67.49);
+  --prim-color-linen-950: oklch(0.193 0.0051 67.52);
+
+  /* color.navy */
+  --prim-color-navy-50: oklch(0.955 0.007 268.55);
+  --prim-color-navy-100: oklch(0.903 0.0147 264.49);
+  --prim-color-navy-200: oklch(0.803 0.0273 264.41);
+  --prim-color-navy-300: oklch(0.686 0.0408 265.71);
+  --prim-color-navy-400: oklch(0.557 0.049 267.78);
+  --prim-color-navy-500: oklch(0.456 0.0531 267.93);
+  --prim-color-navy-600: oklch(0.386 0.0501 267.54);
+  --prim-color-navy-700: oklch(0.319 0.0457 265.03);
+  --prim-color-navy-800: oklch(0.273 0.036 263.7);
+  --prim-color-navy-900: oklch(0.236 0.0309 264.87);
+  --prim-color-navy-950: oklch(0.197 0.0255 266.67);
+
+  /* color.taupe */
+  --prim-color-taupe-50: oklch(0.969 0.0059 59.65);
+  --prim-color-taupe-100: oklch(0.935 0.0111 63.35);
+  --prim-color-taupe-200: oklch(0.874 0.0181 59.45);
+  --prim-color-taupe-300: oklch(0.802 0.0247 59.31);
+  --prim-color-taupe-400: oklch(0.728 0.0272 55.92);
+  --prim-color-taupe-500: oklch(0.633 0.0309 58.55);
+  --prim-color-taupe-600: oklch(0.538 0.0322 58.38);
+  --prim-color-taupe-700: oklch(0.462 0.0284 58.85);
+  --prim-color-taupe-800: oklch(0.374 0.0225 58.87);
+  --prim-color-taupe-900: oklch(0.284 0.016 58.93);
+  --prim-color-taupe-950: oklch(0.209 0.0099 52.92);
+
   /* space */
   --prim-space-0: 0px;
   --prim-space-1: 4px;
@@ -274,6 +352,10 @@
   --prim-font-family-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
   --prim-font-family-serif: ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
   --prim-font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  --prim-font-family-editorial: var(--font-newsreader), ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
+  --prim-font-family-grotesk: var(--font-geist), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --prim-font-family-geometric: var(--font-jakarta), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --prim-font-family-grotesk-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 
   /* font.size */
   --prim-font-size-10: 10px;

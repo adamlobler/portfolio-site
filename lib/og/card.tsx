@@ -7,8 +7,8 @@
  * set. A card that cannot be told apart from stock art is a poor advertisement
  * for a site whose argument is that nothing on it is hand-picked.
  *
- * So the field is six instances of the site's own `.band` recipe, one per
- * theme, in the order the axis declares them. A band states exactly two things
+ * So the field is one instance per theme of the site's own `.band` recipe, one per
+ * of them, in the order the axis declares them. A band states exactly two things
  * — `cmp.band.bg` and `cmp.band.bg-accent`, at a fixed 135deg — and that is
  * what the columns here state too, so each column is literally the footer of
  * this site under a different theme. Where a theme points both stops at the
@@ -19,13 +19,13 @@
  * **The type sits on the bands, not on a panel over them.** An earlier draft
  * floated the name on a translucent plate, which is the one move that undoes
  * the whole idea: it covers the thing the card is about in order to be sure of
- * contrast. Instead the lockup is drawn six times, once per column, each copy
+ * contrast. Instead the lockup is drawn once per column, each copy
  * clipped to that column and coloured with that column's own `cmp.band.fg` —
  * the colour its theme states for text on its band, and the one pair the
  * contrast gate scores in both directions. The headline changes colour at
  * every stripe boundary, mid-letter where a letter straddles one, and every
  * slice of it is legible by construction rather than by a box underneath.
- * Measured against *both* gradient stops the six land between Lc 67 and
+ * Measured against *both* gradient stops the first six themes land between Lc 67 and
  * Lc 103, all above the Lc 60 the gate asks of body text and far above what a
  * display size needs.
  *
@@ -115,7 +115,7 @@ export function socialCard(): ReactElement {
 
   const columnWidth = OG_SIZE.width / themes.length;
 
-  /** The lockup, drawn once. The six clipped copies differ only in `colour`. */
+  /** The lockup, drawn once. The clipped copies differ only in `colour`. */
   const lockup = (colour: string) => (
     <div
       style={{
@@ -151,7 +151,13 @@ export function socialCard(): ReactElement {
         style={{
           display: "flex",
           fontFamily: "Inter",
-          fontWeight: Number.parseFloat(type["sem-text-h1-weight"]),
+          /* Only 400 and 600 are vendored (see the route), and Satori sends
+             a 500 down to 400, which sets the name thinner than the site
+             does. */
+          fontWeight: Math.max(
+            600,
+            Number.parseFloat(type["sem-text-h1-weight"])
+          ),
           fontSize: nameSize,
           lineHeight: Number.parseFloat(type["sem-text-h1-leading"]),
           letterSpacing: trackingPx(type["sem-text-h1-tracking"], nameSize),
@@ -188,7 +194,7 @@ export function socialCard(): ReactElement {
 
       {/**
        * One clip box per column, each holding a whole copy of the lockup
-       * shifted back into place, so the six copies line up to the pixel and
+       * shifted back into place, so the copies line up to the pixel and
        * read as one headline that changes colour where the bands do.
        */}
       {bands.map((band, index) => (

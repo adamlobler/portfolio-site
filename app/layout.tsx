@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import {
+  Geist,
+  Geist_Mono,
+  Inter,
+  Newsreader,
+  Plus_Jakarta_Sans,
+} from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
@@ -23,8 +29,43 @@ import "../styles/globals.css";
 const inter = Inter({
   subsets: ["latin"],
   display: "swap",
+  preload: false,
   variable: "--font-inter",
 });
+
+/** `linen`'s only face. Not preloaded, for the same reason Inter is not. */
+const jakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  display: "swap",
+  preload: false,
+  variable: "--font-jakarta",
+});
+
+/**
+ * The default theme's three faces, preloaded because a first visit is set in
+ * them. Inter above is what the other themes' sans stacks name: its
+ * `@font-face` rules ship to every page, but a browser only fetches the file
+ * once something is set in it.
+ */
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-newsreader",
+});
+const geist = Geist({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-geist",
+});
+const geistMono = Geist_Mono({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-geist-mono",
+});
+
+const fontVariables = [inter, newsreader, geist, geistMono, jakarta]
+  .map((font) => font.variable)
+  .join(" ");
 
 /**
  * The site-wide fallbacks only. Every route sets its own title, description,
@@ -61,7 +102,7 @@ export default function RootLayout({
      * tag before React ever sees it, so the server HTML and the live DOM
      * differ here by design. Nothing below `<html>` is suppressed.
      */
-    <html lang="en" className={inter.variable} suppressHydrationWarning>
+    <html lang="en" className={fontVariables} suppressHydrationWarning>
       <head>
         <ThemeScript />
       </head>

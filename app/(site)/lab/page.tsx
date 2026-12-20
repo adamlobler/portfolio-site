@@ -10,7 +10,7 @@ import { pageMetadata } from "../../../lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Hero lab",
   description:
-    "Seven canvas hero treatments against six themes, with measured frame cost and the four theme axes wired up — where the homepage hero pairings were picked.",
+    "Nine canvas hero treatments against eight themes, with measured frame cost and the four theme axes wired up — where the homepage hero pairings were picked.",
   path: "/lab",
 });
 
@@ -36,7 +36,7 @@ export default function LabPage() {
       <header className="flex flex-col gap-stack-md">
         <p className="text-overline uppercase text-content-muted">Hero lab</p>
         <h1 className="text-h3 text-content-primary md:text-h2">
-          Seven heroes, six themes
+          Nine heroes, eight themes
         </h1>
         <p className="text-body1 max-w-prose text-content-secondary">
           The homepage used to run a hosted Spline scene: a three.js runtime, a

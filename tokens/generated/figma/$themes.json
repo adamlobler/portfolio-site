@@ -92,6 +92,98 @@
     }
   },
   {
+    "id": "color-linen-light-normal",
+    "name": "linen · light · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/linen/light/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-linen-light-high",
+    "name": "linen · light · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/linen/light/normal": "enabled",
+      "semantic/color/linen/light/high": "enabled"
+    }
+  },
+  {
+    "id": "color-linen-dark-normal",
+    "name": "linen · dark · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/linen/dark/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-linen-dark-high",
+    "name": "linen · dark · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/linen/dark/normal": "enabled",
+      "semantic/color/linen/dark/high": "enabled"
+    }
+  },
+  {
+    "id": "color-meridian-light-normal",
+    "name": "meridian · light · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/meridian/light/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-meridian-light-high",
+    "name": "meridian · light · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/meridian/light/normal": "enabled",
+      "semantic/color/meridian/light/high": "enabled"
+    }
+  },
+  {
+    "id": "color-meridian-dark-normal",
+    "name": "meridian · dark · normal",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/meridian/dark/normal": "enabled"
+    }
+  },
+  {
+    "id": "color-meridian-dark-high",
+    "name": "meridian · dark · high",
+    "group": "color",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/color/meridian/dark/normal": "enabled",
+      "semantic/color/meridian/dark/high": "enabled"
+    }
+  },
+  {
     "id": "color-slate-light-normal",
     "name": "slate · light · normal",
     "group": "color",
@@ -372,6 +464,28 @@
       "semantic/invariant": "enabled",
       "component": "enabled",
       "semantic/expression/glass": "enabled"
+    }
+  },
+  {
+    "id": "expression-meridian",
+    "name": "meridian",
+    "group": "expression",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/expression/meridian": "enabled"
+    }
+  },
+  {
+    "id": "expression-linen",
+    "name": "linen",
+    "group": "expression",
+    "selectedTokenSets": {
+      "primitives": "source",
+      "semantic/invariant": "enabled",
+      "component": "enabled",
+      "semantic/expression/linen": "enabled"
     }
   }
 ]

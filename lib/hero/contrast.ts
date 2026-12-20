@@ -37,6 +37,10 @@ export function luminance([r, g, b]: Rgb): number {
 const ratioOf = (a: number, b: number) =>
   (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
 
+/** WCAG contrast ratio between two opaque colours. */
+export const contrastRatio = (a: Rgb, b: Rgb): number =>
+  ratioOf(luminance(a), luminance(b));
+
 /**
  * The worst contrast the text can have once the canvas has painted at `alpha`.
  *

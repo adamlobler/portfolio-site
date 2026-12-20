@@ -36,6 +36,12 @@
             },
             "showcase-accent": {
               "$value": "{prim.color.electric.400}"
+            },
+            "hero": {
+              "$value": "{prim.color.ink.50}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.white}"
             }
           },
           "content": {
@@ -54,6 +60,9 @@
             },
             "inverse": {
               "$value": "{prim.color.white}"
+            },
+            "on-hero": {
+              "$value": "{prim.color.black}"
             }
           },
           "border": {
@@ -65,6 +74,9 @@
               "$value": "{prim.color.black}"
             },
             "strong": {
+              "$value": "{prim.color.black}"
+            },
+            "hero": {
               "$value": "{prim.color.black}"
             }
           },
@@ -83,6 +95,12 @@
               "$value": "{prim.color.electric.500}",
               "$type": "color",
               "$description": "A mark on the hero canvas, at display strength in both appearances. Not an accent: `accent.subtle` is a near-white tint in light and a near-black one in dark, which is right for a surface behind text and wrong for a glow painted on top of one — it made the light-mode hero white marks on a white page. This is the one role whose job is to be seen rather than to be sat on, so it holds its chroma either way."
+            },
+            "wash": {
+              "$value": "{prim.color.electric.500}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.electric.800}"
             }
           },
           "action": {
@@ -114,11 +132,32 @@
             },
             "secondary-content": {
               "$value": "{prim.color.black}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.electric.500}"
+            },
+            "hero-primary-content": {
+              "$value": "{prim.color.black}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.black}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.electric.600}"
+            },
+            "hero": {
               "$value": "{prim.color.electric.600}"
             }
           }
@@ -146,6 +185,9 @@
             },
             "strong": {
               "$value": "{prim.color.black}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.electric.900}"
             }
           },
           "action": {
@@ -163,11 +205,26 @@
               "$value": "{prim.color.black}",
               "$type": "color",
               "$description": "The edge a filled primary gains at high contrast. `normal` paints it the fill's own colour, so it is invisible there; here it is the theme's strong border, which is what frees `action.primary` to move toward its label instead of away from the page."
+            },
+            "hero-primary": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.electric.200}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.black}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.electric.800}"
+            },
+            "hero": {
               "$value": "{prim.color.electric.800}"
             }
           },
@@ -218,6 +275,12 @@
             },
             "showcase-accent": {
               "$value": "{prim.color.electric.400}"
+            },
+            "hero": {
+              "$value": "{prim.color.black}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.black}"
             }
           },
           "content": {
@@ -236,6 +299,9 @@
             },
             "inverse": {
               "$value": "{prim.color.black}"
+            },
+            "on-hero": {
+              "$value": "{prim.color.white}"
             }
           },
           "border": {
@@ -247,6 +313,9 @@
               "$value": "{prim.color.white}"
             },
             "strong": {
+              "$value": "{prim.color.white}"
+            },
+            "hero": {
               "$value": "{prim.color.white}"
             }
           },
@@ -265,6 +334,12 @@
               "$value": "{prim.color.electric.300}",
               "$type": "color",
               "$description": "See `brutalist.light.normal.accent.vivid`."
+            },
+            "wash": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.electric.400}"
             }
           },
           "action": {
@@ -296,11 +371,32 @@
             },
             "secondary-content": {
               "$value": "{prim.color.white}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.electric.500}"
+            },
+            "hero-primary-content": {
+              "$value": "{prim.color.black}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.white}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "hero": {
               "$value": "{prim.color.electric.400}"
             }
           }
@@ -328,6 +424,9 @@
             },
             "strong": {
               "$value": "{prim.color.electric.200}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.electric.300}"
             }
           },
           "action": {
@@ -344,11 +443,26 @@
             "primary-border": {
               "$value": "{prim.color.white}",
               "$type": "color"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.electric.300}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.electric.200}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.electric.400}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.white}"
             }
           },
           "focus": {
             "$type": "color",
             "ring": {
+              "$value": "{prim.color.electric.200}"
+            },
+            "hero": {
               "$value": "{prim.color.electric.200}"
             }
           },

@@ -61,22 +61,22 @@ theme's answer; the build fails rather than letting that happen.
 
 #### The four axes
 
-Six themes × two appearances × three densities × two contrast levels = **72
-combinations**, served as ~35 blocks of static CSS, with no runtime style
+Eight themes × two appearances × three densities × two contrast levels = **96
+combinations**, served as ~40 blocks of static CSS, with no runtime style
 engine and no per-request rendering. Every route is statically generated.
 
-| Axis         | Attribute         | Values                                      | Varies                                                                     |
-| ------------ | ----------------- | ------------------------------------------- | -------------------------------------------------------------------------- |
-| `theme`      | `data-theme`      | violet slate brutalist terminal solar glass | palette **and** expression: radius, shadow language, type family, tracking |
-| `appearance` | `data-appearance` | light dark                                  | colour only — so all six themes get both for free                          |
-| `density`    | `data-density`    | compact comfortable spacious                | spacing and control sizing. Touches no colour                              |
-| `contrast`   | `data-contrast`   | normal high                                 | colour deltas layered over `normal` by specificity                         |
+| Axis         | Attribute         | Values                                               | Varies                                                                     |
+| ------------ | ----------------- | ---------------------------------------------------- | -------------------------------------------------------------------------- |
+| `theme`      | `data-theme`      | violet slate brutalist terminal solar glass meridian | palette **and** expression: radius, shadow language, type family, tracking |
+| `appearance` | `data-appearance` | light dark                                           | colour only — so all eight themes get both for free                        |
+| `density`    | `data-density`    | compact comfortable spacious                         | spacing and control sizing. Touches no colour                              |
+| `contrast`   | `data-contrast`   | normal high                                          | colour deltas layered over `normal` by specificity                         |
 
 They are independent because each axis partitions a _different_ set of
 semantic tokens (`tokens/lib/axes.mjs` declares which), and because axis
-coordinates are **stripped from the token name**: every one of the 24 colour
-blocks emits the same `--sem-surface-base`. That is the whole trick — 72
-combinations cost 24 short blocks plus three small ones, not a cartesian
+coordinates are **stripped from the token name**: every one of the 28 colour
+blocks emits the same `--sem-surface-base`. That is the whole trick — 84
+combinations cost 28 short blocks plus a few small ones, not a cartesian
 product, and a component token points at one name and follows all four axes
 forever.
 
@@ -125,7 +125,7 @@ Nothing above is a convention anyone has to remember:
 - **Completeness** — every theme must define the full semantic colour contract
   in both appearances; every density must define the full dimension set; a
   high-contrast block may only override names that exist in the baseline.
-- **Contrast** — every text/background pair in all 24 colour worlds is scored
+- **Contrast** — every text/background pair in all 28 colour worlds is scored
   for WCAG AA, and advisory-scored with APCA. A failing pair fails the build.
   `--strict-apca` promotes the advisories.
 - **Platform agreement** — `scripts/check-platforms.mjs` resolves the same
@@ -140,7 +140,7 @@ Nothing above is a convention anyone has to remember:
   is that theme's own `weight.<role>`. Weight, tracking and family are stated
   per theme, so the role a step takes (`h2` sets in display weight) is no longer
   written down anywhere in the JSON — it is enforced here instead. It also fails
-  if a facet becomes the same in all six themes, which is what a ramp quietly
+  if a facet becomes the same in all eight themes, which is what a ramp quietly
   hoisted back out of the theme axis looks like.
 - **Sync** — CI regenerates the token output and fails if the committed CSS is
   not what the JSON emits, so the generated files can stay in the repo (they

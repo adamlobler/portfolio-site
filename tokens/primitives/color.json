@@ -537,6 +537,288 @@
           "$description": "#001e2d"
         },
         "$description": "Cold translucent blue accent for `glass`."
+      },
+      "basalt": {
+        "50": {
+          "$value": { "colorSpace": "oklch", "components": [0.985, 0.0013, 106.42] },
+          "$description": "#fafaf9"
+        },
+        "100": {
+          "$value": { "colorSpace": "oklch", "components": [0.955, 0.0013, 106.42] },
+          "$description": "#f0f0ef"
+        },
+        "200": {
+          "$value": { "colorSpace": "oklch", "components": [0.894, 0.0027, 106.45] },
+          "$description": "#dcdcda"
+        },
+        "300": {
+          "$value": { "colorSpace": "oklch", "components": [0.804, 0.0028, 106.46] },
+          "$description": "#bfbfbd"
+        },
+        "400": {
+          "$value": { "colorSpace": "oklch", "components": [0.696, 0.0014, 106.44] },
+          "$description": "#9d9d9c"
+        },
+        "500": {
+          "$value": { "colorSpace": "oklch", "components": [0.586, 0.0015, 106.45] },
+          "$description": "#7c7c7b"
+        },
+        "600": {
+          "$value": { "colorSpace": "oklch", "components": [0.489, 0.0016, 106.46] },
+          "$description": "#60605f"
+        },
+        "700": {
+          "$value": { "colorSpace": "oklch", "components": [0.39, 0.0017, 106.48] },
+          "$description": "#454544"
+        },
+        "800": {
+          "$value": { "colorSpace": "oklch", "components": [0.301, 0.0018, 106.51] },
+          "$description": "#2e2e2d"
+        },
+        "900": {
+          "$value": { "colorSpace": "oklch", "components": [0.226, 0.0019, 106.55] },
+          "$description": "#1c1c1b"
+        },
+        "950": {
+          "$value": { "colorSpace": "oklch", "components": [0.168, 0.002, 106.62] },
+          "$description": "#0f0f0e"
+        },
+        "$description": "Warm near-achromatic neutral for `meridian`. Picked by hand rather than derived: the shared lightness curve bottoms out at 0.22, and this theme's page is darker than that."
+      },
+      "lagoon": {
+        "50": {
+          "$value": { "colorSpace": "oklch", "components": [0.975, 0.0221, 166.28] },
+          "$description": "#eafcf3"
+        },
+        "100": {
+          "$value": { "colorSpace": "oklch", "components": [0.906, 0.0418, 166.28] },
+          "$description": "#c7e9da"
+        },
+        "200": {
+          "$value": { "colorSpace": "oklch", "components": [0.837, 0.0738, 166.28] },
+          "$description": "#9bd9bf"
+        },
+        "300": {
+          "$value": { "colorSpace": "oklch", "components": [0.768, 0.1009, 166.28] },
+          "$description": "#6fc8a5"
+        },
+        "400": {
+          "$value": { "colorSpace": "oklch", "components": [0.698, 0.1181, 166.28] },
+          "$description": "#45b58d"
+        },
+        "500": {
+          "$value": { "colorSpace": "oklch", "components": [0.6293, 0.123, 166.28] },
+          "$description": "#1ea078"
+        },
+        "600": {
+          "$value": { "colorSpace": "oklch", "components": [0.547, 0.1156, 166.28] },
+          "$description": "#008561"
+        },
+        "700": {
+          "$value": { "colorSpace": "oklch", "components": [0.466, 0.1009, 166.28] },
+          "$description": "#006b4d"
+        },
+        "800": {
+          "$value": { "colorSpace": "oklch", "components": [0.384, 0.0812, 166.28] },
+          "$description": "#005139"
+        },
+        "900": {
+          "$value": { "colorSpace": "oklch", "components": [0.302, 0.0615, 166.28] },
+          "$description": "#013827"
+        },
+        "950": {
+          "$value": { "colorSpace": "oklch", "components": [0.22, 0.0418, 166.28] },
+          "$description": "#032116"
+        },
+        "$description": "`meridian`'s green. 500 is the reference colour."
+      },
+      "marine": {
+        "50": {
+          "$value": { "colorSpace": "oklch", "components": [0.975, 0.0242, 258.06] },
+          "$description": "#edf8ff"
+        },
+        "100": {
+          "$value": { "colorSpace": "oklch", "components": [0.892, 0.0456, 258.06] },
+          "$description": "#c9ddfa"
+        },
+        "200": {
+          "$value": { "colorSpace": "oklch", "components": [0.808, 0.0805, 258.06] },
+          "$description": "#a0c2f5"
+        },
+        "300": {
+          "$value": { "colorSpace": "oklch", "components": [0.725, 0.11, 258.06] },
+          "$description": "#7aa8eb"
+        },
+        "400": {
+          "$value": { "colorSpace": "oklch", "components": [0.641, 0.1288, 258.06] },
+          "$description": "#598dda"
+        },
+        "500": {
+          "$value": { "colorSpace": "oklch", "components": [0.5576, 0.1342, 258.06] },
+          "$description": "#3e73c1"
+        },
+        "600": {
+          "$value": { "colorSpace": "oklch", "components": [0.49, 0.1261, 258.06] },
+          "$description": "#2f5fa7"
+        },
+        "700": {
+          "$value": { "colorSpace": "oklch", "components": [0.423, 0.11, 258.06] },
+          "$description": "#244d89"
+        },
+        "800": {
+          "$value": { "colorSpace": "oklch", "components": [0.355, 0.0886, 258.06] },
+          "$description": "#1c3b69"
+        },
+        "900": {
+          "$value": { "colorSpace": "oklch", "components": [0.288, 0.0671, 258.06] },
+          "$description": "#142b4c"
+        },
+        "950": {
+          "$value": { "colorSpace": "oklch", "components": [0.22, 0.0456, 258.06] },
+          "$description": "#0d1b2f"
+        },
+        "$description": "`meridian`'s blue. 500 is the reference colour."
+      },
+      "linen": {
+        "50": {
+          "$value": { "colorSpace": "oklch", "components": [0.977, 0.0074, 80.72] },
+          "$description": "#faf7f2"
+        },
+        "100": {
+          "$value": { "colorSpace": "oklch", "components": [0.942, 0.0137, 78.26] },
+          "$description": "#f1ebe2"
+        },
+        "200": {
+          "$value": { "colorSpace": "oklch", "components": [0.904, 0.0189, 75.31] },
+          "$description": "#e7ded2"
+        },
+        "300": {
+          "$value": { "colorSpace": "oklch", "components": [0.851, 0.0256, 75.24] },
+          "$description": "#d8ccbc"
+        },
+        "400": {
+          "$value": { "colorSpace": "oklch", "components": [0.754, 0.024, 71.7] },
+          "$description": "#b9ad9f"
+        },
+        "500": {
+          "$value": { "colorSpace": "oklch", "components": [0.639, 0.0201, 70.1] },
+          "$description": "#948a7f"
+        },
+        "600": {
+          "$value": { "colorSpace": "oklch", "components": [0.519, 0.016, 67.46] },
+          "$description": "#6f675f"
+        },
+        "700": {
+          "$value": { "colorSpace": "oklch", "components": [0.424, 0.0126, 67.48] },
+          "$description": "#534d47"
+        },
+        "800": {
+          "$value": { "colorSpace": "oklch", "components": [0.327, 0.0103, 73.55] },
+          "$description": "#38342f"
+        },
+        "900": {
+          "$value": { "colorSpace": "oklch", "components": [0.25, 0.0072, 67.49] },
+          "$description": "#24211e"
+        },
+        "950": {
+          "$value": { "colorSpace": "oklch", "components": [0.193, 0.0051, 67.52] },
+          "$description": "#161412"
+        },
+        "$description": "Warm cream-to-umber neutral for `linen`. Picked by hand: the light end is paper and plaster, not grey."
+      },
+      "navy": {
+        "50": {
+          "$value": { "colorSpace": "oklch", "components": [0.955, 0.007, 268.55] },
+          "$description": "#eef0f5"
+        },
+        "100": {
+          "$value": { "colorSpace": "oklch", "components": [0.903, 0.0147, 264.49] },
+          "$description": "#dadfe9"
+        },
+        "200": {
+          "$value": { "colorSpace": "oklch", "components": [0.803, 0.0273, 264.41] },
+          "$description": "#b6bfd1"
+        },
+        "300": {
+          "$value": { "colorSpace": "oklch", "components": [0.686, 0.0408, 265.71] },
+          "$description": "#8e9ab4"
+        },
+        "400": {
+          "$value": { "colorSpace": "oklch", "components": [0.557, 0.049, 267.78] },
+          "$description": "#677391"
+        },
+        "500": {
+          "$value": { "colorSpace": "oklch", "components": [0.456, 0.0531, 267.93] },
+          "$description": "#4a5675"
+        },
+        "600": {
+          "$value": { "colorSpace": "oklch", "components": [0.386, 0.0501, 267.54] },
+          "$description": "#38435f"
+        },
+        "700": {
+          "$value": { "colorSpace": "oklch", "components": [0.319, 0.0457, 265.03] },
+          "$description": "#27324a"
+        },
+        "800": {
+          "$value": { "colorSpace": "oklch", "components": [0.273, 0.036, 263.7] },
+          "$description": "#1e2739"
+        },
+        "900": {
+          "$value": { "colorSpace": "oklch", "components": [0.236, 0.0309, 264.87] },
+          "$description": "#171e2d"
+        },
+        "950": {
+          "$value": { "colorSpace": "oklch", "components": [0.197, 0.0255, 266.67] },
+          "$description": "#101521"
+        },
+        "$description": "`linen`'s ink. 700 is the reference colour for headlines and buttons."
+      },
+      "taupe": {
+        "50": {
+          "$value": { "colorSpace": "oklch", "components": [0.969, 0.0059, 59.65] },
+          "$description": "#f8f4f1"
+        },
+        "100": {
+          "$value": { "colorSpace": "oklch", "components": [0.935, 0.0111, 63.35] },
+          "$description": "#efe8e2"
+        },
+        "200": {
+          "$value": { "colorSpace": "oklch", "components": [0.874, 0.0181, 59.45] },
+          "$description": "#dfd3ca"
+        },
+        "300": {
+          "$value": { "colorSpace": "oklch", "components": [0.802, 0.0247, 59.31] },
+          "$description": "#cbbbaf"
+        },
+        "400": {
+          "$value": { "colorSpace": "oklch", "components": [0.728, 0.0272, 55.92] },
+          "$description": "#b5a397"
+        },
+        "500": {
+          "$value": { "colorSpace": "oklch", "components": [0.633, 0.0309, 58.55] },
+          "$description": "#998678"
+        },
+        "600": {
+          "$value": { "colorSpace": "oklch", "components": [0.538, 0.0322, 58.38] },
+          "$description": "#7d6a5c"
+        },
+        "700": {
+          "$value": { "colorSpace": "oklch", "components": [0.462, 0.0284, 58.85] },
+          "$description": "#655549"
+        },
+        "800": {
+          "$value": { "colorSpace": "oklch", "components": [0.374, 0.0225, 58.87] },
+          "$description": "#4a3e35"
+        },
+        "900": {
+          "$value": { "colorSpace": "oklch", "components": [0.284, 0.016, 58.93] },
+          "$description": "#302822"
+        },
+        "950": {
+          "$value": { "colorSpace": "oklch", "components": [0.209, 0.0099, 52.92] },
+          "$description": "#1c1714"
+        },
+        "$description": "`linen`'s accent. 400 is the reference colour; text takes the deeper steps."
       }
     }
   }

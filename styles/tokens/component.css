@@ -56,7 +56,7 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-button-min-height: var(--sem-control-height-lg);
   --cmp-button-font-size: var(--sem-text-button-size);
   --cmp-button-font-weight: var(--sem-text-button-weight);
-  --cmp-button-font-family: var(--sem-font-body);
+  --cmp-button-font-family: var(--sem-action-font);
   --cmp-button-leading: var(--sem-text-button-leading);
   --cmp-button-tracking: var(--sem-action-tracking);
   --cmp-button-case: var(--sem-action-case);
@@ -83,15 +83,26 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-card-easing: var(--sem-motion-ease-standard);
 
   /* hero */
-  --cmp-hero-bg: var(--sem-surface-sunken);
-  --cmp-hero-bg-accent: var(--sem-surface-base);
-  --cmp-hero-fg: var(--sem-content-primary);
+  --cmp-hero-bg: var(--sem-surface-hero);
+  --cmp-hero-bg-accent: var(--sem-surface-hero-accent);
+  --cmp-hero-fg: var(--sem-content-on-hero);
   --cmp-hero-fg-muted: var(--sem-content-secondary);
   --cmp-hero-ink-primary: var(--sem-action-primary);
   --cmp-hero-ink-secondary: var(--sem-accent-vivid);
   --cmp-hero-ink-tertiary: var(--sem-accent-default);
   --cmp-hero-glow: var(--sem-accent-vivid);
   --cmp-hero-grid: var(--sem-accent-default);
+  --cmp-hero-wash: var(--sem-accent-wash);
+  --cmp-hero-wash-accent: var(--sem-accent-wash-alt);
+  --cmp-hero-case: var(--sem-heading-case);
+  --cmp-hero-primary-bg: var(--sem-action-hero-primary);
+  --cmp-hero-primary-bg-hover: var(--sem-action-hero-primary-hover);
+  --cmp-hero-primary-bg-active: var(--sem-action-hero-primary-active);
+  --cmp-hero-primary-fg: var(--sem-action-hero-primary-content);
+  --cmp-hero-primary-border: var(--sem-action-hero-primary-border);
+  --cmp-hero-secondary-fg: var(--sem-action-hero-content);
+  --cmp-hero-secondary-border: var(--sem-border-hero);
+  --cmp-hero-focus: var(--sem-focus-hero);
   --cmp-hero-stroke-width: var(--sem-stroke-width-emphasis);
   --cmp-hero-pad-x: var(--sem-space-gutter);
   --cmp-hero-gap: var(--sem-space-stack-lg);
@@ -274,6 +285,12 @@ Emitted under a selector *list* rather than `:root` alone. A custom property dec
   --cmp-focus-ring-width: var(--sem-stroke-width-emphasis);
   --cmp-focus-ring-offset: var(--sem-space-stack-xs);
   --cmp-focus-ring-shadow: var(--sem-shadow-focus);
+
+  /* rule */
+  --cmp-rule-width: var(--sem-stroke-width-rule);
+  --cmp-rule-inset: var(--sem-stroke-rule-inset);
+  --cmp-rule-style: var(--sem-stroke-style);
+  --cmp-rule-color: var(--sem-border-default);
 
   /* tabs */
   --cmp-tabs-gap: var(--sem-space-inline-xs);

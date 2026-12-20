@@ -61,6 +61,9 @@ const THEME_DESCRIPTIONS = {
   solar: "Warm stone and low-sun amber. Large radii, glow shadows.",
   glass:
     "Translucent surfaces and backdrop blur. High contrast turns it opaque.",
+  meridian:
+    "Warm near-black and off-white, light serif, mono capitals, flat pills.",
+  linen: "Cream and deep navy, taupe accent, geometric sans, quiet pills.",
 };
 
 const sd = new StyleDictionary({

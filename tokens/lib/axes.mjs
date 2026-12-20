@@ -16,8 +16,17 @@ export const AXES = {
     attribute: "data-theme",
     /** Source root these values partition. */
     root: ["semColor", "semExpr"],
-    values: ["violet", "slate", "brutalist", "terminal", "solar", "glass"],
-    default: "glass",
+    values: [
+      "violet",
+      "slate",
+      "brutalist",
+      "terminal",
+      "solar",
+      "glass",
+      "meridian",
+      "linen",
+    ],
+    default: "meridian",
     description:
       "Palette *and* expression: radius, shadow language, type family, tracking.",
   },
@@ -34,11 +43,11 @@ export const AXES = {
     root: ["semDim"],
     values: ["compact", "comfortable", "spacious"],
     /**
-     * Tracks the default theme, because `THEME_DENSITY` says glass was
+     * Tracks the default theme, because `THEME_DENSITY` says meridian was
      * designed at `comfortable`. The axes stay independent and any theme can
      * be had at any density — but the *default selection* is one design, and
-     * a first visit should land on the same thing that picking glass in the
-     * panel produces rather than on a glass nobody chose. Move glass's
+     * a first visit should land on the same thing that picking meridian in the
+     * panel produces rather than on a meridian nobody chose. Move meridian's
      * density and this moves with it.
      */
     default: "comfortable",

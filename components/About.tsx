@@ -65,13 +65,13 @@ const About = () => {
             digital products.
           </p>
           <div className="flex flex-row">
-            <div className="flex flex-col space-y-2 w-1/2">
+            <div className="rule-box flex flex-col space-y-2 w-1/2">
               <p className="text-caption text-content-primary uppercase text-start">
                 years of experience
               </p>
               <p className="text-h2 uppercase text-accent-default w-5">5+</p>
             </div>
-            <div className="flex flex-col space-y-2 w-1/2">
+            <div className="rule-box flex flex-col space-y-2 w-1/2">
               <p className="text-caption text-content-primary text-start uppercase">
                 clients served
               </p>

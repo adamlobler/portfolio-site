@@ -14,6 +14,8 @@ import { slab } from "./slab";
 import { scanline } from "./scanline";
 import { caustics } from "./caustics";
 import { rays } from "./rays";
+import { curtain } from "./curtain";
+import { daylight } from "./daylight";
 import { TREATMENT_IDS, type TreatmentId } from "../ids";
 import { DEFAULT_TREATMENT_ID } from "../../theme/presets";
 import type { Treatment } from "../types";
@@ -35,6 +37,8 @@ const BY_ID = {
   scanline,
   caustics,
   rays,
+  curtain,
+  daylight,
 } satisfies Record<TreatmentId, Treatment>;
 
 export type TreatmentMap = typeof BY_ID;
@@ -54,4 +58,14 @@ export function treatmentById(id: string): Treatment | undefined {
   return (BY_ID as Record<string, Treatment>)[id];
 }
 
-export { aurora, drift, lattice, slab, scanline, caustics, rays };
+export {
+  aurora,
+  drift,
+  lattice,
+  slab,
+  scanline,
+  caustics,
+  rays,
+  curtain,
+  daylight,
+};

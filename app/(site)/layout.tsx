@@ -1,6 +1,5 @@
 import NavigationBar from "../../components/NavigationBar";
 import Footer from "../../components/Footer";
-import { ParallaxBoundary } from "../../components/client/Parallax";
 
 /**
  * The full site chrome, formerly `components/Layout.tsx`. `/contact` opts out
@@ -14,13 +13,11 @@ export default function SiteLayout({
   return (
     <div className="flex min-h-screen flex-col items-center justify-center bg-surface-base">
       <NavigationBar />
-      <ParallaxBoundary>
-        {/* `w-full` so a full-bleed child (the hero) can be `width: 100%`
+      {/* `w-full` so a full-bleed child (the hero) can be `width: 100%`
             rather than `100vw`, which overflows by the scrollbar width. */}
-        <main className="flex w-full flex-col items-center justify-center">
-          {children}
-        </main>
-      </ParallaxBoundary>
+      <main className="flex w-full flex-col items-center justify-center">
+        {children}
+      </main>
       <Footer />
     </div>
   );

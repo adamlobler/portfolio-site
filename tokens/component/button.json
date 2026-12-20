@@ -42,7 +42,7 @@
       "min-height":   { "$value": "{sem.control.height-lg}", "$type": "dimension" },
       "font-size":    { "$value": "{sem.text.button.size}", "$type": "dimension" },
       "font-weight":  { "$value": "{sem.text.button.weight}", "$type": "fontWeight" },
-      "font-family":  { "$value": "{sem.font.body}", "$type": "fontFamily" },
+      "font-family":  { "$value": "{sem.action.font}", "$type": "fontFamily" },
       "leading":      { "$value": "{sem.text.button.leading}", "$type": "number" },
       "tracking":     { "$value": "{sem.action.tracking}", "$type": "dimension" },
       "case":         { "$value": "{sem.action.case}", "$type": "textTransform" },

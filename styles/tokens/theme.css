@@ -9,7 +9,16 @@
   --color-accent-strong:                 var(--sem-accent-strong);
   --color-accent-subtle:                 var(--sem-accent-subtle);
   --color-accent-vivid:                  var(--sem-accent-vivid);
+  --color-accent-wash:                   var(--sem-accent-wash);
+  --color-accent-wash-alt:               var(--sem-accent-wash-alt);
   --color-action-case:                   var(--sem-action-case);
+  --color-action-font:                   var(--sem-action-font);
+  --color-action-hero-content:           var(--sem-action-hero-content);
+  --color-action-hero-primary:           var(--sem-action-hero-primary);
+  --color-action-hero-primary-active:    var(--sem-action-hero-primary-active);
+  --color-action-hero-primary-border:    var(--sem-action-hero-primary-border);
+  --color-action-hero-primary-content:   var(--sem-action-hero-primary-content);
+  --color-action-hero-primary-hover:     var(--sem-action-hero-primary-hover);
   --color-action-primary:                var(--sem-action-primary);
   --color-action-primary-active:         var(--sem-action-primary-active);
   --color-action-primary-border:         var(--sem-action-primary-border);
@@ -29,17 +38,21 @@
   --color-action-secondary-shadow-rest:  var(--sem-action-secondary-shadow-rest);
   --color-action-tracking:               var(--sem-action-tracking);
   --color-border-default:                var(--sem-border-default);
+  --color-border-hero:                   var(--sem-border-hero);
   --color-border-strong:                 var(--sem-border-strong);
   --color-border-subtle:                 var(--sem-border-subtle);
   --color-content-inverse:               var(--sem-content-inverse);
   --color-content-muted:                 var(--sem-content-muted);
   --color-content-on-brand:              var(--sem-content-on-brand);
+  --color-content-on-hero:               var(--sem-content-on-hero);
   --color-content-primary:               var(--sem-content-primary);
   --color-content-secondary:             var(--sem-content-secondary);
   --color-focus-ring:                    var(--sem-focus-ring);
   --color-surface-base:                  var(--sem-surface-base);
   --color-surface-brand:                 var(--sem-surface-brand);
   --color-surface-brand-accent:          var(--sem-surface-brand-accent);
+  --color-surface-hero:                  var(--sem-surface-hero);
+  --color-surface-hero-accent:           var(--sem-surface-hero-accent);
   --color-surface-inverse:               var(--sem-surface-inverse);
   --color-surface-overlay:               var(--sem-surface-overlay);
   --color-surface-raised:                var(--sem-surface-raised);
@@ -163,6 +176,8 @@
  *   --sem-display-hero-min
  *   --sem-display-hero-min-wide
  *   --sem-display-hero-scale
+ *   --sem-focus-hero
+ *   --sem-heading-case
  *   --sem-motion-duration-fast
  *   --sem-motion-duration-medium
  *   --sem-motion-duration-slow
@@ -171,7 +186,9 @@
  *   --sem-selection-radius
  *   --sem-selection-ring-width
  *   --sem-selection-shadow
+ *   --sem-stroke-rule-inset
  *   --sem-stroke-style
  *   --sem-stroke-width-emphasis
  *   --sem-stroke-width-hairline
+ *   --sem-stroke-width-rule
  */

@@ -2,7 +2,6 @@ import Img from "./Img";
 import { StaticImageData } from "next/image";
 import React from "react";
 import { ArrowRightIcon } from "@heroicons/react/24/solid";
-import { Parallax } from "./client/Parallax";
 import Tag from "./ui/Tag";
 
 type Props = {
@@ -24,24 +23,17 @@ type Props = {
  */
 const Project: React.FC<Props> = (props) => {
   return (
-    <div className="group space-y-8 mx-[-24px] lg:mx-auto">
-      <Parallax
-        className="hidden xl:block"
-        speed={8}
-        scale={[1.1, 1, "easeOutCubic"]}
-        opacity={[0.4, 1, "easeOutCubic"]}
-      >
-        <Img
-          src={props.desktopImage}
-          alt={`${props.title} — desktop view`}
-          className={`${
-            props.size == "large"
-              ? "hidden xl:flex transition-all duration-500 group-hover:scale-[1.01]"
-              : "hidden"
-          }`}
-          sizes="1216px"
-        />
-      </Parallax>
+    <div className="group space-y-8 mx-[calc(var(--cmp-rule-inset)-24px)] lg:mx-auto">
+      <Img
+        src={props.desktopImage}
+        alt={`${props.title} — desktop view`}
+        className={`${
+          props.size == "large"
+            ? "hidden xl:flex transition-all duration-500 group-hover:scale-[1.01]"
+            : "hidden"
+        }`}
+        sizes="1216px"
+      />
       <Img
         src={props.mobileImage}
         alt={`${props.title} — mobile view`}

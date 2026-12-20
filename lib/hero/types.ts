@@ -8,6 +8,8 @@
  * which theme is on, they just get different strings.
  */
 
+import type { Rgb } from "./contrast";
+
 /** The `--cmp-hero-*` colours a treatment may paint with. */
 export type HeroPalette = {
   /** The backdrop. The canvas itself stays transparent, so this is for
@@ -17,6 +19,19 @@ export type HeroPalette = {
   ink: readonly [string, string, string];
   glow: string;
   grid: string;
+  /**
+   * Top and floor of a two-colour wash, for a treatment that paints one.
+   * Resolved to channels rather than handed on as strings, so a treatment can
+   * fade a colour to *itself* at zero alpha: a canvas gradient to
+   * `transparent` passes through black on the way.
+   */
+  wash: readonly [Rgb, Rgb];
+  /**
+   * Whether the headline clears its contrast floor on both wash colours. A
+   * frame made only of those and the backdrop is a mix of colours that all
+   * pass, so it needs no ceiling.
+   */
+  washSafe: boolean;
   /** `--cmp-hero-stroke-width`, resolved to CSS px. */
   strokeWidth: number;
   /**
@@ -105,5 +120,11 @@ export type Treatment<O extends TreatmentOptions = TreatmentOptions> = {
    * exactly what a `create(opts?: Partial<O>)` signature invites.
    */
   defaults: O;
+  /**
+   * Set when every pixel the treatment paints is a source-over mix of the two
+   * wash colours, which is what lets the engine skip the alpha ceiling when
+   * `washSafe` says those colours are legible on their own.
+   */
+  washOnly?: boolean;
   create(options: O): HeroRenderer;
 };
