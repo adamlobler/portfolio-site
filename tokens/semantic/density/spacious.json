@@ -1,0 +1,169 @@
+{
+  "semDim": {
+    "spacious": {
+      "$description": "Editorial. Long measures, generous air \u2014 reads as a printed page.",
+      "space": {
+        "$type": "dimension",
+        "gutter": {
+          "$value": "{prim.space.10}"
+        },
+        "section": {
+          "$value": "{prim.space.40}"
+        },
+        "stack-xs": {
+          "$value": "{prim.space.3}"
+        },
+        "stack-sm": {
+          "$value": "{prim.space.4}"
+        },
+        "stack-md": {
+          "$value": "{prim.space.6}"
+        },
+        "stack-lg": {
+          "$value": "{prim.space.12}"
+        },
+        "stack-xl": {
+          "$value": "{prim.space.24}"
+        },
+        "inline-xs": {
+          "$value": "{prim.space.3}"
+        },
+        "inline-sm": {
+          "$value": "{prim.space.4}"
+        },
+        "inline-md": {
+          "$value": "{prim.space.8}"
+        }
+      },
+      "control": {
+        "$type": "dimension",
+        "height-sm": {
+          "$value": "{prim.space.10}"
+        },
+        "height-md": {
+          "$value": "{prim.space.12}"
+        },
+        "height-lg": {
+          "$value": "{prim.space.16}"
+        },
+        "pad-x": {
+          "$value": "{prim.space.8}"
+        },
+        "pad-y": {
+          "$value": "{prim.space.5}"
+        }
+      },
+      "block": {
+        "$type": "dimension",
+        "pad": {
+          "$value": "{prim.space.7}"
+        },
+        "nav-height": {
+          "$value": "{prim.space.24}"
+        }
+      },
+      "text": {
+        "$type": "typography",
+        "$description": "Editorial type: body at 18px and the full display ramp. This is the slice the site shipped with. A step's five facets do not all vary on the same thing, so a step is two composites: size and leading are part of how dense a page is and are stated here, while weight, tracking and family are part of what a theme looks like and are stated on `semExpr`, each pointing straight at a primitive. Of the two stated here only `size` actually differs between the three densities, so only `size` is emitted into `[data-density]` \u2014 the build hoists `leading` into `:root`, where it is declared once and shared.",
+        "overline": {
+          "$value": {
+            "fontSize":      "{prim.font.size.10}",
+            "lineHeight":    "{prim.font.leading.ratio-1-6}"
+          }
+        },
+        "caption": {
+          "$value": {
+            "fontSize":      "{prim.font.size.12}",
+            "lineHeight":    "{prim.font.leading.ratio-1-65}"
+          }
+        },
+        "button": {
+          "$value": {
+            "fontSize":      "{prim.font.size.15}",
+            "lineHeight":    "{prim.font.leading.relaxed}"
+          }
+        },
+        "body2": {
+          "$value": {
+            "fontSize":      "{prim.font.size.15}",
+            "lineHeight":    "{prim.font.leading.ratio-2}"
+          }
+        },
+        "body1": {
+          "$value": {
+            "fontSize":      "{prim.font.size.18}",
+            "lineHeight":    "{prim.font.leading.ratio-1-6}"
+          }
+        },
+        "subtitle2": {
+          "$value": {
+            "fontSize":      "{prim.font.size.18}",
+            "lineHeight":    "{prim.font.leading.normal}"
+          }
+        },
+        "subtitle1": {
+          "$value": {
+            "fontSize":      "{prim.font.size.20}",
+            "lineHeight":    "{prim.font.leading.ratio-1-6}"
+          }
+        },
+        "h6": {
+          "$value": {
+            "fontSize":      "{prim.font.size.24}",
+            "lineHeight":    "{prim.font.leading.tight}"
+          }
+        },
+        "h5": {
+          "$value": {
+            "fontSize":      "{prim.font.size.34}",
+            "lineHeight":    "{prim.font.leading.tight}"
+          }
+        },
+        "h4": {
+          "$value": {
+            "fontSize":      "{prim.font.size.38}",
+            "lineHeight":    "{prim.font.leading.tight}"
+          }
+        },
+        "h3": {
+          "$value": {
+            "fontSize":      "{prim.font.size.40}",
+            "lineHeight":    "{prim.font.leading.tight}"
+          }
+        },
+        "h2": {
+          "$value": {
+            "fontSize":      "{prim.font.size.48}",
+            "lineHeight":    "{prim.font.leading.tight}"
+          }
+        },
+        "h1": {
+          "$value": {
+            "fontSize":      "{prim.font.size.84}",
+            "lineHeight":    "{prim.font.leading.tight}"
+          }
+        }
+      },
+      "display": {
+        "$type": "dimension",
+        "$description": "The range the hero shipped with: 2.75rem\u20135rem narrow, 3rem\u2013100px wide. The ends of the hero headline's two `clamp()` ranges. The `vw` coefficients stay in the recipe \u2014 they are how the headline fills the viewport, not how big the type is.",
+        "hero-min": {
+          "$value": "{prim.font.size.44}"
+        },
+        "hero-max": {
+          "$value": "{prim.font.size.80}"
+        },
+        "hero-min-wide": {
+          "$value": "{prim.font.size.48}"
+        },
+        "hero-max-wide": {
+          "$value": "{prim.font.size.100}"
+        },
+        "hero-scale": {
+          "$value": "{prim.scale.100}",
+          "$type": "number"
+        }
+      }
+    }
+  }
+}

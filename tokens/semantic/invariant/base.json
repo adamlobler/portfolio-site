@@ -1,0 +1,48 @@
+{
+  "sem": {
+    "$description": "Axis-less semantics. These vary on nothing, so they are emitted once into plain `:root` — alongside the canonical defaults the build synthesises for every other semantic name.",
+    "text": {
+      "$description": "The type ramp's prose. The steps themselves are authored as `typography` composites on the density axis \u2014 `semDim.<density>.text.*` \u2014 because how big body copy sets is part of how dense a page is, not a constant. What lands *here* is whichever facets of those composites turn out not to vary on density: today that is leading, weight, tracking and family, hoisted by the build rather than hand-maintained, which is why this group looks empty in the source and full in `semantic-root.css`. Leading is a unitless ratio so one value holds across all three size slices; weight, tracking and family resolve through `--sem-weight-*` / `--sem-tracking-*` / `--sem-font-*`, which the expression axis owns."
+    },
+    "motion": {
+      "$description": "Motion semantics. Invariant today; a future `data-motion` axis would partition here.",
+      "duration-fast": {
+        "$value": "{prim.duration.fast}",
+        "$type": "duration"
+      },
+      "duration-medium": {
+        "$value": "{prim.duration.medium}",
+        "$type": "duration"
+      },
+      "duration-slow": {
+        "$value": "{prim.duration.slow}",
+        "$type": "duration"
+      },
+      "ease-standard": {
+        "$value": "{prim.easing.standard}",
+        "$type": "cubicBezier"
+      },
+      "ease-entrance": {
+        "$value": "{prim.easing.entrance}",
+        "$type": "cubicBezier"
+      },
+      "ease-exit": {
+        "$value": "{prim.easing.exit}",
+        "$type": "cubicBezier"
+      }
+    },
+    "measure": {
+      "$type": "dimension",
+      "$description": "Reading measures and the page container.",
+      "prose": {
+        "$value": "{prim.size.measure-prose}"
+      },
+      "wide": {
+        "$value": "{prim.size.measure-wide}"
+      },
+      "page": {
+        "$value": "{prim.size.container-page}"
+      }
+    }
+  }
+}

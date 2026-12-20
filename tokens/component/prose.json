@@ -1,0 +1,48 @@
+{
+  "cmp": {
+    "prose": {
+      "$description": "The MDX article on a case study. `@tailwindcss/typography` is loaded unconfigured, and its own sizes are `em` values hanging off a fixed 1rem root — so they sit outside the axes entirely. These tokens are what the `.prose` recipe sets instead, which is the only reason a case study's body copy, headings and captions follow `data-density` like the rest of the site. The roles are picked so the `spacious` slice reproduces what the plugin rendered before: body 18px, h2 24px, h3 20px.",
+      "body-size": {
+        "$value": "{sem.text.body1.size}",
+        "$type": "dimension"
+      },
+      "body-leading": {
+        "$value": "{sem.text.body1.leading}",
+        "$type": "number"
+      },
+      "lead-size": {
+        "$value": "{sem.text.subtitle1.size}",
+        "$type": "dimension"
+      },
+      "heading-family": {
+        "$value": "{sem.font.display}",
+        "$type": "fontFamily",
+        "$description": "The display family, for every heading in a case study.\n\nThe sizes above borrow from further down the ramp than the tag suggests — a prose `h3` takes `subtitle1.size`, because a case study runs at a smaller scale than a landing section. The family does not follow that borrowing. In the page utilities the class is the role, so the family belongs to the step on the ramp; in prose the *element* is the role and only the size is borrowed, so an `h3` here is a heading that happens to be set small, not a subtitle."
+      },
+      "h1-size": {
+        "$value": "{sem.text.h4.size}",
+        "$type": "dimension"
+      },
+      "h2-size": {
+        "$value": "{sem.text.h6.size}",
+        "$type": "dimension"
+      },
+      "h3-size": {
+        "$value": "{sem.text.subtitle1.size}",
+        "$type": "dimension"
+      },
+      "h4-size": {
+        "$value": "{sem.text.subtitle2.size}",
+        "$type": "dimension"
+      },
+      "caption-size": {
+        "$value": "{sem.text.body2.size}",
+        "$type": "dimension"
+      },
+      "code-size": {
+        "$value": "{sem.text.body2.size}",
+        "$type": "dimension"
+      }
+    }
+  }
+}

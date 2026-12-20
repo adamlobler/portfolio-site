@@ -1,0 +1,604 @@
+{
+  "semColor": {
+    "linen": {
+      "$description": "Semantic colour for the `linen` theme. Cream plaster, deep navy ink and a taupe accent, the palette of a quiet interiors studio. Dark turns the room to evening: navy walls and a warm lamp.",
+      "light": {
+        "normal": {
+          "surface": {
+            "$type": "color",
+            "base": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "raised": {
+              "$value": "{prim.color.white}"
+            },
+            "sunken": {
+              "$value": "{prim.color.linen.100}"
+            },
+            "brand": {
+              "$value": "{prim.color.linen.200}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.linen.100}"
+            },
+            "overlay": {
+              "$value": "{prim.color.alpha.white-80}"
+            },
+            "inverse": {
+              "$value": "{prim.color.navy.700}"
+            },
+            "scrim": {
+              "$value": "{prim.color.navy.950}",
+              "$type": "color"
+            },
+            "showcase": {
+              "$value": "{prim.color.linen.300}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.taupe.400}"
+            },
+            "hero": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.linen.100}"
+            }
+          },
+          "content": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.navy.700}"
+            },
+            "secondary": {
+              "$value": "{prim.color.linen.700}"
+            },
+            "muted": {
+              "$value": "{prim.color.linen.600}"
+            },
+            "on-brand": {
+              "$value": "{prim.color.navy.700}"
+            },
+            "inverse": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "on-hero": {
+              "$value": "{prim.color.navy.700}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.linen.200}"
+            },
+            "default": {
+              "$value": "{prim.color.linen.300}"
+            },
+            "strong": {
+              "$value": "{prim.color.taupe.600}"
+            },
+            "hero": {
+              "$value": "{prim.color.navy.700}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.taupe.700}"
+            },
+            "strong": {
+              "$value": "{prim.color.taupe.800}"
+            },
+            "subtle": {
+              "$value": "{prim.color.taupe.100}"
+            },
+            "vivid": {
+              "$value": "{prim.color.taupe.400}",
+              "$type": "color",
+              "$description": "The blue of the wash. `accent.default` is the green, so a hero treatment that paints with both gets the gradient."
+            },
+            "wash": {
+              "$value": "{prim.color.linen.300}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.white}"
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.navy.700}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "primary-content": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.navy.700}",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "{prim.color.transparent}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.alpha.black-4}"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.alpha.black-8}"
+            },
+            "secondary-content": {
+              "$value": "{prim.color.navy.700}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.navy.700}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "hero-primary-content": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.navy.700}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.navy.700}"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.navy.500}"
+            },
+            "hero": {
+              "$value": "{prim.color.navy.500}"
+            }
+          }
+        },
+        "high": {
+          "surface": {
+            "$type": "color",
+            "base": {
+              "$value": "{prim.color.white}"
+            },
+            "raised": {
+              "$value": "{prim.color.white}"
+            },
+            "sunken": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "overlay": {
+              "$value": "{prim.color.white}"
+            },
+            "brand": {
+              "$value": "{prim.color.linen.200}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.linen.200}"
+            },
+            "hero": {
+              "$value": "{prim.color.white}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "showcase": {
+              "$value": "{prim.color.linen.300}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.taupe.400}"
+            }
+          },
+          "content": {
+            "$type": "color",
+            "secondary": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "muted": {
+              "$value": "{prim.color.linen.800}"
+            },
+            "on-hero": {
+              "$value": "{prim.color.navy.950}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.linen.600}"
+            },
+            "default": {
+              "$value": "{prim.color.linen.700}"
+            },
+            "strong": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "hero": {
+              "$value": "{prim.color.navy.950}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.taupe.800}"
+            },
+            "strong": {
+              "$value": "{prim.color.taupe.900}"
+            },
+            "subtle": {
+              "$value": "{prim.color.linen.100}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.white}"
+            },
+            "wash": {
+              "$value": "{prim.color.linen.300}"
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.navy.950}",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "{prim.color.transparent}",
+              "$type": "color"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.alpha.black-8}",
+              "$type": "color"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.alpha.black-12}",
+              "$type": "color"
+            },
+            "secondary-content": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "hero-primary-content": {
+              "$value": "{prim.color.white}"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "hero": {
+              "$value": "{prim.color.navy.800}"
+            }
+          }
+        }
+      },
+      "dark": {
+        "normal": {
+          "surface": {
+            "$type": "color",
+            "base": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "raised": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "sunken": {
+              "$value": "{prim.color.alpha.black-32}"
+            },
+            "brand": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "overlay": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "inverse": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "scrim": {
+              "$value": "{prim.color.navy.950}",
+              "$type": "color"
+            },
+            "showcase": {
+              "$value": "{prim.color.navy.700}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.taupe.600}"
+            },
+            "hero": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.navy.900}"
+            }
+          },
+          "content": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "secondary": {
+              "$value": "{prim.color.linen.200}"
+            },
+            "muted": {
+              "$value": "{prim.color.linen.300}"
+            },
+            "on-brand": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "inverse": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "on-hero": {
+              "$value": "{prim.color.linen.50}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "default": {
+              "$value": "{prim.color.navy.700}"
+            },
+            "strong": {
+              "$value": "{prim.color.taupe.400}"
+            },
+            "hero": {
+              "$value": "{prim.color.linen.50}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.taupe.300}"
+            },
+            "strong": {
+              "$value": "{prim.color.taupe.200}"
+            },
+            "subtle": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "vivid": {
+              "$value": "{prim.color.taupe.400}",
+              "$type": "color"
+            },
+            "wash": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.taupe.600}"
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.linen.100}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.linen.200}"
+            },
+            "primary-content": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.linen.50}",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "{prim.color.transparent}"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.alpha.white-8}"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.alpha.white-16}"
+            },
+            "secondary-content": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.linen.100}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.linen.200}"
+            },
+            "hero-primary-content": {
+              "$value": "{prim.color.navy.900}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.linen.50}"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.taupe.300}"
+            },
+            "hero": {
+              "$value": "{prim.color.taupe.300}"
+            }
+          }
+        },
+        "high": {
+          "surface": {
+            "$type": "color",
+            "base": {
+              "$value": "{prim.color.black}"
+            },
+            "raised": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "sunken": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "overlay": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "brand": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "brand-accent": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "hero": {
+              "$value": "{prim.color.black}"
+            },
+            "hero-accent": {
+              "$value": "{prim.color.navy.950}"
+            },
+            "showcase": {
+              "$value": "{prim.color.navy.700}"
+            },
+            "showcase-accent": {
+              "$value": "{prim.color.taupe.600}"
+            }
+          },
+          "content": {
+            "$type": "color",
+            "secondary": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "muted": {
+              "$value": "{prim.color.linen.200}"
+            },
+            "on-hero": {
+              "$value": "{prim.color.white}"
+            }
+          },
+          "border": {
+            "$type": "color",
+            "subtle": {
+              "$value": "{prim.color.linen.500}"
+            },
+            "default": {
+              "$value": "{prim.color.linen.400}"
+            },
+            "strong": {
+              "$value": "{prim.color.white}"
+            },
+            "hero": {
+              "$value": "{prim.color.white}"
+            }
+          },
+          "accent": {
+            "$type": "color",
+            "default": {
+              "$value": "{prim.color.taupe.200}"
+            },
+            "strong": {
+              "$value": "{prim.color.taupe.100}"
+            },
+            "subtle": {
+              "$value": "{prim.color.navy.800}"
+            },
+            "wash-alt": {
+              "$value": "{prim.color.taupe.700}"
+            },
+            "wash": {
+              "$value": "{prim.color.navy.800}"
+            }
+          },
+          "action": {
+            "$type": "color",
+            "primary": {
+              "$value": "{prim.color.white}"
+            },
+            "primary-hover": {
+              "$value": "{prim.color.linen.100}"
+            },
+            "primary-active": {
+              "$value": "{prim.color.linen.200}"
+            },
+            "primary-border": {
+              "$value": "{prim.color.white}",
+              "$type": "color"
+            },
+            "secondary": {
+              "$value": "{prim.color.transparent}",
+              "$type": "color"
+            },
+            "secondary-hover": {
+              "$value": "{prim.color.alpha.white-16}",
+              "$type": "color"
+            },
+            "secondary-active": {
+              "$value": "{prim.color.alpha.white-24}",
+              "$type": "color"
+            },
+            "secondary-content": {
+              "$value": "{prim.color.linen.50}"
+            },
+            "hero-primary": {
+              "$value": "{prim.color.white}"
+            },
+            "hero-primary-hover": {
+              "$value": "{prim.color.linen.100}"
+            },
+            "hero-primary-active": {
+              "$value": "{prim.color.linen.200}"
+            },
+            "hero-primary-border": {
+              "$value": "{prim.color.white}"
+            },
+            "hero-content": {
+              "$value": "{prim.color.white}"
+            },
+            "hero-primary-content": {
+              "$value": "{prim.color.black}"
+            }
+          },
+          "focus": {
+            "$type": "color",
+            "ring": {
+              "$value": "{prim.color.taupe.200}"
+            },
+            "hero": {
+              "$value": "{prim.color.taupe.200}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

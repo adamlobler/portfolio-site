@@ -1,0 +1,269 @@
+{
+  "semExpr": {
+    "linen": {
+      "$description": "Expression semantics for `linen`. One geometric sans, bold headings over a regular body, pill controls against square cards, fine strokes and no shadows.",
+      "radius": {
+        "$type": "dimension",
+        "control": {
+          "$value": "{prim.radius.full}"
+        },
+        "card": {
+          "$value": "{prim.radius.none}"
+        },
+        "pill": {
+          "$value": "{prim.radius.full}"
+        }
+      },
+      "stroke": {
+        "$type": "dimension",
+        "width-rule": {
+          "$value": "{prim.stroke.0}"
+        },
+        "rule-inset": {
+          "$value": "{prim.space.0}"
+        },
+        "width-hairline": {
+          "$value": "{prim.stroke.hairline}"
+        },
+        "width-emphasis": {
+          "$value": "{prim.stroke.hairline}"
+        },
+        "style": {
+          "$value": "{prim.stroke-style.solid}",
+          "$type": "strokeStyle"
+        }
+      },
+      "shadow": {
+        "$type": "shadow",
+        "flat": {
+          "$value": "{prim.shadow.none}"
+        },
+        "raised": {
+          "$value": "{prim.shadow.none}"
+        },
+        "overlay": {
+          "$value": "{prim.shadow.soft-lg}"
+        },
+        "focus": {
+          "$value": "{prim.shadow.none}"
+        }
+      },
+      "font": {
+        "$type": "fontFamily",
+        "display": {
+          "$value": "{prim.font.family.geometric}"
+        },
+        "body": {
+          "$value": "{prim.font.family.geometric}"
+        },
+        "mono": {
+          "$value": "{prim.font.family.mono}"
+        }
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "display": {
+          "$value": "{prim.font.weight.bold}"
+        },
+        "body": {
+          "$value": "{prim.font.weight.regular}"
+        },
+        "emphasis": {
+          "$value": "{prim.font.weight.medium}"
+        },
+        "strong": {
+          "$value": "{prim.font.weight.semibold}"
+        }
+      },
+      "tracking": {
+        "$type": "dimension",
+        "display": {
+          "$value": "{prim.font.tracking.tighter}"
+        },
+        "body": {
+          "$value": "{prim.font.tracking.none}"
+        },
+        "caps": {
+          "$value": "{prim.font.tracking.widest}"
+        }
+      },
+      "text": {
+        "$type": "typography",
+        "$description": "The theme's half of the type ramp. Every value points straight at a primitive; the role each step takes is checked by `scripts/check-ramp-roles.mjs`.",
+        "overline": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.semibold}",
+            "letterSpacing": "{prim.font.tracking.widest}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "caption": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.medium}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "button": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.medium}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "body2": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.semibold}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "body1": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.regular}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "subtitle2": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.regular}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "subtitle1": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.regular}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "h6": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.semibold}",
+            "letterSpacing": "{prim.font.tracking.tighter}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "h5": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.bold}",
+            "letterSpacing": "{prim.font.tracking.tighter}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "h4": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.bold}",
+            "letterSpacing": "{prim.font.tracking.tighter}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "h3": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.bold}",
+            "letterSpacing": "{prim.font.tracking.tighter}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "h2": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.bold}",
+            "letterSpacing": "{prim.font.tracking.tighter}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        },
+        "h1": {
+          "$value": {
+            "fontWeight": "{prim.font.weight.bold}",
+            "letterSpacing": "{prim.font.tracking.tighter}",
+            "fontFamily": "{prim.font.family.geometric}"
+          }
+        }
+      },
+      "material": {
+        "$type": "dimension",
+        "blur": {
+          "$value": "{prim.blur.md}"
+        }
+      },
+      "selection": {
+        "$description": "Selection is a filled pill: no indicator, no ring, no shadow.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.100}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.full}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        }
+      },
+      "heading": {
+        "case": {
+          "$value": "{prim.text-transform.none}",
+          "$type": "textTransform"
+        }
+      },
+      "action": {
+        "$description": "Flat pills in the body face, as written: filled against outlined, nothing casts a shadow or moves.",
+        "primary-shadow-rest": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "primary-shadow-hover": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "primary-shadow-press": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "primary-press-offset": {
+          "$value": "{prim.press.none}",
+          "$type": "dimension"
+        },
+        "secondary-shadow-rest": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-hover": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-press": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "secondary-press-offset": {
+          "$value": "{prim.press.none}",
+          "$type": "dimension"
+        },
+        "font": {
+          "$value": "{prim.font.family.geometric}",
+          "$type": "fontFamily"
+        },
+        "case": {
+          "$value": "{prim.text-transform.none}",
+          "$type": "textTransform"
+        },
+        "tracking": {
+          "$value": "{prim.font.tracking.none}",
+          "$type": "dimension"
+        }
+      }
+    }
+  }
+}

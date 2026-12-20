@@ -1,0 +1,269 @@
+{
+  "semExpr": {
+    "brutalist": {
+      "$description": "Expression semantics for `brutalist`. Zero radius, hard offset shadows, mono everywhere, heavy strokes.",
+      "radius": {
+        "$type": "dimension",
+        "control": {
+          "$value": "{prim.radius.none}"
+        },
+        "card": {
+          "$value": "{prim.radius.none}"
+        },
+        "pill": {
+          "$value": "{prim.radius.none}"
+        }
+      },
+      "stroke": {
+        "$type": "dimension",
+        "width-rule": {
+          "$value": "{prim.stroke.0}"
+        },
+        "rule-inset": {
+          "$value": "{prim.space.0}"
+        },
+        "width-hairline": {
+          "$value": "{prim.stroke.thin}"
+        },
+        "width-emphasis": {
+          "$value": "{prim.stroke.heavy}"
+        },
+        "style": {
+          "$value": "{prim.stroke-style.solid}",
+          "$type": "strokeStyle"
+        }
+      },
+      "shadow": {
+        "$type": "shadow",
+        "flat": {
+          "$value": "{prim.shadow.none}"
+        },
+        "raised": {
+          "$value": "{prim.shadow.hard-md-ink}"
+        },
+        "overlay": {
+          "$value": "{prim.shadow.hard-lg-ink}"
+        },
+        "focus": {
+          "$value": "{prim.shadow.hard-sm-ink}"
+        }
+      },
+      "font": {
+        "$type": "fontFamily",
+        "display": {
+          "$value": "{prim.font.family.mono}"
+        },
+        "body": {
+          "$value": "{prim.font.family.mono}"
+        },
+        "mono": {
+          "$value": "{prim.font.family.mono}"
+        }
+      },
+      "weight": {
+        "$type": "fontWeight",
+        "display": {
+          "$value": "{prim.font.weight.black}"
+        },
+        "body": {
+          "$value": "{prim.font.weight.medium}"
+        },
+        "emphasis": {
+          "$value": "{prim.font.weight.semibold}"
+        },
+        "strong": {
+          "$value": "{prim.font.weight.bold}"
+        }
+      },
+      "tracking": {
+        "$type": "dimension",
+        "display": {
+          "$value": "{prim.font.tracking.none}"
+        },
+        "body": {
+          "$value": "{prim.font.tracking.none}"
+        },
+        "caps": {
+          "$value": "{prim.font.tracking.widest}"
+        }
+      },
+      "text": {
+        "$type": "typography",
+        "$description": "The theme's half of the type ramp. A step is five facets, and they do not all vary on the same thing: how big it sets is part of how dense a page is and lives on `semDim`, while how heavy, how tracked and in what are part of what this theme looks like and live here. Every value points straight at a primitive \u2014 the ramp used to reach these three through the semantic `weight`, `tracking` and `font` names, which reads as live indirection on the web and is a snapshot on every other target, the inside of a nested `[data-theme]` scope included. The role each step takes (`h2` sets in display weight, `body2` in strong) is the same in all six themes and is checked by `scripts/check-ramp-roles.mjs`; what differs is what this theme calls display weight.",
+        "overline": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.bold}",
+            "letterSpacing": "{prim.font.tracking.widest}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "caption": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.semibold}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "button": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.semibold}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "body2": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.bold}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "body1": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.medium}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "subtitle2": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.medium}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "subtitle1": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.medium}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "h6": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.bold}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "h5": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.black}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "h4": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.black}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "h3": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.black}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "h2": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.black}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        },
+        "h1": {
+          "$value": {
+            "fontWeight":    "{prim.font.weight.black}",
+            "letterSpacing": "{prim.font.tracking.none}",
+            "fontFamily":    "{prim.font.family.mono}"
+          }
+        }
+      },
+      "material": {
+        "$type": "dimension",
+        "blur": {
+          "$value": "{prim.blur.none}"
+        }
+      },
+      "selection": {
+        "$description": "Selection is a filled block with a heavy rule and a hard offset shadow. Nothing here is subtle, because nothing in brutalist is.",
+        "fill-opacity": {
+          "$value": "{prim.opacity.100}",
+          "$type": "number"
+        },
+        "indicator-width": {
+          "$value": "{prim.stroke.heavy}",
+          "$type": "dimension"
+        },
+        "ring-width": {
+          "$value": "{prim.stroke.0}",
+          "$type": "dimension"
+        },
+        "radius": {
+          "$value": "{prim.radius.none}",
+          "$type": "dimension"
+        },
+        "shadow": {
+          "$value": "{prim.shadow.hard-sm-ink}",
+          "$type": "shadow"
+        }
+      },
+      "heading": {
+        "case": {
+          "$value": "{prim.text-transform.uppercase}",
+          "$type": "textTransform"
+        }
+      },
+      "action": {
+        "$description": "How this theme makes an action loud, and how much quieter the next one down is. The colour half of that answer already lives under `action` in the colour layer; this is the form half — what each tier of button rests on, what it does when pressed, how far it travels doing it, and whether this theme sets its controls in capitals. Both tiers are stated here rather than only the loud one, because a secondary pinned flat in the component layer is the component layer deciding a question that belongs to the theme: beside a brutalist primary on a 5px offset, an outlined box resting on nothing reads as a second design system rather than a quieter button. So every variant now runs the same three states through the same idiom, and the gap between them is a rung on this theme's own ladder instead of the absence of one. A block sitting on a hard offset. Pressing it does not dim it or sink it — the button travels into its own shadow, which shrinks to meet it, so the corner closes. Both tiers do that; the secondary just does it from 2px instead of 5px, and closes all the way. The offset is a mid grey rather than the near-black the theme would reach for in light: this layer is appearance-blind, and a near-black offset sits at the same lightness as brutalist's own dark surface, where a black block on black casts nothing.",
+        "primary-shadow-rest": {
+          "$value": "{prim.shadow.hard-md-ink}",
+          "$type": "shadow"
+        },
+        "primary-shadow-hover": {
+          "$value": "{prim.shadow.hard-lg-ink}",
+          "$type": "shadow"
+        },
+        "primary-shadow-press": {
+          "$value": "{prim.shadow.hard-sm-ink}",
+          "$type": "shadow"
+        },
+        "primary-press-offset": {
+          "$value": "{prim.press.md}",
+          "$type": "dimension"
+        },
+        "secondary-shadow-rest": {
+          "$value": "{prim.shadow.hard-sm-ink}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-hover": {
+          "$value": "{prim.shadow.hard-md-ink}",
+          "$type": "shadow"
+        },
+        "secondary-shadow-press": {
+          "$value": "{prim.shadow.none}",
+          "$type": "shadow"
+        },
+        "secondary-press-offset": {
+          "$value": "{prim.press.sm}",
+          "$type": "dimension"
+        },
+        "font": {
+          "$value": "{prim.font.family.mono}",
+          "$type": "fontFamily"
+        },
+        "case": {
+          "$value": "{prim.text-transform.uppercase}",
+          "$type": "textTransform"
+        },
+        "tracking": {
+          "$value": "{prim.font.tracking.widest}",
+          "$type": "dimension"
+        }
+      }
+    }
+  }
+}
